@@ -1,0 +1,673 @@
+{
+ "kit": "MailChat3DV1",
+ "pieces": [
+  {
+   "piece": "Frame_InboxList8",
+   "role": "Frame_InboxList8",
+   "file": "pieces/Frame_InboxList8.png",
+   "source_rect_px": [
+    21,
+    10,
+    596,
+    917
+   ],
+   "size": [
+    575,
+    907
+   ],
+   "source": "UX171_D_MailInboxChat",
+   "slots": [
+    [
+     0.1757,
+     0.2051,
+     0.8035,
+     0.2723
+    ],
+    [
+     0.1739,
+     0.2933,
+     0.8035,
+     0.3605
+    ],
+    [
+     0.1739,
+     0.3815,
+     0.8035,
+     0.4487
+    ],
+    [
+     0.1739,
+     0.4697,
+     0.8035,
+     0.5369
+    ],
+    [
+     0.1739,
+     0.5579,
+     0.8052,
+     0.6251
+    ],
+    [
+     0.1739,
+     0.6472,
+     0.8035,
+     0.7133
+    ],
+    [
+     0.1739,
+     0.7332,
+     0.8035,
+     0.8004
+    ],
+    [
+     0.1739,
+     0.8214,
+     0.8035,
+     0.8886
+    ]
+   ],
+   "note": "FUSED: rows/slots baked in, not split; slot rects as fractions"
+  },
+  {
+   "piece": "Frame_MessagePanel",
+   "role": "Frame_MessagePanel",
+   "file": "pieces/Frame_MessagePanel.png",
+   "source_rect_px": [
+    594,
+    43,
+    1184,
+    660
+   ],
+   "size": [
+    590,
+    617
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Tab_Selected",
+   "role": "Tab_Selected",
+   "file": "pieces/Tab_Selected.png",
+   "source_rect_px": [
+    1200,
+    78,
+    1662,
+    236
+   ],
+   "size": [
+    462,
+    158
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Tab_Normal",
+   "role": "Tab_Normal",
+   "file": "pieces/Tab_Normal.png",
+   "source_rect_px": [
+    1200,
+    221,
+    1662,
+    378
+   ],
+   "size": [
+    462,
+    157
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Row_Unread",
+   "role": "Row_Unread",
+   "file": "pieces/Row_Unread.png",
+   "source_rect_px": [
+    1197,
+    407,
+    1658,
+    506
+   ],
+   "size": [
+    461,
+    99
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Row_Read",
+   "role": "Row_Read",
+   "file": "pieces/Row_Read.png",
+   "source_rect_px": [
+    1197,
+    517,
+    1658,
+    617
+   ],
+   "size": [
+    461,
+    100
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Field_Input",
+   "role": "Field_Input",
+   "file": "pieces/Field_Input.png",
+   "source_rect_px": [
+    605,
+    658,
+    1184,
+    790
+   ],
+   "size": [
+    579,
+    132
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Button_Send_Normal",
+   "role": "Button_Send_Normal",
+   "file": "pieces/Button_Send_Normal.png",
+   "source_rect_px": [
+    1186,
+    672,
+    1387,
+    777
+   ],
+   "size": [
+    201,
+    105
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Button_Send_Pressed",
+   "role": "Button_Send_Pressed",
+   "file": "pieces/Button_Send_Pressed.png",
+   "source_rect_px": [
+    822,
+    779,
+    1028,
+    889
+   ],
+   "size": [
+    206,
+    110
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Button_Send_Disabled",
+   "role": "Button_Send_Disabled",
+   "file": "pieces/Button_Send_Disabled.png",
+   "source_rect_px": [
+    1068,
+    779,
+    1273,
+    888
+   ],
+   "size": [
+    205,
+    109
+   ],
+   "source": "UX171_D_MailInboxChat"
+  },
+  {
+   "piece": "Button_Delete_Disabled",
+   "role": "Button_Delete_Disabled",
+   "file": "pieces/Button_Delete_Disabled.png",
+   "source_rect_px": [
+    1133,
+    48,
+    1595,
+    257
+   ],
+   "size": [
+    462,
+    209
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Delete_Normal",
+   "role": "Button_Delete_Normal",
+   "file": "pieces/Button_Delete_Normal.png",
+   "source_rect_px": [
+    74,
+    51,
+    545,
+    255
+   ],
+   "size": [
+    471,
+    204
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Delete_Pressed",
+   "role": "Button_Delete_Pressed",
+   "file": "pieces/Button_Delete_Pressed.png",
+   "source_rect_px": [
+    609,
+    51,
+    1076,
+    254
+   ],
+   "size": [
+    467,
+    203
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Slot_Attachment_1",
+   "role": "Slot_Attachment_1",
+   "file": "pieces/Slot_Attachment_1.png",
+   "source_rect_px": [
+    270,
+    300,
+    503,
+    533
+   ],
+   "size": [
+    233,
+    233
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Slot_Attachment_2",
+   "role": "Slot_Attachment_2",
+   "file": "pieces/Slot_Attachment_2.png",
+   "source_rect_px": [
+    569,
+    300,
+    803,
+    533
+   ],
+   "size": [
+    234,
+    233
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Slot_Attachment_3",
+   "role": "Slot_Attachment_3",
+   "file": "pieces/Slot_Attachment_3.png",
+   "source_rect_px": [
+    855,
+    300,
+    1088,
+    533
+   ],
+   "size": [
+    233,
+    233
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Slot_Attachment_4_WithBadge",
+   "role": "Slot_Attachment_4_WithBadge",
+   "file": "pieces/Slot_Attachment_4_WithBadge.png",
+   "source_rect_px": [
+    1156,
+    300,
+    1399,
+    533
+   ],
+   "size": [
+    243,
+    233
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png",
+   "note": "the small count badge ring is fused to this slot (not split); badge_count is its rect"
+  },
+  {
+   "piece": "Seal_Frame_L",
+   "role": "Seal_Frame_L",
+   "file": "pieces/Seal_Frame_L.png",
+   "source_rect_px": [
+    38,
+    548,
+    366,
+    853
+   ],
+   "size": [
+    328,
+    305
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_Header_Crest",
+   "role": "Frame_Header_Crest",
+   "file": "pieces/Frame_Header_Crest.png",
+   "source_rect_px": [
+    624,
+    585,
+    1643,
+    831
+   ],
+   "size": [
+    1019,
+    246
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Seal_Frame_S",
+   "role": "Seal_Frame_S",
+   "file": "pieces/Seal_Frame_S.png",
+   "source_rect_px": [
+    386,
+    595,
+    610,
+    815
+   ],
+   "size": [
+    224,
+    220
+   ],
+   "source": "UX187_MailPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Letter",
+   "role": "Panel_Letter",
+   "file": "pieces/Panel_Letter.png",
+   "source_rect_px": [
+    596,
+    18,
+    1254,
+    511
+   ],
+   "size": [
+    658,
+    493
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "content = header/subject area above the rule line, body = the parchment between rule and attachment slots (estimated from layout)"
+  },
+  {
+   "piece": "Row_Parchment_Normal",
+   "role": "Row_Parchment_Normal",
+   "file": "pieces/Row_Parchment_Normal.png",
+   "source_rect_px": [
+    18,
+    67,
+    593,
+    200
+   ],
+   "size": [
+    575,
+    133
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "no right slot painted on these rows"
+  },
+  {
+   "piece": "Row_Parchment_Unread",
+   "role": "Row_Parchment_Unread",
+   "file": "pieces/Row_Parchment_Unread.png",
+   "source_rect_px": [
+    18,
+    200,
+    593,
+    335
+   ],
+   "size": [
+    575,
+    135
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "red unread dot baked at the top-left of the ring; no right slot painted on these rows"
+  },
+  {
+   "piece": "Row_Parchment_Selected",
+   "role": "Row_Parchment_Selected",
+   "file": "pieces/Row_Parchment_Selected.png",
+   "source_rect_px": [
+    16,
+    334,
+    596,
+    478
+   ],
+   "size": [
+    580,
+    144
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "red unread dot baked at the top-left of the ring; no right slot painted on these rows"
+  },
+  {
+   "piece": "Button_Delete_Red",
+   "role": "Button_Delete_Red",
+   "file": "pieces/Button_Delete_Red.png",
+   "source_rect_px": [
+    1252,
+    364,
+    1658,
+    485
+   ],
+   "size": [
+    406,
+    121
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "blank plate, no glyph"
+  },
+  {
+   "piece": "Row_Parchment_LargeRing",
+   "role": "Row_Parchment_LargeRing",
+   "file": "pieces/Row_Parchment_LargeRing.png",
+   "source_rect_px": [
+    18,
+    518,
+    594,
+    669
+   ],
+   "size": [
+    576,
+    151
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "no right slot painted on these rows"
+  },
+  {
+   "piece": "Row_Message_Dark",
+   "role": "Row_Message_Dark",
+   "file": "pieces/Row_Message_Dark.png",
+   "source_rect_px": [
+    646,
+    674,
+    1596,
+    798
+   ],
+   "size": [
+    950,
+    124
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "name/time wells and right slot estimated from layout"
+  },
+  {
+   "piece": "Row_Channel_Dark",
+   "role": "Row_Channel_Dark",
+   "file": "pieces/Row_Channel_Dark.png",
+   "source_rect_px": [
+    65,
+    678,
+    629,
+    798
+   ],
+   "size": [
+    564,
+    120
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "right chevron baked"
+  },
+  {
+   "piece": "Bar_Input_Dark",
+   "role": "Bar_Input_Dark",
+   "file": "pieces/Bar_Input_Dark.png",
+   "source_rect_px": [
+    208,
+    802,
+    1444,
+    913
+   ],
+   "size": [
+    1236,
+    111
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Popover_Report",
+   "role": "Popover_Report",
+   "file": "pieces/Popover_Report.png",
+   "source_rect_px": [
+    1337,
+    271,
+    1632,
+    514
+   ],
+   "size": [
+    295,
+    243
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "flag / forbidden / X icons baked in at the left of each row; label_n are the empty row wells (estimated from the board)"
+  },
+  {
+   "piece": "Medallion_Channel_World",
+   "role": "Medallion_Channel_World",
+   "file": "pieces/Medallion_Channel_World.png",
+   "source_rect_px": [
+    18,
+    508,
+    151,
+    653
+   ],
+   "size": [
+    133,
+    145
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "GUESS channel names from the glyphs: globe=World, shield+sword=Guild, crossed swords=Battle, horn=Announce, scales=Trade, banner=Banner/Alliance; board has no labels"
+  },
+  {
+   "piece": "Medallion_Channel_Guild",
+   "role": "Medallion_Channel_Guild",
+   "file": "pieces/Medallion_Channel_Guild.png",
+   "source_rect_px": [
+    153,
+    508,
+    287,
+    653
+   ],
+   "size": [
+    134,
+    145
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Channel_Battle",
+   "role": "Medallion_Channel_Battle",
+   "file": "pieces/Medallion_Channel_Battle.png",
+   "source_rect_px": [
+    290,
+    508,
+    424,
+    653
+   ],
+   "size": [
+    134,
+    145
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Channel_Announce",
+   "role": "Medallion_Channel_Announce",
+   "file": "pieces/Medallion_Channel_Announce.png",
+   "source_rect_px": [
+    427,
+    508,
+    560,
+    653
+   ],
+   "size": [
+    133,
+    145
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Channel_Trade",
+   "role": "Medallion_Channel_Trade",
+   "file": "pieces/Medallion_Channel_Trade.png",
+   "source_rect_px": [
+    564,
+    508,
+    698,
+    653
+   ],
+   "size": [
+    134,
+    145
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Channel_Banner",
+   "role": "Medallion_Channel_Banner",
+   "file": "pieces/Medallion_Channel_Banner.png",
+   "source_rect_px": [
+    701,
+    508,
+    835,
+    653
+   ],
+   "size": [
+    134,
+    145
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Backdrop_Chat_1920x1080",
+   "role": "Backdrop_Chat_1920x1080",
+   "file": "pieces/Backdrop_Chat_1920x1080.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX245_CleanSceneBackdrops/Chat_GuildHallArchive.png",
+   "note": "opaque RGB 1920x1080 scene backdrop, scale x1.0; Android ASTC 8x8 via CardArtImportSettings.UsesAstc8x8"
+  },
+  {
+   "piece": "Backdrop_Mail_1920x1080",
+   "role": "Backdrop_Mail_1920x1080",
+   "file": "pieces/Backdrop_Mail_1920x1080.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX245_CleanSceneBackdrops/Mail_LibraryWaxSeals.png",
+   "note": "opaque RGB 1920x1080 scene backdrop, scale x1.0; Android ASTC 8x8 via CardArtImportSettings.UsesAstc8x8"
+  }
+ ]
+}

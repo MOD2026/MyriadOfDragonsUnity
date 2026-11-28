@@ -1,0 +1,53 @@
+{
+ "kit": "Popups3DV1",
+ "pieces": [
+  {
+   "piece": "Modal_Warning_Red",
+   "role": "Modal_Warning_Red",
+   "file": "pieces/Modal_Warning_Red.png",
+   "source_rect_px": [
+    19,
+    641,
+    475,
+    905
+   ],
+   "size": [
+    456,
+    264
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png",
+   "note": "9-slice L=T=R=B=110 px (corner ornaments + crest stay in the borders); text_window = the dark interior (estimated, hand-set)",
+   "slice_border": [
+    110,
+    110,
+    110,
+    110
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Modal_Success_Gold",
+   "role": "Modal_Success_Gold",
+   "file": "pieces/Modal_Success_Gold.png",
+   "source_rect_px": [
+    485,
+    640,
+    935,
+    899
+   ],
+   "size": [
+    450,
+    259
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png",
+   "note": "9-slice L=T=R=B=110 px (corner ornaments + crest stay in the borders); text_window = the dark interior (estimated, hand-set)",
+   "slice_border": [
+    110,
+    110,
+    110,
+    110
+   ],
+   "slice_border_order": "L,T,R,B"
+  }
+ ]
+}

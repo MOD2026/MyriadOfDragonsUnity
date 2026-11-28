@@ -1,0 +1,368 @@
+{
+ "kit": "Result3DV1",
+ "pieces": [
+  {
+   "piece": "Banner_Defeat",
+   "role": "Banner_Defeat",
+   "file": "pieces/Banner_Defeat.png",
+   "source_rect_px": [
+    843,
+    8,
+    1649,
+    359
+   ],
+   "size": [
+    806,
+    351
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Banner_Victory",
+   "role": "Banner_Victory",
+   "file": "pieces/Banner_Victory.png",
+   "source_rect_px": [
+    21,
+    9,
+    844,
+    339
+   ],
+   "size": [
+    823,
+    330
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_CampaignMap_Disabled",
+   "role": "Button_CampaignMap_Disabled",
+   "file": "pieces/Button_CampaignMap_Disabled.png",
+   "source_rect_px": [
+    658,
+    584,
+    973,
+    710
+   ],
+   "size": [
+    315,
+    126
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_CampaignMap_Normal",
+   "role": "Button_CampaignMap_Normal",
+   "file": "pieces/Button_CampaignMap_Normal.png",
+   "source_rect_px": [
+    658,
+    343,
+    973,
+    470
+   ],
+   "size": [
+    315,
+    127
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_CampaignMap_Pressed",
+   "role": "Button_CampaignMap_Pressed",
+   "file": "pieces/Button_CampaignMap_Pressed.png",
+   "source_rect_px": [
+    658,
+    464,
+    974,
+    591
+   ],
+   "size": [
+    316,
+    127
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_NextStage_Disabled",
+   "role": "Button_NextStage_Disabled",
+   "file": "pieces/Button_NextStage_Disabled.png",
+   "source_rect_px": [
+    347,
+    584,
+    662,
+    709
+   ],
+   "size": [
+    315,
+    125
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_NextStage_Normal",
+   "role": "Button_NextStage_Normal",
+   "file": "pieces/Button_NextStage_Normal.png",
+   "source_rect_px": [
+    349,
+    343,
+    663,
+    470
+   ],
+   "size": [
+    314,
+    127
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_NextStage_Pressed",
+   "role": "Button_NextStage_Pressed",
+   "file": "pieces/Button_NextStage_Pressed.png",
+   "source_rect_px": [
+    347,
+    464,
+    662,
+    591
+   ],
+   "size": [
+    315,
+    127
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Retry_Disabled",
+   "role": "Button_Retry_Disabled",
+   "file": "pieces/Button_Retry_Disabled.png",
+   "source_rect_px": [
+    30,
+    584,
+    352,
+    709
+   ],
+   "size": [
+    322,
+    125
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Retry_Normal",
+   "role": "Button_Retry_Normal",
+   "file": "pieces/Button_Retry_Normal.png",
+   "source_rect_px": [
+    31,
+    343,
+    354,
+    471
+   ],
+   "size": [
+    323,
+    128
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Retry_Pressed",
+   "role": "Button_Retry_Pressed",
+   "file": "pieces/Button_Retry_Pressed.png",
+   "source_rect_px": [
+    30,
+    463,
+    352,
+    591
+   ],
+   "size": [
+    322,
+    128
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Emblem_MapPin",
+   "role": "Emblem_MapPin",
+   "file": "pieces/Emblem_MapPin.png",
+   "source_rect_px": [
+    997,
+    359,
+    1188,
+    605
+   ],
+   "size": [
+    191,
+    246
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Emblem_Swords",
+   "role": "Emblem_Swords",
+   "file": "pieces/Emblem_Swords.png",
+   "source_rect_px": [
+    975,
+    611,
+    1210,
+    857
+   ],
+   "size": [
+    235,
+    246
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Reveal_Card_Frame",
+   "role": "Reveal_Card_Frame",
+   "file": "pieces/Reveal_Card_Frame.png",
+   "source_rect_px": [
+    1227,
+    333,
+    1643,
+    914
+   ],
+   "size": [
+    416,
+    581
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Reward_Tile_L",
+   "role": "Reward_Tile_L",
+   "file": "pieces/Reward_Tile_L.png",
+   "source_rect_px": [
+    573,
+    708,
+    790,
+    922
+   ],
+   "size": [
+    217,
+    214
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Reward_Tile_M",
+   "role": "Reward_Tile_M",
+   "file": "pieces/Reward_Tile_M.png",
+   "source_rect_px": [
+    370,
+    737,
+    551,
+    911
+   ],
+   "size": [
+    181,
+    174
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Reward_Tile_S",
+   "role": "Reward_Tile_S",
+   "file": "pieces/Reward_Tile_S.png",
+   "source_rect_px": [
+    224,
+    763,
+    368,
+    901
+   ],
+   "size": [
+    144,
+    138
+   ],
+   "source": "UX174_Result_PackReveal3D_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Banner_Victory_Green",
+   "role": "Banner_Victory_Green",
+   "file": "pieces/Banner_Victory_Green.png",
+   "source_rect_px": [
+    21,
+    9,
+    844,
+    339
+   ],
+   "size": [
+    823,
+    330
+   ],
+   "source": "DERIVED from Banner_Victory.png",
+   "note": "DERIVED, not painted: soft hue-masked shift of the blue plate and ribbons (hue 195-255, saturation>0.15) to emerald (about 150 deg) for the green Victory mock (UX17); gold wings, crest, laurels and all alpha are unchanged. Same size, alpha and fields as Banner_Victory."
+  },
+  {
+   "piece": "Star_Earned",
+   "role": "Star_Earned",
+   "file": "pieces/Star_Earned.png",
+   "source_rect_px": [
+    52,
+    234,
+    597,
+    790
+   ],
+   "size": [
+    251,
+    256
+   ],
+   "source": "UX231_VictoryStars_Magenta_1920x1080.png",
+   "note": "identical 580x590 canvas (pre-resize) centred on the disc bbox so Earned/Unearned swap with the same pivot; resized to 251x256; glow kept on Earned"
+  },
+  {
+   "piece": "Star_Unearned",
+   "role": "Star_Unearned",
+   "file": "pieces/Star_Unearned.png",
+   "source_rect_px": [
+    664,
+    238,
+    1200,
+    788
+   ],
+   "size": [
+    251,
+    256
+   ],
+   "source": "UX231_VictoryStars_Magenta_1920x1080.png",
+   "note": "identical 580x590 canvas (pre-resize) centred on the disc bbox so Earned/Unearned swap with the same pivot; resized to 251x256; glow kept on Earned"
+  },
+  {
+   "piece": "Star_Arc_Plate",
+   "role": "Star_Arc_Plate",
+   "file": "pieces/Star_Arc_Plate.png",
+   "source_rect_px": [
+    1236,
+    389,
+    1884,
+    693
+   ],
+   "size": [
+    640,
+    300
+   ],
+   "source": "UX231_VictoryStars_Magenta_1920x1080.png",
+   "note": "curved three-socket plate, resized to 640 wide; star_n = socket rects (true squares, centre+size in px under socket_px in the manifest); middle socket is higher",
+   "socket_px": {
+    "star_1": {
+     "centre_px": [
+      157,
+      156
+     ],
+     "size_px": 130
+    },
+    "star_2": {
+     "centre_px": [
+      320,
+      102
+     ],
+     "size_px": 130
+    },
+    "star_3": {
+     "centre_px": [
+      485,
+      159
+     ],
+     "size_px": 130
+    }
+   }
+  }
+ ]
+}

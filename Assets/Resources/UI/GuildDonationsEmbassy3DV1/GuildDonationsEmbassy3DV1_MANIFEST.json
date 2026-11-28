@@ -1,0 +1,722 @@
+{
+ "kit": "GuildDonationsEmbassy3DV1",
+ "source": "UX155_Item03_Donations_Embassy_UIPieces_Redo.png",
+ "pieces": [
+  {
+   "piece": "Modal_Frame",
+   "file": "pieces/Modal_Frame.png",
+   "source_rect_px": [
+    15,
+    3,
+    861,
+    554
+   ],
+   "size": [
+    846,
+    551
+   ]
+  },
+  {
+   "piece": "Button_Red_Normal",
+   "file": "pieces/Button_Red_Normal.png",
+   "source_rect_px": [
+    869,
+    20,
+    1086,
+    120
+   ],
+   "size": [
+    217,
+    100
+   ]
+  },
+  {
+   "piece": "Button_Red_Pressed",
+   "file": "pieces/Button_Red_Pressed.png",
+   "source_rect_px": [
+    1093,
+    20,
+    1311,
+    119
+   ],
+   "size": [
+    218,
+    99
+   ]
+  },
+  {
+   "piece": "Button_Red_Disabled",
+   "file": "pieces/Button_Red_Disabled.png",
+   "source_rect_px": [
+    1321,
+    21,
+    1524,
+    118
+   ],
+   "size": [
+    203,
+    97
+   ]
+  },
+  {
+   "piece": "Button_Blue_Normal",
+   "file": "pieces/Button_Blue_Normal.png",
+   "source_rect_px": [
+    869,
+    123,
+    1086,
+    222
+   ],
+   "size": [
+    217,
+    99
+   ]
+  },
+  {
+   "piece": "Button_Blue_Pressed",
+   "file": "pieces/Button_Blue_Pressed.png",
+   "source_rect_px": [
+    1093,
+    123,
+    1311,
+    222
+   ],
+   "size": [
+    218,
+    99
+   ]
+  },
+  {
+   "piece": "Button_Blue_Disabled",
+   "file": "pieces/Button_Blue_Disabled.png",
+   "source_rect_px": [
+    1321,
+    124,
+    1524,
+    222
+   ],
+   "size": [
+    203,
+    98
+   ]
+  },
+  {
+   "piece": "Bar_Charge_Segments",
+   "file": "pieces/Bar_Charge_Segments.png",
+   "source_rect_px": [
+    861,
+    225,
+    1525,
+    334
+   ],
+   "size": [
+    664,
+    109
+   ]
+  },
+  {
+   "piece": "Bar_Timer",
+   "file": "pieces/Bar_Timer.png",
+   "source_rect_px": [
+    952,
+    328,
+    1352,
+    436
+   ],
+   "size": [
+    400,
+    108
+   ]
+  },
+  {
+   "piece": "Row_Target",
+   "file": "pieces/Row_Target.png",
+   "source_rect_px": [
+    868,
+    430,
+    1515,
+    524
+   ],
+   "size": [
+    647,
+    94
+   ]
+  },
+  {
+   "piece": "Row_Charge",
+   "file": "pieces/Row_Charge.png",
+   "source_rect_px": [
+    868,
+    522,
+    1515,
+    616
+   ],
+   "size": [
+    647,
+    94
+   ]
+  },
+  {
+   "piece": "Row_Help_Empty",
+   "file": "pieces/Row_Help_Empty.png",
+   "source_rect_px": [
+    22,
+    571,
+    833,
+    667
+   ],
+   "size": [
+    811,
+    96
+   ]
+  },
+  {
+   "piece": "Row_Contribution",
+   "file": "pieces/Row_Contribution.png",
+   "source_rect_px": [
+    868,
+    615,
+    1515,
+    710
+   ],
+   "size": [
+    647,
+    95
+   ]
+  },
+  {
+   "piece": "Row_Help_Available",
+   "file": "pieces/Row_Help_Available.png",
+   "source_rect_px": [
+    19,
+    668,
+    838,
+    769
+   ],
+   "size": [
+    819,
+    101
+   ]
+  },
+  {
+   "piece": "Bar_Slots_Five",
+   "file": "pieces/Bar_Slots_Five.png",
+   "source_rect_px": [
+    861,
+    710,
+    1499,
+    845
+   ],
+   "size": [
+    638,
+    135
+   ]
+  },
+  {
+   "piece": "Row_Help_Done_Disabled",
+   "file": "pieces/Row_Help_Done_Disabled.png",
+   "source_rect_px": [
+    21,
+    770,
+    835,
+    868
+   ],
+   "size": [
+    814,
+    98
+   ]
+  },
+  {
+   "piece": "Badge_Banner_Blue",
+   "file": "pieces/Badge_Banner_Blue.png",
+   "source_rect_px": [
+    916,
+    865,
+    1028,
+    1009
+   ],
+   "size": [
+    112,
+    144
+   ]
+  },
+  {
+   "piece": "Badge_Banner_Red",
+   "file": "pieces/Badge_Banner_Red.png",
+   "source_rect_px": [
+    808,
+    867,
+    921,
+    1010
+   ],
+   "size": [
+    113,
+    143
+   ]
+  },
+  {
+   "piece": "Icon_Plus_Green",
+   "file": "pieces/Icon_Plus_Green.png",
+   "source_rect_px": [
+    1026,
+    879,
+    1128,
+    984
+   ],
+   "size": [
+    102,
+    105
+   ]
+  },
+  {
+   "piece": "Icon_Hourglass",
+   "file": "pieces/Icon_Hourglass.png",
+   "source_rect_px": [
+    1415,
+    879,
+    1515,
+    981
+   ],
+   "size": [
+    100,
+    102
+   ]
+  },
+  {
+   "piece": "Row_Player_Self",
+   "file": "pieces/Row_Player_Self.png",
+   "source_rect_px": [
+    16,
+    882,
+    796,
+    987
+   ],
+   "size": [
+    780,
+    105
+   ]
+  },
+  {
+   "piece": "Icon_Target",
+   "file": "pieces/Icon_Target.png",
+   "source_rect_px": [
+    1322,
+    883,
+    1417,
+    979
+   ],
+   "size": [
+    95,
+    96
+   ]
+  },
+  {
+   "piece": "Icon_Barrel",
+   "file": "pieces/Icon_Barrel.png",
+   "source_rect_px": [
+    1135,
+    885,
+    1220,
+    982
+   ],
+   "size": [
+    85,
+    97
+   ]
+  },
+  {
+   "piece": "Icon_Group",
+   "file": "pieces/Icon_Group.png",
+   "source_rect_px": [
+    1228,
+    887,
+    1318,
+    978
+   ],
+   "size": [
+    90,
+    91
+   ]
+  },
+  {
+   "piece": "Row_Help_Blue",
+   "role": "Row_Help_Blue",
+   "file": "pieces/Row_Help_Blue.png",
+   "source_rect_px": [
+    40,
+    16,
+    1632,
+    189
+   ],
+   "size": [
+    1592,
+    173
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "collapsed help row"
+  },
+  {
+   "piece": "Row_Help_Blue_Expanded",
+   "role": "Row_Help_Blue_Expanded",
+   "file": "pieces/Row_Help_Blue_Expanded.png",
+   "source_rect_px": [
+    28,
+    205,
+    1645,
+    478
+   ],
+   "size": [
+    1617,
+    273
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "expanded help row (up chevron)"
+  },
+  {
+   "piece": "Row_Help_Grey",
+   "role": "Row_Help_Grey",
+   "file": "pieces/Row_Help_Grey.png",
+   "source_rect_px": [
+    40,
+    495,
+    1632,
+    670
+   ],
+   "size": [
+    1592,
+    175
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "grey/disabled help row"
+  },
+  {
+   "piece": "Medallion_Help_Blue",
+   "role": "Medallion_Help_Blue",
+   "file": "pieces/Medallion_Help_Blue.png",
+   "source_rect_px": [
+    42,
+    676,
+    311,
+    924
+   ],
+   "size": [
+    269,
+    248
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "round blue medallion"
+  },
+  {
+   "piece": "Bar_Help_Title_Blue",
+   "role": "Bar_Help_Title_Blue",
+   "file": "pieces/Bar_Help_Title_Blue.png",
+   "source_rect_px": [
+    363,
+    703,
+    990,
+    799
+   ],
+   "size": [
+    627,
+    96
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "blue title bar"
+  },
+  {
+   "piece": "Bar_Help_Sub_Blue",
+   "role": "Bar_Help_Sub_Blue",
+   "file": "pieces/Bar_Help_Sub_Blue.png",
+   "source_rect_px": [
+    378,
+    806,
+    881,
+    875
+   ],
+   "size": [
+    503,
+    69
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "blue sub bar"
+  },
+  {
+   "piece": "Button_Help_Chevron",
+   "role": "Button_Help_Chevron",
+   "file": "pieces/Button_Help_Chevron.png",
+   "source_rect_px": [
+    1042,
+    691,
+    1236,
+    901
+   ],
+   "size": [
+    194,
+    210
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "chevron-right diamond button"
+  },
+  {
+   "piece": "Button_Help_Chevron_Up",
+   "role": "Button_Help_Chevron_Up",
+   "file": "pieces/Button_Help_Chevron_Up.png",
+   "source_rect_px": [
+    1256,
+    692,
+    1449,
+    901
+   ],
+   "size": [
+    193,
+    209
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "chevron-up diamond button"
+  },
+  {
+   "piece": "Button_Help_Chevron_Grey",
+   "role": "Button_Help_Chevron_Grey",
+   "file": "pieces/Button_Help_Chevron_Grey.png",
+   "source_rect_px": [
+    1461,
+    691,
+    1653,
+    902
+   ],
+   "size": [
+    192,
+    211
+   ],
+   "source": "Embassy_HelpRows.png",
+   "note": "grey chevron button"
+  },
+  {
+   "piece": "Modal_Frame_Blue",
+   "role": "Modal_Frame_Blue",
+   "file": "pieces/Modal_Frame_Blue.png",
+   "source_rect_px": [
+    25,
+    24,
+    797,
+    1022
+   ],
+   "size": [
+    772,
+    998
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "blue lion frame, centre is a transparent hole (content_window). 9-slice borders L,T,R,B = [66, 168, 66, 89] measured from the hole. CAUTION: the lion crest, scrolls and corner ornaments sit in the borders, so the top border is tall (168 px) and the crest is centred in the TOP-MIDDLE slice: it stretches horizontally with the frame width unless drawn at native width; keep the frame near its native 772x998 or accept a stretched crest",
+   "slice_border": [
+    66,
+    168,
+    66,
+    89
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Row_Help_Wide_Available",
+   "role": "Row_Help_Wide_Available",
+   "file": "pieces/Row_Help_Wide_Available.png",
+   "source_rect_px": [
+    817,
+    84,
+    1892,
+    222
+   ],
+   "size": [
+    1075,
+    138
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "wide help row: round medallion socket at left, parchment text area, two button slots at right (green + blue). Button wells are painted INTO the plate; the separate pill pieces below overlay or replace them. medallion_window is the true-square inscribed in the round socket. Not sliced."
+  },
+  {
+   "piece": "Row_Help_Wide_Grey",
+   "role": "Row_Help_Wide_Grey",
+   "file": "pieces/Row_Help_Wide_Grey.png",
+   "source_rect_px": [
+    818,
+    228,
+    1892,
+    365
+   ],
+   "size": [
+    1074,
+    137
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "wide help row: round medallion socket at left, parchment text area, two button slots at right (grey + grey). Button wells are painted INTO the plate; the separate pill pieces below overlay or replace them. medallion_window is the true-square inscribed in the round socket. Not sliced."
+  },
+  {
+   "piece": "Button_Pill_Green",
+   "role": "Button_Pill_Green",
+   "file": "pieces/Button_Pill_Green.png",
+   "source_rect_px": [
+    1500,
+    122,
+    1684,
+    194
+   ],
+   "size": [
+    184,
+    72
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "button pill cut from the row art with a rounded-rect alpha mask (radius = half height); a sliver of the gold ring and plate edge remains at the ends; label_window = inner area"
+  },
+  {
+   "piece": "Button_Pill_Blue",
+   "role": "Button_Pill_Blue",
+   "file": "pieces/Button_Pill_Blue.png",
+   "source_rect_px": [
+    1710,
+    122,
+    1868,
+    194
+   ],
+   "size": [
+    158,
+    72
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "button pill cut from the row art with a rounded-rect alpha mask (radius = half height); a sliver of the gold ring and plate edge remains at the ends; label_window = inner area"
+  },
+  {
+   "piece": "Button_Pill_Grey",
+   "role": "Button_Pill_Grey",
+   "file": "pieces/Button_Pill_Grey.png",
+   "source_rect_px": [
+    1500,
+    266,
+    1684,
+    338
+   ],
+   "size": [
+    184,
+    72
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "button pill cut from the row art with a rounded-rect alpha mask (radius = half height); a sliver of the gold ring and plate edge remains at the ends; label_window = inner area"
+  },
+  {
+   "piece": "Button_Pill_Grey_Right",
+   "role": "Button_Pill_Grey_Right",
+   "file": "pieces/Button_Pill_Grey_Right.png",
+   "source_rect_px": [
+    1710,
+    266,
+    1868,
+    338
+   ],
+   "size": [
+    158,
+    72
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "button pill cut from the row art with a rounded-rect alpha mask (radius = half height); a sliver of the gold ring and plate edge remains at the ends; label_window = inner area"
+  },
+  {
+   "piece": "Medallion_Empty_Navy",
+   "role": "Medallion_Empty_Navy",
+   "file": "pieces/Medallion_Empty_Navy.png",
+   "source_rect_px": [
+    839,
+    115,
+    925,
+    201
+   ],
+   "size": [
+    86,
+    86
+   ],
+   "source": "UX270_EmbassyFrame_BlueAndWideRows_Magenta.png",
+   "note": "empty navy medallion disc cut from the row socket (circular mask, gold ring not included: the ring is part of the row plate)"
+  },
+  {
+   "piece": "Embassy_Backdrop_Hall_1920x1080",
+   "role": "backdrop",
+   "file": "pieces/Embassy_Backdrop_Hall_1920x1080.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX269_EmbassyHall/UX269_EmbassyHall_Clean_1920x1080.png",
+   "note": "copied unmodified (alpha min 218: kept the meta transparency off); Android ASTC 6x6 (not whitelisted for 8x8 in CardArtImportSettings, so the default applies)"
+  },
+  {
+   "piece": "Title_Scroll_Cream",
+   "role": "Title_Scroll_Cream",
+   "file": "pieces/Title_Scroll_Cream.png",
+   "source_rect_px": [
+    390,
+    139,
+    1537,
+    474
+   ],
+   "size": [
+    1147,
+    335
+   ],
+   "source": "UX273_EmbassyTitleDrapes_Contributions_Magenta.png",
+   "note": "wide cream scroll; text_window = the cream area between the two rollers (hand-set)"
+  },
+  {
+   "piece": "Drape_Blue_Left",
+   "role": "Drape_Blue_Left",
+   "file": "pieces/Drape_Blue_Left.png",
+   "source_rect_px": [
+    6,
+    79,
+    390,
+    596
+   ],
+   "size": [
+    384,
+    517
+   ],
+   "source": "UX273_EmbassyTitleDrapes_Contributions_Magenta.png",
+   "note": "blue banner on a rod, original orientation (left of the board)"
+  },
+  {
+   "piece": "Drape_Blue_Right",
+   "role": "Drape_Blue_Right",
+   "file": "pieces/Drape_Blue_Right.png",
+   "source_rect_px": [
+    1539,
+    79,
+    1920,
+    596
+   ],
+   "size": [
+    381,
+    517
+   ],
+   "source": "UX273_EmbassyTitleDrapes_Contributions_Magenta.png",
+   "note": "blue banner on a rod, original orientation (right of the board)"
+  },
+  {
+   "piece": "Strip_Contributions_Cream",
+   "role": "Strip_Contributions_Cream",
+   "file": "pieces/Strip_Contributions_Cream.png",
+   "source_rect_px": [
+    203,
+    672,
+    1718,
+    909
+   ],
+   "size": [
+    1515,
+    237
+   ],
+   "source": "UX273_EmbassyTitleDrapes_Contributions_Magenta.png",
+   "note": "cream strip with a round empty socket at left (icon_window = true square inside the ring) and a dark rectangle at right (value_window); hand-set"
+  }
+ ],
+ "replaces_note": "GUI-14: Modal_Frame_Blue/Row_Help_Wide_* are intended to replace the red Modal_Frame.png and narrow Row_Help_* but CR still references the old files (not moved): see GUI-14 report."
+}

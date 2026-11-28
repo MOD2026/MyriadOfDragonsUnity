@@ -1,0 +1,412 @@
+{
+ "kit": "GuildStore3DV1",
+ "source": "UX155_Item05_Store_UIPieces_Redo.png",
+ "pieces": [
+  {
+   "piece": "Panel_Frame",
+   "file": "pieces/Panel_Frame.png",
+   "source_rect_px": [
+    15,
+    9,
+    900,
+    406
+   ],
+   "size": [
+    885,
+    397
+   ]
+  },
+  {
+   "piece": "Detail_Frame",
+   "file": "pieces/Detail_Frame.png",
+   "source_rect_px": [
+    941,
+    12,
+    1524,
+    415
+   ],
+   "size": [
+    583,
+    403
+   ]
+  },
+  {
+   "piece": "Tab_Filter_Active",
+   "file": "pieces/Tab_Filter_Active.png",
+   "source_rect_px": [
+    15,
+    408,
+    257,
+    506
+   ],
+   "size": [
+    242,
+    98
+   ]
+  },
+  {
+   "piece": "Tab_Filter_Normal",
+   "file": "pieces/Tab_Filter_Normal.png",
+   "source_rect_px": [
+    253,
+    408,
+    488,
+    506
+   ],
+   "size": [
+    235,
+    98
+   ]
+  },
+  {
+   "piece": "Tab_Filter_Disabled",
+   "file": "pieces/Tab_Filter_Disabled.png",
+   "source_rect_px": [
+    487,
+    408,
+    723,
+    506
+   ],
+   "size": [
+    236,
+    98
+   ]
+  },
+  {
+   "piece": "Sort_Dropdown",
+   "file": "pieces/Sort_Dropdown.png",
+   "source_rect_px": [
+    1063,
+    425,
+    1241,
+    513
+   ],
+   "size": [
+    178,
+    88
+   ]
+  },
+  {
+   "piece": "Stock_Counter",
+   "file": "pieces/Stock_Counter.png",
+   "source_rect_px": [
+    1253,
+    425,
+    1530,
+    511
+   ],
+   "size": [
+    277,
+    86
+   ]
+  },
+  {
+   "piece": "Search_Field",
+   "file": "pieces/Search_Field.png",
+   "source_rect_px": [
+    732,
+    426,
+    1053,
+    512
+   ],
+   "size": [
+    321,
+    86
+   ]
+  },
+  {
+   "piece": "Tile_Available_1",
+   "file": "pieces/Tile_Available_1.png",
+   "source_rect_px": [
+    13,
+    518,
+    213,
+    780
+   ],
+   "size": [
+    200,
+    262
+   ]
+  },
+  {
+   "piece": "Tile_Available_2",
+   "file": "pieces/Tile_Available_2.png",
+   "source_rect_px": [
+    221,
+    519,
+    421,
+    779
+   ],
+   "size": [
+    200,
+    260
+   ]
+  },
+  {
+   "piece": "Tile_Available_3",
+   "file": "pieces/Tile_Available_3.png",
+   "source_rect_px": [
+    428,
+    519,
+    626,
+    780
+   ],
+   "size": [
+    198,
+    261
+   ]
+  },
+  {
+   "piece": "Tile_Locked_1",
+   "file": "pieces/Tile_Locked_1.png",
+   "source_rect_px": [
+    635,
+    518,
+    835,
+    779
+   ],
+   "size": [
+    200,
+    261
+   ]
+  },
+  {
+   "piece": "Tile_Locked_2",
+   "file": "pieces/Tile_Locked_2.png",
+   "source_rect_px": [
+    844,
+    519,
+    1044,
+    780
+   ],
+   "size": [
+    200,
+    261
+   ]
+  },
+  {
+   "piece": "Tile_Locked_3",
+   "file": "pieces/Tile_Locked_3.png",
+   "source_rect_px": [
+    1053,
+    518,
+    1253,
+    779
+   ],
+   "size": [
+    200,
+    261
+   ]
+  },
+  {
+   "piece": "Badge_Banner_Red",
+   "file": "pieces/Badge_Banner_Red.png",
+   "source_rect_px": [
+    1297,
+    520,
+    1411,
+    652
+   ],
+   "size": [
+    114,
+    132
+   ]
+  },
+  {
+   "piece": "Badge_Banner_Purple",
+   "file": "pieces/Badge_Banner_Purple.png",
+   "source_rect_px": [
+    1420,
+    520,
+    1527,
+    651
+   ],
+   "size": [
+    107,
+    131
+   ]
+  },
+  {
+   "piece": "Badge_Banner_Green",
+   "file": "pieces/Badge_Banner_Green.png",
+   "source_rect_px": [
+    1419,
+    655,
+    1526,
+    787
+   ],
+   "size": [
+    107,
+    132
+   ]
+  },
+  {
+   "piece": "Badge_Banner_Blue",
+   "file": "pieces/Badge_Banner_Blue.png",
+   "source_rect_px": [
+    1296,
+    656,
+    1410,
+    787
+   ],
+   "size": [
+    114,
+    131
+   ]
+  },
+  {
+   "piece": "Icon_Gem_Red",
+   "file": "pieces/Icon_Gem_Red.png",
+   "source_rect_px": [
+    1242,
+    782,
+    1332,
+    914
+   ],
+   "size": [
+    90,
+    132
+   ]
+  },
+  {
+   "piece": "Icon_Shield_Dragon",
+   "file": "pieces/Icon_Shield_Dragon.png",
+   "source_rect_px": [
+    1360,
+    782,
+    1503,
+    916
+   ],
+   "size": [
+    143,
+    134
+   ]
+  },
+  {
+   "piece": "Icon_Gem_Blue",
+   "file": "pieces/Icon_Gem_Blue.png",
+   "source_rect_px": [
+    1119,
+    787,
+    1210,
+    914
+   ],
+   "size": [
+    91,
+    127
+   ]
+  },
+  {
+   "piece": "Icon_Coin_Dragon",
+   "file": "pieces/Icon_Coin_Dragon.png",
+   "source_rect_px": [
+    973,
+    791,
+    1092,
+    914
+   ],
+   "size": [
+    119,
+    123
+   ]
+  },
+  {
+   "piece": "Button_Red_Pressed",
+   "file": "pieces/Button_Red_Pressed.png",
+   "source_rect_px": [
+    320,
+    795,
+    622,
+    909
+   ],
+   "size": [
+    302,
+    114
+   ]
+  },
+  {
+   "piece": "Button_Grey_Disabled",
+   "file": "pieces/Button_Grey_Disabled.png",
+   "source_rect_px": [
+    627,
+    795,
+    932,
+    909
+   ],
+   "size": [
+    305,
+    114
+   ]
+  },
+  {
+   "piece": "Button_Red_Normal",
+   "file": "pieces/Button_Red_Normal.png",
+   "source_rect_px": [
+    14,
+    796,
+    315,
+    909
+   ],
+   "size": [
+    301,
+    113
+   ]
+  },
+  {
+   "piece": "Close_Button",
+   "file": "pieces/Close_Button.png",
+   "source_rect_px": [
+    1424,
+    904,
+    1529,
+    1014
+   ],
+   "size": [
+    105,
+    110
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Green",
+   "file": "pieces/Bar_Progress_Green.png",
+   "source_rect_px": [
+    16,
+    913,
+    470,
+    1014
+   ],
+   "size": [
+    454,
+    101
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    483,
+    913,
+    937,
+    1014
+   ],
+   "size": [
+    454,
+    101
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Red",
+   "file": "pieces/Bar_Progress_Red.png",
+   "source_rect_px": [
+    948,
+    912,
+    1401,
+    1013
+   ],
+   "size": [
+    453,
+    101
+   ]
+  }
+ ]
+}

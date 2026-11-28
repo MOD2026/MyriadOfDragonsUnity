@@ -1,0 +1,224 @@
+{
+ "kit": "Progress3DV1",
+ "pieces": [
+  {
+   "piece": "Bar_Xp_Empty",
+   "role": "Bar_Xp_Empty",
+   "file": "pieces/Bar_Xp_Empty.png",
+   "source_rect_px": [
+    57,
+    12,
+    809,
+    225
+   ],
+   "size": [
+    752,
+    213
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png",
+   "note": "level ring badge is fused at the left end"
+  },
+  {
+   "piece": "Bar_Xp_Filled",
+   "role": "Bar_Xp_Filled",
+   "file": "pieces/Bar_Xp_Filled.png",
+   "source_rect_px": [
+    834,
+    12,
+    1602,
+    225
+   ],
+   "size": [
+    768,
+    213
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png",
+   "note": "blue fill baked at about 60 percent: fill_window is the whole track rect, the fill cannot be re-driven"
+  },
+  {
+   "piece": "Plate_LevelUp",
+   "role": "Plate_LevelUp",
+   "file": "pieces/Plate_LevelUp.png",
+   "source_rect_px": [
+    56,
+    173,
+    1277,
+    499
+   ],
+   "size": [
+    1221,
+    326
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png",
+   "note": "burst glow around the left ring is semi-transparent and extends outside the plate; level_window = the ring well (square at 0.8 radius), reward_window = the framed square (a baked starburst sits in it), xp_bar = the blue track"
+  },
+  {
+   "piece": "Ring_Loading_Idle",
+   "role": "Ring_Loading_Idle",
+   "file": "pieces/Ring_Loading_Idle.png",
+   "source_rect_px": [
+    1321,
+    277,
+    1646,
+    597
+   ],
+   "size": [
+    325,
+    320
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png"
+  },
+  {
+   "piece": "Modal_Confirm_Blue",
+   "role": "Modal_Confirm_Blue",
+   "file": "pieces/Modal_Confirm_Blue.png",
+   "source_rect_px": [
+    18,
+    468,
+    669,
+    901
+   ],
+   "size": [
+    651,
+    433
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png"
+  },
+  {
+   "piece": "Modal_Confirm_Red",
+   "role": "Modal_Confirm_Red",
+   "file": "pieces/Modal_Confirm_Red.png",
+   "source_rect_px": [
+    678,
+    465,
+    1328,
+    901
+   ],
+   "size": [
+    650,
+    436
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png",
+   "note": "right-hand button is red and the left is grey (blue modal: blue left, red right); rects measured on the board by eye"
+  },
+  {
+   "piece": "Ring_Loading_Glow",
+   "role": "Ring_Loading_Glow",
+   "file": "pieces/Ring_Loading_Glow.png",
+   "source_rect_px": [
+    1321,
+    590,
+    1646,
+    909
+   ],
+   "size": [
+    325,
+    319
+   ],
+   "source": "UX200_WaveB_AvatarXP_PurchaseConfirm_LoadingSigil_Magenta_3D.png",
+   "note": "blue inner glow ring; ring_window = the transparent hole at 0.9 of its radius"
+  },
+  {
+   "piece": "Panel_LevelUp_Wide",
+   "role": "Panel_LevelUp_Wide",
+   "file": "pieces/Panel_LevelUp_Wide.png",
+   "source_rect_px": [
+    32,
+    4,
+    1182,
+    575
+   ],
+   "size": [
+    1150,
+    571
+   ],
+   "source": "UX214_MissingProgressPieces_MagentaBoard_1920x1080.png",
+   "note": "ring_window = true square inset 10 percent from the transparent ring hole; bar_n = the three dark wells (hand-set from the board)"
+  },
+  {
+   "piece": "Panel_NextReward_3",
+   "role": "Panel_NextReward_3",
+   "file": "pieces/Panel_NextReward_3.png",
+   "source_rect_px": [
+    1181,
+    39,
+    1894,
+    558
+   ],
+   "size": [
+    713,
+    519
+   ],
+   "source": "UX214_MissingProgressPieces_MagentaBoard_1920x1080.png",
+   "note": "ring_n = true squares inset 10 percent from the three transparent ring holes"
+  },
+  {
+   "piece": "Medallion_Energy",
+   "role": "Medallion_Energy",
+   "file": "pieces/Medallion_Energy.png",
+   "source_rect_px": [
+    574,
+    544,
+    804,
+    850
+   ],
+   "size": [
+    230,
+    306
+   ],
+   "source": "UX214_MissingProgressPieces_MagentaBoard_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole (named from the flame / heart / star crest)"
+  },
+  {
+   "piece": "Medallion_Heart",
+   "role": "Medallion_Heart",
+   "file": "pieces/Medallion_Heart.png",
+   "source_rect_px": [
+    846,
+    571,
+    1089,
+    845
+   ],
+   "size": [
+    243,
+    274
+   ],
+   "source": "UX214_MissingProgressPieces_MagentaBoard_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole (named from the flame / heart / star crest)"
+  },
+  {
+   "piece": "Medallion_Star",
+   "role": "Medallion_Star",
+   "file": "pieces/Medallion_Star.png",
+   "source_rect_px": [
+    1131,
+    544,
+    1371,
+    849
+   ],
+   "size": [
+    240,
+    305
+   ],
+   "source": "UX214_MissingProgressPieces_MagentaBoard_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole (named from the flame / heart / star crest)"
+  },
+  {
+   "piece": "Strip_Progress_Rings",
+   "role": "Strip_Progress_Rings",
+   "file": "pieces/Strip_Progress_Rings.png",
+   "source_rect_px": [
+    80,
+    783,
+    1840,
+    1071
+   ],
+   "size": [
+    1760,
+    288
+   ],
+   "source": "UX214_MissingProgressPieces_MagentaBoard_1920x1080.png",
+   "note": "left_ring/right_ring = true squares inset 10 percent from the transparent holes; track_window = dark groove between them (hand-set)"
+  }
+ ]
+}

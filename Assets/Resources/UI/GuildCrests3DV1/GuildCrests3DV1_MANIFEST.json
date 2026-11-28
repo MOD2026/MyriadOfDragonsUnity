@@ -1,0 +1,97 @@
+{
+ "kit": "GuildCrests3DV1",
+ "note": "UX271 guild shields. 256 px high, aspect kept, 6 px transparent margin (at source scale before resize), Android ASTC 6x6, alphaIsTransparency off (no alpha bleed). Names are UX-brief names; a crest-to-guild binding is CR/design.",
+ "source": "UX271_GuildCrests_SixShields_Magenta.png",
+ "pieces": [
+  {
+   "piece": "Crest_Seraphic_Dawn",
+   "file": "pieces/Crest_Seraphic_Dawn.png",
+   "size": [
+    215,
+    256
+   ],
+   "source_rect_px": [
+    203,
+    17,
+    628,
+    522
+   ],
+   "motif": "griffin on blue"
+  },
+  {
+   "piece": "Crest_Crimson_Blades",
+   "file": "pieces/Crest_Crimson_Blades.png",
+   "size": [
+    215,
+    256
+   ],
+   "source_rect_px": [
+    745,
+    17,
+    1173,
+    526
+   ],
+   "motif": "lion on red"
+  },
+  {
+   "piece": "Crest_Northwatch",
+   "file": "pieces/Crest_Northwatch.png",
+   "size": [
+    216,
+    256
+   ],
+   "source_rect_px": [
+    1291,
+    17,
+    1717,
+    522
+   ],
+   "motif": "stag on green"
+  },
+  {
+   "piece": "Crest_Veiled_Accord",
+   "file": "pieces/Crest_Veiled_Accord.png",
+   "size": [
+    217,
+    256
+   ],
+   "source_rect_px": [
+    203,
+    539,
+    628,
+    1040
+   ],
+   "motif": "eye on purple"
+  },
+  {
+   "piece": "Crest_Golden_Concord",
+   "file": "pieces/Crest_Golden_Concord.png",
+   "size": [
+    215,
+    256
+   ],
+   "source_rect_px": [
+    747,
+    539,
+    1170,
+    1043
+   ],
+   "motif": "sun on navy"
+  },
+  {
+   "piece": "Crest_Ember_Wardens",
+   "file": "pieces/Crest_Ember_Wardens.png",
+   "size": [
+    218,
+    256
+   ],
+   "source_rect_px": [
+    1288,
+    538,
+    1718,
+    1043
+   ],
+   "motif": "dragon on black-red"
+  }
+ ]
+}

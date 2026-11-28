@@ -1,0 +1,164 @@
+{
+ "kit": "GuildLanding3DV1",
+ "source": "UX150_GuildLanding_PieceBoard_Magenta_3D.png",
+ "board_size": [
+  1672,
+  941
+ ],
+ "pieces": [
+  {
+   "piece": "Header_Strip",
+   "file": "pieces/Header_Strip.png",
+   "source_rect_px": [
+    47,
+    8,
+    1631,
+    242
+   ],
+   "size": [
+    1584,
+    234
+   ]
+  },
+  {
+   "piece": "Tile_Members",
+   "file": "pieces/Tile_Members.png",
+   "source_rect_px": [
+    84,
+    207,
+    503,
+    482
+   ],
+   "size": [
+    419,
+    275
+   ]
+  },
+  {
+   "piece": "Tile_GuildResearch",
+   "file": "pieces/Tile_GuildResearch.png",
+   "source_rect_px": [
+    563,
+    208,
+    984,
+    482
+   ],
+   "size": [
+    421,
+    274
+   ]
+  },
+  {
+   "piece": "Tile_Donations",
+   "file": "pieces/Tile_Donations.png",
+   "source_rect_px": [
+    1036,
+    208,
+    1453,
+    482
+   ],
+   "size": [
+    417,
+    274
+   ]
+  },
+  {
+   "piece": "Button_Chat",
+   "file": "pieces/Button_Chat.png",
+   "source_rect_px": [
+    1470,
+    250,
+    1622,
+    415
+   ],
+   "size": [
+    152,
+    165
+   ]
+  },
+  {
+   "piece": "Button_GuildExpedition",
+   "file": "pieces/Button_GuildExpedition.png",
+   "source_rect_px": [
+    1470,
+    424,
+    1621,
+    590
+   ],
+   "size": [
+    151,
+    166
+   ]
+  },
+  {
+   "piece": "Tile_GuildStore",
+   "file": "pieces/Tile_GuildStore.png",
+   "source_rect_px": [
+    84,
+    480,
+    503,
+    756
+   ],
+   "size": [
+    419,
+    276
+   ]
+  },
+  {
+   "piece": "Tile_EmbassyHelp",
+   "file": "pieces/Tile_EmbassyHelp.png",
+   "source_rect_px": [
+    563,
+    481,
+    984,
+    756
+   ],
+   "size": [
+    421,
+    275
+   ]
+  },
+  {
+   "piece": "Tile_RankingsRewards",
+   "file": "pieces/Tile_RankingsRewards.png",
+   "source_rect_px": [
+    1036,
+    481,
+    1453,
+    756
+   ],
+   "size": [
+    417,
+    275
+   ]
+  },
+  {
+   "piece": "Button_Offices",
+   "file": "pieces/Button_Offices.png",
+   "source_rect_px": [
+    1470,
+    594,
+    1621,
+    761
+   ],
+   "size": [
+    151,
+    167
+   ]
+  },
+  {
+   "piece": "Nav_Bar_Bottom",
+   "file": "pieces/Nav_Bar_Bottom.png",
+   "source_rect_px": [
+    41,
+    760,
+    1631,
+    925
+   ],
+   "size": [
+    1590,
+    165
+   ]
+  }
+ ]
+}

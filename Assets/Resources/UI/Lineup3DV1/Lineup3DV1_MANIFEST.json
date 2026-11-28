@@ -1,0 +1,976 @@
+{
+ "kit": "Lineup3DV1",
+ "scale_note": "composition_scale: lion 370/469=0.789 (also the canvas scale for knight/mage/archer); dragon 0.42 (owner decision CC12, was 0.356). Files are native size, not resampled. floor_contact_y_px = lowest opaque row inside the PNG.",
+ "pieces": [
+  {
+   "file": "pieces/Figure_Knight.png",
+   "piece": "Figure_Knight",
+   "source": "UX159_FiveFigures_MagentaBoard_1920x1080_v2.png",
+   "source_rect_px": [
+    478,
+    240,
+    856,
+    886
+   ],
+   "size": [
+    378,
+    646
+   ],
+   "content_width_px": 366,
+   "content_height_px": 634,
+   "floor_contact_y_px": 639,
+   "pivot": "bottom-centre",
+   "composition_scale": 0.7889,
+   "composition_width_px": 289,
+   "composition_height_px": 500
+  },
+  {
+   "file": "pieces/Figure_Mage.png",
+   "piece": "Figure_Mage",
+   "source": "UX159_FiveFigures_MagentaBoard_1920x1080_v2.png",
+   "source_rect_px": [
+    841,
+    198,
+    1235,
+    886
+   ],
+   "size": [
+    394,
+    688
+   ],
+   "content_width_px": 382,
+   "content_height_px": 676,
+   "floor_contact_y_px": 681,
+   "pivot": "bottom-centre",
+   "composition_scale": 0.7889,
+   "composition_width_px": 301,
+   "composition_height_px": 533
+  },
+  {
+   "file": "pieces/Figure_Archer.png",
+   "piece": "Figure_Archer",
+   "source": "UX159_FiveFigures_MagentaBoard_1920x1080_v2.png",
+   "source_rect_px": [
+    1196,
+    282,
+    1525,
+    885
+   ],
+   "size": [
+    329,
+    603
+   ],
+   "content_width_px": 317,
+   "content_height_px": 591,
+   "floor_contact_y_px": 596,
+   "pivot": "bottom-centre",
+   "composition_scale": 0.7889,
+   "composition_width_px": 250,
+   "composition_height_px": 466
+  },
+  {
+   "file": "pieces/Figure_Lion.png",
+   "piece": "Figure_Lion",
+   "source": "UX159_FiveFigures_MagentaBoard_1920x1080_v2.png",
+   "source_rect_px": [
+    1425,
+    286,
+    1906,
+    886
+   ],
+   "size": [
+    481,
+    600
+   ],
+   "content_width_px": 469,
+   "content_height_px": 588,
+   "floor_contact_y_px": 593,
+   "pivot": "bottom-centre",
+   "composition_scale": 0.7889,
+   "composition_width_px": 370,
+   "composition_height_px": 464
+  },
+  {
+   "file": "pieces/Figure_Dragon.png",
+   "piece": "Figure_Dragon",
+   "source": "UX165_DragonOnly_OriginalCardReference_Magenta_3D.png",
+   "source_rect_px": [
+    91,
+    34,
+    1591,
+    897
+   ],
+   "size": [
+    1500,
+    863
+   ],
+   "content_width_px": 1488,
+   "content_height_px": 851,
+   "floor_contact_y_px": 856,
+   "pivot": "bottom-centre",
+   "composition_scale": 0.42,
+   "composition_width_px": 625,
+   "composition_height_px": 357,
+   "note": "owner decision CC12: fits the five-figure row; overlap up to 15% allowed"
+  },
+  {
+   "file": "pieces/Lineup_Backdrop_1920x1080.png",
+   "piece": "Lineup_Backdrop_1920x1080",
+   "source": "UX159_EmptyArenaBackdrop_1920x1080_v2.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "kind": "backdrop, unmodified copy"
+  },
+  {
+   "piece": "Banner_Left",
+   "role": "Banner_Left",
+   "file": "pieces/Banner_Left.png",
+   "source_rect_px": [
+    19,
+    13,
+    188,
+    637
+   ],
+   "size": [
+    169,
+    624
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "status": "SUPERSEDED",
+   "superseded_by": "Bar_Tab_Highlight",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Banner_Right",
+   "role": "Banner_Right",
+   "file": "pieces/Banner_Right.png",
+   "source_rect_px": [
+    1487,
+    13,
+    1654,
+    638
+   ],
+   "size": [
+    167,
+    625
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "status": "SUPERSEDED",
+   "superseded_by": "Bar_Tab_Highlight",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_1",
+   "role": "Cell_Frame_1",
+   "file": "pieces/Cell_Frame_1.png",
+   "source_rect_px": [
+    216,
+    13,
+    402,
+    228
+   ],
+   "size": [
+    186,
+    215
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 421]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_2",
+   "role": "Cell_Frame_2",
+   "file": "pieces/Cell_Frame_2.png",
+   "source_rect_px": [
+    406,
+    13,
+    591,
+    228
+   ],
+   "size": [
+    185,
+    215
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 422]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_3",
+   "role": "Cell_Frame_3",
+   "file": "pieces/Cell_Frame_3.png",
+   "source_rect_px": [
+    596,
+    13,
+    781,
+    228
+   ],
+   "size": [
+    185,
+    215
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 421]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_4",
+   "role": "Cell_Frame_4",
+   "file": "pieces/Cell_Frame_4.png",
+   "source_rect_px": [
+    216,
+    216,
+    401,
+    428
+   ],
+   "size": [
+    185,
+    212
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 421]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_5",
+   "role": "Cell_Frame_5",
+   "file": "pieces/Cell_Frame_5.png",
+   "source_rect_px": [
+    405,
+    216,
+    591,
+    429
+   ],
+   "size": [
+    186,
+    213
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 422]",
+   "state": "Selected (blue/orange glow)",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_6",
+   "role": "Cell_Frame_6",
+   "file": "pieces/Cell_Frame_6.png",
+   "source_rect_px": [
+    595,
+    216,
+    781,
+    428
+   ],
+   "size": [
+    186,
+    212
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 421]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_7",
+   "role": "Cell_Frame_7",
+   "file": "pieces/Cell_Frame_7.png",
+   "source_rect_px": [
+    216,
+    416,
+    401,
+    630
+   ],
+   "size": [
+    185,
+    214
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 421]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_8",
+   "role": "Cell_Frame_8",
+   "file": "pieces/Cell_Frame_8.png",
+   "source_rect_px": [
+    406,
+    417,
+    591,
+    630
+   ],
+   "size": [
+    185,
+    213
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 422]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Cell_Frame_9",
+   "role": "Cell_Frame_9",
+   "file": "pieces/Cell_Frame_9.png",
+   "source_rect_px": [
+    595,
+    416,
+    781,
+    630
+   ],
+   "size": [
+    186,
+    214
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [221, 421]",
+   "state": "Normal",
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal (cell wells)",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Panel_Right",
+   "role": "Panel_Right",
+   "file": "pieces/Panel_Right.png",
+   "source_rect_px": [
+    799,
+    12,
+    1489,
+    461
+   ],
+   "size": [
+    690,
+    449
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "status": "SUPERSEDED",
+   "superseded_by": "Panel_Hero + Panel_Synergy",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Panel_Totals",
+   "role": "Panel_Totals",
+   "file": "pieces/Panel_Totals.png",
+   "source_rect_px": [
+    805,
+    446,
+    1480,
+    637
+   ],
+   "size": [
+    675,
+    191
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "status": "SUPERSEDED",
+   "superseded_by": "Panel_Synergy",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Tray_6Slot",
+   "role": "Tray_6Slot",
+   "file": "pieces/Tray_6Slot.png",
+   "source_rect_px": [
+    12,
+    619,
+    1660,
+    921
+   ],
+   "size": [
+    1648,
+    302
+   ],
+   "source": "UX178_Lineup3DV1_BoardAndPanels_PieceBoard_Magenta_3D.png",
+   "slots": [
+    [
+     0.142,
+     0.255,
+     0.2433,
+     0.7583
+    ],
+    [
+     0.2633,
+     0.255,
+     0.3671,
+     0.7583
+    ],
+    [
+     0.3871,
+     0.255,
+     0.4897,
+     0.7583
+    ],
+    [
+     0.5103,
+     0.255,
+     0.6123,
+     0.7583
+    ],
+    [
+     0.6329,
+     0.255,
+     0.736,
+     0.7583
+    ],
+    [
+     0.7561,
+     0.255,
+     0.8586,
+     0.7583
+    ]
+   ]
+  },
+  {
+   "piece": "Board_Stone_3x3",
+   "role": "Board_Stone_3x3",
+   "file": "pieces/Board_Stone_3x3.png",
+   "source_rect_px": [
+    19,
+    48,
+    1185,
+    854
+   ],
+   "size": [
+    1166,
+    806
+   ],
+   "source": "UX182_LineupStoneBoard_NamePlates_ClassSockets_Magenta_3D.png",
+   "slots": [
+    [
+     0.229,
+     0.1551,
+     0.3731,
+     0.273
+    ],
+    [
+     0.4357,
+     0.1551,
+     0.5772,
+     0.273
+    ],
+    [
+     0.6424,
+     0.1551,
+     0.7873,
+     0.273
+    ],
+    [
+     0.1938,
+     0.3797,
+     0.3559,
+     0.5211
+    ],
+    [
+     0.4262,
+     0.3797,
+     0.5815,
+     0.5186
+    ],
+    [
+     0.6569,
+     0.3797,
+     0.819,
+     0.5199
+    ],
+    [
+     0.1535,
+     0.6427,
+     0.3345,
+     0.7978
+    ],
+    [
+     0.4117,
+     0.6427,
+     0.5875,
+     0.7978
+    ],
+    [
+     0.6672,
+     0.6427,
+     0.8456,
+     0.7978
+    ]
+   ],
+   "note": "slot_1..9 row-major back-left to front-right; each rect = inner dark well measured by colour segmentation (back row narrower and higher); centres in slot_centres (fractions of the piece)",
+   "slot_centres": {
+    "slot_1": [
+     0.301,
+     0.214
+    ],
+    "slot_2": [
+     0.5064,
+     0.214
+    ],
+    "slot_3": [
+     0.7148,
+     0.214
+    ],
+    "slot_4": [
+     0.2749,
+     0.4504
+    ],
+    "slot_5": [
+     0.5039,
+     0.4491
+    ],
+    "slot_6": [
+     0.738,
+     0.4498
+    ],
+    "slot_7": [
+     0.244,
+     0.7202
+    ],
+    "slot_8": [
+     0.4996,
+     0.7202
+    ],
+    "slot_9": [
+     0.7564,
+     0.7202
+    ]
+   },
+   "status": "SUPERSEDED",
+   "superseded_by": "Board_Slab_Teal",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "NamePlate_Normal",
+   "role": "NamePlate_Normal",
+   "file": "pieces/NamePlate_Normal.png",
+   "source_rect_px": [
+    1088,
+    126,
+    1674,
+    305
+   ],
+   "size": [
+    586,
+    179
+   ],
+   "source": "UX182_LineupStoneBoard_NamePlates_ClassSockets_Magenta_3D.png",
+   "status": "SUPERSEDED",
+   "superseded_by": "Plaque_Lane_*",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "NamePlate_Selected",
+   "role": "NamePlate_Selected",
+   "file": "pieces/NamePlate_Selected.png",
+   "source_rect_px": [
+    1101,
+    331,
+    1686,
+    515
+   ],
+   "size": [
+    585,
+    184
+   ],
+   "source": "UX182_LineupStoneBoard_NamePlates_ClassSockets_Magenta_3D.png",
+   "status": "SUPERSEDED",
+   "superseded_by": "Plaque_Lane_*",
+   "superseded_note": "UX211 teal Lineup set replaces the blue stone set; file kept"
+  },
+  {
+   "piece": "Class_Socket",
+   "role": "Class_Socket",
+   "file": "pieces/Class_Socket.png",
+   "source_rect_px": [
+    1248,
+    521,
+    1574,
+    830
+   ],
+   "size": [
+    326,
+    309
+   ],
+   "source": "UX182_LineupStoneBoard_NamePlates_ClassSockets_Magenta_3D.png"
+  },
+  {
+   "piece": "Board_Slab_Teal",
+   "role": "Board_Slab_Teal",
+   "file": "pieces/Board_Slab_Teal.png",
+   "source_rect_px": [
+    300,
+    150,
+    1461,
+    811
+   ],
+   "size": [
+    1161,
+    661
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "nine cell wells measured per well on the tilted board (rects are the inner dark area of each gold frame); the slab perspective is kept; NOT 9-slice"
+  },
+  {
+   "piece": "Plaque_Lane_Front",
+   "role": "Plaque_Lane_Front",
+   "file": "pieces/Plaque_Lane_Front.png",
+   "source_rect_px": [
+    34,
+    193,
+    393,
+    342
+   ],
+   "size": [
+    359,
+    149
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "named from the shield icon"
+  },
+  {
+   "piece": "Plaque_Lane_Middle",
+   "role": "Plaque_Lane_Middle",
+   "file": "pieces/Plaque_Lane_Middle.png",
+   "source_rect_px": [
+    9,
+    364,
+    366,
+    516
+   ],
+   "size": [
+    357,
+    152
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "named from the compass icon"
+  },
+  {
+   "piece": "Plaque_Lane_Back",
+   "role": "Plaque_Lane_Back",
+   "file": "pieces/Plaque_Lane_Back.png",
+   "source_rect_px": [
+    7,
+    545,
+    337,
+    700
+   ],
+   "size": [
+    330,
+    155
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "named from the wing icon"
+  },
+  {
+   "piece": "Panel_Hero",
+   "role": "Panel_Hero",
+   "file": "pieces/Panel_Hero.png",
+   "source_rect_px": [
+    1449,
+    11,
+    1881,
+    470
+   ],
+   "size": [
+    432,
+    459
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "the right panel board piece is ONE fused frame; split at y=464 between the teal banner bar and the synergy header (flat cut edge at the bottom); name_window = the teal banner bar under the portrait (guessed from the brief)"
+  },
+  {
+   "piece": "Panel_Synergy",
+   "role": "Panel_Synergy",
+   "file": "pieces/Panel_Synergy.png",
+   "source_rect_px": [
+    1453,
+    458,
+    1876,
+    817
+   ],
+   "size": [
+    423,
+    359
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "bottom of the fused right panel, split at y=464 (flat cut edge at the top); icon_n are true squares"
+  },
+  {
+   "piece": "Tray_Hand_13",
+   "role": "Tray_Hand_13",
+   "file": "pieces/Tray_Hand_13.png",
+   "source_rect_px": [
+    22,
+    817,
+    1900,
+    1067
+   ],
+   "size": [
+    1878,
+    250
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "thirteen card slots, measured per well"
+  },
+  {
+   "piece": "Bar_Tab_Highlight",
+   "role": "Bar_Tab_Highlight",
+   "file": "pieces/Bar_Tab_Highlight.png",
+   "source_rect_px": [
+    500,
+    0,
+    1421,
+    124
+   ],
+   "size": [
+    921,
+    124
+   ],
+   "source": "UX211_LineupFormation_PieceBoard_Magenta_1920x1080.png",
+   "note": "teal centre highlight is the tab title"
+  },
+  {
+   "piece": "Backdrop_Study",
+   "role": "Backdrop_Study",
+   "file": "pieces/Backdrop_Study.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "source": "UX211_LineupFormation_CleanStudy_Normal_1920x1080.png",
+   "note": "copied unmodified; real size 1920x1080, scale x1.0"
+  },
+  {
+   "piece": "Backdrop_Study_ReducedMotion",
+   "role": "Backdrop_Study_ReducedMotion",
+   "file": "pieces/Backdrop_Study_ReducedMotion.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "source": "UX211_LineupFormation_CleanStudy_ReducedMotion_1920x1080.png",
+   "note": "copied unmodified; real size 1920x1080, scale x1.0"
+  },
+  {
+   "piece": "Plate_Title_Blue_Compass",
+   "role": "Plate_Title_Blue_Compass",
+   "file": "pieces/Plate_Title_Blue_Compass.png",
+   "source_rect_px": [
+    34,
+    3,
+    836,
+    232
+   ],
+   "size": [
+    802,
+    229
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "blue plate, compass crest"
+  },
+  {
+   "piece": "Plate_Title_Blue_CompassWings",
+   "role": "Plate_Title_Blue_CompassWings",
+   "file": "pieces/Plate_Title_Blue_CompassWings.png",
+   "source_rect_px": [
+    848,
+    16,
+    1646,
+    236
+   ],
+   "size": [
+    798,
+    220
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "blue plate, compass crest with wings"
+  },
+  {
+   "piece": "Plate_Title_Blue_Diamond",
+   "role": "Plate_Title_Blue_Diamond",
+   "file": "pieces/Plate_Title_Blue_Diamond.png",
+   "source_rect_px": [
+    58,
+    225,
+    810,
+    418
+   ],
+   "size": [
+    752,
+    193
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "blue plate, diamond crest and side studs"
+  },
+  {
+   "piece": "Plate_Title_Blue_DiamondDrop",
+   "role": "Plate_Title_Blue_DiamondDrop",
+   "file": "pieces/Plate_Title_Blue_DiamondDrop.png",
+   "source_rect_px": [
+    883,
+    232,
+    1601,
+    421
+   ],
+   "size": [
+    718,
+    189
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "blue plate, diamond crest with a downward spike"
+  },
+  {
+   "piece": "Plate_Title_Grey_Diamond",
+   "role": "Plate_Title_Grey_Diamond",
+   "file": "pieces/Plate_Title_Grey_Diamond.png",
+   "source_rect_px": [
+    38,
+    415,
+    581,
+    564
+   ],
+   "size": [
+    543,
+    149
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "grey plate, small diamond crest"
+  },
+  {
+   "piece": "Plate_Title_Blue_Pill",
+   "role": "Plate_Title_Blue_Pill",
+   "file": "pieces/Plate_Title_Blue_Pill.png",
+   "source_rect_px": [
+    600,
+    435,
+    1104,
+    555
+   ],
+   "size": [
+    504,
+    120
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "blue pill with studs"
+  },
+  {
+   "piece": "Plate_Title_Blue_PillSmall",
+   "role": "Plate_Title_Blue_PillSmall",
+   "file": "pieces/Plate_Title_Blue_PillSmall.png",
+   "source_rect_px": [
+    1142,
+    428,
+    1627,
+    557
+   ],
+   "size": [
+    485,
+    129
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "small blue plate with studs"
+  },
+  {
+   "piece": "Plate_Title_Grey_Circle",
+   "role": "Plate_Title_Grey_Circle",
+   "file": "pieces/Plate_Title_Grey_Circle.png",
+   "source_rect_px": [
+    36,
+    550,
+    830,
+    770
+   ],
+   "size": [
+    794,
+    220
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "wide grey plate, circle crest"
+  },
+  {
+   "piece": "Plate_Title_Grey_CircleWings",
+   "role": "Plate_Title_Grey_CircleWings",
+   "file": "pieces/Plate_Title_Grey_CircleWings.png",
+   "source_rect_px": [
+    890,
+    556,
+    1626,
+    773
+   ],
+   "size": [
+    736,
+    217
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "wide grey plate, winged circle crest"
+  },
+  {
+   "piece": "Plate_Title_Blue_Small",
+   "role": "Plate_Title_Blue_Small",
+   "file": "pieces/Plate_Title_Blue_Small.png",
+   "source_rect_px": [
+    21,
+    765,
+    554,
+    918
+   ],
+   "size": [
+    533,
+    153
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "small blue plate, diamond crest"
+  },
+  {
+   "piece": "Plate_Title_BlueGrey_Small",
+   "role": "Plate_Title_BlueGrey_Small",
+   "file": "pieces/Plate_Title_BlueGrey_Small.png",
+   "source_rect_px": [
+    569,
+    766,
+    1101,
+    919
+   ],
+   "size": [
+    532,
+    153
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "small blue-grey plate (locked-ish look)"
+  },
+  {
+   "piece": "Plate_Title_Cracked_Red",
+   "role": "Plate_Title_Cracked_Red",
+   "file": "pieces/Plate_Title_Cracked_Red.png",
+   "source_rect_px": [
+    1115,
+    762,
+    1658,
+    922
+   ],
+   "size": [
+    543,
+    160
+   ],
+   "source": "Vanguard_CardTitlePlates.png",
+   "note": "small cracked red-lava plate (hostile state)"
+  }
+ ]
+}

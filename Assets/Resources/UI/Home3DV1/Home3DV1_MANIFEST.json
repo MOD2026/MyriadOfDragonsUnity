@@ -1,0 +1,658 @@
+{
+ "kit": "Home3DV1",
+ "pieces": [
+  {
+   "piece": "Nav_Plate_Book",
+   "role": "Nav_Plate_Book",
+   "file": "pieces/Nav_Plate_Book.png",
+   "source_rect_px": [
+    7,
+    6,
+    393,
+    223
+   ],
+   "size": [
+    386,
+    217
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Nav_Plate_Cards",
+   "role": "Nav_Plate_Cards",
+   "file": "pieces/Nav_Plate_Cards.png",
+   "source_rect_px": [
+    383,
+    4,
+    767,
+    223
+   ],
+   "size": [
+    384,
+    219
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Nav_Plate_Battle",
+   "role": "Nav_Plate_Battle",
+   "file": "pieces/Nav_Plate_Battle.png",
+   "source_rect_px": [
+    765,
+    7,
+    1147,
+    225
+   ],
+   "size": [
+    382,
+    218
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Nav_Plate_Build",
+   "role": "Nav_Plate_Build",
+   "file": "pieces/Nav_Plate_Build.png",
+   "source_rect_px": [
+    1154,
+    6,
+    1541,
+    224
+   ],
+   "size": [
+    387,
+    218
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Card_Chapter",
+   "role": "Card_Chapter",
+   "file": "pieces/Card_Chapter.png",
+   "source_rect_px": [
+    12,
+    229,
+    530,
+    744
+   ],
+   "size": [
+    518,
+    515
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Bar_Chat",
+   "role": "Bar_Chat",
+   "file": "pieces/Bar_Chat.png",
+   "source_rect_px": [
+    537,
+    225,
+    1065,
+    314
+   ],
+   "size": [
+    528,
+    89
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Pills_Resources_3",
+   "role": "Pills_Resources_3",
+   "file": "pieces/Pills_Resources_3.png",
+   "source_rect_px": [
+    1078,
+    226,
+    1666,
+    312
+   ],
+   "size": [
+    588,
+    86
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png",
+   "note": "FUSED: three resource pills (coin, emerald, sapphire) in one piece; icon_n/value_n rects"
+  },
+  {
+   "piece": "Button_Build_Normal",
+   "role": "Button_Build_Normal",
+   "file": "pieces/Button_Build_Normal.png",
+   "source_rect_px": [
+    1111,
+    320,
+    1392,
+    400
+   ],
+   "size": [
+    281,
+    80
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Build_Pressed",
+   "role": "Button_Build_Pressed",
+   "file": "pieces/Button_Build_Pressed.png",
+   "source_rect_px": [
+    1403,
+    327,
+    1644,
+    391
+   ],
+   "size": [
+    241,
+    64
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png",
+   "note": "GUESS: state name; the board has a smaller darker-green pill next to the large green plate, no label says which state it is"
+  },
+  {
+   "piece": "Button_Build_Disabled",
+   "role": "Button_Build_Disabled",
+   "file": "pieces/Button_Build_Disabled.png",
+   "source_rect_px": [
+    1112,
+    404,
+    1392,
+    484
+   ],
+   "size": [
+    280,
+    80
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Orb_Hud_Blue",
+   "role": "Orb_Hud_Blue",
+   "file": "pieces/Orb_Hud_Blue.png",
+   "source_rect_px": [
+    1101,
+    190,
+    1648,
+    705
+   ],
+   "size": [
+    547,
+    515
+   ],
+   "source": "UX212_ProvenMissing_PieceBoard_Magenta_1920x1080.png",
+   "note": "glass_window = true square inset 10 percent from the transparent circular hole; Battle3DV1\\Orb_Energy_Ring is the same family (red/clear)"
+  },
+  {
+   "piece": "Profile_Ring_Plate",
+   "role": "Profile_Ring_Plate",
+   "file": "pieces/Profile_Ring_Plate.png",
+   "source_rect_px": [
+    27,
+    9,
+    971,
+    272
+   ],
+   "size": [
+    944,
+    263
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "ring_window = true square inset 10 percent from the transparent ring hole; name_window = the long bar (also a transparent hole, inset 6 px); holes stay transparent"
+  },
+  {
+   "piece": "Strip_Resources_Wide",
+   "role": "Strip_Resources_Wide",
+   "file": "pieces/Strip_Resources_Wide.png",
+   "source_rect_px": [
+    1041,
+    42,
+    1889,
+    257
+   ],
+   "size": [
+    848,
+    215
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "two dark wells (CR uses two wells for four pills)"
+  },
+  {
+   "piece": "Rail_Left_Body",
+   "role": "Rail_Left_Body",
+   "file": "pieces/Rail_Left_Body.png",
+   "source_rect_px": [
+    23,
+    259,
+    771,
+    962
+   ],
+   "size": [
+    748,
+    703
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "not 9-sliced; ring_n = round sockets (true squares), label_n = dark bars, count_n = teal button wells, button_window = the brown/gold button; all hand-set from the board and checked on overlays"
+  },
+  {
+   "piece": "Orb_Build_Big",
+   "role": "Orb_Build_Big",
+   "file": "pieces/Orb_Build_Big.png",
+   "source_rect_px": [
+    786,
+    340,
+    1193,
+    744
+   ],
+   "size": [
+    407,
+    404
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "centre_window = the blue glossy disc; the disc is SOLID, not a hole (Home3DV1 Orb_Hud_Blue is the glass-hole variant of the same family)"
+  },
+  {
+   "piece": "Medallion_Arrow",
+   "role": "Medallion_Arrow",
+   "file": "pieces/Medallion_Arrow.png",
+   "source_rect_px": [
+    1203,
+    439,
+    1366,
+    628
+   ],
+   "size": [
+    163,
+    189
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "icon_window = true square on the medallion centre (solid disc; icon is baked art), hand-set"
+  },
+  {
+   "piece": "Medallion_Ring",
+   "role": "Medallion_Ring",
+   "file": "pieces/Medallion_Ring.png",
+   "source_rect_px": [
+    1370,
+    440,
+    1547,
+    627
+   ],
+   "size": [
+    177,
+    187
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "icon_window = true square on the medallion centre (solid disc; icon is baked art), hand-set"
+  },
+  {
+   "piece": "Medallion_Lock",
+   "role": "Medallion_Lock",
+   "file": "pieces/Medallion_Lock.png",
+   "source_rect_px": [
+    1554,
+    436,
+    1717,
+    631
+   ],
+   "size": [
+    163,
+    195
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "icon_window = true square on the medallion centre (solid disc; icon is baked art), hand-set"
+  },
+  {
+   "piece": "Medallion_Star",
+   "role": "Medallion_Star",
+   "file": "pieces/Medallion_Star.png",
+   "source_rect_px": [
+    1724,
+    433,
+    1896,
+    639
+   ],
+   "size": [
+    172,
+    206
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "icon_window = true square on the medallion centre (solid disc; icon is baked art), hand-set"
+  },
+  {
+   "piece": "Bar_Bottom_7",
+   "role": "Bar_Bottom_7",
+   "file": "pieces/Bar_Bottom_7.png",
+   "source_rect_px": [
+    768,
+    790,
+    1906,
+    1030
+   ],
+   "size": [
+    1138,
+    240
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "whole 7-slot bar; slot_n = the dark ring wells, measured; compose other lengths from Bar_Bottom_Cap_Left + n x Bar_Bottom_Ring_Tile + Bar_Bottom_Cap_Right"
+  },
+  {
+   "piece": "Bar_Bottom_Cap_Left",
+   "role": "Bar_Bottom_Cap_Left",
+   "file": "pieces/Bar_Bottom_Cap_Left.png",
+   "source_rect_px": [
+    768,
+    790,
+    884,
+    1030
+   ],
+   "size": [
+    116,
+    240
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "left horn cap; compose Cap_Left + n x Ring_Tile + Cap_Right"
+  },
+  {
+   "piece": "Bar_Bottom_Ring_Tile",
+   "role": "Bar_Bottom_Ring_Tile",
+   "file": "pieces/Bar_Bottom_Ring_Tile.png",
+   "source_rect_px": [
+    884,
+    790,
+    1015,
+    1030
+   ],
+   "size": [
+    131,
+    240
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "one dark ring with its divider diamond on its right (seamless tile, pitch 131 px; the last tile leaves one trailing divider before Cap_Right)"
+  },
+  {
+   "piece": "Bar_Bottom_Cap_Right",
+   "role": "Bar_Bottom_Cap_Right",
+   "file": "pieces/Bar_Bottom_Cap_Right.png",
+   "source_rect_px": [
+    1804,
+    790,
+    1906,
+    1030
+   ],
+   "size": [
+    102,
+    240
+   ],
+   "source": "UX107_HUD_Pieces_Magenta_1920x1080.png",
+   "note": "right horn cap"
+  },
+  {
+   "piece": "Nav_Plate_Story",
+   "role": "Nav_Plate_Story",
+   "file": "pieces/Nav_Plate_Story.png",
+   "source_rect_px": [
+    13,
+    333,
+    389,
+    563
+   ],
+   "size": [
+    376,
+    230
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=100: the medallion sits in the MIDDLE slice, so the plate must stay near native width (364 px) or the medallion stretches; icon_window = the medallion disc (estimated)",
+   "slice_border": [
+    100,
+    0,
+    100,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Nav_Plate_Cards_V3",
+   "role": "Nav_Plate_Cards_V3",
+   "file": "pieces/Nav_Plate_Cards_V3.png",
+   "source_rect_px": [
+    394,
+    334,
+    770,
+    564
+   ],
+   "size": [
+    376,
+    230
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=100: the medallion sits in the MIDDLE slice, so the plate must stay near native width (364 px) or the medallion stretches; icon_window = the medallion disc (estimated)",
+   "slice_border": [
+    100,
+    0,
+    100,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Nav_Plate_Shop",
+   "role": "Nav_Plate_Shop",
+   "file": "pieces/Nav_Plate_Shop.png",
+   "source_rect_px": [
+    773,
+    333,
+    1149,
+    564
+   ],
+   "size": [
+    376,
+    231
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=100: the medallion sits in the MIDDLE slice, so the plate must stay near native width (364 px) or the medallion stretches; icon_window = the medallion disc (estimated)",
+   "slice_border": [
+    100,
+    0,
+    100,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Nav_Plate_Battle_V3",
+   "role": "Nav_Plate_Battle_V3",
+   "file": "pieces/Nav_Plate_Battle_V3.png",
+   "source_rect_px": [
+    1157,
+    334,
+    1533,
+    564
+   ],
+   "size": [
+    376,
+    230
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=100: the medallion sits in the MIDDLE slice, so the plate must stay near native width (364 px) or the medallion stretches; icon_window = the medallion disc (estimated)",
+   "slice_border": [
+    100,
+    0,
+    100,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Identity_Frame",
+   "role": "Identity_Frame",
+   "file": "pieces/Identity_Frame.png",
+   "source_rect_px": [
+    1539,
+    288,
+    1908,
+    665
+   ],
+   "size": [
+    369,
+    377
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = the dark circle (its hole is opaque dark; bbox inset 5%); text_window = the name plate under it"
+  },
+  {
+   "piece": "Pill_Resource_Energy",
+   "role": "Pill_Resource_Energy",
+   "file": "pieces/Pill_Resource_Energy.png",
+   "source_rect_px": [
+    44,
+    581,
+    484,
+    720
+   ],
+   "size": [
+    440,
+    139
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=160 (icon medallion) R=40, T=B=0; text_window measured on the dark pill",
+   "slice_border": [
+    160,
+    0,
+    40,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Pill_Resource_Gems",
+   "role": "Pill_Resource_Gems",
+   "file": "pieces/Pill_Resource_Gems.png",
+   "source_rect_px": [
+    513,
+    580,
+    953,
+    720
+   ],
+   "size": [
+    440,
+    140
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=160 (icon medallion) R=40, T=B=0; text_window measured on the dark pill",
+   "slice_border": [
+    160,
+    0,
+    40,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Pill_Resource_Gold",
+   "role": "Pill_Resource_Gold",
+   "file": "pieces/Pill_Resource_Gold.png",
+   "source_rect_px": [
+    979,
+    580,
+    1419,
+    720
+   ],
+   "size": [
+    440,
+    140
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=160 (icon medallion) R=40, T=B=0; text_window measured on the dark pill",
+   "slice_border": [
+    160,
+    0,
+    40,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tile_Hero_Campaign",
+   "role": "Tile_Hero_Campaign",
+   "file": "pieces/Tile_Hero_Campaign.png",
+   "source_rect_px": [
+    25,
+    742,
+    264,
+    1032
+   ],
+   "size": [
+    239,
+    290
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "fixed shape (picture inside), no slice"
+  },
+  {
+   "piece": "Tile_Hero_Cards",
+   "role": "Tile_Hero_Cards",
+   "file": "pieces/Tile_Hero_Cards.png",
+   "source_rect_px": [
+    274,
+    742,
+    513,
+    1032
+   ],
+   "size": [
+    239,
+    290
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "fixed shape (picture inside), no slice"
+  },
+  {
+   "piece": "Tile_Hero_Empire",
+   "role": "Tile_Hero_Empire",
+   "file": "pieces/Tile_Hero_Empire.png",
+   "source_rect_px": [
+    524,
+    742,
+    763,
+    1032
+   ],
+   "size": [
+    239,
+    290
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "fixed shape (picture inside), no slice"
+  },
+  {
+   "piece": "Tile_Hero_Shop",
+   "role": "Tile_Hero_Shop",
+   "file": "pieces/Tile_Hero_Shop.png",
+   "source_rect_px": [
+    774,
+    742,
+    1013,
+    1032
+   ],
+   "size": [
+    239,
+    290
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "fixed shape (picture inside), no slice"
+  },
+  {
+   "piece": "Startup_Backdrop_Finished",
+   "role": "Startup_Backdrop_Finished",
+   "file": "pieces/Startup_Backdrop_Finished.png",
+   "source_rect_px": [
+    1046,
+    724,
+    1556,
+    1047
+   ],
+   "size": [
+    510,
+    323
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "fixed shape (picture inside), no slice"
+  }
+ ]
+}

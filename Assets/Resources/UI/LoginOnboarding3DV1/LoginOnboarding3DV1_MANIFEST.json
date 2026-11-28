@@ -1,0 +1,635 @@
+{
+ "kit": "LoginOnboarding3DV1",
+ "pieces": [
+  {
+   "piece": "Frame_Panel",
+   "role": "Frame_Panel",
+   "file": "pieces/Frame_Panel.png",
+   "source_rect_px": [
+    32,
+    16,
+    893,
+    902
+   ],
+   "size": [
+    861,
+    886
+   ],
+   "source": "UX171_B_LoginOnboarding"
+  },
+  {
+   "piece": "Header_Primary",
+   "role": "Header_Primary",
+   "file": "pieces/Header_Primary.png",
+   "source_rect_px": [
+    897,
+    63,
+    1644,
+    253
+   ],
+   "size": [
+    747,
+    190
+   ],
+   "source": "UX171_B_LoginOnboarding"
+  },
+  {
+   "piece": "Checkbox_Off",
+   "role": "Checkbox_Off",
+   "file": "pieces/Checkbox_Off.png",
+   "source_rect_px": [
+    1090,
+    256,
+    1234,
+    396
+   ],
+   "size": [
+    144,
+    140
+   ],
+   "source": "UX171_B_LoginOnboarding"
+  },
+  {
+   "piece": "Checkbox_On",
+   "role": "Checkbox_On",
+   "file": "pieces/Checkbox_On.png",
+   "source_rect_px": [
+    1284,
+    256,
+    1428,
+    397
+   ],
+   "size": [
+    144,
+    141
+   ],
+   "source": "UX171_B_LoginOnboarding"
+  },
+  {
+   "piece": "Button_Primary_Normal",
+   "role": "Button_Primary_Normal",
+   "file": "pieces/Button_Primary_Normal.png",
+   "source_rect_px": [
+    904,
+    414,
+    1637,
+    590
+   ],
+   "size": [
+    733,
+    176
+   ],
+   "source": "UX171_B_LoginOnboarding"
+  },
+  {
+   "piece": "Button_Primary_Pressed",
+   "role": "Button_Primary_Pressed",
+   "file": "pieces/Button_Primary_Pressed.png",
+   "source_rect_px": [
+    904,
+    580,
+    1637,
+    749
+   ],
+   "size": [
+    733,
+    169
+   ],
+   "source": "UX171_B_LoginOnboarding",
+   "note": "split at y=743"
+  },
+  {
+   "piece": "Button_Primary_Disabled",
+   "role": "Button_Primary_Disabled",
+   "file": "pieces/Button_Primary_Disabled.png",
+   "source_rect_px": [
+    904,
+    737,
+    1637,
+    910
+   ],
+   "size": [
+    733,
+    173
+   ],
+   "source": "UX171_B_LoginOnboarding",
+   "note": "split at y=743"
+  },
+  {
+   "piece": "Button_Provider_Email_Normal",
+   "role": "Button_Provider_Email_Normal",
+   "file": "pieces/Button_Provider_Email_Normal.png",
+   "source_rect_px": [
+    28,
+    58,
+    570,
+    240
+   ],
+   "size": [
+    542,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Provider_Facebook_Normal",
+   "role": "Button_Provider_Facebook_Normal",
+   "file": "pieces/Button_Provider_Facebook_Normal.png",
+   "source_rect_px": [
+    585,
+    58,
+    1128,
+    240
+   ],
+   "size": [
+    543,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png",
+   "note": "DERIVED: Facebook f glyph removed from the icon socket (inpainted with the socket fill) pending BS-16/AD-09 brand vetting; the rest is the approved pixels"
+  },
+  {
+   "piece": "Button_Provider_Third_Normal",
+   "role": "Button_Provider_Third_Normal",
+   "file": "pieces/Button_Provider_Third_Normal.png",
+   "source_rect_px": [
+    1142,
+    58,
+    1688,
+    240
+   ],
+   "size": [
+    546,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Provider_Email_Pressed",
+   "role": "Button_Provider_Email_Pressed",
+   "file": "pieces/Button_Provider_Email_Pressed.png",
+   "source_rect_px": [
+    28,
+    235,
+    570,
+    418
+   ],
+   "size": [
+    542,
+    183
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Provider_Facebook_Pressed",
+   "role": "Button_Provider_Facebook_Pressed",
+   "file": "pieces/Button_Provider_Facebook_Pressed.png",
+   "source_rect_px": [
+    585,
+    235,
+    1128,
+    417
+   ],
+   "size": [
+    543,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png",
+   "note": "DERIVED: Facebook f glyph removed from the icon socket (inpainted with the socket fill) pending BS-16/AD-09 brand vetting; the rest is the approved pixels"
+  },
+  {
+   "piece": "Button_Provider_Third_Pressed",
+   "role": "Button_Provider_Third_Pressed",
+   "file": "pieces/Button_Provider_Third_Pressed.png",
+   "source_rect_px": [
+    1142,
+    236,
+    1688,
+    418
+   ],
+   "size": [
+    546,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Provider_Email_Disabled",
+   "role": "Button_Provider_Email_Disabled",
+   "file": "pieces/Button_Provider_Email_Disabled.png",
+   "source_rect_px": [
+    28,
+    413,
+    570,
+    595
+   ],
+   "size": [
+    542,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Provider_Facebook_Disabled",
+   "role": "Button_Provider_Facebook_Disabled",
+   "file": "pieces/Button_Provider_Facebook_Disabled.png",
+   "source_rect_px": [
+    585,
+    413,
+    1128,
+    595
+   ],
+   "size": [
+    543,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png",
+   "note": "DERIVED: Facebook f glyph removed from the icon socket (inpainted with the socket fill) pending BS-16/AD-09 brand vetting; the rest is the approved pixels"
+  },
+  {
+   "piece": "Button_Provider_Third_Disabled",
+   "role": "Button_Provider_Third_Disabled",
+   "file": "pieces/Button_Provider_Third_Disabled.png",
+   "source_rect_px": [
+    1142,
+    413,
+    1688,
+    595
+   ],
+   "size": [
+    546,
+    182
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Rule_Or",
+   "role": "Rule_Or",
+   "file": "pieces/Rule_Or.png",
+   "source_rect_px": [
+    299,
+    597,
+    1418,
+    731
+   ],
+   "size": [
+    1119,
+    134
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Field_Input_Normal",
+   "role": "Field_Input_Normal",
+   "file": "pieces/Field_Input_Normal.png",
+   "source_rect_px": [
+    28,
+    734,
+    571,
+    858
+   ],
+   "size": [
+    543,
+    124
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Field_Input_Focus",
+   "role": "Field_Input_Focus",
+   "file": "pieces/Field_Input_Focus.png",
+   "source_rect_px": [
+    586,
+    734,
+    1130,
+    858
+   ],
+   "size": [
+    544,
+    124
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Field_Input_Error",
+   "role": "Field_Input_Error",
+   "file": "pieces/Field_Input_Error.png",
+   "source_rect_px": [
+    1146,
+    734,
+    1690,
+    858
+   ],
+   "size": [
+    544,
+    124
+   ],
+   "source": "UX186_LoginPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Scene_Castle_Moon",
+   "role": "Scene_Castle_Moon",
+   "file": "pieces/Scene_Castle_Moon.png",
+   "source_rect_px": [
+    9,
+    9,
+    426,
+    452
+   ],
+   "size": [
+    417,
+    443
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "painted frame cut with transparent corners outside it; no slice; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Scene_Hero_Sunrise",
+   "role": "Scene_Hero_Sunrise",
+   "file": "pieces/Scene_Hero_Sunrise.png",
+   "source_rect_px": [
+    439,
+    3,
+    841,
+    451
+   ],
+   "size": [
+    402,
+    448
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "painted frame cut with transparent corners outside it; no slice; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Scene_Hero_Cloak",
+   "role": "Scene_Hero_Cloak",
+   "file": "pieces/Scene_Hero_Cloak.png",
+   "source_rect_px": [
+    851,
+    15,
+    1245,
+    451
+   ],
+   "size": [
+    394,
+    436
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "painted frame cut with transparent corners outside it; no slice; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Scene_Bridge_Night",
+   "role": "Scene_Bridge_Night",
+   "file": "pieces/Scene_Bridge_Night.png",
+   "source_rect_px": [
+    1248,
+    2,
+    1666,
+    450
+   ],
+   "size": [
+    418,
+    448
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "painted frame cut with transparent corners outside it; no slice; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Provider_Frame_Apple",
+   "role": "Provider_Frame_Apple",
+   "file": "pieces/Provider_Frame_Apple.png",
+   "source_rect_px": [
+    15,
+    471,
+    728,
+    602
+   ],
+   "size": [
+    713,
+    131
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "3-slice L=R=48, T=B=0; NOTE the round logo circle (to x~170) is wider than the 48 px border, so it will stretch with the middle slice: keep the plate near native width (713 px) or place the logo as a separate piece; logo_window = the round left circle (square), text_window = long inner plate; hand-set",
+   "slice_border": [
+    48,
+    0,
+    48,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Provider_Frame_Google",
+   "role": "Provider_Frame_Google",
+   "file": "pieces/Provider_Frame_Google.png",
+   "source_rect_px": [
+    15,
+    615,
+    727,
+    746
+   ],
+   "size": [
+    712,
+    131
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "3-slice L=R=48, T=B=0; NOTE the round logo circle (to x~170) is wider than the 48 px border, so it will stretch with the middle slice: keep the plate near native width (712 px) or place the logo as a separate piece; logo_window = the round left circle (square), text_window = long inner plate; hand-set",
+   "slice_border": [
+    48,
+    0,
+    48,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Provider_Frame_Facebook",
+   "role": "Provider_Frame_Facebook",
+   "file": "pieces/Provider_Frame_Facebook.png",
+   "source_rect_px": [
+    15,
+    761,
+    728,
+    892
+   ],
+   "size": [
+    713,
+    131
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "3-slice L=R=48, T=B=0; NOTE the round logo circle (to x~170) is wider than the 48 px border, so it will stretch with the middle slice: keep the plate near native width (713 px) or place the logo as a separate piece; logo_window = the round left circle (square), text_window = long inner plate; hand-set",
+   "slice_border": [
+    48,
+    0,
+    48,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Avatar_Medallion_Frame",
+   "role": "Avatar_Medallion_Frame",
+   "file": "pieces/Avatar_Medallion_Frame.png",
+   "source_rect_px": [
+    750,
+    462,
+    1182,
+    913
+   ],
+   "size": [
+    432,
+    451
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png",
+   "note": "avatar_window = true square inside the transparent circle (inset 5 percent)"
+  },
+  {
+   "piece": "Banner_Lion_Left",
+   "role": "Banner_Lion_Left",
+   "file": "pieces/Banner_Lion_Left.png",
+   "source_rect_px": [
+    1196,
+    473,
+    1334,
+    774
+   ],
+   "size": [
+    138,
+    301
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Crest_Lion_Shield",
+   "role": "Crest_Lion_Shield",
+   "file": "pieces/Crest_Lion_Shield.png",
+   "source_rect_px": [
+    1354,
+    463,
+    1505,
+    758
+   ],
+   "size": [
+    151,
+    295
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Banner_Lion_Right",
+   "role": "Banner_Lion_Right",
+   "file": "pieces/Banner_Lion_Right.png",
+   "source_rect_px": [
+    1524,
+    473,
+    1662,
+    773
+   ],
+   "size": [
+    138,
+    300
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Divider_Flourish",
+   "role": "Divider_Flourish",
+   "file": "pieces/Divider_Flourish.png",
+   "source_rect_px": [
+    1185,
+    762,
+    1665,
+    916
+   ],
+   "size": [
+    480,
+    154
+   ],
+   "source": "UX233_LoginMissingPieces_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Delete_Step1_Card",
+   "role": "Delete_Step1_Card",
+   "file": "pieces/Delete_Step1_Card.png",
+   "size": [
+    447,
+    753
+   ],
+   "real_size_px": [
+    447,
+    753
+   ],
+   "source": "UX245_DeleteAccountFlowPieces/DeleteAccount_FourStepCards.png",
+   "source_rect_px": [
+    23,
+    116,
+    470,
+    869
+   ],
+   "note": "step 1 of the delete-account flow, left to right on the board; different crest per card (round, diamond, round with pipes, spike); fixed shape, no slice; title_band/body_well/bottom_band measured/inset"
+  },
+  {
+   "piece": "Delete_Step2_Card",
+   "role": "Delete_Step2_Card",
+   "file": "pieces/Delete_Step2_Card.png",
+   "size": [
+    458,
+    749
+   ],
+   "real_size_px": [
+    458,
+    749
+   ],
+   "source": "UX245_DeleteAccountFlowPieces/DeleteAccount_FourStepCards.png",
+   "source_rect_px": [
+    492,
+    112,
+    950,
+    861
+   ],
+   "note": "step 2 of the delete-account flow, left to right on the board; different crest per card (round, diamond, round with pipes, spike); fixed shape, no slice; title_band/body_well/bottom_band measured/inset"
+  },
+  {
+   "piece": "Delete_Step3_Card",
+   "role": "Delete_Step3_Card",
+   "file": "pieces/Delete_Step3_Card.png",
+   "size": [
+    453,
+    750
+   ],
+   "real_size_px": [
+    453,
+    750
+   ],
+   "source": "UX245_DeleteAccountFlowPieces/DeleteAccount_FourStepCards.png",
+   "source_rect_px": [
+    970,
+    119,
+    1423,
+    869
+   ],
+   "note": "step 3 of the delete-account flow, left to right on the board; different crest per card (round, diamond, round with pipes, spike); fixed shape, no slice; title_band/body_well/bottom_band measured/inset"
+  },
+  {
+   "piece": "Delete_Step4_Card",
+   "role": "Delete_Step4_Card",
+   "file": "pieces/Delete_Step4_Card.png",
+   "size": [
+    461,
+    776
+   ],
+   "real_size_px": [
+    461,
+    776
+   ],
+   "source": "UX245_DeleteAccountFlowPieces/DeleteAccount_FourStepCards.png",
+   "source_rect_px": [
+    1447,
+    92,
+    1908,
+    868
+   ],
+   "note": "step 4 of the delete-account flow, left to right on the board; different crest per card (round, diamond, round with pipes, spike); fixed shape, no slice; title_band/body_well/bottom_band measured/inset"
+  }
+ ]
+}

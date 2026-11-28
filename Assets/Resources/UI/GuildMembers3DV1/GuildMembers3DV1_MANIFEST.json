@@ -1,0 +1,640 @@
+{
+ "kit": "GuildMembers3DV1",
+ "source": "UX155_MembersOffices_PieceBoard_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Header_Offices",
+   "file": "pieces/Header_Offices.png",
+   "source_rect_px": [
+    861,
+    0,
+    1613,
+    204
+   ],
+   "size": [
+    752,
+    204
+   ]
+  },
+  {
+   "piece": "Header_Members",
+   "file": "pieces/Header_Members.png",
+   "source_rect_px": [
+    77,
+    0,
+    832,
+    203
+   ],
+   "size": [
+    755,
+    203
+   ]
+  },
+  {
+   "piece": "Tab_R5",
+   "file": "pieces/Tab_R5.png",
+   "source_rect_px": [
+    21,
+    185,
+    362,
+    364
+   ],
+   "size": [
+    341,
+    179
+   ]
+  },
+  {
+   "piece": "Tab_R4",
+   "file": "pieces/Tab_R4.png",
+   "source_rect_px": [
+    376,
+    190,
+    691,
+    362
+   ],
+   "size": [
+    315,
+    172
+   ]
+  },
+  {
+   "piece": "Tab_R3",
+   "file": "pieces/Tab_R3.png",
+   "source_rect_px": [
+    703,
+    197,
+    1014,
+    363
+   ],
+   "size": [
+    311,
+    166
+   ]
+  },
+  {
+   "piece": "Tab_R2",
+   "file": "pieces/Tab_R2.png",
+   "source_rect_px": [
+    1027,
+    204,
+    1332,
+    351
+   ],
+   "size": [
+    305,
+    147
+   ]
+  },
+  {
+   "piece": "Tab_R1",
+   "file": "pieces/Tab_R1.png",
+   "source_rect_px": [
+    1344,
+    205,
+    1654,
+    354
+   ],
+   "size": [
+    310,
+    149
+   ]
+  },
+  {
+   "piece": "Row_Member",
+   "file": "pieces/Row_Member.png",
+   "source_rect_px": [
+    22,
+    365,
+    1095,
+    542
+   ],
+   "size": [
+    1073,
+    177
+   ]
+  },
+  {
+   "piece": "Button_Promote",
+   "file": "pieces/Button_Promote.png",
+   "source_rect_px": [
+    1112,
+    386,
+    1285,
+    510
+   ],
+   "size": [
+    173,
+    124
+   ]
+  },
+  {
+   "piece": "Button_Demote",
+   "file": "pieces/Button_Demote.png",
+   "source_rect_px": [
+    1293,
+    386,
+    1467,
+    511
+   ],
+   "size": [
+    174,
+    125
+   ]
+  },
+  {
+   "piece": "Button_Remove",
+   "file": "pieces/Button_Remove.png",
+   "source_rect_px": [
+    1476,
+    387,
+    1647,
+    510
+   ],
+   "size": [
+    171,
+    123
+   ]
+  },
+  {
+   "piece": "Card_Office_Held",
+   "file": "pieces/Card_Office_Held.png",
+   "source_rect_px": [
+    29,
+    543,
+    593,
+    720
+   ],
+   "size": [
+    564,
+    177
+   ]
+  },
+  {
+   "piece": "Card_Office_Locked",
+   "file": "pieces/Card_Office_Locked.png",
+   "source_rect_px": [
+    612,
+    543,
+    1178,
+    721
+   ],
+   "size": [
+    566,
+    178
+   ]
+  },
+  {
+   "piece": "Plate_Appoint_Timer",
+   "file": "pieces/Plate_Appoint_Timer.png",
+   "source_rect_px": [
+    1191,
+    560,
+    1643,
+    696
+   ],
+   "size": [
+    452,
+    136
+   ]
+  },
+  {
+   "piece": "Plate_Command_Transfer",
+   "file": "pieces/Plate_Command_Transfer.png",
+   "source_rect_px": [
+    966,
+    713,
+    1189,
+    915
+   ],
+   "size": [
+    223,
+    202
+   ]
+  },
+  {
+   "piece": "Plate_Command_Settings",
+   "file": "pieces/Plate_Command_Settings.png",
+   "source_rect_px": [
+    1188,
+    713,
+    1417,
+    915
+   ],
+   "size": [
+    229,
+    202
+   ]
+  },
+  {
+   "piece": "Plate_Command_Disband",
+   "file": "pieces/Plate_Command_Disband.png",
+   "source_rect_px": [
+    1418,
+    712,
+    1653,
+    916
+   ],
+   "size": [
+    235,
+    204
+   ]
+  },
+  {
+   "piece": "Seat_Office_1",
+   "file": "pieces/Seat_Office_1.png",
+   "source_rect_px": [
+    18,
+    730,
+    211,
+    918
+   ],
+   "size": [
+    193,
+    188
+   ]
+  },
+  {
+   "piece": "Seat_Office_2",
+   "file": "pieces/Seat_Office_2.png",
+   "source_rect_px": [
+    205,
+    731,
+    398,
+    918
+   ],
+   "size": [
+    193,
+    187
+   ]
+  },
+  {
+   "piece": "Seat_Office_3",
+   "file": "pieces/Seat_Office_3.png",
+   "source_rect_px": [
+    394,
+    731,
+    584,
+    918
+   ],
+   "size": [
+    190,
+    187
+   ]
+  },
+  {
+   "piece": "Seat_Office_4",
+   "file": "pieces/Seat_Office_4.png",
+   "source_rect_px": [
+    580,
+    730,
+    770,
+    918
+   ],
+   "size": [
+    190,
+    188
+   ]
+  },
+  {
+   "piece": "Seat_Office_5",
+   "file": "pieces/Seat_Office_5.png",
+   "source_rect_px": [
+    765,
+    730,
+    955,
+    918
+   ],
+   "size": [
+    190,
+    188
+   ]
+  },
+  {
+   "piece": "Panel_Offices",
+   "role": "Panel_Offices",
+   "file": "pieces/Panel_Offices.png",
+   "source_rect_px": [
+    843,
+    18,
+    1660,
+    552
+   ],
+   "size": [
+    817,
+    534
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png",
+   "note": "frame with header medallion; the ten ring sockets, small coin sockets and name plates are BAKED into this piece and cannot be removed (ignored as instructed, no fields recorded for them)",
+   "status": "SUPERSEDED by Panel_Offices_Clean (file kept)"
+  },
+  {
+   "piece": "Panel_Members",
+   "role": "Panel_Members",
+   "file": "pieces/Panel_Members.png",
+   "source_rect_px": [
+    14,
+    23,
+    829,
+    556
+   ],
+   "size": [
+    815,
+    533
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png",
+   "note": "rank_tab_1..5 are the five ring wells in the top bar, cell_r_c is the 5x3 grid (row-major), scroll_track is the right-hand slot"
+  },
+  {
+   "piece": "Card_Throne_Held",
+   "role": "Card_Throne_Held",
+   "file": "pieces/Card_Throne_Held.png",
+   "source_rect_px": [
+    559,
+    549,
+    822,
+    797
+   ],
+   "size": [
+    263,
+    248
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png",
+   "note": "GUI-139: medallion re-measured from its own ring (circle fit), 0.8 of the ring radius"
+  },
+  {
+   "piece": "Card_Throne_Vacant",
+   "role": "Card_Throne_Vacant",
+   "file": "pieces/Card_Throne_Vacant.png",
+   "source_rect_px": [
+    858,
+    549,
+    1121,
+    796
+   ],
+   "size": [
+    263,
+    247
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Tile_Portrait_Selected",
+   "role": "Tile_Portrait_Selected",
+   "file": "pieces/Tile_Portrait_Selected.png",
+   "source_rect_px": [
+    270,
+    565,
+    495,
+    787
+   ],
+   "size": [
+    225,
+    222
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Tile_Portrait_Normal",
+   "role": "Tile_Portrait_Normal",
+   "file": "pieces/Tile_Portrait_Normal.png",
+   "source_rect_px": [
+    50,
+    573,
+    252,
+    774
+   ],
+   "size": [
+    202,
+    201
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Rule_Divider_Long",
+   "role": "Rule_Divider_Long",
+   "file": "pieces/Rule_Divider_Long.png",
+   "source_rect_px": [
+    1160,
+    585,
+    1629,
+    649
+   ],
+   "size": [
+    469,
+    64
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png",
+   "note": "ornamental line, no wells"
+  },
+  {
+   "piece": "Rule_Divider_Short",
+   "role": "Rule_Divider_Short",
+   "file": "pieces/Rule_Divider_Short.png",
+   "source_rect_px": [
+    1298,
+    687,
+    1484,
+    736
+   ],
+   "size": [
+    186,
+    49
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png",
+   "note": "ornamental line, no wells"
+  },
+  {
+   "piece": "Strip_R5Command",
+   "role": "Strip_R5Command",
+   "file": "pieces/Strip_R5Command.png",
+   "source_rect_px": [
+    1182,
+    749,
+    1660,
+    922
+   ],
+   "size": [
+    478,
+    173
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png",
+   "note": "GUI-139: command_1..3 re-measured from the three dark wells (equal width 118 px, same top 48 / bottom 86)"
+  },
+  {
+   "piece": "Strip_Appoint",
+   "role": "Strip_Appoint",
+   "file": "pieces/Strip_Appoint.png",
+   "source_rect_px": [
+    733,
+    794,
+    1172,
+    918
+   ],
+   "size": [
+    439,
+    124
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Strip_SelectedMember",
+   "role": "Strip_SelectedMember",
+   "file": "pieces/Strip_SelectedMember.png",
+   "source_rect_px": [
+    15,
+    808,
+    722,
+    922
+   ],
+   "size": [
+    707,
+    114
+   ],
+   "source": "UX199_Wave1B_GuildMembersOffices_MissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Offices_Clean",
+   "role": "Panel_Offices_Clean",
+   "file": "pieces/Panel_Offices_Clean.png",
+   "source_rect_px": [
+    931,
+    169,
+    1672,
+    696
+   ],
+   "size": [
+    741,
+    527
+   ],
+   "source": "UX203_ShopTallPanels_And_GuildOfficesCleanFrame_Magenta_3D.png",
+   "note": "five throne cards do NOT fit at native size: the interior is 623 px wide, 5 cards at 263 px need 1315. card_1..5 are the five slots at scale 0.419 (110x104 px) with equal 12 px gaps, vertically centred. Frame corners are asymmetric: do not 9-slice.",
+   "card_scale": 0.419,
+   "supersedes": "Panel_Offices"
+  },
+  {
+   "piece": "Throne_Tall_Blue",
+   "role": "Throne_Tall_Blue",
+   "file": "pieces/Throne_Tall_Blue.png",
+   "source_rect_px": [
+    24,
+    9,
+    388,
+    1049
+   ],
+   "size": [
+    364,
+    1044
+   ],
+   "source": "UX219_ProvenGaps_MagentaBoard_1920x1080.png",
+   "note": "fixed shape, not sliced; all five share a 364x1044 canvas aligned on centre-x and top so they swap. seat_window = the cushion ring; anchor (seat_anchor, x,y fractions) = ring centre where the figure's feet sit; the figure's head/torso overlap the banner above"
+  },
+  {
+   "piece": "Throne_Tall_Purple",
+   "role": "Throne_Tall_Purple",
+   "file": "pieces/Throne_Tall_Purple.png",
+   "source_rect_px": [
+    393,
+    9,
+    758,
+    1049
+   ],
+   "size": [
+    364,
+    1044
+   ],
+   "source": "UX219_ProvenGaps_MagentaBoard_1920x1080.png",
+   "note": "fixed shape, not sliced; all five share a 364x1044 canvas aligned on centre-x and top so they swap. seat_window = the cushion ring; anchor (seat_anchor, x,y fractions) = ring centre where the figure's feet sit; the figure's head/torso overlap the banner above"
+  },
+  {
+   "piece": "Throne_Tall_Gold",
+   "role": "Throne_Tall_Gold",
+   "file": "pieces/Throne_Tall_Gold.png",
+   "source_rect_px": [
+    773,
+    9,
+    1136,
+    1049
+   ],
+   "size": [
+    364,
+    1044
+   ],
+   "source": "UX219_ProvenGaps_MagentaBoard_1920x1080.png",
+   "note": "fixed shape, not sliced; all five share a 364x1044 canvas aligned on centre-x and top so they swap. seat_window = the cushion ring; anchor (seat_anchor, x,y fractions) = ring centre where the figure's feet sit; the figure's head/torso overlap the banner above"
+  },
+  {
+   "piece": "Throne_Tall_Red",
+   "role": "Throne_Tall_Red",
+   "file": "pieces/Throne_Tall_Red.png",
+   "source_rect_px": [
+    1152,
+    9,
+    1516,
+    1049
+   ],
+   "size": [
+    364,
+    1044
+   ],
+   "source": "UX219_ProvenGaps_MagentaBoard_1920x1080.png",
+   "note": "fixed shape, not sliced; all five share a 364x1044 canvas aligned on centre-x and top so they swap. seat_window = the cushion ring; anchor (seat_anchor, x,y fractions) = ring centre where the figure's feet sit; the figure's head/torso overlap the banner above"
+  },
+  {
+   "piece": "Throne_Tall_Green",
+   "role": "Throne_Tall_Green",
+   "file": "pieces/Throne_Tall_Green.png",
+   "source_rect_px": [
+    1526,
+    8,
+    1892,
+    1050
+   ],
+   "size": [
+    364,
+    1044
+   ],
+   "source": "UX219_ProvenGaps_MagentaBoard_1920x1080.png",
+   "note": "fixed shape, not sliced; all five share a 364x1044 canvas aligned on centre-x and top so they swap. seat_window = the cushion ring; anchor (seat_anchor, x,y fractions) = ring centre where the figure's feet sit; the figure's head/torso overlap the banner above"
+  },
+  {
+   "piece": "Well_Portrait_Idle",
+   "role": "Well_Portrait_Idle",
+   "file": "pieces/Well_Portrait_Idle.png",
+   "source_rect_px": [
+    1215,
+    696,
+    1411,
+    900
+   ],
+   "size": [
+    196,
+    204
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "round portrait ring with a ribbon tag at the bottom; portrait_window = square on the dark disc (hand-set)"
+  },
+  {
+   "piece": "Well_Portrait_Active",
+   "role": "Well_Portrait_Active",
+   "file": "pieces/Well_Portrait_Active.png",
+   "source_rect_px": [
+    1440,
+    695,
+    1637,
+    900
+   ],
+   "size": [
+    197,
+    205
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "round portrait ring with a ribbon tag at the bottom; portrait_window = square on the dark disc (hand-set); blue glow keyed softly: check on dark ground"
+  }
+ ],
+ "backdrop_reused": {
+  "file": "GuildMembersOffices_Backdrop_REUSED_1920x1080.png",
+  "source_path": "C:/Users/zihan/.codex/worktrees/f206/MyriadOfDragonsUnity/TO_REVIEW/UIUX_REWORK/UX199_Wave1B_GuildMembersOffices/GuildMembersOffices_Backdrop_REUSED_1920x1080.png",
+  "note": "reused hall plate (same as APPROVED_ART GuildMembersOffices_Backdrop_Normal_1920x1080 in the existing library); NOT cut or copied here"
+ }
+}

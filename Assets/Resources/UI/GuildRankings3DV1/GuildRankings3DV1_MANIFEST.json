@@ -1,0 +1,398 @@
+{
+ "kit": "GuildRankings3DV1",
+ "source": "UX155_Item04_Rankings_UIPieces_Redo.png",
+ "pieces": [
+  {
+   "piece": "Panel_Frame",
+   "file": "pieces/Panel_Frame.png",
+   "source_rect_px": [
+    7,
+    3,
+    726,
+    640
+   ],
+   "size": [
+    719,
+    637
+   ]
+  },
+  {
+   "piece": "Podiums_123_Fused",
+   "file": "pieces/Podiums_123_Fused.png",
+   "source_rect_px": [
+    736,
+    12,
+    1501,
+    296
+   ],
+   "size": [
+    765,
+    284
+   ]
+  },
+  {
+   "piece": "Tab_Red_Swords",
+   "file": "pieces/Tab_Red_Swords.png",
+   "source_rect_px": [
+    708,
+    302,
+    886,
+    389
+   ],
+   "size": [
+    178,
+    87
+   ]
+  },
+  {
+   "piece": "Tab_Gold_Members",
+   "file": "pieces/Tab_Gold_Members.png",
+   "source_rect_px": [
+    876,
+    302,
+    1047,
+    389
+   ],
+   "size": [
+    171,
+    87
+   ]
+  },
+  {
+   "piece": "Tab_Blue_Axes",
+   "file": "pieces/Tab_Blue_Axes.png",
+   "source_rect_px": [
+    1037,
+    302,
+    1208,
+    389
+   ],
+   "size": [
+    171,
+    87
+   ]
+  },
+  {
+   "piece": "Tab_Green_Tower",
+   "file": "pieces/Tab_Green_Tower.png",
+   "source_rect_px": [
+    1199,
+    302,
+    1370,
+    389
+   ],
+   "size": [
+    171,
+    87
+   ]
+  },
+  {
+   "piece": "Tab_Purple_Book",
+   "file": "pieces/Tab_Purple_Book.png",
+   "source_rect_px": [
+    1359,
+    302,
+    1530,
+    389
+   ],
+   "size": [
+    171,
+    87
+   ]
+  },
+  {
+   "piece": "Row_Rank_Normal",
+   "file": "pieces/Row_Rank_Normal.png",
+   "source_rect_px": [
+    728,
+    399,
+    1501,
+    502
+   ],
+   "size": [
+    773,
+    103
+   ]
+  },
+  {
+   "piece": "Row_Rank_Gold_Glow",
+   "file": "pieces/Row_Rank_Gold_Glow.png",
+   "source_rect_px": [
+    725,
+    503,
+    1512,
+    610
+   ],
+   "size": [
+    787,
+    107
+   ]
+  },
+  {
+   "piece": "Row_Rank_Blue_Glow",
+   "file": "pieces/Row_Rank_Blue_Glow.png",
+   "source_rect_px": [
+    725,
+    613,
+    1510,
+    719
+   ],
+   "size": [
+    785,
+    106
+   ]
+  },
+  {
+   "piece": "Row_You_Green",
+   "file": "pieces/Row_You_Green.png",
+   "source_rect_px": [
+    14,
+    649,
+    700,
+    794
+   ],
+   "size": [
+    686,
+    145
+   ]
+  },
+  {
+   "piece": "Badge_Dragon_Gold",
+   "file": "pieces/Badge_Dragon_Gold.png",
+   "source_rect_px": [
+    686,
+    730,
+    801,
+    862
+   ],
+   "size": [
+    115,
+    132
+   ]
+  },
+  {
+   "piece": "Badge_Gem_Teal",
+   "file": "pieces/Badge_Gem_Teal.png",
+   "source_rect_px": [
+    1086,
+    732,
+    1193,
+    862
+   ],
+   "size": [
+    107,
+    130
+   ]
+  },
+  {
+   "piece": "Badge_Helm_Silver",
+   "file": "pieces/Badge_Helm_Silver.png",
+   "source_rect_px": [
+    797,
+    738,
+    895,
+    862
+   ],
+   "size": [
+    98,
+    124
+   ]
+  },
+  {
+   "piece": "Badge_Helm_Bronze",
+   "file": "pieces/Badge_Helm_Bronze.png",
+   "source_rect_px": [
+    895,
+    739,
+    990,
+    861
+   ],
+   "size": [
+    95,
+    122
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Red",
+   "file": "pieces/Bar_Progress_Red.png",
+   "source_rect_px": [
+    1201,
+    741,
+    1516,
+    805
+   ],
+   "size": [
+    315,
+    64
+   ]
+  },
+  {
+   "piece": "Badge_Gem_Purple",
+   "file": "pieces/Badge_Gem_Purple.png",
+   "source_rect_px": [
+    989,
+    742,
+    1094,
+    861
+   ],
+   "size": [
+    105,
+    119
+   ]
+  },
+  {
+   "piece": "Close_Button",
+   "file": "pieces/Close_Button.png",
+   "source_rect_px": [
+    9,
+    791,
+    183,
+    983
+   ],
+   "size": [
+    174,
+    192
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    1201,
+    798,
+    1516,
+    862
+   ],
+   "size": [
+    315,
+    64
+   ]
+  },
+  {
+   "piece": "Button_Red_Normal",
+   "file": "pieces/Button_Red_Normal.png",
+   "source_rect_px": [
+    192,
+    849,
+    349,
+    941
+   ],
+   "size": [
+    157,
+    92
+   ]
+  },
+  {
+   "piece": "Button_Red_Pressed",
+   "file": "pieces/Button_Red_Pressed.png",
+   "source_rect_px": [
+    351,
+    849,
+    508,
+    940
+   ],
+   "size": [
+    157,
+    91
+   ]
+  },
+  {
+   "piece": "Button_Grey_Disabled",
+   "file": "pieces/Button_Grey_Disabled.png",
+   "source_rect_px": [
+    510,
+    849,
+    667,
+    941
+   ],
+   "size": [
+    157,
+    92
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Green",
+   "file": "pieces/Bar_Progress_Green.png",
+   "source_rect_px": [
+    1201,
+    856,
+    1516,
+    920
+   ],
+   "size": [
+    315,
+    64
+   ]
+  },
+  {
+   "piece": "Icon_Crown_Laurel",
+   "file": "pieces/Icon_Crown_Laurel.png",
+   "source_rect_px": [
+    1022,
+    862,
+    1176,
+    997
+   ],
+   "size": [
+    154,
+    135
+   ]
+  },
+  {
+   "piece": "Icon_Diamond_Silver",
+   "file": "pieces/Icon_Diamond_Silver.png",
+   "source_rect_px": [
+    795,
+    875,
+    896,
+    981
+   ],
+   "size": [
+    101,
+    106
+   ]
+  },
+  {
+   "piece": "Icon_Diamond_Gold",
+   "file": "pieces/Icon_Diamond_Gold.png",
+   "source_rect_px": [
+    908,
+    875,
+    1011,
+    983
+   ],
+   "size": [
+    103,
+    108
+   ]
+  },
+  {
+   "piece": "Icon_Diamond_Red",
+   "file": "pieces/Icon_Diamond_Red.png",
+   "source_rect_px": [
+    688,
+    877,
+    781,
+    979
+   ],
+   "size": [
+    93,
+    102
+   ]
+  },
+  {
+   "piece": "Bar_Progress_Purple",
+   "file": "pieces/Bar_Progress_Purple.png",
+   "source_rect_px": [
+    1201,
+    914,
+    1516,
+    978
+   ],
+   "size": [
+    315,
+    64
+   ]
+  }
+ ]
+}

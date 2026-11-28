@@ -1,0 +1,428 @@
+{
+ "kit": "HowItWorks3DV1",
+ "source_kit": "KIT_HOWITWORKS_V1",
+ "note": "copied UNMODIFIED from KIT_HOWITWORKS_V1 (already keyed/cut by UX; no re-cut). Real pixel sizes below. No piece duplicated an existing 3DV1 kit piece (picture compared) so aliases: none.",
+ "aliases": [],
+ "pieces": [
+  {
+   "piece": "HIW_InfoIcon_128",
+   "role": "HIW_InfoIcon_128",
+   "file": "pieces/HIW_InfoIcon_128.png",
+   "size": [
+    128,
+    128
+   ],
+   "real_size_px": [
+    128,
+    128
+   ],
+   "source_screen": null,
+   "use": "info icon 128px",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "93951a237b8dac3d9324a0cc9450f14dfef9dfe1f58a3f1bb0d6b46409e3ce58"
+  },
+  {
+   "piece": "HIW_InfoIcon_128_Mono",
+   "role": "HIW_InfoIcon_128_Mono",
+   "file": "pieces/HIW_InfoIcon_128_Mono.png",
+   "size": [
+    128,
+    128
+   ],
+   "real_size_px": [
+    128,
+    128
+   ],
+   "source_screen": null,
+   "use": "info icon 128px monochrome",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "a1a649a84d95cdce1d1d147c9b308cc97f7db1024e35e360de286c44941f039c"
+  },
+  {
+   "piece": "HIW_InfoIcon_64",
+   "role": "HIW_InfoIcon_64",
+   "file": "pieces/HIW_InfoIcon_64.png",
+   "size": [
+    64,
+    64
+   ],
+   "real_size_px": [
+    64,
+    64
+   ],
+   "source_screen": null,
+   "use": "info icon 64px",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "2b39f3bef2d119249ce83109a1e7fb8e0455678c7e6a99d5223be33468f1684c"
+  },
+  {
+   "piece": "HIW_InfoIcon_64_Mono",
+   "role": "HIW_InfoIcon_64_Mono",
+   "file": "pieces/HIW_InfoIcon_64_Mono.png",
+   "size": [
+    64,
+    64
+   ],
+   "real_size_px": [
+    64,
+    64
+   ],
+   "source_screen": null,
+   "use": "info icon 64px monochrome",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "2dcd09bbfaaca6a6fbab346649c6c862fe0770f8e35e784716bd3e4509ca4bed"
+  },
+  {
+   "piece": "HIW_InfoIcon_32",
+   "role": "HIW_InfoIcon_32",
+   "file": "pieces/HIW_InfoIcon_32.png",
+   "size": [
+    32,
+    32
+   ],
+   "real_size_px": [
+    32,
+    32
+   ],
+   "source_screen": null,
+   "use": "info icon 32px",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "93f2ab44329bbc54a2de70b0913e4b328959c73bb38c8a61bab3036354fbe456"
+  },
+  {
+   "piece": "HIW_InfoIcon_32_Mono",
+   "role": "HIW_InfoIcon_32_Mono",
+   "file": "pieces/HIW_InfoIcon_32_Mono.png",
+   "size": [
+    32,
+    32
+   ],
+   "real_size_px": [
+    32,
+    32
+   ],
+   "source_screen": null,
+   "use": "info icon 32px monochrome",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "9af343370b477adf7bb8f6b07fea96adbdb9e6fe4bb1a7597133aa753280fb33"
+  },
+  {
+   "piece": "HIW_RewardChip_Empty",
+   "role": "HIW_RewardChip_Empty",
+   "file": "pieces/HIW_RewardChip_Empty.png",
+   "size": [
+    543,
+    190
+   ],
+   "real_size_px": [
+    543,
+    190
+   ],
+   "source_screen": null,
+   "use": "RewardChip: icon medallion left, empty well right. Slice: left 209 px (medallion) and right 40 px fixed, stretch the middle",
+   "slice_border": [
+    209,
+    8,
+    40,
+    8
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "0a6c6c9aa0f44beb0b8296d1d827128c74d6853f5f21f26d910141c459ac6c0f"
+  },
+  {
+   "piece": "HIW_LimitChip_Empty",
+   "role": "HIW_LimitChip_Empty",
+   "file": "pieces/HIW_LimitChip_Empty.png",
+   "size": [
+    525,
+    183
+   ],
+   "real_size_px": [
+    525,
+    183
+   ],
+   "source_screen": null,
+   "use": "LimitChip: icon medallion left, empty well right. Slice: left 201 px (medallion) and right 40 px fixed, stretch the middle",
+   "slice_border": [
+    201,
+    8,
+    40,
+    8
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "a4590c708835adfeb95ee8bf367061e99a2036e0222fd95935ea4f302043b3f3"
+  },
+  {
+   "piece": "HIW_Modal_Frame_9Slice",
+   "role": "HIW_Modal_Frame_9Slice",
+   "file": "pieces/HIW_Modal_Frame_9Slice.png",
+   "size": [
+    58,
+    58
+   ],
+   "real_size_px": [
+    58,
+    58
+   ],
+   "source_screen": null,
+   "use": "HOW IT WORKS modal frame; stretch to any size",
+   "slice_border": [
+    26,
+    26,
+    26,
+    26
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "5f82916a81c30da448732f7f52634ff325ae93a43b2c399223b9b19208652021",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (26 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "HIW_TitlePlate_Empty",
+   "role": "HIW_TitlePlate_Empty",
+   "file": "pieces/HIW_TitlePlate_Empty.png",
+   "size": [
+    698,
+    223
+   ],
+   "real_size_px": [
+    698,
+    223
+   ],
+   "source_screen": null,
+   "use": "title plate (empty), centred at the modal top",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "51ef511fd8837329f927673fee5d08f6d5ffa1039a7a24dd078a5483772055b0"
+  },
+  {
+   "piece": "HIW_StepCircle_1_Numbered",
+   "role": "HIW_StepCircle_1_Numbered",
+   "file": "pieces/HIW_StepCircle_1_Numbered.png",
+   "size": [
+    97,
+    98
+   ],
+   "real_size_px": [
+    97,
+    98
+   ],
+   "source_screen": null,
+   "use": "step circle 1 with numeral (the numeral is baked: use Empty if the number is runtime)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "4ecdb89434ff9fba256dfe8a1a070c73bf27f2fbea7df7b534a5c583fbfcb11a"
+  },
+  {
+   "piece": "HIW_StepCircle_1_Empty",
+   "role": "HIW_StepCircle_1_Empty",
+   "file": "pieces/HIW_StepCircle_1_Empty.png",
+   "size": [
+    97,
+    98
+   ],
+   "real_size_px": [
+    97,
+    98
+   ],
+   "source_screen": null,
+   "use": "step circle 1 without numeral",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "4273a3c7c809d666d82c6359b7d16bbf3e7326458f88a85cf35c88cb0b1ed6f7"
+  },
+  {
+   "piece": "HIW_StepCircle_2_Numbered",
+   "role": "HIW_StepCircle_2_Numbered",
+   "file": "pieces/HIW_StepCircle_2_Numbered.png",
+   "size": [
+    99,
+    99
+   ],
+   "real_size_px": [
+    99,
+    99
+   ],
+   "source_screen": null,
+   "use": "step circle 2 with numeral (the numeral is baked: use Empty if the number is runtime)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "cdf0e250284cda7e8d0b508ce5f18ce547f89265e183d597c299fb01f875f5c3"
+  },
+  {
+   "piece": "HIW_StepCircle_2_Empty",
+   "role": "HIW_StepCircle_2_Empty",
+   "file": "pieces/HIW_StepCircle_2_Empty.png",
+   "size": [
+    99,
+    99
+   ],
+   "real_size_px": [
+    99,
+    99
+   ],
+   "source_screen": null,
+   "use": "step circle 2 without numeral",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "c977d8fe52917c88d2c4814f48cbfeffbbd35ac9db5ceb90eb0862178637f40c"
+  },
+  {
+   "piece": "HIW_StepCircle_3_Numbered",
+   "role": "HIW_StepCircle_3_Numbered",
+   "file": "pieces/HIW_StepCircle_3_Numbered.png",
+   "size": [
+    97,
+    98
+   ],
+   "real_size_px": [
+    97,
+    98
+   ],
+   "source_screen": null,
+   "use": "step circle 3 with numeral (the numeral is baked: use Empty if the number is runtime)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "5bcf6ea3fa11c13a21a6d8fe250c0c9f91c4045e92039ea3b484e0aca99ab415"
+  },
+  {
+   "piece": "HIW_StepCircle_3_Empty",
+   "role": "HIW_StepCircle_3_Empty",
+   "file": "pieces/HIW_StepCircle_3_Empty.png",
+   "size": [
+    97,
+    98
+   ],
+   "real_size_px": [
+    97,
+    98
+   ],
+   "source_screen": null,
+   "use": "step circle 3 without numeral",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "ee12c4e93e03ca6a888238f5e7878b0c5b5087cf73540f1a4a95a7e790db4bd4"
+  },
+  {
+   "piece": "HIW_StepImage_CrossedSwords",
+   "role": "HIW_StepImage_CrossedSwords",
+   "file": "pieces/HIW_StepImage_CrossedSwords.png",
+   "size": [
+    197,
+    188
+   ],
+   "real_size_px": [
+    197,
+    188
+   ],
+   "source_screen": null,
+   "use": "step image (generic): CrossedSwords",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "c4278dbca50676689298351aa02f35c3d9a1047ed680c3c213d2e9fc73b5b5a4"
+  },
+  {
+   "piece": "HIW_StepImage_Chest",
+   "role": "HIW_StepImage_Chest",
+   "file": "pieces/HIW_StepImage_Chest.png",
+   "size": [
+    199,
+    185
+   ],
+   "real_size_px": [
+    199,
+    185
+   ],
+   "source_screen": null,
+   "use": "step image (generic): Chest",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "b922b787ac877dac9837fee1fd4359126a95059015ef2c690e405522c05c2874"
+  },
+  {
+   "piece": "HIW_StepImage_CalendarClock",
+   "role": "HIW_StepImage_CalendarClock",
+   "file": "pieces/HIW_StepImage_CalendarClock.png",
+   "size": [
+    204,
+    192
+   ],
+   "real_size_px": [
+    204,
+    192
+   ],
+   "source_screen": null,
+   "use": "step image (generic): CalendarClock",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "b295f5355ecf0d8e6955d690fc3d08608e0bbee4e3660e174f0628a5f266da4c"
+  },
+  {
+   "piece": "HIW_GotItButton_Empty",
+   "role": "HIW_GotItButton_Empty",
+   "file": "pieces/HIW_GotItButton_Empty.png",
+   "size": [
+    466,
+    113
+   ],
+   "real_size_px": [
+    466,
+    113
+   ],
+   "source_screen": null,
+   "use": "primary button plate (empty)",
+   "slice_border": [
+    40,
+    12,
+    40,
+    12
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "884edad2212c77ec5a1327ea514899bed78ba0cb49ffd2fff2ea523d36111933"
+  },
+  {
+   "piece": "HIW_CloseButton",
+   "role": "HIW_CloseButton",
+   "file": "pieces/HIW_CloseButton.png",
+   "size": [
+    106,
+    110
+   ],
+   "real_size_px": [
+    106,
+    110
+   ],
+   "source_screen": null,
+   "use": "close button",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "54904a257c07c1e84b7e7f53b071afecbfaba4ee22e6db4392ddaeae89a05fa3"
+  }
+ ]
+}

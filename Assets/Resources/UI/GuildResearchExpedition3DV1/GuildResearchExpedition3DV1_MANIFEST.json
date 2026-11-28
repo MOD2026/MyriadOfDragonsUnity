@@ -1,0 +1,818 @@
+{
+ "kit": "GuildResearchExpedition3DV1",
+ "source": "UX155_Item06_Research_Expedition_UIPieces_Redo.png",
+ "pieces": [
+  {
+   "piece": "Expedition_Frame",
+   "file": "pieces/Expedition_Frame.png",
+   "source_rect_px": [
+    904,
+    1,
+    1692,
+    226
+   ],
+   "size": [
+    788,
+    225
+   ]
+  },
+  {
+   "piece": "Research_Frame",
+   "file": "pieces/Research_Frame.png",
+   "source_rect_px": [
+    17,
+    4,
+    799,
+    228
+   ],
+   "size": [
+    782,
+    224
+   ]
+  },
+  {
+   "piece": "Research_Close_Button",
+   "file": "pieces/Research_Close_Button.png",
+   "source_rect_px": [
+    782,
+    39,
+    872,
+    129
+   ],
+   "size": [
+    90,
+    90
+   ]
+  },
+  {
+   "piece": "Expedition_Close_Button",
+   "file": "pieces/Expedition_Close_Button.png",
+   "source_rect_px": [
+    1668,
+    40,
+    1758,
+    130
+   ],
+   "size": [
+    90,
+    90
+   ]
+  },
+  {
+   "piece": "Research_Tab_Red",
+   "file": "pieces/Research_Tab_Red.png",
+   "source_rect_px": [
+    23,
+    229,
+    260,
+    318
+   ],
+   "size": [
+    237,
+    89
+   ]
+  },
+  {
+   "piece": "Research_Tab_Navy_A",
+   "file": "pieces/Research_Tab_Navy_A.png",
+   "source_rect_px": [
+    262,
+    228,
+    583,
+    317
+   ],
+   "size": [
+    321,
+    89
+   ]
+  },
+  {
+   "piece": "Research_Tab_Navy_B",
+   "file": "pieces/Research_Tab_Navy_B.png",
+   "source_rect_px": [
+    586,
+    228,
+    859,
+    317
+   ],
+   "size": [
+    273,
+    89
+   ]
+  },
+  {
+   "piece": "Expedition_Row_Snow",
+   "file": "pieces/Expedition_Row_Snow.png",
+   "source_rect_px": [
+    906,
+    230,
+    1428,
+    356
+   ],
+   "size": [
+    522,
+    126
+   ]
+  },
+  {
+   "piece": "Expedition_StageSlot_Snow",
+   "file": "pieces/Expedition_StageSlot_Snow.png",
+   "source_rect_px": [
+    1438,
+    231,
+    1576,
+    355
+   ],
+   "size": [
+    138,
+    124
+   ]
+  },
+  {
+   "piece": "Expedition_Bar_Blue",
+   "file": "pieces/Expedition_Bar_Blue.png",
+   "source_rect_px": [
+    1580,
+    268,
+    1764,
+    316
+   ],
+   "size": [
+    184,
+    48
+   ]
+  },
+  {
+   "piece": "Research_Row_Normal",
+   "file": "pieces/Research_Row_Normal.png",
+   "source_rect_px": [
+    17,
+    321,
+    482,
+    447
+   ],
+   "size": [
+    465,
+    126
+   ]
+  },
+  {
+   "piece": "Research_Bar_Blue",
+   "file": "pieces/Research_Bar_Blue.png",
+   "source_rect_px": [
+    496,
+    330,
+    859,
+    379
+   ],
+   "size": [
+    363,
+    49
+   ]
+  },
+  {
+   "piece": "Expedition_Row_Desert",
+   "file": "pieces/Expedition_Row_Desert.png",
+   "source_rect_px": [
+    906,
+    351,
+    1428,
+    476
+   ],
+   "size": [
+    522,
+    125
+   ]
+  },
+  {
+   "piece": "Expedition_StageSlot_Desert",
+   "file": "pieces/Expedition_StageSlot_Desert.png",
+   "source_rect_px": [
+    1439,
+    355,
+    1576,
+    476
+   ],
+   "size": [
+    137,
+    121
+   ]
+  },
+  {
+   "piece": "Research_Bar_Green",
+   "file": "pieces/Research_Bar_Green.png",
+   "source_rect_px": [
+    495,
+    379,
+    860,
+    428
+   ],
+   "size": [
+    365,
+    49
+   ]
+  },
+  {
+   "piece": "Expedition_Bar_Gold",
+   "file": "pieces/Expedition_Bar_Gold.png",
+   "source_rect_px": [
+    1580,
+    387,
+    1763,
+    436
+   ],
+   "size": [
+    183,
+    49
+   ]
+  },
+  {
+   "piece": "Research_Bar_Empty",
+   "file": "pieces/Research_Bar_Empty.png",
+   "source_rect_px": [
+    496,
+    431,
+    860,
+    482
+   ],
+   "size": [
+    364,
+    51
+   ]
+  },
+  {
+   "piece": "Research_Row_Selected",
+   "file": "pieces/Research_Row_Selected.png",
+   "source_rect_px": [
+    16,
+    448,
+    480,
+    573
+   ],
+   "size": [
+    464,
+    125
+   ]
+  },
+  {
+   "piece": "Expedition_Row_Lava",
+   "file": "pieces/Expedition_Row_Lava.png",
+   "source_rect_px": [
+    907,
+    472,
+    1428,
+    597
+   ],
+   "size": [
+    521,
+    125
+   ]
+  },
+  {
+   "piece": "Expedition_StageSlot_Lava",
+   "file": "pieces/Expedition_StageSlot_Lava.png",
+   "source_rect_px": [
+    1439,
+    476,
+    1576,
+    597
+   ],
+   "size": [
+    137,
+    121
+   ]
+  },
+  {
+   "piece": "Research_Badge_Tier_I",
+   "file": "pieces/Research_Badge_Tier_I.png",
+   "source_rect_px": [
+    487,
+    479,
+    607,
+    606
+   ],
+   "size": [
+    120,
+    127
+   ]
+  },
+  {
+   "piece": "Research_Badge_Tier_II",
+   "file": "pieces/Research_Badge_Tier_II.png",
+   "source_rect_px": [
+    613,
+    479,
+    732,
+    607
+   ],
+   "size": [
+    119,
+    128
+   ]
+  },
+  {
+   "piece": "Research_Badge_Tier_III",
+   "file": "pieces/Research_Badge_Tier_III.png",
+   "source_rect_px": [
+    739,
+    480,
+    859,
+    607
+   ],
+   "size": [
+    120,
+    127
+   ]
+  },
+  {
+   "piece": "Expedition_Bar_Empty",
+   "file": "pieces/Expedition_Bar_Empty.png",
+   "source_rect_px": [
+    1580,
+    510,
+    1764,
+    559
+   ],
+   "size": [
+    184,
+    49
+   ]
+  },
+  {
+   "piece": "Research_Row_Disabled",
+   "file": "pieces/Research_Row_Disabled.png",
+   "source_rect_px": [
+    16,
+    574,
+    479,
+    699
+   ],
+   "size": [
+    463,
+    125
+   ]
+  },
+  {
+   "piece": "Expedition_Badge_Chest",
+   "file": "pieces/Expedition_Badge_Chest.png",
+   "source_rect_px": [
+    950,
+    592,
+    1058,
+    705
+   ],
+   "size": [
+    108,
+    113
+   ]
+  },
+  {
+   "piece": "Expedition_Badge_Crystal",
+   "file": "pieces/Expedition_Badge_Crystal.png",
+   "source_rect_px": [
+    1081,
+    592,
+    1189,
+    705
+   ],
+   "size": [
+    108,
+    113
+   ]
+  },
+  {
+   "piece": "Expedition_Badge_Scroll",
+   "file": "pieces/Expedition_Badge_Scroll.png",
+   "source_rect_px": [
+    1211,
+    592,
+    1319,
+    705
+   ],
+   "size": [
+    108,
+    113
+   ]
+  },
+  {
+   "piece": "Expedition_Badge_Egg_Red",
+   "file": "pieces/Expedition_Badge_Egg_Red.png",
+   "source_rect_px": [
+    1344,
+    592,
+    1452,
+    705
+   ],
+   "size": [
+    108,
+    113
+   ]
+  },
+  {
+   "piece": "Expedition_Badge_Egg_Gold",
+   "file": "pieces/Expedition_Badge_Egg_Gold.png",
+   "source_rect_px": [
+    1479,
+    592,
+    1587,
+    705
+   ],
+   "size": [
+    108,
+    113
+   ]
+  },
+  {
+   "piece": "Expedition_Badge_Compass",
+   "file": "pieces/Expedition_Badge_Compass.png",
+   "source_rect_px": [
+    1614,
+    592,
+    1721,
+    705
+   ],
+   "size": [
+    107,
+    113
+   ]
+  },
+  {
+   "piece": "Research_Slot_Bronze",
+   "file": "pieces/Research_Slot_Bronze.png",
+   "source_rect_px": [
+    497,
+    605,
+    597,
+    705
+   ],
+   "size": [
+    100,
+    100
+   ]
+  },
+  {
+   "piece": "Research_Slot_Teal",
+   "file": "pieces/Research_Slot_Teal.png",
+   "source_rect_px": [
+    621,
+    605,
+    721,
+    705
+   ],
+   "size": [
+    100,
+    100
+   ]
+  },
+  {
+   "piece": "Research_Slot_Purple",
+   "file": "pieces/Research_Slot_Purple.png",
+   "source_rect_px": [
+    747,
+    606,
+    848,
+    705
+   ],
+   "size": [
+    101,
+    99
+   ]
+  },
+  {
+   "piece": "Expedition_Button_Green_Normal",
+   "file": "pieces/Expedition_Button_Green_Normal.png",
+   "source_rect_px": [
+    911,
+    699,
+    1159,
+    790
+   ],
+   "size": [
+    248,
+    91
+   ]
+  },
+  {
+   "piece": "Expedition_Button_Green_Pressed",
+   "file": "pieces/Expedition_Button_Green_Pressed.png",
+   "source_rect_px": [
+    1167,
+    700,
+    1403,
+    789
+   ],
+   "size": [
+    236,
+    89
+   ]
+  },
+  {
+   "piece": "Expedition_Button_Grey_Disabled",
+   "file": "pieces/Expedition_Button_Grey_Disabled.png",
+   "source_rect_px": [
+    1411,
+    700,
+    1648,
+    789
+   ],
+   "size": [
+    237,
+    89
+   ]
+  },
+  {
+   "piece": "Expedition_Close_Button_Dragon",
+   "file": "pieces/Expedition_Close_Button_Dragon.png",
+   "source_rect_px": [
+    1660,
+    700,
+    1754,
+    789
+   ],
+   "size": [
+    94,
+    89
+   ]
+  },
+  {
+   "piece": "Research_Button_Blue_Normal",
+   "file": "pieces/Research_Button_Blue_Normal.png",
+   "source_rect_px": [
+    23,
+    703,
+    268,
+    790
+   ],
+   "size": [
+    245,
+    87
+   ]
+  },
+  {
+   "piece": "Research_Button_Blue_Pressed",
+   "file": "pieces/Research_Button_Blue_Pressed.png",
+   "source_rect_px": [
+    276,
+    705,
+    513,
+    790
+   ],
+   "size": [
+    237,
+    85
+   ]
+  },
+  {
+   "piece": "Research_Close_Button_Dragon",
+   "file": "pieces/Research_Close_Button_Dragon.png",
+   "source_rect_px": [
+    776,
+    705,
+    865,
+    788
+   ],
+   "size": [
+    89,
+    83
+   ]
+  },
+  {
+   "piece": "Research_Button_Grey_Disabled",
+   "file": "pieces/Research_Button_Grey_Disabled.png",
+   "source_rect_px": [
+    523,
+    706,
+    761,
+    790
+   ],
+   "size": [
+    238,
+    84
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Flag",
+   "file": "pieces/Expedition_Icon_Flag.png",
+   "source_rect_px": [
+    908,
+    784,
+    1004,
+    885
+   ],
+   "size": [
+    96,
+    101
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Compass",
+   "file": "pieces/Expedition_Icon_Compass.png",
+   "source_rect_px": [
+    1212,
+    786,
+    1301,
+    881
+   ],
+   "size": [
+    89,
+    95
+   ]
+  },
+  {
+   "piece": "Research_Icon_Books",
+   "file": "pieces/Research_Icon_Books.png",
+   "source_rect_px": [
+    116,
+    789,
+    226,
+    884
+   ],
+   "size": [
+    110,
+    95
+   ]
+  },
+  {
+   "piece": "Research_Icon_Shield_Dragon",
+   "file": "pieces/Research_Icon_Shield_Dragon.png",
+   "source_rect_px": [
+    519,
+    788,
+    612,
+    884
+   ],
+   "size": [
+    93,
+    96
+   ]
+  },
+  {
+   "piece": "Research_Icon_Hourglass",
+   "file": "pieces/Research_Icon_Hourglass.png",
+   "source_rect_px": [
+    646,
+    788,
+    715,
+    884
+   ],
+   "size": [
+    69,
+    96
+   ]
+  },
+  {
+   "piece": "Research_Icon_Orb_Flame",
+   "file": "pieces/Research_Icon_Orb_Flame.png",
+   "source_rect_px": [
+    756,
+    788,
+    857,
+    883
+   ],
+   "size": [
+    101,
+    95
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Spyglass",
+   "file": "pieces/Expedition_Icon_Spyglass.png",
+   "source_rect_px": [
+    1110,
+    789,
+    1209,
+    883
+   ],
+   "size": [
+    99,
+    94
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Campfire",
+   "file": "pieces/Expedition_Icon_Campfire.png",
+   "source_rect_px": [
+    1308,
+    788,
+    1400,
+    884
+   ],
+   "size": [
+    92,
+    96
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Pouch",
+   "file": "pieces/Expedition_Icon_Pouch.png",
+   "source_rect_px": [
+    1513,
+    788,
+    1610,
+    884
+   ],
+   "size": [
+    97,
+    96
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Horn",
+   "file": "pieces/Expedition_Icon_Horn.png",
+   "source_rect_px": [
+    1622,
+    789,
+    1759,
+    885
+   ],
+   "size": [
+    137,
+    96
+   ]
+  },
+  {
+   "piece": "Research_Icon_Crystal",
+   "file": "pieces/Research_Icon_Crystal.png",
+   "source_rect_px": [
+    240,
+    791,
+    297,
+    883
+   ],
+   "size": [
+    57,
+    92
+   ]
+  },
+  {
+   "piece": "Research_Icon_Scroll_Flame",
+   "file": "pieces/Research_Icon_Scroll_Flame.png",
+   "source_rect_px": [
+    20,
+    792,
+    113,
+    887
+   ],
+   "size": [
+    93,
+    95
+   ]
+  },
+  {
+   "piece": "Research_Icon_Gear",
+   "file": "pieces/Research_Icon_Gear.png",
+   "source_rect_px": [
+    314,
+    792,
+    404,
+    882
+   ],
+   "size": [
+    90,
+    90
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Map",
+   "file": "pieces/Expedition_Icon_Map.png",
+   "source_rect_px": [
+    1008,
+    792,
+    1108,
+    883
+   ],
+   "size": [
+    100,
+    91
+   ]
+  },
+  {
+   "piece": "Research_Icon_Nodes",
+   "file": "pieces/Research_Icon_Nodes.png",
+   "source_rect_px": [
+    419,
+    795,
+    506,
+    880
+   ],
+   "size": [
+    87,
+    85
+   ]
+  },
+  {
+   "piece": "Expedition_Icon_Coins",
+   "file": "pieces/Expedition_Icon_Coins.png",
+   "source_rect_px": [
+    1409,
+    796,
+    1503,
+    881
+   ],
+   "size": [
+    94,
+    85
+   ]
+  }
+ ]
+}
