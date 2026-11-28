@@ -1,0 +1,858 @@
+{
+ "kit": "Story3DV1",
+ "pieces": [
+  {
+   "piece": "Ring_Portrait",
+   "role": "Ring_Portrait",
+   "file": "pieces/Ring_Portrait.png",
+   "source_rect_px": [
+    7,
+    19,
+    475,
+    516
+   ],
+   "size": [
+    468,
+    497
+   ],
+   "source": "UX171_F_Story",
+   "note": "icon_window = the transparent centre hole (bbox of the alpha hole)"
+  },
+  {
+   "piece": "Plate_Name",
+   "role": "Plate_Name",
+   "file": "pieces/Plate_Name.png",
+   "source_rect_px": [
+    503,
+    22,
+    1320,
+    237
+   ],
+   "size": [
+    817,
+    215
+   ],
+   "source": "UX171_F_Story",
+   "note": "eagle crest overlaps the top-centre of the well (wings to y~120 of 215, tip to y~152): text goes in label_left / label_right below the wings; no single centred label is possible",
+   "status": "SUPERSEDED",
+   "superseded_by": "Plate_Name_Tab",
+   "superseded_note": "superseded for the DIALOGUE screen only (UX217); file kept, choices/other screens may still use it"
+  },
+  {
+   "piece": "Chip_Toggle_Off",
+   "role": "Chip_Toggle_Off",
+   "file": "pieces/Chip_Toggle_Off.png",
+   "source_rect_px": [
+    1366,
+    96,
+    1664,
+    253
+   ],
+   "size": [
+    298,
+    157
+   ],
+   "source": "UX171_F_Story"
+  },
+  {
+   "piece": "Frame_Dialogue",
+   "role": "Frame_Dialogue",
+   "file": "pieces/Frame_Dialogue.png",
+   "source_rect_px": [
+    436,
+    241,
+    1360,
+    726
+   ],
+   "size": [
+    924,
+    485
+   ],
+   "source": "UX171_F_Story",
+   "status": "SUPERSEDED",
+   "superseded_by": "Frame_Dialogue_Slim",
+   "superseded_note": "superseded for the DIALOGUE screen only (UX217); file kept, choices/other screens may still use it"
+  },
+  {
+   "piece": "Chip_Toggle_On",
+   "role": "Chip_Toggle_On",
+   "file": "pieces/Chip_Toggle_On.png",
+   "source_rect_px": [
+    1360,
+    246,
+    1663,
+    407
+   ],
+   "size": [
+    303,
+    161
+   ],
+   "source": "UX171_F_Story"
+  },
+  {
+   "piece": "Button_Choice_Pressed",
+   "role": "Button_Choice_Pressed",
+   "file": "pieces/Button_Choice_Pressed.png",
+   "source_rect_px": [
+    578,
+    734,
+    1095,
+    890
+   ],
+   "size": [
+    517,
+    156
+   ],
+   "source": "UX171_F_Story"
+  },
+  {
+   "piece": "Button_Choice_Disabled",
+   "role": "Button_Choice_Disabled",
+   "file": "pieces/Button_Choice_Disabled.png",
+   "source_rect_px": [
+    1097,
+    734,
+    1634,
+    889
+   ],
+   "size": [
+    537,
+    155
+   ],
+   "source": "UX171_F_Story"
+  },
+  {
+   "piece": "Button_Choice_Normal",
+   "role": "Button_Choice_Normal",
+   "file": "pieces/Button_Choice_Normal.png",
+   "source_rect_px": [
+    40,
+    736,
+    575,
+    888
+   ],
+   "size": [
+    535,
+    152
+   ],
+   "source": "UX171_F_Story"
+  },
+  {
+   "piece": "Gorn_Source",
+   "role": "Gorn_Source",
+   "file": "pieces/Gorn_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Gorn_Bust_1024x1536.png",
+   "note": "approved original copied unmodified (opaque painted background)"
+  },
+  {
+   "piece": "Gorn_Cutout",
+   "role": "Gorn_Cutout",
+   "file": "pieces/Gorn_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Gorn_Bust_1024x1536.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge (crop line = bottom edge, y=1536, full width); no feet",
+   "face_centre_frac": [
+    0.54,
+    0.26
+   ],
+   "face_centre_px": [
+    552,
+    399
+   ],
+   "face_centre_note": "estimated by eye from the proof",
+   "method": "GrabCut from a hand-drawn coarse outline at 512x768, largest component, holes filled, 2 px gaussian feather; figure pixels untouched, only alpha added"
+  },
+  {
+   "piece": "Rusk_Source",
+   "role": "Rusk_Source",
+   "file": "pieces/Rusk_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Rusk_Bust_1024x1536.png",
+   "note": "approved original copied unmodified (opaque painted background)"
+  },
+  {
+   "piece": "Rusk_Cutout",
+   "role": "Rusk_Cutout",
+   "file": "pieces/Rusk_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Rusk_Bust_1024x1536.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge (crop line = bottom edge, y=1536, full width); no feet",
+   "face_centre_frac": [
+    0.55,
+    0.26
+   ],
+   "face_centre_px": [
+    563,
+    399
+   ],
+   "face_centre_note": "estimated by eye from the proof",
+   "method": "GrabCut from a hand-drawn coarse outline at 512x768, largest component, holes filled, 2 px gaussian feather; figure pixels untouched, only alpha added"
+  },
+  {
+   "piece": "Thaleia_Source",
+   "role": "Thaleia_Source",
+   "file": "pieces/Thaleia_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Thaleia_Bust_1024x1536.png",
+   "note": "approved original copied unmodified (opaque painted background)"
+  },
+  {
+   "piece": "Thaleia_Cutout",
+   "role": "Thaleia_Cutout",
+   "file": "pieces/Thaleia_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Thaleia_Bust_1024x1536.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge (crop line = bottom edge, y=1536, full width); no feet",
+   "face_centre_frac": [
+    0.52,
+    0.22
+   ],
+   "face_centre_px": [
+    532,
+    337
+   ],
+   "face_centre_note": "estimated by eye from the proof",
+   "method": "GrabCut from a hand-drawn coarse outline at 512x768, largest component, holes filled, 2 px gaussian feather; figure pixels untouched, only alpha added"
+  },
+  {
+   "piece": "OrcScout_Source",
+   "role": "OrcScout_Source",
+   "file": "pieces/OrcScout_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "OrcScout_Portrait_Approved_2026-10-11_exec-4b2bf859.png",
+   "note": "approved original copied unmodified (opaque painted background)"
+  },
+  {
+   "piece": "OrcScout_Cutout",
+   "role": "OrcScout_Cutout",
+   "file": "pieces/OrcScout_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "OrcScout_Portrait_Approved_2026-10-11_exec-4b2bf859.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge (crop line = bottom edge, y=1536, full width); no feet",
+   "face_centre_frac": [
+    0.49,
+    0.285
+   ],
+   "face_centre_px": [
+    501,
+    437
+   ],
+   "face_centre_note": "estimated by eye from the proof",
+   "method": "GrabCut from a hand-drawn coarse outline at 512x768, largest component, holes filled, 2 px gaussian feather; figure pixels untouched, only alpha added"
+  },
+  {
+   "piece": "Ione_Source",
+   "role": "Ione_Source",
+   "file": "pieces/Ione_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Ione_BustMagenta.png",
+   "note": "UX216 magenta-ground bust copied unmodified"
+  },
+  {
+   "piece": "Ione_Cutout",
+   "role": "Ione_Cutout",
+   "file": "pieces/Ione_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Ione_BustMagenta.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge",
+   "face_centre_frac": [
+    0.5,
+    0.285
+   ],
+   "face_centre_px": [
+    512,
+    437
+   ],
+   "face_centre_note": "estimated by eye",
+   "method": "magenta keyed (b89 key, pockets), edge colours unmixed, pink despilled, 0.9 sigma alpha feather; the crystals around the figure are art and are kept"
+  },
+  {
+   "piece": "Kaelen_Source",
+   "role": "Kaelen_Source",
+   "file": "pieces/Kaelen_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Kaelen_BustMagenta.png",
+   "note": "UX216 magenta-ground bust copied unmodified"
+  },
+  {
+   "piece": "Kaelen_Cutout",
+   "role": "Kaelen_Cutout",
+   "file": "pieces/Kaelen_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "Kaelen_BustMagenta.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge",
+   "face_centre_frac": [
+    0.58,
+    0.255
+   ],
+   "face_centre_px": [
+    593,
+    391
+   ],
+   "face_centre_note": "estimated by eye",
+   "method": "magenta keyed (b89 key, pockets), edge colours unmixed, pink despilled, 0.9 sigma alpha feather"
+  },
+  {
+   "piece": "Sovereign_Source",
+   "role": "Sovereign_Source",
+   "file": "pieces/Sovereign_Source.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "UX216_StoryBusts/Sovereign_BustMagenta_v2.png",
+   "original_approved_source": "APPROVED_ART\\STORY\\Sovereign_Portrait_Approved_2026-10-11_v2_exec-ea59db2c.png",
+   "note": "UX216 magenta-ground bust (v2) copied unmodified; it still carries a patch of the ORIGINAL dark hall beside the hair (UX used a loose polygon)"
+  },
+  {
+   "piece": "Sovereign_Cutout",
+   "role": "Sovereign_Cutout",
+   "file": "pieces/Sovereign_Cutout.png",
+   "size": [
+    1024,
+    1536
+   ],
+   "real_size_px": [
+    1024,
+    1536
+   ],
+   "source": "UX216_StoryBusts/Sovereign_BustMagenta_v2.png",
+   "original_approved_source": "APPROVED_ART\\STORY\\Sovereign_Portrait_Approved_2026-10-11_v2_exec-ea59db2c.png",
+   "crop_line_y_px": 1536,
+   "crop_note": "chest-cropped bust: the figure runs off the bottom edge",
+   "face_centre_frac": [
+    0.45,
+    0.27
+   ],
+   "face_centre_px": [
+    460,
+    415
+   ],
+   "face_centre_note": "estimated by eye",
+   "method": "magenta key + GrabCut from a hand-drawn coarse outline at 512x768 constrained by the key, 2 px feather, figure pixels untouched",
+   "known_flaws": "the hair meets the original dark hall at the TOP edge of the image: a hard step remains at the top of the crown (x ~590-720, y ~0-40) where the hall could not be separated from the dark hair; elsewhere the hall patches beside the head and at the right of the cloak are removed"
+  },
+  {
+   "piece": "Frame_Dialogue_Slim",
+   "role": "Frame_Dialogue_Slim",
+   "file": "pieces/Frame_Dialogue_Slim.png",
+   "size": [
+    1814,
+    289
+   ],
+   "real_size_px": [
+    1814,
+    289
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    53,
+    180,
+    1867,
+    469
+   ],
+   "note": "9-slice measured from the PNG: the vine flourish (to x=98,y=99 px) sits in the top-left corner block, so L=T=104 keeps it undistorted; the four chamfered corners are 46 px so R=B=52; text_window = black interior inset 24 px (the interior is the area inside the gold rim); rim is ~6 px so the interior starts at ~6 px; the vine flourish overlaps the top-left of the text area (~100 px) - keep text off it or indent the first line",
+   "slice_border": [
+    104,
+    104,
+    52,
+    52
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder x=L,y=B,z=R,w=T)"
+  },
+  {
+   "piece": "Plate_Name_Tab",
+   "role": "Plate_Name_Tab",
+   "file": "pieces/Plate_Name_Tab.png",
+   "size": [
+    558,
+    110
+   ],
+   "real_size_px": [
+    558,
+    110
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    106,
+    589,
+    664,
+    699
+   ],
+   "note": "3-slice (horizontal only, L=104 R=58, T=B=0): the left point, diamond mark and vine stay in the left block, the right point in the right block, the middle stretches; label_window = dark interior clear of the diamond mark/vine and the pointed ends (board coords, hand-set)",
+   "slice_border": [
+    104,
+    0,
+    58,
+    0
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder x=L,y=B,z=R,w=T)"
+  },
+  {
+   "piece": "Button_Auto_Normal",
+   "role": "Button_Auto_Normal",
+   "file": "pieces/Button_Auto_Normal.png",
+   "size": [
+    226,
+    114
+   ],
+   "real_size_px": [
+    226,
+    114
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    763,
+    586,
+    989,
+    700
+   ],
+   "note": "dark pill with the baked play/auto triangle; hit_area = whole pill; NAMED FROM THE ICON (play triangle = Auto); dark = Normal"
+  },
+  {
+   "piece": "Button_Auto_Pressed",
+   "role": "Button_Auto_Pressed",
+   "file": "pieces/Button_Auto_Pressed.png",
+   "size": [
+    229,
+    115
+   ],
+   "real_size_px": [
+    229,
+    115
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1023,
+    585,
+    1252,
+    700
+   ],
+   "note": "gold-lit pill with the baked play/auto triangle (GUESS: the gold-lit variant is the Pressed state); hit_area = whole pill"
+  },
+  {
+   "piece": "Button_Skip_Normal",
+   "role": "Button_Skip_Normal",
+   "file": "pieces/Button_Skip_Normal.png",
+   "size": [
+    220,
+    114
+   ],
+   "real_size_px": [
+    220,
+    114
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1329,
+    585,
+    1549,
+    699
+   ],
+   "note": "dark pill with the baked double-arrow (skip); hit_area = whole pill; dark = Normal"
+  },
+  {
+   "piece": "Button_Skip_Pressed",
+   "role": "Button_Skip_Pressed",
+   "file": "pieces/Button_Skip_Pressed.png",
+   "size": [
+    225,
+    114
+   ],
+   "real_size_px": [
+    225,
+    114
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1581,
+    585,
+    1806,
+    699
+   ],
+   "note": "gold-lit pill with the baked double-arrow (GUESS: Pressed state); hit_area = whole pill"
+  },
+  {
+   "piece": "Dot_Progress_Lit",
+   "role": "Dot_Progress_Lit",
+   "file": "pieces/Dot_Progress_Lit.png",
+   "size": [
+    80,
+    81
+   ],
+   "real_size_px": [
+    80,
+    81
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    708,
+    799,
+    788,
+    880
+   ],
+   "note": "gold lit progress diamond (the diamond shape is the dot)"
+  },
+  {
+   "piece": "Dot_Progress_Dim",
+   "role": "Dot_Progress_Dim",
+   "file": "pieces/Dot_Progress_Dim.png",
+   "size": [
+    79,
+    79
+   ],
+   "real_size_px": [
+    79,
+    79
+   ],
+   "source": "UX217_StoryDialogue_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    815,
+    800,
+    894,
+    879
+   ],
+   "note": "dark unlit progress diamond; the four dim diamonds on the board are identical so only one is cut"
+  },
+  {
+   "piece": "Panel_Story_Dark_Wide",
+   "role": "Panel_Story_Dark_Wide",
+   "file": "pieces/Panel_Story_Dark_Wide.png",
+   "source_rect_px": [
+    24,
+    199,
+    1648,
+    505
+   ],
+   "size": [
+    1624,
+    306
+   ],
+   "source": "Story3DV1_Extras.png",
+   "note": "wide dark panel with a name tab fused at the top-left (name_window = the tab); NOT sliced"
+  },
+  {
+   "piece": "Pill_Story_Dark_A",
+   "role": "Pill_Story_Dark_A",
+   "file": "pieces/Pill_Story_Dark_A.png",
+   "source_rect_px": [
+    115,
+    604,
+    382,
+    691
+   ],
+   "size": [
+    267,
+    87
+   ],
+   "source": "Story3DV1_Extras.png"
+  },
+  {
+   "piece": "Pill_Story_Gold_A",
+   "role": "Pill_Story_Gold_A",
+   "file": "pieces/Pill_Story_Gold_A.png",
+   "source_rect_px": [
+    423,
+    603,
+    691,
+    691
+   ],
+   "size": [
+    268,
+    88
+   ],
+   "source": "Story3DV1_Extras.png"
+  },
+  {
+   "piece": "Pill_Story_Dark_B",
+   "role": "Pill_Story_Dark_B",
+   "file": "pieces/Pill_Story_Dark_B.png",
+   "source_rect_px": [
+    740,
+    603,
+    1008,
+    691
+   ],
+   "size": [
+    268,
+    88
+   ],
+   "source": "Story3DV1_Extras.png",
+   "note": "same look as A (UX drew two pairs): kept both"
+  },
+  {
+   "piece": "Pill_Story_Gold_B",
+   "role": "Pill_Story_Gold_B",
+   "file": "pieces/Pill_Story_Gold_B.png",
+   "source_rect_px": [
+    1050,
+    603,
+    1318,
+    691
+   ],
+   "size": [
+    268,
+    88
+   ],
+   "source": "Story3DV1_Extras.png"
+  },
+  {
+   "piece": "Diamond_Story_Lit",
+   "role": "Diamond_Story_Lit",
+   "file": "pieces/Diamond_Story_Lit.png",
+   "source_rect_px": [
+    1381,
+    608,
+    1460,
+    688
+   ],
+   "size": [
+    79,
+    80
+   ],
+   "source": "Story3DV1_Extras.png",
+   "note": "small gold lit diamond (progress dot)"
+  },
+  {
+   "piece": "Diamond_Story_Dark",
+   "role": "Diamond_Story_Dark",
+   "file": "pieces/Diamond_Story_Dark.png",
+   "source_rect_px": [
+    1485,
+    608,
+    1565,
+    688
+   ],
+   "size": [
+    80,
+    80
+   ],
+   "source": "Story3DV1_Extras.png",
+   "note": "small dark unlit diamond"
+  },
+  {
+   "piece": "Ch11_FurMarshal_Cutout",
+   "role": "Ch11_FurMarshal_Cutout",
+   "file": "pieces/Ch11_FurMarshal_Cutout.png",
+   "size": [
+    480,
+    526
+   ],
+   "real_size_px": [
+    480,
+    526
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 1,
+   "note": "chapter 11 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch12_RadiantHerald_Cutout",
+   "role": "Ch12_RadiantHerald_Cutout",
+   "file": "pieces/Ch12_RadiantHerald_Cutout.png",
+   "size": [
+    480,
+    540
+   ],
+   "real_size_px": [
+    480,
+    540
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 2,
+   "note": "chapter 12 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch13_LaurelJudge_Cutout",
+   "role": "Ch13_LaurelJudge_Cutout",
+   "file": "pieces/Ch13_LaurelJudge_Cutout.png",
+   "size": [
+    480,
+    537
+   ],
+   "real_size_px": [
+    480,
+    537
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 3,
+   "note": "chapter 13 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch14_SkullHierophant_Cutout",
+   "role": "Ch14_SkullHierophant_Cutout",
+   "file": "pieces/Ch14_SkullHierophant_Cutout.png",
+   "size": [
+    480,
+    540
+   ],
+   "real_size_px": [
+    480,
+    540
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 4,
+   "note": "chapter 14 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch15_ChainWarlord_Cutout",
+   "role": "Ch15_ChainWarlord_Cutout",
+   "file": "pieces/Ch15_ChainWarlord_Cutout.png",
+   "size": [
+    480,
+    535
+   ],
+   "real_size_px": [
+    480,
+    535
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 5,
+   "note": "chapter 15 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch16_VeiledQueen_Cutout",
+   "role": "Ch16_VeiledQueen_Cutout",
+   "file": "pieces/Ch16_VeiledQueen_Cutout.png",
+   "size": [
+    480,
+    540
+   ],
+   "real_size_px": [
+    480,
+    540
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 6,
+   "note": "chapter 16 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch17_AshenWarden_Cutout",
+   "role": "Ch17_AshenWarden_Cutout",
+   "file": "pieces/Ch17_AshenWarden_Cutout.png",
+   "size": [
+    480,
+    540
+   ],
+   "real_size_px": [
+    480,
+    540
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 7,
+   "note": "chapter 17 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  },
+  {
+   "piece": "Ch18_SilentHelm_Cutout",
+   "role": "Ch18_SilentHelm_Cutout",
+   "file": "pieces/Ch18_SilentHelm_Cutout.png",
+   "size": [
+    480,
+    540
+   ],
+   "real_size_px": [
+    480,
+    540
+   ],
+   "source": "UX257_CommanderBusts.png",
+   "board_cell": 8,
+   "note": "chapter 18 commander bust (board order row 1 then row 2). The board packs the figures in 480x540 cells with no gap, so the figure runs off the cell edge (hard cut) on the left/right/bottom and sometimes the top (halo or crown); face-centre not measured."
+  }
+ ],
+ "notes_gui156": "Cutouts made for Gorn, Rusk, Thaleia, OrcScout. SKIPPED (background too similar to the figure to cut cleanly): Ione, Sovereign, Kaelen (Kaelen_Portrait_Approved is byte-identical to Kaelen_Bust and its existing alpha is only a blurry blob)."
+}

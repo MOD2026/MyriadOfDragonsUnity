@@ -1,0 +1,687 @@
+{
+ "kit": "Settings3DV1",
+ "source": "UX161_Settings_PieceBoard_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Rail_Row_Normal",
+   "file": "pieces/Rail_Row_Normal.png",
+   "source_rect_px": [
+    28,
+    24,
+    786,
+    216
+   ],
+   "size": [
+    758,
+    192
+   ]
+  },
+  {
+   "piece": "Profile_Card",
+   "file": "pieces/Profile_Card.png",
+   "source_rect_px": [
+    834,
+    41,
+    1507,
+    449
+   ],
+   "size": [
+    673,
+    408
+   ]
+  },
+  {
+   "piece": "Rail_Row_Selected",
+   "file": "pieces/Rail_Row_Selected.png",
+   "source_rect_px": [
+    28,
+    242,
+    786,
+    432
+   ],
+   "size": [
+    758,
+    190
+   ]
+  },
+  {
+   "piece": "Slider_Track_With_Knob",
+   "file": "pieces/Slider_Track_With_Knob.png",
+   "source_rect_px": [
+    459,
+    469,
+    1479,
+    603
+   ],
+   "size": [
+    1020,
+    134
+   ]
+  },
+  {
+   "piece": "Toggle_On",
+   "file": "pieces/Toggle_On.png",
+   "source_rect_px": [
+    68,
+    477,
+    367,
+    620
+   ],
+   "size": [
+    299,
+    143
+   ]
+  },
+  {
+   "piece": "Row_Language",
+   "file": "pieces/Row_Language.png",
+   "source_rect_px": [
+    478,
+    606,
+    1378,
+    775
+   ],
+   "size": [
+    900,
+    169
+   ]
+  },
+  {
+   "piece": "Toggle_Off",
+   "file": "pieces/Toggle_Off.png",
+   "source_rect_px": [
+    68,
+    641,
+    367,
+    782
+   ],
+   "size": [
+    299,
+    141
+   ]
+  },
+  {
+   "piece": "Close_Button",
+   "file": "pieces/Close_Button.png",
+   "source_rect_px": [
+    1296,
+    765,
+    1504,
+    982
+   ],
+   "size": [
+    208,
+    217
+   ]
+  },
+  {
+   "piece": "Header_Primary",
+   "file": "pieces/Header_Primary.png",
+   "source_rect_px": [
+    35,
+    784,
+    644,
+    976
+   ],
+   "size": [
+    609,
+    192
+   ]
+  },
+  {
+   "piece": "Header_Secondary_Grey",
+   "file": "pieces/Header_Secondary_Grey.png",
+   "source_rect_px": [
+    676,
+    784,
+    1257,
+    975
+   ],
+   "size": [
+    581,
+    191
+   ]
+  },
+  {
+   "piece": "Icon_Section_Music_128",
+   "role": "Icon_Section_Music_128",
+   "file": "pieces/Icon_Section_Music_128.png",
+   "source_rect_px": [
+    49,
+    22,
+    271,
+    242
+   ],
+   "size": [
+    222,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Display_128",
+   "role": "Icon_Section_Display_128",
+   "file": "pieces/Icon_Section_Display_128.png",
+   "source_rect_px": [
+    270,
+    22,
+    491,
+    242
+   ],
+   "size": [
+    221,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Notifications_128",
+   "role": "Icon_Section_Notifications_128",
+   "file": "pieces/Icon_Section_Notifications_128.png",
+   "source_rect_px": [
+    490,
+    22,
+    713,
+    242
+   ],
+   "size": [
+    223,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Language_128",
+   "role": "Icon_Section_Language_128",
+   "file": "pieces/Icon_Section_Language_128.png",
+   "source_rect_px": [
+    717,
+    22,
+    940,
+    242
+   ],
+   "size": [
+    223,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Account_128",
+   "role": "Icon_Section_Account_128",
+   "file": "pieces/Icon_Section_Account_128.png",
+   "source_rect_px": [
+    942,
+    22,
+    1164,
+    242
+   ],
+   "size": [
+    222,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Terms_128",
+   "role": "Icon_Section_Terms_128",
+   "file": "pieces/Icon_Section_Terms_128.png",
+   "source_rect_px": [
+    1167,
+    22,
+    1388,
+    242
+   ],
+   "size": [
+    221,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Info_128",
+   "role": "Icon_Section_Info_128",
+   "file": "pieces/Icon_Section_Info_128.png",
+   "source_rect_px": [
+    1395,
+    22,
+    1616,
+    242
+   ],
+   "size": [
+    221,
+    220
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Language_64",
+   "role": "Icon_Section_Language_64",
+   "file": "pieces/Icon_Section_Language_64.png",
+   "source_rect_px": [
+    754,
+    239,
+    897,
+    381
+   ],
+   "size": [
+    143,
+    142
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Account_64",
+   "role": "Icon_Section_Account_64",
+   "file": "pieces/Icon_Section_Account_64.png",
+   "source_rect_px": [
+    979,
+    239,
+    1124,
+    382
+   ],
+   "size": [
+    145,
+    143
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Terms_64",
+   "role": "Icon_Section_Terms_64",
+   "file": "pieces/Icon_Section_Terms_64.png",
+   "source_rect_px": [
+    1206,
+    239,
+    1351,
+    382
+   ],
+   "size": [
+    145,
+    143
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Info_64",
+   "role": "Icon_Section_Info_64",
+   "file": "pieces/Icon_Section_Info_64.png",
+   "source_rect_px": [
+    1432,
+    239,
+    1578,
+    382
+   ],
+   "size": [
+    146,
+    143
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Music_64",
+   "role": "Icon_Section_Music_64",
+   "file": "pieces/Icon_Section_Music_64.png",
+   "source_rect_px": [
+    89,
+    241,
+    230,
+    380
+   ],
+   "size": [
+    141,
+    139
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Display_64",
+   "role": "Icon_Section_Display_64",
+   "file": "pieces/Icon_Section_Display_64.png",
+   "source_rect_px": [
+    306,
+    240,
+    450,
+    381
+   ],
+   "size": [
+    144,
+    141
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Section_Notifications_64",
+   "role": "Icon_Section_Notifications_64",
+   "file": "pieces/Icon_Section_Notifications_64.png",
+   "source_rect_px": [
+    528,
+    240,
+    672,
+    381
+   ],
+   "size": [
+    144,
+    141
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Help_Question",
+   "role": "Icon_Help_Question",
+   "file": "pieces/Icon_Help_Question.png",
+   "source_rect_px": [
+    47,
+    390,
+    218,
+    563
+   ],
+   "size": [
+    171,
+    173
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Help_Document",
+   "role": "Icon_Help_Document",
+   "file": "pieces/Icon_Help_Document.png",
+   "source_rect_px": [
+    209,
+    390,
+    380,
+    563
+   ],
+   "size": [
+    171,
+    173
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Help_Shield",
+   "role": "Icon_Help_Shield",
+   "file": "pieces/Icon_Help_Shield.png",
+   "source_rect_px": [
+    373,
+    390,
+    547,
+    563
+   ],
+   "size": [
+    174,
+    173
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_DeleteAccount_Normal",
+   "role": "Button_DeleteAccount_Normal",
+   "file": "pieces/Button_DeleteAccount_Normal.png",
+   "source_rect_px": [
+    567,
+    402,
+    902,
+    548
+   ],
+   "size": [
+    335,
+    146
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png",
+   "note": "trash icon baked in the centre ring: no label area; text must sit beside or below it"
+  },
+  {
+   "piece": "Button_DeleteAccount_Pressed",
+   "role": "Button_DeleteAccount_Pressed",
+   "file": "pieces/Button_DeleteAccount_Pressed.png",
+   "source_rect_px": [
+    920,
+    402,
+    1260,
+    548
+   ],
+   "size": [
+    340,
+    146
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png",
+   "note": "trash icon baked in the centre ring: no label area; text must sit beside or below it"
+  },
+  {
+   "piece": "Button_DeleteAccount_Disabled",
+   "role": "Button_DeleteAccount_Disabled",
+   "file": "pieces/Button_DeleteAccount_Disabled.png",
+   "source_rect_px": [
+    1282,
+    402,
+    1622,
+    548
+   ],
+   "size": [
+    340,
+    146
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png",
+   "note": "trash icon baked in the centre ring: no label area; text must sit beside or below it"
+  },
+  {
+   "piece": "Panel_Section_Blue",
+   "role": "Panel_Section_Blue",
+   "file": "pieces/Panel_Section_Blue.png",
+   "source_rect_px": [
+    31,
+    561,
+    566,
+    713
+   ],
+   "size": [
+    535,
+    152
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Section_Grey",
+   "role": "Panel_Section_Grey",
+   "file": "pieces/Panel_Section_Grey.png",
+   "source_rect_px": [
+    579,
+    561,
+    1096,
+    713
+   ],
+   "size": [
+    517,
+    152
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Section_Parchment",
+   "role": "Panel_Section_Parchment",
+   "file": "pieces/Panel_Section_Parchment.png",
+   "source_rect_px": [
+    1109,
+    561,
+    1643,
+    713
+   ],
+   "size": [
+    534,
+    152
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Block_NeedHelp",
+   "role": "Block_NeedHelp",
+   "file": "pieces/Block_NeedHelp.png",
+   "source_rect_px": [
+    780,
+    705,
+    1642,
+    916
+   ],
+   "size": [
+    862,
+    211
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png",
+   "note": "the blue Support button is fused inside this block (not split); button_support is its rect"
+  },
+  {
+   "piece": "Pill_Linked",
+   "role": "Pill_Linked",
+   "file": "pieces/Pill_Linked.png",
+   "source_rect_px": [
+    280,
+    739,
+    732,
+    883
+   ],
+   "size": [
+    452,
+    144
+   ],
+   "source": "UX185_SettingsPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Card_Consent_Frame",
+   "role": "Card_Consent_Frame",
+   "file": "pieces/Card_Consent_Frame.png",
+   "source_rect_px": [
+    43,
+    699,
+    654,
+    902
+   ],
+   "size": [
+    611,
+    203
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "shield medallion at left; the inner plate is ONE window: title_window (top band) and text_window (rest) are a GUESSED split of it (hand-set)"
+  },
+  {
+   "piece": "Switch_On",
+   "role": "Switch_On",
+   "file": "pieces/Switch_On.png",
+   "source_rect_px": [
+    1278,
+    585,
+    1455,
+    670
+   ],
+   "size": [
+    177,
+    85
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "toggle; knob_window = the knob AS DRAWN (both states draw the knob on the RIGHT: Off is grey with the knob right too); to animate, slide the knob between x=1410 and the left end yourself"
+  },
+  {
+   "piece": "Switch_Off",
+   "role": "Switch_Off",
+   "file": "pieces/Switch_Off.png",
+   "source_rect_px": [
+    1470,
+    585,
+    1647,
+    670
+   ],
+   "size": [
+    177,
+    85
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "toggle; knob_window = the knob AS DRAWN (both states draw the knob on the RIGHT: Off is grey with the knob right too); to animate, slide the knob between x=1595 and the left end yourself"
+  },
+  {
+   "piece": "Steps_Dots_4",
+   "role": "Steps_Dots_4",
+   "file": "pieces/Steps_Dots_4.png",
+   "source_rect_px": [
+    726,
+    754,
+    1181,
+    836
+   ],
+   "size": [
+    455,
+    82
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "four connected dots (first lit blue); dot_n = true squares on the dot centres",
+   "dot_centres_px": [
+    [
+     40,
+     41
+    ],
+    [
+     165,
+     41
+    ],
+    [
+     281,
+     41
+    ],
+    [
+     413,
+     41
+    ]
+   ]
+  },
+  {
+   "piece": "Step_Dot_Active",
+   "role": "Step_Dot_Active",
+   "file": "pieces/Step_Dot_Active.png",
+   "source_rect_px": [
+    728,
+    757,
+    804,
+    833
+   ],
+   "size": [
+    76,
+    76
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "single dot cut from Steps_Dots_4 with a circular mask (connector removed)"
+  },
+  {
+   "piece": "Step_Dot_Idle",
+   "role": "Step_Dot_Idle",
+   "file": "pieces/Step_Dot_Idle.png",
+   "source_rect_px": [
+    853,
+    757,
+    929,
+    833
+   ],
+   "size": [
+    76,
+    76
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "single dot cut from Steps_Dots_4 with a circular mask (connector removed)"
+  },
+  {
+   "piece": "Switch_Off_Left",
+   "role": "Switch_Off_Left",
+   "file": "pieces/Switch_Off_Left.png",
+   "source_rect_px": [
+    358,
+    206,
+    1414,
+    657
+   ],
+   "size": [
+    177,
+    85
+   ],
+   "source": "UX240_2_Switch_Off_Left_177x85.png",
+   "note": "resized to 177x85; transparent"
+  }
+ ]
+}

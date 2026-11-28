@@ -1,0 +1,1117 @@
+{
+ "kit": "Shop3DV1",
+ "pieces": [
+  {
+   "piece": "Banner_Blue",
+   "role": "Banner_Blue",
+   "file": "pieces/Banner_Blue.png",
+   "source_rect_px": [
+    22,
+    14,
+    319,
+    470
+   ],
+   "size": [
+    297,
+    456
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Banner_Green",
+   "role": "Banner_Green",
+   "file": "pieces/Banner_Green.png",
+   "source_rect_px": [
+    315,
+    14,
+    611,
+    470
+   ],
+   "size": [
+    296,
+    456
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Banner_Red",
+   "role": "Banner_Red",
+   "file": "pieces/Banner_Red.png",
+   "source_rect_px": [
+    609,
+    14,
+    905,
+    470
+   ],
+   "size": [
+    296,
+    456
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Banner_White",
+   "role": "Banner_White",
+   "file": "pieces/Banner_White.png",
+   "source_rect_px": [
+    902,
+    14,
+    1198,
+    470
+   ],
+   "size": [
+    296,
+    456
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Buy_Disabled",
+   "role": "Buy_Disabled",
+   "file": "pieces/Buy_Disabled.png",
+   "source_rect_px": [
+    373,
+    483,
+    736,
+    603
+   ],
+   "size": [
+    363,
+    120
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Buy_Normal",
+   "role": "Buy_Normal",
+   "file": "pieces/Buy_Normal.png",
+   "source_rect_px": [
+    16,
+    483,
+    379,
+    603
+   ],
+   "size": [
+    363,
+    120
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Detail_Panel",
+   "role": "Detail_Panel",
+   "file": "pieces/Detail_Panel.png",
+   "source_rect_px": [
+    1206,
+    5,
+    1668,
+    523
+   ],
+   "size": [
+    462,
+    518
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Guarantee_Bar",
+   "role": "Guarantee_Bar",
+   "file": "pieces/Guarantee_Bar.png",
+   "source_rect_px": [
+    4,
+    723,
+    779,
+    916
+   ],
+   "size": [
+    775,
+    193
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Pity_Box",
+   "role": "Pity_Box",
+   "file": "pieces/Pity_Box.png",
+   "source_rect_px": [
+    804,
+    737,
+    1224,
+    881
+   ],
+   "size": [
+    420,
+    144
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Price_Plate_Disabled",
+   "role": "Price_Plate_Disabled",
+   "file": "pieces/Price_Plate_Disabled.png",
+   "source_rect_px": [
+    488,
+    628,
+    738,
+    731
+   ],
+   "size": [
+    250,
+    103
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Price_Plate_Glow",
+   "role": "Price_Plate_Glow",
+   "file": "pieces/Price_Plate_Glow.png",
+   "source_rect_px": [
+    259,
+    628,
+    499,
+    732
+   ],
+   "size": [
+    240,
+    104
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Price_Plate_Normal",
+   "role": "Price_Plate_Normal",
+   "file": "pieces/Price_Plate_Normal.png",
+   "source_rect_px": [
+    17,
+    628,
+    267,
+    732
+   ],
+   "size": [
+    250,
+    104
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Rewards_Header",
+   "role": "Rewards_Header",
+   "file": "pieces/Rewards_Header.png",
+   "source_rect_px": [
+    769,
+    446,
+    1170,
+    528
+   ],
+   "size": [
+    401,
+    82
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Rewards_Row",
+   "role": "Rewards_Row",
+   "file": "pieces/Rewards_Row.png",
+   "source_rect_px": [
+    742,
+    582,
+    1198,
+    665
+   ],
+   "size": [
+    456,
+    83
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Tab_Packs_Locked",
+   "role": "Tab_Packs_Locked",
+   "file": "pieces/Tab_Packs_Locked.png",
+   "source_rect_px": [
+    1506,
+    530,
+    1660,
+    636
+   ],
+   "size": [
+    154,
+    106
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [1383, 1511]"
+  },
+  {
+   "piece": "Tab_Packs_Normal",
+   "role": "Tab_Packs_Normal",
+   "file": "pieces/Tab_Packs_Normal.png",
+   "source_rect_px": [
+    1378,
+    530,
+    1518,
+    636
+   ],
+   "size": [
+    140,
+    106
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [1383, 1511]"
+  },
+  {
+   "piece": "Tab_Packs_Selected",
+   "role": "Tab_Packs_Selected",
+   "file": "pieces/Tab_Packs_Selected.png",
+   "source_rect_px": [
+    1214,
+    522,
+    1390,
+    636
+   ],
+   "size": [
+    176,
+    114
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused strip at [1383, 1511]"
+  },
+  {
+   "piece": "Well_1",
+   "role": "Well_1",
+   "file": "pieces/Well_1.png",
+   "source_rect_px": [
+    745,
+    520,
+    814,
+    589
+   ],
+   "size": [
+    69,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Well_2",
+   "role": "Well_2",
+   "file": "pieces/Well_2.png",
+   "source_rect_px": [
+    808,
+    520,
+    877,
+    589
+   ],
+   "size": [
+    69,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Well_3",
+   "role": "Well_3",
+   "file": "pieces/Well_3.png",
+   "source_rect_px": [
+    871,
+    520,
+    940,
+    589
+   ],
+   "size": [
+    69,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Well_4",
+   "role": "Well_4",
+   "file": "pieces/Well_4.png",
+   "source_rect_px": [
+    934,
+    520,
+    1003,
+    589
+   ],
+   "size": [
+    69,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Well_5",
+   "role": "Well_5",
+   "file": "pieces/Well_5.png",
+   "source_rect_px": [
+    998,
+    520,
+    1066,
+    589
+   ],
+   "size": [
+    68,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Well_6",
+   "role": "Well_6",
+   "file": "pieces/Well_6.png",
+   "source_rect_px": [
+    1061,
+    520,
+    1130,
+    589
+   ],
+   "size": [
+    69,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Well_7",
+   "role": "Well_7",
+   "file": "pieces/Well_7.png",
+   "source_rect_px": [
+    1124,
+    520,
+    1193,
+    589
+   ],
+   "size": [
+    69,
+    69
+   ],
+   "source": "UX173_Shop3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Flask_Stamina_XL",
+   "role": "Flask_Stamina_XL",
+   "file": "pieces/Flask_Stamina_XL.png",
+   "source_rect_px": [
+    887,
+    27,
+    1221,
+    523
+   ],
+   "size": [
+    334,
+    496
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plaque_Permit",
+   "role": "Plaque_Permit",
+   "file": "pieces/Plaque_Permit.png",
+   "source_rect_px": [
+    1307,
+    74,
+    1674,
+    559
+   ],
+   "size": [
+    367,
+    485
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Flask_Stamina_L",
+   "role": "Flask_Stamina_L",
+   "file": "pieces/Flask_Stamina_L.png",
+   "source_rect_px": [
+    586,
+    110,
+    851,
+    516
+   ],
+   "size": [
+    265,
+    406
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Flask_Stamina_M",
+   "role": "Flask_Stamina_M",
+   "file": "pieces/Flask_Stamina_M.png",
+   "source_rect_px": [
+    323,
+    184,
+    538,
+    512
+   ],
+   "size": [
+    215,
+    328
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Flask_Stamina_S",
+   "role": "Flask_Stamina_S",
+   "file": "pieces/Flask_Stamina_S.png",
+   "source_rect_px": [
+    104,
+    242,
+    277,
+    512
+   ],
+   "size": [
+    173,
+    270
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_Merchant",
+   "role": "Frame_Merchant",
+   "file": "pieces/Frame_Merchant.png",
+   "source_rect_px": [
+    919,
+    531,
+    1269,
+    879
+   ],
+   "size": [
+    350,
+    348
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_WeeklyClaim",
+   "role": "Frame_WeeklyClaim",
+   "file": "pieces/Frame_WeeklyClaim.png",
+   "source_rect_px": [
+    16,
+    559,
+    911,
+    869
+   ],
+   "size": [
+    895,
+    310
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Supply_Small",
+   "role": "Plate_Supply_Small",
+   "file": "pieces/Plate_Supply_Small.png",
+   "source_rect_px": [
+    1286,
+    630,
+    1697,
+    773
+   ],
+   "size": [
+    411,
+    143
+   ],
+   "source": "UX188_ShopSupplyPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Buy_Pressed",
+   "role": "Buy_Pressed",
+   "file": "pieces/Buy_Pressed.png",
+   "source_rect_px": [
+    96,
+    39,
+    1034,
+    305
+   ],
+   "size": [
+    938,
+    266
+   ],
+   "source": "UX197_ProvenGaps_Magenta_3D.png",
+   "note": "938x266 (aspect 3.5), larger and wider than Buy_Normal (363x120, aspect 3.0): scale it to the Buy_Normal width or height, do not assume the same pixel size. Darker, flatter gold plate than the glow one.",
+   "label_note": "GUI-134: label rect measured from row/column luminance profiles (inner flat gold panel between the rim lines and the end-spike clusters), +-4 px"
+  },
+  {
+   "piece": "Buy_Glow",
+   "role": "Buy_Glow",
+   "file": "pieces/Buy_Glow.png",
+   "source_rect_px": [
+    1114,
+    21,
+    2083,
+    324
+   ],
+   "size": [
+    969,
+    303
+   ],
+   "source": "UX197_ProvenGaps_Magenta_3D.png",
+   "note": "969x303 including a 24 px halo margin; soft alpha falloff kept (793 semi-transparent px, a thin orange halo). Different aspect/size from Buy_Normal (363x120): scale the plate body, not the whole file, to match.",
+   "label_note": "GUI-134: label rect measured from row/column luminance profiles (inner flat gold panel between the rim lines and the end-spike clusters), +-4 px"
+  },
+  {
+   "piece": "Detail_Panel_Tall",
+   "role": "Detail_Panel_Tall",
+   "file": "pieces/Detail_Panel_Tall.png",
+   "source_rect_px": [
+    18,
+    21,
+    488,
+    904
+   ],
+   "size": [
+    470,
+    883
+   ],
+   "source": "UX203_ShopTallPanels_And_GuildOfficesCleanFrame_Magenta_3D.png",
+   "note": "ONLY 6 reward rows are painted (7 were requested): lines at y 478/518/558/598/637/677/720 give six bands of about 40 px. rewards_window = the whole ruled well; row_1..row_6 equal height (~39 px) from the ruled lines. buy_window = the baked gold plate (BUY label sits on it). Not pixel-identical to the other tall panel (different crack pattern and 1 px size difference), so both are cut, not aliased."
+  },
+  {
+   "piece": "Detail_Panel_Tall_Supplies",
+   "role": "Detail_Panel_Tall_Supplies",
+   "file": "pieces/Detail_Panel_Tall_Supplies.png",
+   "source_rect_px": [
+    489,
+    21,
+    958,
+    905
+   ],
+   "size": [
+    469,
+    884
+   ],
+   "source": "UX203_ShopTallPanels_And_GuildOfficesCleanFrame_Magenta_3D.png",
+   "note": "Same frame layout as Detail_Panel_Tall but a different painting (crack pattern differs; size 469x884 vs 470x883), so it is a separate piece, not an alias. ONLY 6 reward rows are painted (7 were requested): lines at y 478/518/558/598/637/677/720 give six bands of about 40 px. rewards_window = the whole ruled well; row_1..row_6 equal height (~39 px) from the ruled lines. buy_window = the baked gold plate (BUY label sits on it). Not pixel-identical to the other tall panel (different crack pattern and 1 px size difference), so both are cut, not aliased."
+  },
+  {
+   "piece": "Banner_Hang_Blue",
+   "role": "Banner_Hang_Blue",
+   "file": "pieces/Banner_Hang_Blue.png",
+   "source_rect_px": [
+    10,
+    11,
+    478,
+    1036
+   ],
+   "size": [
+    468,
+    1025
+   ],
+   "source": "UX225_ShopHangingBanners_Magenta_1920x1080.png",
+   "note": "fixed shape, no slice; name_window = inside the diamond plate (inset), price_window = dark plate right of the gem, gem_window = the gem; rects hand-set on the Blue banner and reused (layout identical)"
+  },
+  {
+   "piece": "Banner_Hang_Green",
+   "role": "Banner_Hang_Green",
+   "file": "pieces/Banner_Hang_Green.png",
+   "source_rect_px": [
+    486,
+    11,
+    951,
+    1038
+   ],
+   "size": [
+    465,
+    1027
+   ],
+   "source": "UX225_ShopHangingBanners_Magenta_1920x1080.png",
+   "note": "fixed shape, no slice; name_window = inside the diamond plate (inset), price_window = dark plate right of the gem, gem_window = the gem; rects hand-set on the Blue banner and reused (layout identical)"
+  },
+  {
+   "piece": "Banner_Hang_Red",
+   "role": "Banner_Hang_Red",
+   "file": "pieces/Banner_Hang_Red.png",
+   "source_rect_px": [
+    965,
+    11,
+    1432,
+    1037
+   ],
+   "size": [
+    467,
+    1026
+   ],
+   "source": "UX225_ShopHangingBanners_Magenta_1920x1080.png",
+   "note": "fixed shape, no slice; name_window = inside the diamond plate (inset), price_window = dark plate right of the gem, gem_window = the gem; rects hand-set on the Blue banner and reused (layout identical)"
+  },
+  {
+   "piece": "Banner_Hang_White",
+   "role": "Banner_Hang_White",
+   "file": "pieces/Banner_Hang_White.png",
+   "source_rect_px": [
+    1446,
+    11,
+    1913,
+    1038
+   ],
+   "size": [
+    467,
+    1027
+   ],
+   "source": "UX225_ShopHangingBanners_Magenta_1920x1080.png",
+   "note": "fixed shape, no slice; name_window = inside the diamond plate (inset), price_window = dark plate right of the gem, gem_window = the gem; rects hand-set on the Blue banner and reused (layout identical)"
+  },
+  {
+   "piece": "Gems_Pack_1",
+   "role": "Gems_Pack_1",
+   "file": "pieces/Gems_Pack_1.png",
+   "source_rect_px": [
+    20,
+    175,
+    208,
+    370
+   ],
+   "size": [
+    188,
+    195
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "gem pile + its name plate fused; resized to <=256 px; the plate is ONE dark plate so name_window (left half) and price_window (right half) are a GUESSED split, hand-set"
+  },
+  {
+   "piece": "Gems_Pack_2",
+   "role": "Gems_Pack_2",
+   "file": "pieces/Gems_Pack_2.png",
+   "source_rect_px": [
+    241,
+    142,
+    463,
+    370
+   ],
+   "size": [
+    222,
+    228
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "gem pile + its name plate fused; resized to <=256 px; the plate is ONE dark plate so name_window (left half) and price_window (right half) are a GUESSED split, hand-set"
+  },
+  {
+   "piece": "Gems_Pack_3",
+   "role": "Gems_Pack_3",
+   "file": "pieces/Gems_Pack_3.png",
+   "source_rect_px": [
+    495,
+    74,
+    737,
+    370
+   ],
+   "size": [
+    209,
+    256
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "gem pile + its name plate fused; resized to <=256 px; the plate is ONE dark plate so name_window (left half) and price_window (right half) are a GUESSED split, hand-set"
+  },
+  {
+   "piece": "Gems_Pack_4",
+   "role": "Gems_Pack_4",
+   "file": "pieces/Gems_Pack_4.png",
+   "source_rect_px": [
+    774,
+    48,
+    1110,
+    370
+   ],
+   "size": [
+    256,
+    245
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "gem pile + its name plate fused; resized to <=256 px; the plate is ONE dark plate so name_window (left half) and price_window (right half) are a GUESSED split, hand-set"
+  },
+  {
+   "piece": "Gems_Pack_5",
+   "role": "Gems_Pack_5",
+   "file": "pieces/Gems_Pack_5.png",
+   "source_rect_px": [
+    1137,
+    2,
+    1661,
+    371
+   ],
+   "size": [
+    256,
+    180
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "gem pile + its name plate fused; resized to <=256 px; the plate is ONE dark plate so name_window (left half) and price_window (right half) are a GUESSED split, hand-set"
+  },
+  {
+   "piece": "Gems_Ledger_Plate",
+   "role": "Gems_Ledger_Plate",
+   "file": "pieces/Gems_Ledger_Plate.png",
+   "source_rect_px": [
+    20,
+    388,
+    578,
+    647
+   ],
+   "size": [
+    558,
+    259
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "rects hand-set from the board; resized to <=600 px"
+  },
+  {
+   "piece": "Gems_Bundle_Plate",
+   "role": "Gems_Bundle_Plate",
+   "file": "pieces/Gems_Bundle_Plate.png",
+   "source_rect_px": [
+    628,
+    390,
+    1178,
+    648
+   ],
+   "size": [
+    550,
+    258
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "rects hand-set from the board; resized to <=600 px"
+  },
+  {
+   "piece": "State_Pending",
+   "role": "State_Pending",
+   "file": "pieces/State_Pending.png",
+   "source_rect_px": [
+    15,
+    654,
+    412,
+    915
+   ],
+   "size": [
+    397,
+    261
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "rects hand-set from the board; resized to <=600 px"
+  },
+  {
+   "piece": "State_Success",
+   "role": "State_Success",
+   "file": "pieces/State_Success.png",
+   "source_rect_px": [
+    428,
+    654,
+    831,
+    914
+   ],
+   "size": [
+    403,
+    260
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "rects hand-set from the board; resized to <=600 px"
+  },
+  {
+   "piece": "State_Failed",
+   "role": "State_Failed",
+   "file": "pieces/State_Failed.png",
+   "source_rect_px": [
+    845,
+    653,
+    1241,
+    915
+   ],
+   "size": [
+    396,
+    262
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "rects hand-set from the board; resized to <=600 px"
+  },
+  {
+   "piece": "Panel_Odds_Tall",
+   "role": "Panel_Odds_Tall",
+   "file": "pieces/Panel_Odds_Tall.png",
+   "source_rect_px": [
+    1265,
+    370,
+    1637,
+    911
+   ],
+   "size": [
+    372,
+    541
+   ],
+   "source": "UX232_B_IAPShop_Magenta_1920x1080.png",
+   "note": "rects hand-set from the board; resized to <=600 px"
+  },
+  {
+   "piece": "Artifact_EvolutionPermit",
+   "role": "Artifact_EvolutionPermit",
+   "file": "pieces/Artifact_EvolutionPermit.png",
+   "source_rect_px": [
+    380,
+    121,
+    1617,
+    940
+   ],
+   "size": [
+    479,
+    317
+   ],
+   "source": "UX227_EvolutionPermitArtifact_Magenta_1920x1080.png",
+   "note": "tight crop + 8 px, resized to 480 wide"
+  },
+  {
+   "piece": "Plate_Name_Gold",
+   "role": "Plate_Name_Gold",
+   "file": "pieces/Plate_Name_Gold.png",
+   "source_rect_px": [
+    1251,
+    368,
+    1636,
+    448
+   ],
+   "size": [
+    385,
+    80
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "gold name plate; name_window = plate interior (hand-set)"
+  },
+  {
+   "piece": "Plate_Price_Blue",
+   "role": "Plate_Price_Blue",
+   "file": "pieces/Plate_Price_Blue.png",
+   "source_rect_px": [
+    1251,
+    454,
+    1635,
+    542
+   ],
+   "size": [
+    384,
+    88
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "blue price plate with the gem at left; price_window = blue area right of the gem"
+  },
+  {
+   "piece": "Strip_State_Toast",
+   "role": "Strip_State_Toast",
+   "file": "pieces/Strip_State_Toast.png",
+   "source_rect_px": [
+    40,
+    561,
+    625,
+    685
+   ],
+   "size": [
+    585,
+    124
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "wide plate with the gold orb at left; text_window = dark area right of the orb"
+  },
+  {
+   "piece": "Strip_AgeSpend_Limit",
+   "role": "Strip_AgeSpend_Limit",
+   "file": "pieces/Strip_AgeSpend_Limit.png",
+   "source_rect_px": [
+    663,
+    574,
+    1251,
+    686
+   ],
+   "size": [
+    588,
+    112
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "person-shield half (text_window_1) and coins half (text_window_2) either side of the divider line"
+  },
+  {
+   "piece": "Chest_Featured_Wood",
+   "role": "Chest_Featured_Wood",
+   "file": "pieces/Chest_Featured_Wood.png",
+   "source_rect_px": [
+    186,
+    45,
+    829,
+    460
+   ],
+   "size": [
+    640,
+    413
+   ],
+   "source": "UX228_FeaturedCaches_ChestArt_Magenta_1920x1080.png",
+   "note": "fixed shape, tight bbox + 8 px, resized to 640 wide max"
+  },
+  {
+   "piece": "Chest_Featured_Blue",
+   "role": "Chest_Featured_Blue",
+   "file": "pieces/Chest_Featured_Blue.png",
+   "source_rect_px": [
+    1066,
+    35,
+    1717,
+    461
+   ],
+   "size": [
+    640,
+    418
+   ],
+   "source": "UX228_FeaturedCaches_ChestArt_Magenta_1920x1080.png",
+   "note": "fixed shape, tight bbox + 8 px, resized to 640 wide max"
+  },
+  {
+   "piece": "Chest_Featured_RedGold",
+   "role": "Chest_Featured_RedGold",
+   "file": "pieces/Chest_Featured_RedGold.png",
+   "source_rect_px": [
+    136,
+    484,
+    864,
+    1015
+   ],
+   "size": [
+    640,
+    466
+   ],
+   "source": "UX228_FeaturedCaches_ChestArt_Magenta_1920x1080.png",
+   "note": "fixed shape, tight bbox + 8 px, resized to 640 wide max"
+  },
+  {
+   "piece": "Chest_Featured_GoldBig",
+   "role": "Chest_Featured_GoldBig",
+   "file": "pieces/Chest_Featured_GoldBig.png",
+   "source_rect_px": [
+    966,
+    461,
+    1816,
+    1024
+   ],
+   "size": [
+    800,
+    529
+   ],
+   "source": "UX228_FeaturedCaches_ChestArt_Magenta_1920x1080.png",
+   "note": "fixed shape, tight bbox + 8 px, resized to 800 wide max"
+  },
+  {
+   "piece": "Row_Warm_Cream_Ring",
+   "role": "Row_Warm_Cream_Ring",
+   "file": "pieces/Row_Warm_Cream_Ring.png",
+   "source_rect_px": [
+    52,
+    13,
+    883,
+    158
+   ],
+   "size": [
+    831,
+    145
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "cream row with a round ring at left and a chip well at right"
+  },
+  {
+   "piece": "Panel_Warm_Cream_Large",
+   "role": "Panel_Warm_Cream_Large",
+   "file": "pieces/Panel_Warm_Cream_Large.png",
+   "source_rect_px": [
+    928,
+    26,
+    1618,
+    433
+   ],
+   "size": [
+    690,
+    407
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "large cream panel with leaf corners"
+  },
+  {
+   "piece": "Row_Warm_Gold_Glow",
+   "role": "Row_Warm_Gold_Glow",
+   "file": "pieces/Row_Warm_Gold_Glow.png",
+   "source_rect_px": [
+    51,
+    163,
+    883,
+    309
+   ],
+   "size": [
+    832,
+    146
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "highlighted/glowing gold variant of the cream row (soft glow: check on a dark ground)"
+  },
+  {
+   "piece": "Row_Warm_Grey",
+   "role": "Row_Warm_Grey",
+   "file": "pieces/Row_Warm_Grey.png",
+   "source_rect_px": [
+    51,
+    314,
+    883,
+    458
+   ],
+   "size": [
+    832,
+    144
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "grey (disabled) variant of the cream row"
+  },
+  {
+   "piece": "Plate_Warm_Cream_Arch",
+   "role": "Plate_Warm_Cream_Arch",
+   "file": "pieces/Plate_Warm_Cream_Arch.png",
+   "source_rect_px": [
+    852,
+    443,
+    1629,
+    629
+   ],
+   "size": [
+    777,
+    186
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "cream plate with an arched top and scroll ends"
+  },
+  {
+   "piece": "Row_Warm_Cream_Coin",
+   "role": "Row_Warm_Cream_Coin",
+   "file": "pieces/Row_Warm_Cream_Coin.png",
+   "source_rect_px": [
+    60,
+    479,
+    803,
+    630
+   ],
+   "size": [
+    743,
+    151
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "cream row with a gold coin at left"
+  },
+  {
+   "piece": "Slot_Warm_Cream",
+   "role": "Slot_Warm_Cream",
+   "file": "pieces/Slot_Warm_Cream.png",
+   "source_rect_px": [
+    54,
+    646,
+    335,
+    898
+   ],
+   "size": [
+    281,
+    252
+   ],
+   "source": "Supplies_WarmCreamPlates.png",
+   "note": "cream square slot; the board draws FIVE identical slots, only one is cut"
+  }
+ ]
+}

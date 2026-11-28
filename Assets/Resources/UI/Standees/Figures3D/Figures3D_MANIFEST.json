@@ -1,0 +1,1586 @@
+{
+ "kit": "Figures3D",
+ "pieces": [
+  {
+   "file": "butcher.png",
+   "card_id": "butcher",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    954,
+    1022
+   ]
+  },
+  {
+   "file": "cursed_soldier.png",
+   "card_id": "cursed_soldier",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    929,
+    1022
+   ]
+  },
+  {
+   "file": "fire_worm.png",
+   "card_id": "fire_worm",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    966,
+    1021
+   ]
+  },
+  {
+   "file": "giant_worms.png",
+   "card_id": "giant_worms",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    993,
+    1007
+   ]
+  },
+  {
+   "file": "mountain_harpy.png",
+   "card_id": "mountain_harpy",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    854,
+    1014
+   ]
+  },
+  {
+   "file": "novice_knight.png",
+   "card_id": "novice_knight",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    941,
+    1492
+   ]
+  },
+  {
+   "file": "snake_archer.png",
+   "card_id": "snake_archer",
+   "source": "earlier installs (GUI-81, GUI-86)",
+   "size": [
+    885,
+    1024
+   ]
+  },
+  {
+   "file": "warrior.png",
+   "card_id": "warrior",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    20,
+    5,
+    314,
+    350
+   ],
+   "size": [
+    294,
+    345
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "archer_dragon.png",
+   "card_id": "archer_dragon",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    383,
+    1,
+    661,
+    348
+   ],
+   "size": [
+    278,
+    347
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "cyclops.png",
+   "card_id": "cyclops",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    743,
+    4,
+    1080,
+    352
+   ],
+   "size": [
+    337,
+    348
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dragonqueen.png",
+   "card_id": "dragonqueen",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1084,
+    3,
+    1415,
+    373
+   ],
+   "size": [
+    331,
+    370
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "medusa.png",
+   "card_id": "medusa",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    54,
+    344,
+    314,
+    708
+   ],
+   "size": [
+    260,
+    364
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "minotaur.png",
+   "card_id": "minotaur",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    376,
+    339,
+    729,
+    708
+   ],
+   "size": [
+    353,
+    369
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "pandora.png",
+   "card_id": "pandora",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    754,
+    356,
+    1025,
+    711
+   ],
+   "size": [
+    271,
+    355
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "phoenix.png",
+   "card_id": "phoenix",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1062,
+    337,
+    1421,
+    715
+   ],
+   "size": [
+    359,
+    378
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "arcanemage.png",
+   "card_id": "arcanemage",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    20,
+    700,
+    312,
+    1085
+   ],
+   "size": [
+    292,
+    385
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "archangel.png",
+   "card_id": "archangel",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    341,
+    702,
+    730,
+    1086
+   ],
+   "size": [
+    389,
+    384
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "archer_elf.png",
+   "card_id": "archer_elf",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    744,
+    718,
+    1051,
+    1086
+   ],
+   "size": [
+    307,
+    368
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "bunny.png",
+   "card_id": "bunny",
+   "source": "UX147_B1_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1126,
+    765,
+    1427,
+    1082
+   ],
+   "size": [
+    301,
+    317
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "butterflyqueen.png",
+   "card_id": "butterflyqueen",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    24,
+    0,
+    345,
+    370
+   ],
+   "size": [
+    321,
+    370
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "drain.png",
+   "card_id": "drain",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    357,
+    0,
+    711,
+    369
+   ],
+   "size": [
+    354,
+    369
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "elfangel.png",
+   "card_id": "elfangel",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    718,
+    1,
+    1082,
+    370
+   ],
+   "size": [
+    364,
+    369
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "forest.png",
+   "card_id": "forest",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1110,
+    0,
+    1425,
+    369
+   ],
+   "size": [
+    315,
+    369
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "fox.png",
+   "card_id": "fox",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    27,
+    367,
+    343,
+    723
+   ],
+   "size": [
+    316,
+    356
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "ladyinlake.png",
+   "card_id": "ladyinlake",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    357,
+    360,
+    717,
+    725
+   ],
+   "size": [
+    360,
+    365
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "reign.png",
+   "card_id": "reign",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    732,
+    358,
+    1053,
+    725
+   ],
+   "size": [
+    321,
+    367
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "titan_chief.png",
+   "card_id": "titan_chief",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1127,
+    355,
+    1446,
+    725
+   ],
+   "size": [
+    319,
+    370
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dragon_rider.png",
+   "card_id": "dragon_rider",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    13,
+    712,
+    368,
+    1086
+   ],
+   "size": [
+    355,
+    374
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dragon.png",
+   "card_id": "dragon",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    339,
+    712,
+    763,
+    1086
+   ],
+   "size": [
+    424,
+    374
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "guardian.png",
+   "card_id": "guardian",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    784,
+    711,
+    1091,
+    1086
+   ],
+   "size": [
+    307,
+    375
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "leah.png",
+   "card_id": "leah",
+   "source": "UX147_B2_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1119,
+    721,
+    1427,
+    1086
+   ],
+   "size": [
+    308,
+    365
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "princess.png",
+   "card_id": "princess",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    24,
+    0,
+    305,
+    343
+   ],
+   "size": [
+    265,
+    327
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "haroth.png",
+   "card_id": "haroth",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    395,
+    1,
+    675,
+    372
+   ],
+   "size": [
+    246,
+    326
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "berserker.png",
+   "card_id": "berserker",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    727,
+    5,
+    1079,
+    343
+   ],
+   "size": [
+    336,
+    322
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "persian_immortal.png",
+   "card_id": "persian_immortal",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1130,
+    1,
+    1400,
+    349
+   ],
+   "size": [
+    254,
+    332
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dragon_tamer.png",
+   "card_id": "dragon_tamer",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    28,
+    327,
+    326,
+    712
+   ],
+   "size": [
+    282,
+    369
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "necromancer.png",
+   "card_id": "necromancer",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    379,
+    338,
+    681,
+    706
+   ],
+   "size": [
+    282,
+    352
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "sea_serpent.png",
+   "card_id": "sea_serpent",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    721,
+    338,
+    1062,
+    703
+   ],
+   "size": [
+    325,
+    349
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dragonling.png",
+   "card_id": "dragonling",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1085,
+    395,
+    1423,
+    705
+   ],
+   "size": [
+    322,
+    294
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "frost_enchantress.png",
+   "card_id": "frost_enchantress",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    19,
+    688,
+    318,
+    1078
+   ],
+   "size": [
+    283,
+    374
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "shaman.png",
+   "card_id": "shaman",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    382,
+    694,
+    675,
+    1078
+   ],
+   "size": [
+    277,
+    368
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "griffin.png",
+   "card_id": "griffin",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    688,
+    700,
+    1081,
+    1080
+   ],
+   "size": [
+    377,
+    364
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "druid.png",
+   "card_id": "druid",
+   "source": "UX147b_B3_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1126,
+    688,
+    1423,
+    1078
+   ],
+   "size": [
+    281,
+    374
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "witch.png",
+   "card_id": "witch",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    34,
+    0,
+    311,
+    349
+   ],
+   "size": [
+    259,
+    335
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "headhunter.png",
+   "card_id": "headhunter",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    400,
+    0,
+    694,
+    349
+   ],
+   "size": [
+    278,
+    336
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "persian_assassin.png",
+   "card_id": "persian_assassin",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    735,
+    35,
+    1075,
+    348
+   ],
+   "size": [
+    324,
+    297
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "protector.png",
+   "card_id": "protector",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1100,
+    4,
+    1408,
+    361
+   ],
+   "size": [
+    292,
+    333
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "centaur.png",
+   "card_id": "centaur",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    16,
+    344,
+    379,
+    711
+   ],
+   "size": [
+    345,
+    351
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "goblin_shaman.png",
+   "card_id": "goblin_shaman",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    385,
+    370,
+    664,
+    709
+   ],
+   "size": [
+    263,
+    323
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "ogre.png",
+   "card_id": "ogre",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    726,
+    355,
+    1151,
+    711
+   ],
+   "size": [
+    409,
+    340
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "cleric.png",
+   "card_id": "cleric",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1142,
+    327,
+    1415,
+    710
+   ],
+   "size": [
+    257,
+    367
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "screaming_knight.png",
+   "card_id": "screaming_knight",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    0,
+    692,
+    357,
+    1065
+   ],
+   "size": [
+    344,
+    357
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "fire_mage.png",
+   "card_id": "fire_mage",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    379,
+    693,
+    689,
+    1063
+   ],
+   "size": [
+    294,
+    354
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "wolf_king.png",
+   "card_id": "wolf_king",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    702,
+    692,
+    1066,
+    1059
+   ],
+   "size": [
+    348,
+    351
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "glowing_sword_warrior.png",
+   "card_id": "glowing_sword_warrior",
+   "source": "UX147b_B4_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1088,
+    716,
+    1448,
+    1059
+   ],
+   "size": [
+    348,
+    327
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "barbarian.png",
+   "card_id": "barbarian",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    50,
+    11,
+    326,
+    358
+   ],
+   "size": [
+    260,
+    331
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "goblin_witch.png",
+   "card_id": "goblin_witch",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    375,
+    10,
+    668,
+    357
+   ],
+   "size": [
+    277,
+    331
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "titan_axe.png",
+   "card_id": "titan_axe",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    705,
+    5,
+    993,
+    361
+   ],
+   "size": [
+    272,
+    340
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "ancient_dragon.png",
+   "card_id": "ancient_dragon",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1017,
+    5,
+    1438,
+    356
+   ],
+   "size": [
+    405,
+    335
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "forest_fairy.png",
+   "card_id": "forest_fairy",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    22,
+    380,
+    327,
+    728
+   ],
+   "size": [
+    289,
+    304
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "owl_keeper.png",
+   "card_id": "owl_keeper",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    376,
+    355,
+    651,
+    733
+   ],
+   "size": [
+    259,
+    331
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "castle_lady.png",
+   "card_id": "castle_lady",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    717,
+    366,
+    1021,
+    700
+   ],
+   "size": [
+    288,
+    318
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dragon_helm_warrior.png",
+   "card_id": "dragon_helm_warrior",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1077,
+    356,
+    1380,
+    706
+   ],
+   "size": [
+    287,
+    334
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "crimson_sorceress.png",
+   "card_id": "crimson_sorceress",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    36,
+    686,
+    329,
+    1066
+   ],
+   "size": [
+    277,
+    364
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "dark_elf_witch.png",
+   "card_id": "dark_elf_witch",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    379,
+    693,
+    667,
+    1065
+   ],
+   "size": [
+    272,
+    353
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "cult_devotee.png",
+   "card_id": "cult_devotee",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    755,
+    692,
+    1027,
+    1058
+   ],
+   "size": [
+    256,
+    350
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "pirate_captain.png",
+   "card_id": "pirate_captain",
+   "source": "UX147b_B5_CardFigures_Magenta.png",
+   "source_rect_px": [
+    1094,
+    705,
+    1426,
+    1062
+   ],
+   "size": [
+    316,
+    341
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "fire_golem.png",
+   "card_id": "fire_golem",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    11,
+    15,
+    559,
+    738
+   ],
+   "size": [
+    532,
+    707
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "hooded_rogue.png",
+   "card_id": "hooded_rogue",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    540,
+    57,
+    1013,
+    738
+   ],
+   "size": [
+    457,
+    665
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "conquistador.png",
+   "card_id": "conquistador",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    19,
+    728,
+    527,
+    1515
+   ],
+   "size": [
+    492,
+    771
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "elf_wanderer.png",
+   "card_id": "elf_wanderer",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    525,
+    742,
+    1005,
+    1513
+   ],
+   "size": [
+    464,
+    755
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "abyssal_horror.png",
+   "card_id": "abyssal_horror",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    16,
+    1536,
+    557,
+    2248
+   ],
+   "size": [
+    525,
+    696
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "goblin_caster.png",
+   "card_id": "goblin_caster",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    544,
+    1530,
+    1045,
+    2240
+   ],
+   "size": [
+    485,
+    694
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "iron_dragon.png",
+   "card_id": "iron_dragon",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    14,
+    2226,
+    558,
+    2952
+   ],
+   "size": [
+    528,
+    710
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "persian_princess.png",
+   "card_id": "persian_princess",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    556,
+    2226,
+    1078,
+    2967
+   ],
+   "size": [
+    506,
+    725
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "werewolf.png",
+   "card_id": "werewolf",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    11,
+    2988,
+    532,
+    3716
+   ],
+   "size": [
+    505,
+    712
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "undead_pirate.png",
+   "card_id": "undead_pirate",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    536,
+    2991,
+    1015,
+    3726
+   ],
+   "size": [
+    463,
+    719
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "succubus.png",
+   "card_id": "succubus",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    10,
+    3716,
+    507,
+    4494
+   ],
+   "size": [
+    481,
+    762
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "wood_wizard.png",
+   "card_id": "wood_wizard",
+   "source": "UX147c_B6_Figures3D_Magenta.png",
+   "source_rect_px": [
+    536,
+    3708,
+    1012,
+    4498
+   ],
+   "size": [
+    460,
+    774
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "eastern_sorcerer.png",
+   "card_id": "eastern_sorcerer",
+   "source": "UX147d_B7_Figures3D_PureMagenta.png",
+   "source_rect_px": [
+    1,
+    658,
+    629,
+    1622
+   ],
+   "size": [
+    628,
+    964
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "elven_high_lord.png",
+   "card_id": "elven_high_lord",
+   "source": "UX147e_B7_FiveFigures_PureMagenta.png",
+   "source_rect_px": [
+    0,
+    162,
+    345,
+    762
+   ],
+   "size": [
+    345,
+    600
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "corrupted_warrior.png",
+   "card_id": "corrupted_warrior",
+   "source": "UX147e_B7_FiveFigures_PureMagenta.png",
+   "source_rect_px": [
+    327,
+    201,
+    664,
+    755
+   ],
+   "size": [
+    337,
+    554
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "tribal_warrior.png",
+   "card_id": "tribal_warrior",
+   "source": "UX147e_B7_FiveFigures_PureMagenta.png",
+   "source_rect_px": [
+    651,
+    121,
+    961,
+    757
+   ],
+   "size": [
+    310,
+    636
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "undead_soldier.png",
+   "card_id": "undead_soldier",
+   "source": "UX147e_B7_FiveFigures_PureMagenta.png",
+   "source_rect_px": [
+    27,
+    801,
+    455,
+    1539
+   ],
+   "size": [
+    428,
+    738
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "zombified_captain.png",
+   "card_id": "zombified_captain",
+   "source": "UX147e_B7_FiveFigures_PureMagenta.png",
+   "source_rect_px": [
+    462,
+    903,
+    935,
+    1532
+   ],
+   "size": [
+    473,
+    629
+   ],
+   "pad_px": 8
+  },
+  {
+   "file": "phoenix_premium.png",
+   "card_id": "phoenix",
+   "replaces": "phoenix.png",
+   "source": "UX189_PremiumFigures/phoenix.png",
+   "source_rect_px": [
+    11,
+    14,
+    1196,
+    1273
+   ],
+   "size": [
+    1185,
+    1259
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "archangel_premium.png",
+   "card_id": "archangel",
+   "replaces": "archangel.png",
+   "source": "UX189_PremiumFigures/archangel.png",
+   "source_rect_px": [
+    0,
+    0,
+    1024,
+    1516
+   ],
+   "size": [
+    1024,
+    1516
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "elfangel_premium.png",
+   "card_id": "elfangel",
+   "replaces": "elfangel.png",
+   "source": "UX189_PremiumFigures/elfangel.png",
+   "source_rect_px": [
+    0,
+    29,
+    1024,
+    1487
+   ],
+   "size": [
+    1024,
+    1458
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "wolf_king_premium.png",
+   "card_id": "wolf_king",
+   "replaces": "wolf_king.png",
+   "source": "UX189_PremiumFigures/wolf_king.png",
+   "source_rect_px": [
+    0,
+    3,
+    1162,
+    1298
+   ],
+   "size": [
+    1162,
+    1295
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "fire_golem_premium.png",
+   "card_id": "fire_golem",
+   "replaces": "fire_golem.png",
+   "source": "UX189_PremiumFigures/fire_golem.png",
+   "source_rect_px": [
+    44,
+    10,
+    1087,
+    1402
+   ],
+   "size": [
+    1043,
+    1392
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "abyssal_horror_premium.png",
+   "card_id": "abyssal_horror",
+   "replaces": "abyssal_horror.png",
+   "source": "UX189_PremiumFigures/abyssal_horror.png",
+   "source_rect_px": [
+    1,
+    0,
+    1003,
+    1553
+   ],
+   "size": [
+    1002,
+    1553
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "dragon_rider_premium.png",
+   "card_id": "dragon_rider",
+   "replaces": "dragon_rider.png",
+   "source": "UX189_PremiumFigures/dragon_rider.png",
+   "source_rect_px": [
+    36,
+    24,
+    948,
+    1515
+   ],
+   "size": [
+    912,
+    1491
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "princess_premium.png",
+   "card_id": "princess",
+   "replaces": "princess.png",
+   "source": "UX189_PremiumFigures/princess.png",
+   "source_rect_px": [
+    36,
+    19,
+    953,
+    1525
+   ],
+   "size": [
+    917,
+    1506
+   ],
+   "pad_px": 8,
+   "note": "premium variant, old figure kept"
+  },
+  {
+   "file": "guardian_premium.png",
+   "card_id": "guardian",
+   "replaces": "guardian.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/guardian.png",
+   "source_rect_px": [
+    15,
+    21,
+    1008,
+    1483
+   ],
+   "size": [
+    993,
+    1462
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  },
+  {
+   "file": "titan_chief_premium.png",
+   "card_id": "titan_chief",
+   "replaces": "titan_chief.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/titan_chief.png",
+   "source_rect_px": [
+    0,
+    54,
+    1024,
+    1468
+   ],
+   "size": [
+    1024,
+    1414
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  },
+  {
+   "file": "titan_axe_premium.png",
+   "card_id": "titan_axe",
+   "replaces": "titan_axe.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/titan_axe.png",
+   "source_rect_px": [
+    5,
+    31,
+    999,
+    1520
+   ],
+   "size": [
+    994,
+    1489
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  },
+  {
+   "file": "dragonqueen_premium.png",
+   "card_id": "dragonqueen",
+   "replaces": "dragonqueen.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/dragonqueen.png",
+   "source_rect_px": [
+    6,
+    3,
+    1024,
+    1500
+   ],
+   "size": [
+    1018,
+    1497
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  },
+  {
+   "file": "leah_premium.png",
+   "card_id": "leah",
+   "replaces": "leah.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/leah.png",
+   "source_rect_px": [
+    7,
+    36,
+    961,
+    1515
+   ],
+   "size": [
+    954,
+    1479
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  },
+  {
+   "file": "dragon_premium.png",
+   "card_id": "dragon",
+   "replaces": "dragon.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/dragon.png",
+   "source_rect_px": [
+    26,
+    12,
+    1421,
+    1077
+   ],
+   "size": [
+    1395,
+    1065
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  },
+  {
+   "file": "ancient_dragon_premium.png",
+   "card_id": "ancient_dragon",
+   "replaces": "ancient_dragon.png",
+   "source": "UX200_WaveC_PremiumFigureIdentity/figures/ancient_dragon.png",
+   "source_rect_px": [
+    1,
+    0,
+    1371,
+    1138
+   ],
+   "size": [
+    1370,
+    1138
+   ],
+   "pad_px": 8,
+   "note": "premium variant (UX-200 wave C identity pass), old figure kept"
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "kit": "StoryBackdrops",
+ "note": "Chapter 3-18 story backdrops (owner approved). Opaque RGB 1920x1080 PNG, Android ASTC 8x8, no mipmaps, sRGB. Not bound in code (CR binds). Chapters 1-2 files are unchanged.",
+ "naming": "Story_CHxx_L<1-3>_<Location>_1920x1080.png",
+ "chapters": [
+  {
+   "chapter": 3,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Celestial Gate",
+     "file": "Story_CH03_L1_CelestialGate_1920x1080.png",
+     "source": "UX236_StoryBackdrops/CH3_CelestialGate_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Ashfall Watchpost",
+     "file": "Story_CH03_L2_AshfallWatchpost_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH3_AshfallWatchpost_v2_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Olympus Ashen Gate",
+     "file": "Story_CH03_L3_OlympusAshenGate_1920x1080.png",
+     "source": "UX243_StoryBackdrops/CH3_OlympusAshenGate_v2_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Volcano Bridge",
+     "file": "Story_CH04_L1_VolcanoBridge_1920x1080.png",
+     "source": "UX236_StoryBackdrops/CH8_VolcanoBridge_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Ember Threshing Floor",
+     "file": "Story_CH04_L2_EmberThreshingFloor_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH4_EmberThreshingFloor_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Boiotias Ember Spine",
+     "file": "Story_CH04_L3_BoiotiasEmberSpine_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH4_BoiotiasEmberSpine_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Shipwreck Beach",
+     "file": "Story_CH05_L1_ShipwreckBeach_1920x1080.png",
+     "source": "UX236_StoryBackdrops/CH4_ShipwreckBeach_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Windward Bastion",
+     "file": "Story_CH05_L2_WindwardBastion_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH5_WindwardBastion_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Boiotias Sea Wall",
+     "file": "Story_CH05_L3_BoiotiasSeaWall_1920x1080.png",
+     "source": "UX243_StoryBackdrops/CH5_BoiotiasSeaWall_v2_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Snow Pass",
+     "file": "Story_CH06_L1_SnowPass_1920x1080.png",
+     "source": "UX236_StoryBackdrops/CH6_SnowPass_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Skyline Watchpost",
+     "file": "Story_CH06_L2_SkylineWatchpost_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH6_SkylineWatchpost_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Boiotias Summit Stand",
+     "file": "Story_CH06_L3_BoiotiasSummitStand_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH6_BoiotiasSummitStand_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Inner Gate",
+     "file": "Story_CH07_L1_InnerGate_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH7_InnerGate_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Cinderlit Amphitheater",
+     "file": "Story_CH07_L2_CinderlitAmphitheater_1920x1080.png",
+     "source": "UX243_StoryBackdrops/CH7_CinderlitAmphitheater_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Godsreach Sanctum",
+     "file": "Story_CH07_L3_GodsreachSanctum_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH7_GodsreachSanctum_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Storm Castle",
+     "file": "Story_CH08_L1_StormCastle_1920x1080.png",
+     "source": "UX236_StoryBackdrops/CH5_StormCastle_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Apollo's Broken Court",
+     "file": "Story_CH08_L2_ApollosBrokenCourt_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH8_ApollosBrokenCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Apollo's Stormworks",
+     "file": "Story_CH08_L3_ApollosStormworks_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH8_ApollosStormworks_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Aegis Outer Court",
+     "file": "Story_CH09_L1_AegisOuterCourt_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH9_AegisOuterCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Athena's War Hall",
+     "file": "Story_CH09_L2_AthenasWarHall_1920x1080.png",
+     "source": "UX243_StoryBackdrops/CH9_AthenasWarHall_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Citadel Heart",
+     "file": "Story_CH09_L3_CitadelHeart_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH9_CitadelHeart_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Throne Hall",
+     "file": "Story_CH10_L1_ThroneHall_1920x1080.png",
+     "source": "UX236_StoryBackdrops/CH10_ThroneHall_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Throneward Causeway",
+     "file": "Story_CH10_L2_ThronewardCauseway_1920x1080.png",
+     "source": "UX240_StoryBackdrops/CH10_ThronewardCauseway_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "Throne Dais",
+     "file": "Story_CH10_L3_ThroneDais_1920x1080.png",
+     "source": "UX242_StoryBackdrops/CH10_ThroneDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Stormprice Causeway",
+     "file": "Story_CH11_L1_StormpriceCauseway_1920x1080.png",
+     "source": "Batch1/CH11_StormpriceCauseway_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Price Court",
+     "file": "Story_CH11_L2_ThePriceCourt_1920x1080.png",
+     "source": "Batch1/CH11_ThePriceCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Reckoning Dais",
+     "file": "Story_CH11_L3_TheReckoningDais_1920x1080.png",
+     "source": "Batch1/CH11_TheReckoningDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Hostward March",
+     "file": "Story_CH12_L1_HostwardMarch_1920x1080.png",
+     "source": "Batch1/CH12_HostwardMarch_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Host Court",
+     "file": "Story_CH12_L2_TheHostCourt_1920x1080.png",
+     "source": "Batch1/CH12_TheHostCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Host Dais",
+     "file": "Story_CH12_L3_TheHostDais_1920x1080.png",
+     "source": "Batch1/CH12_TheHostDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Olympian Outrider Post",
+     "file": "Story_CH13_L1_OlympianOutriderPost_1920x1080.png",
+     "source": "Batch1/CH13_OlympianOutriderPost_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Answer Court",
+     "file": "Story_CH13_L2_TheAnswerCourt_1920x1080.png",
+     "source": "Batch1/CH13_TheAnswerCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Judgment Dais",
+     "file": "Story_CH13_L3_TheJudgmentDais_1920x1080.png",
+     "source": "Batch2/CH13_TheJudgmentDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Pantheon Ruin March",
+     "file": "Story_CH14_L1_PantheonRuinMarch_1920x1080.png",
+     "source": "Batch2/CH14_PantheonRuinMarch_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Pantheon Court",
+     "file": "Story_CH14_L2_ThePantheonCourt_1920x1080.png",
+     "source": "Batch2/CH14_ThePantheonCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Fallen Dais",
+     "file": "Story_CH14_L3_TheFallenDais_1920x1080.png",
+     "source": "Batch2/CH14_TheFallenDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Godless Causeway",
+     "file": "Story_CH15_L1_GodlessCauseway_1920x1080.png",
+     "source": "Batch2/CH15_GodlessCauseway_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Godless Court",
+     "file": "Story_CH15_L2_TheGodlessCourt_1920x1080.png",
+     "source": "Batch2/CH15_TheGodlessCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Godless Dais",
+     "file": "Story_CH15_L3_TheGodlessDais_1920x1080.png",
+     "source": "Batch2/CH15_TheGodlessDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Hollow Crown March",
+     "file": "Story_CH16_L1_HollowCrownMarch_1920x1080.png",
+     "source": "Batch2/CH16_HollowCrownMarch_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Hollow Court",
+     "file": "Story_CH16_L2_TheHollowCourt_1920x1080.png",
+     "source": "Batch3/CH16_TheHollowCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Hollow Dais",
+     "file": "Story_CH16_L3_TheHollowDais_1920x1080.png",
+     "source": "Batch3/CH16_TheHollowDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Ashen Banner March",
+     "file": "Story_CH17_L1_AshenBannerMarch_1920x1080.png",
+     "source": "Batch3/CH17_AshenBannerMarch_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "The Ashen Court",
+     "file": "Story_CH17_L2_TheAshenCourt_1920x1080.png",
+     "source": "Batch3/CH17_TheAshenCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Ashen Dais",
+     "file": "Story_CH17_L3_TheAshenDais_1920x1080.png",
+     "source": "Batch3/CH17_TheAshenDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "locations": [
+    {
+     "id": "L1",
+     "name": "Silent Throne March",
+     "file": "Story_CH18_L1_SilentThroneMarch_1920x1080.png",
+     "source": "Batch3/CH18_SilentThroneMarch_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L2",
+     "name": "Silent Court",
+     "file": "Story_CH18_L2_SilentCourt_1920x1080.png",
+     "source": "Batch3/CH18_SilentCourt_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    {
+     "id": "L3",
+     "name": "The Silent Dais",
+     "file": "Story_CH18_L3_TheSilentDais_1920x1080.png",
+     "source": "Batch3/CH18_TheSilentDais_1920x1080.png",
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   ]
+  }
+ ]
+}

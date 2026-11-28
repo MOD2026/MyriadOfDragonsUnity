@@ -1,0 +1,328 @@
+{
+  "pieces": [
+    {
+      "name": "SL_Panel_Loadout_Body",
+      "file": "SL_Panel_Loadout_Body.png",
+      "crown_class": "own",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        37,
+        316
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Panel_Loadout.png",
+      "crown_x_in_body": 13,
+      "crown_y_in_body": -32,
+      "nine_slice_estimate": {
+        "left": 45,
+        "top": 40,
+        "right": 45,
+        "bottom": 40
+      }
+    },
+    {
+      "name": "SL_Panel_Centre_Body",
+      "file": "SL_Panel_Centre_Body.png",
+      "crown_class": "own",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        352,
+        795
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Panel_Centre.png",
+      "crown_x_in_body": 352,
+      "crown_y_in_body": -46,
+      "nine_slice_estimate": {
+        "left": 40,
+        "top": 50,
+        "right": 40,
+        "bottom": 40
+      }
+    },
+    {
+      "name": "SL_Panel_Detail_Body",
+      "file": "SL_Panel_Detail_Body.png",
+      "crown_class": "own",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        37,
+        312
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Panel_Detail.png",
+      "crown_x_in_body": 13,
+      "crown_y_in_body": -32,
+      "nine_slice_estimate": {
+        "left": 45,
+        "top": 40,
+        "right": 45,
+        "bottom": 40
+      }
+    },
+    {
+      "name": "SL_Title_Plaque_Body",
+      "file": "SL_Title_Plaque_Body.png",
+      "crown_class": "own",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        327,
+        636
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Title_Plaque.png",
+      "crown_x_in_body": 327,
+      "crown_y_in_body": -35,
+      "nine_slice_estimate": {
+        "left": 80,
+        "top": 30,
+        "right": 80,
+        "bottom": 30
+      }
+    },
+    {
+      "name": "SL_Tile_Normal_Body",
+      "file": "SL_Tile_Normal_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        18,
+        176
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Tile_Normal.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 30,
+        "right": 30,
+        "bottom": 30
+      }
+    },
+    {
+      "name": "SL_Tile_Selected_Body",
+      "file": "SL_Tile_Selected_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        25,
+        184
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Tile_Selected.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 30,
+        "right": 30,
+        "bottom": 30
+      }
+    },
+    {
+      "name": "SL_Tab_Normal_Body",
+      "file": "SL_Tab_Normal_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        62,
+        245
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Tab_Normal.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Tab_Selected_Body",
+      "file": "SL_Tab_Selected_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        57,
+        240
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Tab_Selected.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Btn_Primary_Body",
+      "file": "SL_Btn_Primary_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        29,
+        219
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Btn_Primary.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Btn_Secondary_Body",
+      "file": "SL_Btn_Secondary_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        29,
+        218
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Btn_Secondary.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Btn_Danger_Body",
+      "file": "SL_Btn_Danger_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        27,
+        217
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Btn_Danger.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Btn_Success_Body",
+      "file": "SL_Btn_Success_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        28,
+        218
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Btn_Success.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Btn_Disabled_Body",
+      "file": "SL_Btn_Disabled_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        29,
+        219
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Btn_Disabled.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_StatRow_Body",
+      "file": "SL_StatRow_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        105,
+        260
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_StatRow.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 24,
+        "right": 30,
+        "bottom": 20
+      }
+    },
+    {
+      "name": "SL_Icon_Frame_Body",
+      "file": "SL_Icon_Frame_Body.png",
+      "crown_class": "SL_Crown_Small",
+      "body_top_row_in_sprite": 4,
+      "crown_zone_x_in_body": [
+        25,
+        175
+      ],
+      "crown_piece_exact": "CrownsPerPiece/SL_Crown_Icon_Frame.png",
+      "crown_x_in_body": null,
+      "crown_y_in_body": null,
+      "nine_slice_estimate": {
+        "left": 30,
+        "top": 30,
+        "right": 30,
+        "bottom": 30
+      }
+    }
+  ],
+  "crowns": {
+    "SL_Crown_Large": {
+      "file": "SL_Crown_Large.png",
+      "width": 280,
+      "height": 87,
+      "derived_from": "SL_Panel_Loadout",
+      "anchor": "top centre",
+      "centre_x_in_sprite": 139.5,
+      "body_top_row_in_sprite": 36,
+      "y_offset_rule": "place the sprite so its body_top_row_in_sprite lines up with the body's body_top_row_in_sprite (4); i.e. sprite top = body top - (body_top_row_in_sprite - 4) px = 32 px above the body sprite top",
+      "contains": "the crown plus the original steel/gold border segment under it, so it hides the cloned border; not stretched",
+      "used_by": [],
+      "note": "no longer used by Panel_Loadout, Panel_Centre, Panel_Detail, Title_Plaque (GUI-19: own crowns); kept for compatibility"
+    },
+    "SL_Crown_Small": {
+      "file": "SL_Crown_Small.png",
+      "width": 190,
+      "height": 57,
+      "derived_from": "SL_Btn_Secondary",
+      "anchor": "top centre",
+      "centre_x_in_sprite": 94.5,
+      "body_top_row_in_sprite": 27,
+      "y_offset_rule": "place the sprite so its body_top_row_in_sprite lines up with the body's body_top_row_in_sprite (4); i.e. sprite top = body top - (body_top_row_in_sprite - 4) px = 23 px above the body sprite top",
+      "contains": "the crown plus the original steel/gold border segment under it, so it hides the cloned border; not stretched",
+      "used_by": [
+        "Tile_Normal",
+        "Tile_Selected",
+        "Tab_Normal",
+        "Tab_Selected",
+        "Btn_Primary",
+        "Btn_Secondary",
+        "Btn_Danger",
+        "Btn_Success",
+        "Btn_Disabled",
+        "StatRow",
+        "Icon_Frame"
+      ]
+    }
+  }
+}

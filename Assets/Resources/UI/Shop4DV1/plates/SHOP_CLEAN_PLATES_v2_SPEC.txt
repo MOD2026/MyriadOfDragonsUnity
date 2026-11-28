@@ -1,0 +1,1 @@
+ShopPacks v2 removes all selection glow and clears the right detail art/rarity wells; Supplies v2 removes the five baked rows while preserving empty frame/permit/claim areas; SupplyRow_Normal/Selected/Locked are separate reusable text-free plates. All full plates are 1920x1080 landscape and existing Shop3DV1 assets are not redrawn.

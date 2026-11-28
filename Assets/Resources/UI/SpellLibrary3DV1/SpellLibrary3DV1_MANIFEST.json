@@ -1,0 +1,549 @@
+{
+ "kit": "SpellLibrary3DV1",
+ "source": "UX144e_SpellLibrary_3D_CleanPlate.png",
+ "plate_size": [
+  1672,
+  941
+ ],
+ "pieces": [
+  {
+   "piece": "StatIcon_Book",
+   "file": "pieces/StatIcon_Book.png",
+   "source_rect_px": [
+    1285,
+    153,
+    1316,
+    179
+   ],
+   "size": [
+    31,
+    26
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "StatIcon_Shield",
+   "file": "pieces/StatIcon_Shield.png",
+   "source_rect_px": [
+    1286,
+    195,
+    1315,
+    229
+   ],
+   "size": [
+    29,
+    34
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "StatIcon_Crystal",
+   "file": "pieces/StatIcon_Crystal.png",
+   "source_rect_px": [
+    1290,
+    238,
+    1310,
+    267
+   ],
+   "size": [
+    20,
+    29
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "StatIcon_Sword",
+   "file": "pieces/StatIcon_Sword.png",
+   "source_rect_px": [
+    1286,
+    277,
+    1315,
+    307
+   ],
+   "size": [
+    29,
+    30
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "StatIcon_Hourglass",
+   "file": "pieces/StatIcon_Hourglass.png",
+   "source_rect_px": [
+    1282,
+    318,
+    1310,
+    346
+   ],
+   "size": [
+    28,
+    28
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "StatIcon_Clock",
+   "file": "pieces/StatIcon_Clock.png",
+   "source_rect_px": [
+    1282,
+    358,
+    1315,
+    386
+   ],
+   "size": [
+    33,
+    28
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "StatIcon_Scroll",
+   "file": "pieces/StatIcon_Scroll.png",
+   "source_rect_px": [
+    1287,
+    398,
+    1313,
+    431
+   ],
+   "size": [
+    26,
+    33
+   ],
+   "kind": "cut",
+   "note": "gold glyph; alpha from brightness over the dark panel"
+  },
+  {
+   "piece": "SpellLibrary_Plate_Full_1672x941",
+   "file": "pieces/SpellLibrary_Plate_Full_1672x941.png",
+   "source_rect_px": [
+    0,
+    0,
+    1672,
+    941
+   ],
+   "size": [
+    1672,
+    941
+   ],
+   "kind": "plate",
+   "note": "the full approved plate, opaque, UNMODIFIED. Scene backdrop WITHOUT sockets/hero/row could not be separated (they are painted into the lit scene), so this full plate is the backdrop; the runtime must place its own parts over it or hide nothing"
+  },
+  {
+   "piece": "Hero_Dais",
+   "file": "pieces/Hero_Dais.png",
+   "source_rect_px": [
+    69,
+    51,
+    911,
+    446
+   ],
+   "size": [
+    842,
+    395
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "hero dais with ring and crystals, no spell on it"
+  },
+  {
+   "piece": "Socket_Open_On_Plinth",
+   "file": "pieces/Socket_Open_On_Plinth.png",
+   "source_rect_px": [
+    913,
+    81,
+    1214,
+    423
+   ],
+   "size": [
+    301,
+    342
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "open (empty) socket frame standing on its plinth, one piece"
+  },
+  {
+   "piece": "Socket_Locked_On_Plinth",
+   "file": "pieces/Socket_Locked_On_Plinth.png",
+   "source_rect_px": [
+    1283,
+    80,
+    1587,
+    422
+   ],
+   "size": [
+    304,
+    342
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "locked socket frame with padlock on its plinth, one piece"
+  },
+  {
+   "piece": "Plinth_Small_Empty",
+   "file": "pieces/Plinth_Small_Empty.png",
+   "source_rect_px": [
+    104,
+    479,
+    399,
+    610
+   ],
+   "size": [
+    295,
+    131
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "small empty spell plinth with glowing top"
+  },
+  {
+   "piece": "Pill_Filter_All",
+   "file": "pieces/Pill_Filter_All.png",
+   "source_rect_px": [
+    430,
+    459,
+    597,
+    587
+   ],
+   "size": [
+    167,
+    128
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Filter_Fire",
+   "file": "pieces/Pill_Filter_Fire.png",
+   "source_rect_px": [
+    602,
+    459,
+    758,
+    587
+   ],
+   "size": [
+    156,
+    128
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Filter_Heal",
+   "file": "pieces/Pill_Filter_Heal.png",
+   "source_rect_px": [
+    765,
+    459,
+    921,
+    587
+   ],
+   "size": [
+    156,
+    128
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Filter_Shield",
+   "file": "pieces/Pill_Filter_Shield.png",
+   "source_rect_px": [
+    928,
+    459,
+    1084,
+    587
+   ],
+   "size": [
+    156,
+    128
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Filter_Void",
+   "file": "pieces/Pill_Filter_Void.png",
+   "source_rect_px": [
+    1090,
+    458,
+    1249,
+    588
+   ],
+   "size": [
+    159,
+    130
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Filter_Light",
+   "file": "pieces/Pill_Filter_Light.png",
+   "source_rect_px": [
+    1255,
+    458,
+    1412,
+    587
+   ],
+   "size": [
+    157,
+    129
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Filter_Group_Empty",
+   "file": "pieces/Pill_Filter_Group_Empty.png",
+   "source_rect_px": [
+    1418,
+    459,
+    1604,
+    565
+   ],
+   "size": [
+    186,
+    106
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Pill_Search",
+   "file": "pieces/Pill_Search.png",
+   "source_rect_px": [
+    464,
+    603,
+    891,
+    690
+   ],
+   "size": [
+    427,
+    87
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "wide empty pill (left of the two wide pills; the board is unlabelled, assigned to SEARCH)"
+  },
+  {
+   "piece": "Pill_Sort",
+   "file": "pieces/Pill_Sort.png",
+   "source_rect_px": [
+    933,
+    603,
+    1359,
+    690
+   ],
+   "size": [
+    426,
+    87
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "wide empty pill (right one; assigned to SORT)"
+  },
+  {
+   "piece": "Arrow_Left",
+   "file": "pieces/Arrow_Left.png",
+   "source_rect_px": [
+    108,
+    684,
+    198,
+    836
+   ],
+   "size": [
+    90,
+    152
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Arrow_Right",
+   "file": "pieces/Arrow_Right.png",
+   "source_rect_px": [
+    1475,
+    683,
+    1567,
+    836
+   ],
+   "size": [
+    92,
+    153
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "Button_Equip",
+   "file": "pieces/Button_Equip.png",
+   "source_rect_px": [
+    256,
+    715,
+    635,
+    808
+   ],
+   "size": [
+    379,
+    93
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "wide blue plate, empty (no icon)"
+  },
+  {
+   "piece": "Button_Replace",
+   "file": "pieces/Button_Replace.png",
+   "source_rect_px": [
+    653,
+    715,
+    1026,
+    808
+   ],
+   "size": [
+    373,
+    93
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "wide blue plate, empty (no icon)"
+  },
+  {
+   "piece": "Button_Remove",
+   "file": "pieces/Button_Remove.png",
+   "source_rect_px": [
+    1041,
+    715,
+    1414,
+    808
+   ],
+   "size": [
+    373,
+    93
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": "wide red plate, empty (no icon)"
+  },
+  {
+   "piece": "PageDot_Active",
+   "file": "pieces/PageDot_Active.png",
+   "source_rect_px": [
+    765,
+    836,
+    814,
+    887
+   ],
+   "size": [
+    49,
+    51
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "PageDot_Inactive",
+   "file": "pieces/PageDot_Inactive.png",
+   "source_rect_px": [
+    857,
+    836,
+    906,
+    885
+   ],
+   "size": [
+    49,
+    49
+   ],
+   "kind": "cut",
+   "source_board": "UX144f_SpellLibrary_PieceBoard_Magenta.png (1670x941 -> 1672x941)",
+   "note": ""
+  },
+  {
+   "piece": "SpellLibrary_Backdrop_1920x1080",
+   "file": "pieces/SpellLibrary_Backdrop_1920x1080.png",
+   "source_rect_px": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "kind": "backdrop",
+   "note": "UX144f backdrop, no UI objects or text, opaque, copied unmodified"
+  },
+  {
+   "piece": "Tile_SpellCard",
+   "role": "Tile_SpellCard",
+   "file": "pieces/Tile_SpellCard.png",
+   "source_rect_px": [
+    240,
+    383,
+    697,
+    1036
+   ],
+   "size": [
+    457,
+    653
+   ],
+   "source": "UX257_SpellLibraryGaps.png",
+   "note": "spell card tile with four empty energy-gem sockets (gem_1..4, true squares); art_window = the big round well (inset); hand-set from the board"
+  },
+  {
+   "piece": "Rail_Loadout",
+   "role": "Rail_Loadout",
+   "file": "pieces/Rail_Loadout.png",
+   "source_rect_px": [
+    923,
+    354,
+    1079,
+    1052
+   ],
+   "size": [
+    156,
+    698
+   ],
+   "source": "UX257_SpellLibraryGaps.png",
+   "note": "loadout rail with five round slots (slot_1..5 top to bottom, true squares); hand-set"
+  },
+  {
+   "piece": "Panel_SpellDetail",
+   "role": "Panel_SpellDetail",
+   "file": "pieces/Panel_SpellDetail.png",
+   "source_rect_px": [
+    1267,
+    16,
+    1846,
+    1066
+   ],
+   "size": [
+    579,
+    1050
+   ],
+   "source": "UX257_SpellLibraryGaps.png",
+   "note": "tall detail panel: round crest well (icon_window), name plate, blue info area and a lower text area; hand-set"
+  }
+ ],
+ "source_boards": [
+  "UX144e_SpellLibrary_3D_CleanPlate.png",
+  "UX144f_SpellLibrary_PieceBoard_Magenta.png"
+ ]
+}
