@@ -1,0 +1,2038 @@
+file,line,id,text
+Assets/Scripts/Empire/EmpireBuildingDetailCopy.cs,27,empirebuildingdetailcopy.runtime,[runtime]
+Assets/Scripts/Empire/EmpireBuildingDetailCopy.cs,97,empirebuildingdetailcopy.quote_goldcost_n0_gold,{quote.GoldCost:N0} Gold
+Assets/Scripts/Empire/EmpireBuildingDetailCopy.cs,98,empirebuildingdetailcopy.quote_materialscost_n0_materials,{quote.MaterialsCost:N0} Materials
+Assets/Scripts/Empire/EmpireBuildingDetailCopy.cs,212,empirebuildingdetailcopy.raises_this_building_s_level_it_has_no_o,Raises this building's level. It has no other effect yet.
+Assets/Scripts/Empire/EmpireBuildingDetailCopy.cs,277,empirebuildingdetailcopy.no_further_effect_in_this_update,No further effect in this update.
+Assets/Scripts/Empire/ProgressionSimulation.cs,57,progressionsimulation.current_production_constants,current (production constants)
+Assets/Scripts/Empire/ProgressionSimulation.cs,67,progressionsimulation.before_d387_50_per_trial_275_a_day,"before D387 (50 per trial, 275 a day)"
+Assets/Scripts/Empire/ProgressionSimulation.cs,75,progressionsimulation.d387_1_200_per_trial_3_600_a_day,"D387 (1,200 per trial, 3,600 a day)"
+Assets/Scripts/Empire/ProgressionSimulation.cs,319,progressionsimulation.circuit_rule_for_the_main_tables,Circuit rule for the main tables: 
+Assets/Scripts/Empire/ProgressionSimulation.cs,319,progressionsimulation.the_before_after_section_reruns_the_same,. The before/after section reruns the same cohorts with 
+Assets/Scripts/Empire/ProgressionSimulationBs53.cs,82,progressionsimulationbs53.current_rules,current rules
+Assets/Scripts/Empire/ProgressionSimulationBs53.cs,91,progressionsimulationbs53.bs_53_package_carryover,BS-53 package + carryover
+Assets/Scripts/Empire/ProgressionSimulationBs53.cs,91,progressionsimulationbs53.bs_53_package_no_carryover,"BS-53 package, no carryover"
+Assets/Scripts/Empire/ProgressionSimulationBs53.cs,108,progressionsimulationbs53.option,option 
+Assets/Scripts/Empire/ProgressionSimulationBs53.cs,366,progressionsimulationbs53.bs_53_package_expedition_frontier,"BS-53 package, Expedition/Frontier "
+Assets/Scripts/Empire/ProgressionSimulationBs53.cs,366,progressionsimulationbs53.per_claim, per claim
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,69,cc10frontierboards.text,Text
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,205,cc10frontierboards.line,Line
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,216,cc10frontierboards.title,Title
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,217,cc10frontierboards.detail,Detail
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,222,cc10frontierboards.btn_action,Btn_Action
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,225,cc10frontierboards.reason,Reason
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,240,cc10frontierboards.cargotitletext,CargoTitleText
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,240,cc10frontierboards.cargo_missions,CARGO MISSIONS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,248,cc10frontierboards.convoyname,ConvoyName
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,248,cc10frontierboards.convoy,Convoy 
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,249,cc10frontierboards.convoyroute,ConvoyRoute
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,249,cc10frontierboards.route,Route: 
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,249,cc10frontierboards.frontier,Frontier
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,250,cc10frontierboards.convoyslots,ConvoySlots
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,250,cc10frontierboards.front_middle_back,FRONT   MIDDLE   BACK
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,253,cc10frontierboards.convoyactiontext,ConvoyActionText
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,253,cc10frontierboards.dispatch,DISPATCH
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,253,cc10frontierboards.claim,CLAIM
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,253,cc10frontierboards.scout,SCOUT
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,255,cc10frontierboards.cargodetailname,CargoDetailName
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,255,cc10frontierboards.vein_convoy,VEIN CONVOY
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,256,cc10frontierboards.cargodetaildescription,CargoDetailDescription
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,256,cc10frontierboards.channel_supplies_through_the_frontier,Channel supplies through the frontier.
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,257,cc10frontierboards.cargodetailroute,CargoDetailRoute
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,257,cc10frontierboards.route_stormwatch,ROUTE  STORMWATCH
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,258,cc10frontierboards.cargodetailslots,CargoDetailSlots
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,258,cc10frontierboards.front_middle_back,FRONT    MIDDLE    BACK
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,259,cc10frontierboards.cargotimer,CargoTimer
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,260,cc10frontierboards.cargoreward,CargoReward
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,260,cc10frontierboards.reward_300_200,REWARD   ◈ 300   ◆ 200
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,262,cc10frontierboards.cargodetailactiontext,CargoDetailActionText
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,290,cc10frontierboards.empty,Empty_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,290,cc10frontierboards.none_available_right_now,None available right now.
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,342,cc10frontierboards.icon,Icon
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,355,cc10frontierboards.progressfill,ProgressFill
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,372,cc10frontierboards.name,Name
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,374,cc10frontierboards.state,State
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,383,cc10frontierboards.status,Status
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,383,cc10frontierboards.available,AVAILABLE
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,383,cc10frontierboards.completed,COMPLETED
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,387,cc10frontierboards.reqheader,ReqHeader
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,387,cc10frontierboards.requirements,REQUIREMENTS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,405,cc10frontierboards.progressheader,ProgressHeader
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,405,cc10frontierboards.progress,PROGRESS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,419,cc10frontierboards.start,Start
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,419,cc10frontierboards.start,START
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,479,cc10frontierboards.nodename,NodeName_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,479,cc10frontierboards.locked,LOCKED
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,482,cc10frontierboards.nodecost,NodeCost_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,482,cc10frontierboards.g, G
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,494,cc10frontierboards.research_frame,Research_Frame
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,499,cc10frontierboards.body,Body
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,504,cc10frontierboards.prereqheader,PrereqHeader
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,505,cc10frontierboards.prereqnone,PrereqNone
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,505,cc10frontierboards.none,None
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,513,cc10frontierboards.prereq,Prereq_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,525,cc10frontierboards.progresstext,ProgressText
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,525,cc10frontierboards.progress,PROGRESS 
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,533,cc10frontierboards.authority,Authority
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,533,cc10frontierboards.r5_only,R5 only
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,533,cc10frontierboards.r4_or_r5,R4 or R5
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,544,cc10frontierboards.actionreason,ActionReason
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,748,cc10frontierboards.level,Level
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,748,cc10frontierboards.tavern_level,TAVERN LEVEL 
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,750,cc10frontierboards.slotscaption,SlotsCaption
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,750,cc10frontierboards.mission_slots,MISSION SLOTS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,751,cc10frontierboards.slots,Slots
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,757,cc10frontierboards.btn_tavernupgrade,Btn_TavernUpgrade
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,767,cc10frontierboards.costcaption,CostCaption
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,767,cc10frontierboards.upgrade_cost,UPGRADE COST
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,771,cc10frontierboards.costgold,CostGold
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,773,cc10frontierboards.costmat,CostMat
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,775,cc10frontierboards.costnone,CostNone
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,775,cc10frontierboards.fully_upgraded,Fully upgraded
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,785,cc10frontierboards.caption,Caption
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,785,cc10frontierboards.gold_allowance_today,GOLD ALLOWANCE TODAY
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,786,cc10frontierboards.values,Values
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,786,cc10frontierboards.earned, earned   -   
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,786,cc10frontierboards.left, left
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,787,cc10frontierboards.capblocked,CapBlocked
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,819,cc10frontierboards.stamina,Stamina
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,819,cc10frontierboards.value,Value
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,824,cc10frontierboards.rewardcaption,RewardCaption
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,824,cc10frontierboards.rewards,REWARDS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,860,cc10frontierboards.recent_results,RECENT RESULTS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,862,cc10frontierboards.empty,Empty
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,862,cc10frontierboards.no_results_yet,No results yet.
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,867,cc10frontierboards.kind,Kind_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,868,cc10frontierboards.entity,Entity_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,869,cc10frontierboards.when,When_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,877,cc10frontierboards.mv2_missions_cleanplate_1920x1080,MV2_Missions_CleanPlate_1920x1080
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,963,cc10frontierboards.tavern_level_nlevel,TAVERN LEVEL\nLEVEL 
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,979,cc10frontierboards.mv2_upgrade_blue,MV2_Upgrade_Blue
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1037,cc10frontierboards.power,Power 
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1038,cc10frontierboards.heroes, Heroes
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1090,cc10frontierboards.failed,Failed
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1090,cc10frontierboards.failed,FAILED
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1090,cc10frontierboards.success,SUCCESS
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1092,cc10frontierboards.demo_squad,Demo Squad  
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1093,cc10frontierboards.10_min,10 min
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1103,cc10frontierboards.head,Head_
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1177,cc10frontierboards.kind,Kind
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1178,cc10frontierboards.date,Date
+Assets/Scripts/Frontier/Cc10FrontierBoards.cs,1194,cc10frontierboards.n,\n
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,215,cc10frontierpresenter.play_again,Play again
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,225,cc10frontierpresenter.complete,Complete
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,226,cc10frontierpresenter.upgrade,Upgrade
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,232,cc10frontierpresenter.start,Start
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,233,cc10frontierpresenter.abandon,Abandon
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,233,cc10frontierpresenter.claim,Claim
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,249,cc10frontierpresenter.scout,Scout
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,250,cc10frontierpresenter.dispatch,Dispatch
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,251,cc10frontierpresenter.deliver,Deliver
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,261,cc10frontierpresenter.cancel,Cancel
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,272,cc10frontierpresenter.enroll,Enroll
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,519,cc10frontierpresenter.view,View
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,538,cc10frontierpresenter.back,Back
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,601,cc10frontierpresenter.title,Title
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,601,cc10frontierpresenter.frontier,Frontier
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,625,cc10frontierpresenter.label,Label
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,652,cc10frontierpresenter.banner,Banner
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,660,cc10frontierpresenter.seasonidinput,SeasonIdInput
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,699,cc10frontierpresenter.status,Status
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,838,cc10frontierpresenter.event,EVENT
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,838,cc10frontierpresenter.contrib,CONTRIB
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,838,cc10frontierpresenter.combat,COMBAT
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,838,cc10frontierpresenter.build,BUILD
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,838,cc10frontierpresenter.scholar,SCHOLAR
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,855,cc10frontierpresenter.panel_frame,Panel_Frame
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,857,cc10frontierpresenter.screentitle,ScreenTitle
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,857,cc10frontierpresenter.rankings,RANKINGS
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,857,cc10frontierpresenter.frontier_rankings,FRONTIER RANKINGS
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,873,cc10frontierpresenter.measures,Measures
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,873,cc10frontierpresenter.n,\n
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,901,cc10frontierpresenter.row_rank_normal,Row_Rank_Normal
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,903,cc10frontierpresenter.name,Name
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,904,cc10frontierpresenter.rank,Rank
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,908,cc10frontierpresenter.empty,Empty
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,908,cc10frontierpresenter.no_further_entries,No further entries.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,920,cc10frontierpresenter.podiumname,PodiumName_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,928,cc10frontierpresenter.row_you_green,Row_You_Green
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,928,cc10frontierpresenter.text,Text
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1195,cc10frontierpresenter.detail,Detail
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1277,cc10frontierpresenter.basesectiontitle,BaseSectionTitle
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1277,cc10frontierpresenter.your_base,Your Base
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1282,cc10frontierpresenter.mapsnapshotnotice,MapSnapshotNotice
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1287,cc10frontierpresenter.basestalenotice,BaseStaleNotice
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1287,cc10frontierpresenter.open_the_world_map_to_refresh_your_base,Open the World Map to refresh your base.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1302,cc10frontierpresenter.basestatus,BaseStatus
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1325,cc10frontierpresenter.basecooldown,BaseCooldown
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1335,cc10frontierpresenter.baserelocationpendingnotice,BaseRelocationPendingNotice
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1345,cc10frontierpresenter.baseresultnote,BaseResultNote
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1352,cc10frontierpresenter.baseeligibility,BaseEligibility
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1352,cc10frontierpresenter.eligibility,Eligibility: 
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1384,cc10frontierpresenter.relocate,Relocate
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1384,cc10frontierpresenter.place,Place
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1401,cc10frontierpresenter.baseconfirmprompt,BaseConfirmPrompt
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1402,cc10frontierpresenter.base_at, base at 
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1406,cc10frontierpresenter.btn_baseaction,Btn_BaseAction
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1417,cc10frontierpresenter.basenocandidatesnotice,BaseNoCandidatesNotice
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1434,cc10frontierpresenter.worldmapmarkerstitle,WorldMapMarkersTitle
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1434,cc10frontierpresenter.server_markers,Server markers
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1450,cc10frontierpresenter.worldmapmarkerdetail,WorldMapMarkerDetail_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1534,cc10frontierpresenter.academytitle,AcademyTitle
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1534,cc10frontierpresenter.academy_research,Academy Research
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1539,cc10frontierpresenter.academyloading,AcademyLoading
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1539,cc10frontierpresenter.loading_academy_research,Loading Academy research...
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1546,cc10frontierpresenter.academyunavailable,AcademyUnavailable
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1546,cc10frontierpresenter.open_academy_research_to_begin,Open Academy Research to begin.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1556,cc10frontierpresenter.academynote,AcademyNote
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1565,cc10frontierpresenter.academyactive,AcademyActive
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1568,cc10frontierpresenter.academyprogress,AcademyProgress
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1586,cc10frontierpresenter.academynotready,AcademyNotReady
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1586,cc10frontierpresenter.not_ready_yet_complete_unlocks_when_the_,Not ready yet - Complete unlocks when the server timer ends.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1595,cc10frontierpresenter.academydone,AcademyDone
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1603,cc10frontierpresenter.academyunknown,AcademyUnknown
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1603,cc10frontierpresenter.research_state_will_appear_here,Research state will appear here.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1611,cc10frontierpresenter.academynooptions,AcademyNoOptions
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1611,cc10frontierpresenter.no_research_options_are_available_right_,No research options are available right now.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1623,cc10frontierpresenter.academydomain,AcademyDomain_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1640,cc10frontierpresenter.academyoption,AcademyOption_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1641,cc10frontierpresenter.academyoptiondetail,AcademyOptionDetail_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1772,cc10frontierpresenter.cargoselectiontitle,CargoSelectionTitle
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1772,cc10frontierpresenter.new_cargo_run,New Cargo Run
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1776,cc10frontierpresenter.cargoauthoritynotice,CargoAuthorityNotice
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1782,cc10frontierpresenter.cargoselectionoffline,CargoSelectionOffline
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1788,cc10frontierpresenter.cargoselectiondisabled,CargoSelectionDisabled
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1794,cc10frontierpresenter.cargoselectionloading,CargoSelectionLoading
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1794,cc10frontierpresenter.loading_cargo_selection,Loading cargo selection...
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1800,cc10frontierpresenter.cargoselectionstale,CargoSelectionStale
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1800,cc10frontierpresenter.start_a_convoy_at_the_tavern,Start a convoy at the Tavern
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1823,cc10frontierpresenter.cargonote,CargoNote
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1831,cc10frontierpresenter.cargoselectionempty,CargoSelectionEmpty
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1880,cc10frontierpresenter.cargolockstatus,CargoLockStatus
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1885,cc10frontierpresenter.cargoconfirmunavailable,CargoConfirmUnavailable
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1895,cc10frontierpresenter.cargolabel,CargoLabel_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1899,cc10frontierpresenter.cargorowempty,CargoRowEmpty_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1899,cc10frontierpresenter.none_available_right_now,None available right now.
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,1954,cc10frontierpresenter.demo_no_real_effect,DEMO: no real effect
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2011,cc10frontierpresenter.relaysubtitle,RelaySubtitle
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2015,cc10frontierpresenter.roundprogress,RoundProgress
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2015,cc10frontierpresenter.round_2_5,Round 2 / 5
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2033,cc10frontierpresenter.countdown,Countdown
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2051,cc10frontierpresenter.lanelabel,LaneLabel_
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2090,cc10frontierpresenter.good_flow,GOOD FLOW
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2978,cc10frontierpresenter.time_s_up_waiting_for_server,Time's up - waiting for server
+Assets/Scripts/Frontier/Cc10FrontierPresenter.cs,2981,cc10frontierpresenter.s_remaining,s remaining
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,144,cc10frontierworldmap.name,Name
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,169,cc10frontierworldmap.plate_territoryfuture,Plate_TerritoryFuture
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,170,cc10frontierworldmap.title,Title
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,170,cc10frontierworldmap.territory_layer,TERRITORY LAYER
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,175,cc10frontierworldmap.text,Text
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,175,cc10frontierworldmap.layer_shown,Layer shown
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,175,cc10frontierworldmap.layer_hidden,Layer hidden
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,184,cc10frontierworldmap.legend,Legend_
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,191,cc10frontierworldmap.zoompercent,ZoomPercent
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,208,cc10frontierworldmap.row_node_normal,Row_Node_Normal
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,209,cc10frontierworldmap.hint,Hint
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,209,cc10frontierworldmap.select_a_node_on_the_map,Select a node on the map.
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,220,cc10frontierworldmap.panel_detail,Panel_Detail
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,221,cc10frontierworldmap.state,State
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,223,cc10frontierworldmap.region,Region
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,224,cc10frontierworldmap.phaseline,PhaseLine
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,228,cc10frontierworldmap.titletext,TitleText
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,231,cc10frontierworldmap.rewardslabel,RewardsLabel
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,231,cc10frontierworldmap.rewards,REWARDS
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,233,cc10frontierworldmap.row_rewards_blank,Row_Rewards_Blank
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,237,cc10frontierworldmap.reward,Reward_
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,237,cc10frontierworldmap.n,\n
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,240,cc10frontierworldmap.band,Band
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,240,cc10frontierworldmap.encounter_band,Encounter band: 
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,241,cc10frontierworldmap.contest,Contest
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,241,cc10frontierworldmap.contest_district,Contest district
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,245,cc10frontierworldmap.adjline,AdjLine
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,245,cc10frontierworldmap.next_to_your_territory,Next to your territory
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,245,cc10frontierworldmap.not_next_to_your_territory,Not next to your territory
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,252,cc10frontierworldmap.spotscaption,SpotsCaption
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,252,cc10frontierworldmap.npc_spots,NPC SPOTS
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,277,cc10frontierworldmap.actionlabel,ActionLabel
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,277,cc10frontierworldmap.expand,EXPAND
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.cs,277,cc10frontierworldmap.discover,DISCOVER
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,21,cc10frontierworldmap_extras.frame_minimap,Frame_Minimap
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,41,cc10frontierworldmap_extras.row_node_selected,Row_Node_Selected
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,41,cc10frontierworldmap_extras.row_node_normal,Row_Node_Normal
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,43,cc10frontierworldmap_extras.text,Text
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,43,cc10frontierworldmap_extras.hide_nodes,HIDE NODES  
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,43,cc10frontierworldmap_extras.nodes,NODES  
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,48,cc10frontierworldmap_extras.summary,Summary
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,66,cc10frontierworldmap_extras.name,Name
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,67,cc10frontierworldmap_extras.state,State
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,79,cc10frontierworldmap_extras.more,More
+Assets/Scripts/Frontier/Cc10FrontierWorldMap.Extras.cs,79,cc10frontierworldmap_extras.more_tap_a_marker, more: tap a marker
+Assets/Scripts/Frontier/Cc10ViewModels.cs,153,cc10viewmodels.complete,Complete
+Assets/Scripts/Frontier/Cc10ViewModels.cs,165,cc10viewmodels.upgrade,Upgrade
+Assets/Scripts/Frontier/Cc10ViewModels.cs,185,cc10viewmodels.abandon,Abandon
+Assets/Scripts/Frontier/Cc10ViewModels.cs,191,cc10viewmodels.claim,Claim
+Assets/Scripts/Frontier/Cc10ViewModels.cs,218,cc10viewmodels.start,Start
+Assets/Scripts/Frontier/Cc10ViewModels.cs,300,cc10viewmodels.expand,Expand
+Assets/Scripts/Frontier/Cc10ViewModels.cs,310,cc10viewmodels.discover,Discover
+Assets/Scripts/Frontier/Cc10ViewModels.cs,354,cc10viewmodels.enroll,Enroll
+Assets/Scripts/Frontier/Cc10ViewModels.cs,405,cc10viewmodels.cancel,Cancel
+Assets/Scripts/Frontier/Cc10ViewModels.cs,443,cc10viewmodels.start_guild,Start (guild)
+Assets/Scripts/Frontier/Cc10ViewModels.cs,457,cc10viewmodels.details,Details >
+Assets/Scripts/Frontier/Cc10ViewModels.cs,529,cc10viewmodels.play,Play
+Assets/Scripts/Frontier/Cc10ViewModels.cs,566,cc10viewmodels.play_again,Play again
+Assets/Scripts/Frontier/Cc10ViewModels.cs,599,cc10viewmodels.scout,Scout
+Assets/Scripts/Frontier/Cc10ViewModels.cs,605,cc10viewmodels.dispatch,Dispatch
+Assets/Scripts/Frontier/Cc10ViewModels.cs,612,cc10viewmodels.deliver,Deliver
+Assets/Scripts/Frontier/Cc10ViewModels.cs,693,cc10viewmodels.contribute,Contribute
+Assets/Scripts/Frontier/Cc10ViewModels.cs,948,cc10viewmodels.guild,Guild 
+Assets/Scripts/Metagame/ReviewBuild.cs,23,reviewbuild.continue_review_build,Continue (Review Build)
+Assets/Scripts/Metagame/DemoData/DemoDataTag.cs,13,demodatatag.demo_data,DEMO DATA
+Assets/Scripts/Metagame/DemoData/DemoDataTag.cs,56,demodatatag.legacyruntime_ttf,LegacyRuntime.ttf
+Assets/Scripts/Metagame/DemoData/DemoDataTag.cs,56,demodatatag.review_build,REVIEW BUILD
+Assets/Scripts/Story/StoryDatabase.cs,328,storydatabase.grey_ash_fields,Grey Ash Fields
+Assets/Scripts/Story/StoryDatabase.cs,1031,storydatabase.broken_colossus_field,Broken Colossus Field
+Assets/Scripts/Story/StoryDatabase.cs,1031,storydatabase.colossus_field_legion,Colossus Field Legion
+Assets/Scripts/Story/StoryDatabase.cs,1179,storydatabase.marble_muster_field,Marble Muster Field
+Assets/Scripts/Story/StoryDatabase.cs,1179,storydatabase.muster_command,Muster Command
+Assets/Scripts/Story/StoryOverlayPresenter.cs,190,storyoverlaypresenter.prompt,Prompt
+Assets/Scripts/Story/StoryOverlayPresenter.cs,225,storyoverlaypresenter.text,Text
+Assets/Scripts/Story/StoryOverlayPresenter.cs,759,storyoverlaypresenter.skip,SKIP
+Assets/Scripts/Story/StoryOverlayPresenter.cs,784,storyoverlaypresenter.auto,AUTO
+Assets/Scripts/Story/StoryOverlayPresenter.cs,811,storyoverlaypresenter.kitlabel,KitLabel
+Assets/Scripts/Story/StoryOverlayPresenter.cs,905,storyoverlaypresenter.currentlineindex_1_currentsequence_lines,{currentLineIndex + 1} / {currentSequence.lines.Count}
+Assets/Scripts/UI/AccountLinkPrompt.cs,15,accountlinkprompt.not_now,NOT NOW
+Assets/Scripts/UI/AccountLinkPrompt.cs,60,accountlinkprompt.title,Title
+Assets/Scripts/UI/AccountLinkPrompt.cs,60,accountlinkprompt.link_your_account,LINK YOUR ACCOUNT
+Assets/Scripts/UI/AccountLinkPrompt.cs,62,accountlinkprompt.benefit,Benefit
+Assets/Scripts/UI/AccountLinkPrompt.cs,70,accountlinkprompt.linked,Linked
+Assets/Scripts/UI/AccountLinkPrompt.cs,75,accountlinkprompt.row,Row_
+Assets/Scripts/UI/AccountLinkPrompt.cs,80,accountlinkprompt.text,Text
+Assets/Scripts/UI/AccountLinkPrompt.cs,80,accountlinkprompt.unlink,UNLINK
+Assets/Scripts/UI/AccountLinkPrompt.cs,103,accountlinkprompt.btn,Btn_
+Assets/Scripts/UI/AccountLinkPrompt.cs,103,accountlinkprompt.rule_or,Rule_Or
+Assets/Scripts/UI/ActivitiesHubRevisedKit.cs,19,activitieshubrevisedkit.fieldoperationshub,FieldOperationsHub
+Assets/Scripts/UI/ActivitiesHubRevisedKit.cs,95,activitieshubrevisedkit.title,Title
+Assets/Scripts/UI/ActivitiesHubRevisedKit.cs,97,activitieshubrevisedkit.subtitle,Subtitle
+Assets/Scripts/UI/ActivitiesHubRevisedKit.cs,105,activitieshubrevisedkit.status,Status
+Assets/Scripts/UI/ActivitiesHubRevisedKit.cs,110,activitieshubrevisedkit.dailylimit,DailyLimit
+Assets/Scripts/UI/AgeScreenPresenter.cs,52,agescreenpresenter.title,Title
+Assets/Scripts/UI/AgeScreenPresenter.cs,54,agescreenpresenter.body,Body
+Assets/Scripts/UI/AgeScreenPresenter.cs,55,agescreenpresenter.monthlabel,MonthLabel
+Assets/Scripts/UI/AgeScreenPresenter.cs,55,agescreenpresenter.month,Month
+Assets/Scripts/UI/AgeScreenPresenter.cs,56,agescreenpresenter.yearlabel,YearLabel
+Assets/Scripts/UI/AgeScreenPresenter.cs,56,agescreenpresenter.year,Year
+Assets/Scripts/UI/AgeScreenPresenter.cs,57,agescreenpresenter.monthfield,MonthField
+Assets/Scripts/UI/AgeScreenPresenter.cs,58,agescreenpresenter.yearfield,YearField
+Assets/Scripts/UI/AgeScreenPresenter.cs,58,agescreenpresenter.yyyy,YYYY
+Assets/Scripts/UI/AgeScreenPresenter.cs,61,agescreenpresenter.error,Error
+Assets/Scripts/UI/AvatarPresenter.cs,148,avatarpresenter.title,Title
+Assets/Scripts/UI/AvatarPresenter.cs,148,avatarpresenter.avatar,AVATAR
+Assets/Scripts/UI/AvatarPresenter.cs,234,avatarpresenter.avatarname,AvatarName
+Assets/Scripts/UI/AvatarPresenter.cs,245,avatarpresenter.avatarlevel,AvatarLevel
+Assets/Scripts/UI/AvatarPresenter.cs,245,avatarpresenter.avatar_level_avatarlevel,Avatar Level {avatarLevel}
+Assets/Scripts/UI/AvatarPresenter.cs,255,avatarpresenter.avatarfeaturedcard,AvatarFeaturedCard
+Assets/Scripts/UI/AvatarPresenter.cs,268,avatarpresenter.combatstats,CombatStats
+Assets/Scripts/UI/AvatarPresenter.cs,289,avatarpresenter.label,Label
+Assets/Scripts/UI/AvatarPresenter.cs,289,avatarpresenter.spell_loadout,SPELL LOADOUT
+Assets/Scripts/UI/AvatarPresenter.cs,374,avatarpresenter.spellrowlabel,SpellRowLabel
+Assets/Scripts/UI/AvatarPresenter.cs,394,avatarpresenter.deckstriplabel,DeckStripLabel
+Assets/Scripts/UI/AvatarPresenter.cs,394,avatarpresenter.battle_deck_cards_count,BATTLE DECK  {cards.Count}
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,33,avatarpresenter_kit3d.panel_overview_tall,Panel_Overview_Tall
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,55,avatarpresenter_kit3d.levelmedallion_levelmedalliontext_old_ki,LevelMedallion + LevelMedallionText (old kit medallion)
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,55,avatarpresenter_kit3d.bonusesplate_spellrowlabelplate_rule_dec,"BonusesPlate, SpellRowLabelPlate/Rule, DeckStripLabelPlate/Rule, SynergyTitlePlate/Rule (dark plates and gold rules)"
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.backdropmirror,BackdropMirror
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.avatarstorywell,AvatarStoryWell
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.avatarlanescrim,AvatarLaneScrim
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.levelmedallion,LevelMedallion
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.levelmedalliontext,LevelMedallionText
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.bonusesplate,BonusesPlate
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.spellrowlabelplate,SpellRowLabelPlate
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,132,avatarpresenter_kit3d.spellrowlabelrule,SpellRowLabelRule
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,133,avatarpresenter_kit3d.deckstriplabelplate,DeckStripLabelPlate
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,133,avatarpresenter_kit3d.deckstriplabelrule,DeckStripLabelRule
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,133,avatarpresenter_kit3d.synergytitleplate,SynergyTitlePlate
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,133,avatarpresenter_kit3d.synergytitlerule,SynergyTitleRule
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,198,avatarpresenter_kit3d.avatarname,AvatarName
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,208,avatarpresenter_kit3d.avatarinforow,AvatarInfoRow_
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,217,avatarpresenter_kit3d.avatarinfobar_1,AvatarInfoBar_1
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,218,avatarpresenter_kit3d.avatarinfobar_2,AvatarInfoBar_2
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,228,avatarpresenter_kit3d.spellrowlabel,SpellRowLabel
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,244,avatarpresenter_kit3d.label,Label
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,248,avatarpresenter_kit3d.pill_manage,Pill_Manage
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,254,avatarpresenter_kit3d.deckstriplabel,DeckStripLabel
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,291,avatarpresenter_kit3d.avataractivelabel,AvatarActiveLabel
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,291,avatarpresenter_kit3d.active_avatar,ACTIVE AVATAR
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,307,avatarpresenter_kit3d.story,STORY
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,309,avatarpresenter_kit3d.pill_story,Pill_Story
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,350,avatarpresenter_kit3d.tabsocket,TabSocket_
+Assets/Scripts/UI/AvatarPresenter.Kit3D.cs,489,avatarpresenter_kit3d.the_lady,The Lady
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,65,avatarpresenter_summaryv2.frame_hero_arch,Frame_Hero_Arch
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,156,avatarpresenter_summaryv2.spelllibrary3dv1,SpellLibrary3DV1
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,156,avatarpresenter_summaryv2.button_equip,Button_Equip
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,156,avatarpresenter_summaryv2.spell_loadout,SPELL LOADOUT
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,171,avatarpresenter_summaryv2.slot_unlocks_at,Unlocks at Avatar Level {0}
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,156,avatarpresenter_summaryv2.label,Label
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,161,avatarpresenter_summaryv2.avatar3dv1,Avatar3DV1
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,161,avatarpresenter_summaryv2.pill_story,Pill_Story
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,161,avatarpresenter_summaryv2.story,STORY
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,164,avatarpresenter_summaryv2.pill_manage,Pill_Manage
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,164,avatarpresenter_summaryv2.level_info,LEVEL INFO
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,168,avatarpresenter_summaryv2.summary,SUMMARY
+Assets/Scripts/UI/BattleArenaV3View.cs,179,battlearenav3view.rowlabel,RowLabel_
+Assets/Scripts/UI/BattleArenaV3View.cs,195,battlearenav3view.playername,PlayerName
+Assets/Scripts/UI/BattleArenaV3View.cs,196,battlearenav3view.playerhptext,PlayerHpText
+Assets/Scripts/UI/BattleArenaV3View.cs,197,battlearenav3view.enemyname,EnemyName
+Assets/Scripts/UI/BattleArenaV3View.cs,198,battlearenav3view.enemyhptext,EnemyHpText
+Assets/Scripts/UI/BattleArenaV3View.cs,200,battlearenav3view.you,You
+Assets/Scripts/UI/BattleArenaV3View.cs,200,battlearenav3view.enemy,Enemy
+Assets/Scripts/UI/BattleArenaV3View.cs,230,battlearenav3view.spellsocketcost,SpellSocketCost_
+Assets/Scripts/UI/BattleCombatHud.cs,37,battlecombathud.clashlabel,ClashLabel
+Assets/Scripts/UI/BattleCombatHud.cs,38,battlecombathud.reinforcementlabel,ReinforcementLabel
+Assets/Scripts/UI/BattleLayoutProfiles.cs,96,battlelayoutprofiles.lanelabel_lane,LaneLabel_{lane}
+Assets/Scripts/UI/BattleLayoutProfiles.cs,97,battlelayoutprofiles.lanelabelplayer_lane,LaneLabelPlayer_{lane}
+Assets/Scripts/UI/BattlePassPresenter.cs,230,battlepasspresenter.label,Label
+Assets/Scripts/UI/BattlePassPresenter.cs,230,battlepasspresenter.season_xp,SEASON XP
+Assets/Scripts/UI/BattlePassPresenter.cs,272,battlepasspresenter.freetracklabel,FreeTrackLabel
+Assets/Scripts/UI/BattlePassPresenter.cs,272,battlepasspresenter.c_descriptionpanel_framering,C_DescriptionPanel_FrameRing
+Assets/Scripts/UI/BattlePassPresenter.cs,274,battlepasspresenter.premiumtracklabel,PremiumTrackLabel
+Assets/Scripts/UI/BattlePassPresenter.cs,308,battlepasspresenter.rewardamount,RewardAmount
+Assets/Scripts/UI/BattlePassPresenter.cs,316,battlepasspresenter.tierstate,TierState
+Assets/Scripts/UI/BattlePassPresenter.cs,346,battlepasspresenter.unlock_premium,UNLOCK PREMIUM
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,36,battlepasspresenter_kit.title,Title
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,36,battlepasspresenter_kit.battle_pass,BATTLE PASS
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,37,battlepasspresenter_kit.seasonlength,SeasonLength
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,38,battlepasspresenter_kit.seasontimer,SeasonTimer
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,61,battlepasspresenter_kit.level,Level
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,62,battlepasspresenter_kit.xpvalues,XpValues
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,74,battlepasspresenter_kit.tierindex,TierIndex
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,74,battlepasspresenter_kit.tier_i_1,TIER {i + 1}
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,78,battlepasspresenter_kit.freetracktext,FreeTrackText
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,78,battlepasspresenter_kit.free_track,FREE TRACK
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,80,battlepasspresenter_kit.premiumtracktext,PremiumTrackText
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,80,battlepasspresenter_kit.premium_track,PREMIUM TRACK
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,96,battlepasspresenter_kit.label,Label
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,96,battlepasspresenter_kit.coming_soon,COMING SOON
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,102,battlepasspresenter_kit.premiumaccesscopy,PremiumAccessCopy
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,103,battlepasspresenter_kit.statusline,StatusLine
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,150,battlepasspresenter_kit.rewardamount,RewardAmount
+Assets/Scripts/UI/BattlePassPresenter.Kit.cs,153,battlepasspresenter_kit.tierstate,TierState
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,53,battlepasspresenter_kit3d.title,Title
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,53,battlepasspresenter_kit3d.battle_pass,BATTLE PASS
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,54,battlepasspresenter_kit3d.seasonlength,SeasonLength
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,55,battlepasspresenter_kit3d.seasontimer,SeasonTimer
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,76,battlepasspresenter_kit3d.level,Level
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,77,battlepasspresenter_kit3d.xpvalues,XpValues
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,90,battlepasspresenter_kit3d.tierindex,TierIndex
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,90,battlepasspresenter_kit3d.tier_i_1,TIER {i + 1}
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,92,battlepasspresenter_kit3d.freetracktext,FreeTrackText
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,92,battlepasspresenter_kit3d.free_track,FREE TRACK
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,94,battlepasspresenter_kit3d.banner_premium,Banner_Premium
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,94,battlepasspresenter_kit3d.premium,PREMIUM
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,94,battlepasspresenter_kit3d.premiumtracktext,PremiumTrackText
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,104,battlepasspresenter_kit3d.button_claim_disabled,Button_Claim_Disabled
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,104,battlepasspresenter_kit3d.coming_soon,COMING SOON
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,104,battlepasspresenter_kit3d.label,Label
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,110,battlepasspresenter_kit3d.claim,CLAIM
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,111,battlepasspresenter_kit3d.premiumaccesscopy,PremiumAccessCopy
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,111,battlepasspresenter_kit3d.demo_premium_track,DEMO · Premium track
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,112,battlepasspresenter_kit3d.statusline,StatusLine
+Assets/Scripts/UI/BattlePassPresenter.Kit3D.cs,143,battlepasspresenter_kit3d.rewardamount,RewardAmount
+Assets/Scripts/UI/BazaarPresenter.cs,273,bazaarpresenter.placeholder,Placeholder
+Assets/Scripts/UI/BazaarPresenter.cs,319,bazaarpresenter.no_listing,No listing
+Assets/Scripts/UI/BazaarPresenter.cs,320,bazaarpresenter.card_identity_unavailable,Card identity unavailable
+Assets/Scripts/UI/BazaarPresenter.cs,321,bazaarpresenter.seller_anonymous,Seller: Anonymous
+Assets/Scripts/UI/BazaarPresenter.cs,376,bazaarpresenter.card_listing,Card listing
+Assets/Scripts/UI/BazaarPresenter.cs,428,bazaarpresenter.listing_askcredits_market_credits,{listing.askCredits} Market Credits
+Assets/Scripts/UI/BazaarPresenter.cs,479,bazaarpresenter.text,Text
+Assets/Scripts/UI/BazaarPresenter.cs,553,bazaarpresenter.listings_outdated_u2014_tap_browse_to_re,Listings outdated \u2014 tap BROWSE to refresh.
+Assets/Scripts/UI/BazaarPresenter.cs,606,bazaarpresenter.listing_selected_ask_listing_askcredits,Listing selected — ask {listing.askCredits}
+Assets/Scripts/UI/BazaarPresenter.cs,614,bazaarpresenter.no_listing_here,No listing here.
+Assets/Scripts/UI/BazaarPresenter.cs,654,bazaarpresenter.outdated,Outdated
+Assets/Scripts/UI/BazaarPresenter.cs,668,bazaarpresenter.browselistings_count_active_listings,{_browseListings.Count} active listings.
+Assets/Scripts/UI/BazaarPresenter.cs,696,bazaarpresenter.select_a_listing_first,Select a listing first.
+Assets/Scripts/UI/BazaarPresenter.cs,696,bazaarpresenter.browse_only_u2014_buying_is_not_availabl,Browse only \u2014 buying is not available yet.
+Assets/Scripts/UI/BazaarPresenter.cs,735,bazaarpresenter.wallet_result_balancecredits_market_cred,Wallet: {result.balanceCredits} Market Credits
+Assets/Scripts/UI/BazaarPresenter.cs,767,bazaarpresenter.listed_fee_result_goldfeedue_g,Listed (fee {result.goldFeeDue}g)
+Assets/Scripts/UI/BazaarPresenter.cs,811,bazaarpresenter.bought_for_result_pricepaidcredits_credi,Bought for {result.pricePaidCredits} credits
+Assets/Scripts/UI/BazaarPresenter.cs,813,bazaarpresenter.purchase_complete,Purchase complete
+Assets/Scripts/UI/BazaarPresenter.cs,813,bazaarpresenter.sold,Sold
+Assets/Scripts/UI/BazaarPresenter.cs,856,bazaarpresenter.listing_cancelled,Listing cancelled.
+Assets/Scripts/UI/CampaignMapPresenter.cs,284,campaignmappresenter.grey_ash_fields,Grey Ash Fields
+Assets/Scripts/UI/CampaignMapPresenter.cs,284,campaignmappresenter.ashfield_marauders,Ashfield Marauders
+Assets/Scripts/UI/CampaignMapPresenter.cs,284,campaignmappresenter.fields_of_grey_ash_stretch_for_miles_and,Fields of grey ash stretch for miles - and marauders hide in every drift.
+Assets/Scripts/UI/CampaignMapPresenter.cs,817,campaignmappresenter.broken_colossus_field,Broken Colossus Field
+Assets/Scripts/UI/CampaignMapPresenter.cs,817,campaignmappresenter.colossus_field_legion,Colossus Field Legion
+Assets/Scripts/UI/CampaignMapPresenter.cs,817,campaignmappresenter.a_field_of_shattered_statue_giants_legio,A field of shattered statue-giants. Legion camps among the rubble.
+Assets/Scripts/UI/CampaignMapPresenter.cs,830,campaignmappresenter.marble_ashfields,Marble Ashfields
+Assets/Scripts/UI/CampaignMapPresenter.cs,830,campaignmappresenter.ashfield_legion_command,Ashfield Legion Command
+Assets/Scripts/UI/CampaignMapPresenter.cs,830,campaignmappresenter.fields_of_marble_dust_and_ash_command_ho,Fields of marble dust and ash. Command holds the high ground.
+Assets/Scripts/UI/CampaignMapPresenter.cs,1049,campaignmappresenter.marble_muster_field,Marble Muster Field
+Assets/Scripts/UI/CampaignMapPresenter.cs,1049,campaignmappresenter.muster_command,Muster Command
+Assets/Scripts/UI/CampaignMapPresenter.cs,2772,campaignmappresenter.star_arc_plate,Star_Arc_Plate
+Assets/Scripts/UI/CampaignMapPresenter.cs,2817,campaignmappresenter.stagenum,StageNum
+Assets/Scripts/UI/CampaignMapPresenter.cs,2820,campaignmappresenter.title,Title
+Assets/Scripts/UI/CampaignMapPresenter.cs,2938,campaignmappresenter.message,Message
+Assets/Scripts/UI/CampaignMapPresenter.cs,3104,campaignmappresenter.desc,Desc
+Assets/Scripts/UI/CampaignMapPresenter.cs,3108,campaignmappresenter.enemy,Enemy
+Assets/Scripts/UI/CampaignMapPresenter.cs,3116,campaignmappresenter.rewards,Rewards
+Assets/Scripts/UI/CampaignMapPresenter.cs,3175,campaignmappresenter.chapter_locked,CHAPTER LOCKED
+Assets/Scripts/UI/CampaignMapPresenter.cs,3175,campaignmappresenter.upgrade_gate,UPGRADE GATE
+Assets/Scripts/UI/CampaignMapPresenter.cs,3175,campaignmappresenter.launch_battle,LAUNCH BATTLE
+Assets/Scripts/UI/CampaignMapPresenter.cs,3176,campaignmappresenter.text,Text
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,174,campaignmappresenter_twolevel.label,Label
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,198,campaignmappresenter_twolevel.chapterbannerline,ChapterBannerLine
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,199,campaignmappresenter_twolevel.chapterbannername,ChapterBannerName
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,245,campaignmappresenter_twolevel.star_arc_plate,Star_Arc_Plate
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,252,campaignmappresenter_twolevel.cleared,CLEARED
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,252,campaignmappresenter_twolevel.playable,PLAYABLE
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,252,campaignmappresenter_twolevel.locked,LOCKED
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,256,campaignmappresenter_twolevel.bigstagelabelplate,BigStageLabelPlate_
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,256,campaignmappresenter_twolevel.campaign_chapterbanner_empty,Campaign_ChapterBanner_Empty
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,260,campaignmappresenter_twolevel.bigstagelabel,BigStageLabel_
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,260,campaignmappresenter_twolevel.stage,STAGE 
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,262,campaignmappresenter_twolevel.bigstagestate,BigStageState_
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,516,campaignmappresenter_twolevel.labelplate,LabelPlate
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,524,campaignmappresenter_twolevel.number,Number
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,542,campaignmappresenter_twolevel.text,Text
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,555,campaignmappresenter_twolevel.chapter,CHAPTER 
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,555,campaignmappresenter_twolevel.stage,  -  STAGE 
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,623,campaignmappresenter_twolevel.panelstate,PanelState
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,734,campaignmappresenter_twolevel.chapter_locked,CHAPTER LOCKED
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,734,campaignmappresenter_twolevel.upgrade_gate,UPGRADE GATE
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,734,campaignmappresenter_twolevel.play,PLAY
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,768,campaignmappresenter_twolevel.stagelabel,StageLabel
+Assets/Scripts/UI/CampaignMapPresenter.TwoLevel.cs,800,campaignmappresenter_twolevel.enter,ENTER
+Assets/Scripts/UI/CargoReviewKit.cs,10,cargoreviewkit.expeditionscreens3dv1,ExpeditionScreens3DV1
+Assets/Scripts/UI/CargoReviewKit.cs,61,cargoreviewkit.plaque_title_cargo,Plaque_Title_Cargo
+Assets/Scripts/UI/CargoReviewKit.cs,62,cargoreviewkit.titletext,TitleText
+Assets/Scripts/UI/CargoReviewKit.cs,62,cargoreviewkit.cargo,CARGO
+Assets/Scripts/UI/CargoReviewKit.cs,78,cargoreviewkit.row_convoy_normal,Row_Convoy_Normal
+Assets/Scripts/UI/CargoReviewKit.cs,79,cargoreviewkit.name,Name
+Assets/Scripts/UI/CargoReviewKit.cs,80,cargoreviewkit.escort,Escort_
+Assets/Scripts/UI/CargoReviewKit.cs,83,cargoreviewkit.count,Count
+Assets/Scripts/UI/CargoReviewKit.cs,85,cargoreviewkit.time,Time
+Assets/Scripts/UI/CargoReviewKit.cs,86,cargoreviewkit.amount,Amount
+Assets/Scripts/UI/CargoReviewKit.cs,89,cargoreviewkit.text,Text
+Assets/Scripts/UI/CargoReviewKit.cs,94,cargoreviewkit.panel_convoy_detail,Panel_Convoy_Detail
+Assets/Scripts/UI/CargoReviewKit.cs,95,cargoreviewkit.detailtitle,DetailTitle
+Assets/Scripts/UI/CargoReviewKit.cs,97,cargoreviewkit.detailtext,DetailText
+Assets/Scripts/UI/CargoReviewKit.cs,97,cargoreviewkit.escort_the_convoy_to_its_destination,Escort the convoy to its destination.
+Assets/Scripts/UI/CargoReviewKit.cs,98,cargoreviewkit.detailescort,DetailEscort_
+Assets/Scripts/UI/CargoReviewKit.cs,101,cargoreviewkit.detailcount,DetailCount
+Assets/Scripts/UI/CargoReviewKit.cs,103,cargoreviewkit.detailtime,DetailTime
+Assets/Scripts/UI/CargoReviewKit.cs,104,cargoreviewkit.detailamount,DetailAmount
+Assets/Scripts/UI/CargoReviewKit.cs,106,cargoreviewkit.scout,SCOUT
+Assets/Scripts/UI/CargoReviewKit.cs,106,cargoreviewkit.assign_and_dispatch,ASSIGN AND DISPATCH
+Assets/Scripts/UI/CargoReviewKit.cs,106,cargoreviewkit.claim,CLAIM
+Assets/Scripts/UI/CargoReviewKit.cs,120,cargoreviewkit.convoy_beta,CONVOY BETA
+Assets/Scripts/UI/ChatSocialPresenter.cs,106,chatsocialpresenter.send,SEND
+Assets/Scripts/UI/ChatSocialPresenter.cs,115,chatsocialpresenter.retry_safely,RETRY SAFELY
+Assets/Scripts/UI/ChatSocialPresenter.cs,119,chatsocialpresenter.chat_unavailable,Chat unavailable
+Assets/Scripts/UI/ChatSocialPresenter.cs,200,chatsocialpresenter.label,Label
+Assets/Scripts/UI/ChatSocialPresenter.cs,268,chatsocialpresenter.name,Name
+Assets/Scripts/UI/ChatSocialPresenter.cs,269,chatsocialpresenter.sub,Sub
+Assets/Scripts/UI/ChatSocialPresenter.cs,270,chatsocialpresenter.unread,Unread
+Assets/Scripts/UI/ChatSocialPresenter.cs,272,chatsocialpresenter.channeltitle,ChannelTitle
+Assets/Scripts/UI/ChatSocialPresenter.cs,273,chatsocialpresenter.channelsub,ChannelSub
+Assets/Scripts/UI/ChatSocialPresenter.cs,283,chatsocialpresenter.row_message_dark,Row_Message_Dark
+Assets/Scripts/UI/ChatSocialPresenter.cs,283,chatsocialpresenter.mailchat3dv1,MailChat3DV1
+Assets/Scripts/UI/ChatSocialPresenter.cs,288,chatsocialpresenter.time,Time
+Assets/Scripts/UI/ChatSocialPresenter.cs,289,chatsocialpresenter.text,Text
+Assets/Scripts/UI/ChatSocialPresenter.cs,292,chatsocialpresenter.bar_input_dark,Bar_Input_Dark
+Assets/Scripts/UI/ChatSocialPresenter.cs,293,chatsocialpresenter.hint,Hint
+Assets/Scripts/UI/ChatSocialPresenter.cs,293,chatsocialpresenter.type_a_message,Type a message...
+Assets/Scripts/UI/ChatSocialPresenter.cs,295,chatsocialpresenter.counter,Counter
+Assets/Scripts/UI/ChatSocialPresenter.cs,301,chatsocialpresenter.popover_report,Popover_Report
+Assets/Scripts/UI/ChatSocialPresenter.cs,302,chatsocialpresenter.label,Label_
+Assets/Scripts/UI/ChatSocialPresenter.cs,494,chatsocialpresenter.state,State
+Assets/Scripts/UI/ChatSocialPresenter.cs,590,chatsocialpresenter.composerinput,ComposerInput
+Assets/Scripts/UI/ChatSocialPresenter.cs,622,chatsocialpresenter.chat_sendbutton_empty,Chat_SendButton_Empty
+Assets/Scripts/UI/ChatSocialPresenter.cs,663,chatsocialpresenter.messagerowcount_messages,{_messageRowCount} messages
+Assets/Scripts/UI/ChatSocialPresenter.cs,675,chatsocialpresenter.broadcast,Broadcast
+Assets/Scripts/UI/ChatSocialPresenter.cs,675,chatsocialpresenter.system,System
+Assets/Scripts/UI/ChatSocialPresenter.cs,686,chatsocialpresenter.no_direct_messages_yet,No direct messages yet.
+Assets/Scripts/UI/ChatSocialPresenter.cs,687,chatsocialpresenter.read_only,Read-only
+Assets/Scripts/UI/ChatSocialPresenter.cs,707,chatsocialpresenter.selectedchannellabel_disposition,{_selectedChannelLabel}  ·  {disposition}
+Assets/Scripts/UI/ChatSocialPresenter.cs,750,chatsocialpresenter.u25b6,\u25B6
+Assets/Scripts/UI/ChatSocialPresenter.cs,926,chatsocialpresenter.meta,Meta
+Assets/Scripts/UI/ChatSocialPresenter.cs,936,chatsocialpresenter.body,Body
+Assets/Scripts/UI/ChatSocialPresenter.cs,970,chatsocialpresenter.demo_translation,DEMO translation
+Assets/Scripts/UI/ChatSocialPresenter.cs,970,chatsocialpresenter.demo_translation,DEMO translation: 
+Assets/Scripts/UI/ChatSocialPresenter.cs,1056,chatsocialpresenter.messages_sent_in_selectedchannellabel_ap,Messages sent in {_selectedChannelLabel} appear here.
+Assets/Scripts/UI/ChatSocialPresenter.cs,1067,chatsocialpresenter.messages_count_messages,{messages.Count} messages.
+Assets/Scripts/UI/ChatSocialPresenter.cs,1152,chatsocialpresenter.sent,Sent.
+Assets/Scripts/UI/CloudSaveUi.cs,21,cloudsaveui.sync_now,SYNC NOW
+Assets/Scripts/UI/CloudSaveUi.cs,167,cloudsaveui.status,Status
+Assets/Scripts/UI/CloudSaveUi.cs,168,cloudsaveui.result,Result
+Assets/Scripts/UI/CloudSaveUi.cs,168,cloudsaveui.changes_on_this_device_are_waiting_to_sy,Changes on this device are waiting to sync.
+Assets/Scripts/UI/CloudSaveUi.cs,169,cloudsaveui.btn_syncnow,Btn_SyncNow
+Assets/Scripts/UI/CloudSaveUi.cs,175,cloudsaveui.syncing,Syncing...
+Assets/Scripts/UI/CloudSaveUi.cs,207,cloudsaveui.hint,Hint
+Assets/Scripts/UI/CloudSaveUi.cs,224,cloudsaveui.title,Title_
+Assets/Scripts/UI/CloudSaveUi.cs,225,cloudsaveui.line,Line_
+Assets/Scripts/UI/CloudSaveUi.cs,226,cloudsaveui.played,Played_
+Assets/Scripts/UI/CloudSaveUi.cs,243,cloudsaveui.load_my_progress,LOAD MY PROGRESS
+Assets/Scripts/UI/CloudSaveUi.cs,244,cloudsaveui.keep_this_device,KEEP THIS DEVICE
+Assets/Scripts/UI/CloudSaveUi.cs,267,cloudsaveui.title_cloud,Title_Cloud
+Assets/Scripts/UI/CloudSaveUi.cs,267,cloudsaveui.cloud,CLOUD
+Assets/Scripts/UI/CloudSaveUi.cs,268,cloudsaveui.line_cloud,Line_Cloud
+Assets/Scripts/UI/CloudSaveUi.cs,269,cloudsaveui.played_cloud,Played_Cloud
+Assets/Scripts/UI/CloudSaveUi.cs,272,cloudsaveui.replaces,Replaces
+Assets/Scripts/UI/CloudSaveUi.cs,272,cloudsaveui.this_device_has_progress_too,This device has progress too (
+Assets/Scripts/UI/CloudSaveUi.cs,272,cloudsaveui.a_copy_is_kept_if_you_load_the_cloud,). A copy is kept if you load the cloud.
+Assets/Scripts/UI/CloudSaveUi.cs,274,cloudsaveui.btn_load,Btn_Load
+Assets/Scripts/UI/CloudSaveUi.cs,275,cloudsaveui.btn_keep,Btn_Keep
+Assets/Scripts/UI/CollectionPlayerCopy.cs,10,collectionplayercopy.forge_credit_lowers_up_to_percentlabel_c,Forge Credit lowers up to {PercentLabel(CollectionSchemaRules.ForgeCreditMaxRecipeFraction)} of one Evolution fee. It cannot replace the required card or Permit.
+Assets/Scripts/UI/CollectionPlayerCopy.cs,13,collectionplayercopy.dust_supports_a_matching_evolution_recip,Dust supports a matching Evolution recipe up to {PercentLabel(CollectionSchemaRules.DustMaxRecipeFraction)}. The right duplicate still matters.
+Assets/Scripts/UI/CollectionPlayerCopy.cs,22,collectionplayercopy.burn_is_unavailable_for_this_card_right_,Burn is unavailable for this card right now.
+Assets/Scripts/UI/CollectionPlayerCopy.cs,24,collectionplayercopy.evolution_is_unavailable_for_this_card_r,Evolution is unavailable for this card right now.
+Assets/Scripts/UI/CollectionPlayerCopy.cs,31,collectionplayercopy.forge_and_dust_trim_evolution_s_gold_cos,"Forge and Dust trim Evolution's Gold cost — up to {PercentLabel(CollectionSchemaRules.ForgeCreditMaxRecipeFraction)} Forge / {PercentLabel(CollectionSchemaRules.DustMaxRecipeFraction)} Dust, not a shortcut around it."
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,111,collectionpresenter_cards3d.header_title,Header_Title
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,111,collectionpresenter_cards3d.cards,CARDS
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,124,collectionpresenter_cards3d.badge_level_ring,Badge_Level_Ring
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,139,collectionpresenter_cards3d.skill_row,Skill_Row
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,150,collectionpresenter_cards3d.chipsearch,ChipSearch
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,150,collectionpresenter_cards3d.chip_search,Chip_Search
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,160,collectionpresenter_cards3d.header_title_evolution,Header_Title_Evolution
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,160,collectionpresenter_cards3d.evolution,EVOLUTION
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,165,collectionpresenter_cards3d.row_delta_current,Row_Delta_Current
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,167,collectionpresenter_cards3d.row_delta_next,Row_Delta_Next
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,192,collectionpresenter_cards3d.panel_requirements,Panel_Requirements
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,212,collectionpresenter_cards3d.evolution_button_gold,Evolution_Button_Gold
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,212,collectionpresenter_cards3d.evolve,EVOLVE
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,234,collectionpresenter_cards3d.frame_rarity4_sapphire,Frame_Rarity4_Sapphire
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,292,collectionpresenter_cards3d.filter,Filter
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,293,collectionpresenter_cards3d.search,Search
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,294,collectionpresenter_cards3d.a_z,A-Z
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,294,collectionpresenter_cards3d.rarity,Rarity
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,294,collectionpresenter_cards3d.sort,Sort
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,311,collectionpresenter_cards3d.cost,   -   Cost 
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,312,collectionpresenter_cards3d.atk,ATK  
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,312,collectionpresenter_cards3d.hp,HP  
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,312,collectionpresenter_cards3d.cost,Cost 
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,324,collectionpresenter_cards3d.atk,ATK 
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,324,collectionpresenter_cards3d.hp,  HP 
+Assets/Scripts/UI/CollectionPresenter.Cards3D.cs,333,collectionpresenter_cards3d.step,STEP 
+Assets/Scripts/UI/CollectionPresenter.cs,163,collectionpresenter.title,Title
+Assets/Scripts/UI/CollectionPresenter.cs,163,collectionpresenter.card_collection,CARD COLLECTION
+Assets/Scripts/UI/CollectionPresenter.cs,187,collectionpresenter.ownedcount,OwnedCount
+Assets/Scripts/UI/CollectionPresenter.cs,187,collectionpresenter.owned_0,Owned: 0
+Assets/Scripts/UI/CollectionPresenter.cs,390,collectionpresenter.detailtitle,DetailTitle
+Assets/Scripts/UI/CollectionPresenter.cs,409,collectionpresenter.detailbody,DetailBody
+Assets/Scripts/UI/CollectionPresenter.cs,409,collectionpresenter.tap_any_owned_card_in_the_grid_to_inspec,Tap any owned card in the grid to inspect details.
+Assets/Scripts/UI/CollectionPresenter.cs,425,collectionpresenter.evolutioninfo,EvolutionInfo
+Assets/Scripts/UI/CollectionPresenter.cs,432,collectionpresenter.detailstatus,DetailStatus
+Assets/Scripts/UI/CollectionPresenter.cs,476,collectionpresenter.cost,Cost 
+Assets/Scripts/UI/CollectionPresenter.cs,487,collectionpresenter.opendeckbuilderbutton,OpenDeckBuilderButton
+Assets/Scripts/UI/CollectionPresenter.cs,487,collectionpresenter.open_deck_builder,OPEN DECK BUILDER
+Assets/Scripts/UI/CollectionPresenter.cs,495,collectionpresenter.deck,DECK
+Assets/Scripts/UI/CollectionPresenter.cs,837,collectionpresenter.label,Label
+Assets/Scripts/UI/CollectionPresenter.cs,878,collectionpresenter.layerstate,LayerState
+Assets/Scripts/UI/CollectionPresenter.cs,878,collectionpresenter.evo_evolutionstepof_card_cardid,Evo {EvolutionStepOf(card.CardId)}
+Assets/Scripts/UI/CollectionPresenter.cs,884,collectionpresenter.layertype,LayerType
+Assets/Scripts/UI/CollectionPresenter.cs,892,collectionpresenter.indeckbadge,InDeckBadge
+Assets/Scripts/UI/CollectionPresenter.cs,892,collectionpresenter.in_deck,IN DECK
+Assets/Scripts/UI/CollectionPresenter.cs,1071,collectionpresenter.evolve_max_step,Evolve (max step)
+Assets/Scripts/UI/CollectionPresenter.cs,1339,collectionpresenter.owned_allcards_count,Owned: {_allCards.Count}
+Assets/Scripts/UI/CollectionPresenter.cs,1350,collectionpresenter.searchfield,SearchField
+Assets/Scripts/UI/CollectionPresenter.cs,1382,collectionpresenter.search_owned_cards,Search owned cards...
+Assets/Scripts/UI/CollectionPresenter.cs,1598,collectionpresenter.text,Text
+Assets/Scripts/UI/ComplianceKit.cs,23,compliancekit.card_consent_frame,Card_Consent_Frame
+Assets/Scripts/UI/ComplianceKit.cs,36,compliancekit.steps_dots_4,Steps_Dots_4
+Assets/Scripts/UI/ComplianceModals.cs,34,compliancemodals.analytics_how_the_game_is_used,Analytics: how the game is used
+Assets/Scripts/UI/ComplianceModals.cs,35,compliancemodals.crash_reports_when_the_game_fails,Crash reports: when the game fails
+Assets/Scripts/UI/ComplianceModals.cs,56,compliancemodals.body,Body
+Assets/Scripts/UI/ComplianceModals.cs,84,compliancemodals.title,Title_
+Assets/Scripts/UI/ComplianceModals.cs,85,compliancemodals.text,Text_
+Assets/Scripts/UI/ComplianceModals.cs,144,compliancemodals.covers,Covers
+Assets/Scripts/UI/ComplianceModals.cs,144,compliancemodals.n,\n
+Assets/Scripts/UI/ComplianceModals.cs,145,compliancemodals.retained,Retained
+Assets/Scripts/UI/ComplianceModals.cs,147,compliancemodals.grace,Grace
+Assets/Scripts/UI/ComplianceModals.cs,147,compliancemodals.you_have,You have 
+Assets/Scripts/UI/ComplianceModals.cs,147,compliancemodals.days_to_cancel_before_this_becomes_perma, days to cancel before this becomes permanent.
+Assets/Scripts/UI/ComplianceModals.cs,157,compliancemodals.why,Why
+Assets/Scripts/UI/ComplianceModals.cs,157,compliancemodals.confirm_it_is_you_before_we_continue_sig,Confirm it is you before we continue. Sign in again with 
+Assets/Scripts/UI/ComplianceModals.cs,158,compliancemodals.status,Status
+Assets/Scripts/UI/ComplianceModals.cs,179,compliancemodals.type,Type
+Assets/Scripts/UI/ComplianceModals.cs,179,compliancemodals.type,Type 
+Assets/Scripts/UI/ComplianceModals.cs,179,compliancemodals.to_confirm_this_cannot_be_undone, to confirm. This cannot be undone.
+Assets/Scripts/UI/ComplianceModals.cs,180,compliancemodals.typedfield,TypedField
+Assets/Scripts/UI/ComplianceModals.cs,213,compliancemodals.pending,Pending
+Assets/Scripts/UI/ComplianceModals.cs,223,compliancemodals.result,Result
+Assets/Scripts/UI/ComplianceModals.cs,224,compliancemodals.next,Next
+Assets/Scripts/UI/ComplianceModals.cs,280,compliancemodals.reference,Reference
+Assets/Scripts/UI/ComplianceModals.cs,280,compliancemodals.reference,Reference: 
+Assets/Scripts/UI/ComplianceModals.cs,312,compliancemodals.btn,Btn_
+Assets/Scripts/UI/ComplianceModals.cs,319,compliancemodals.about,About
+Assets/Scripts/UI/ComplianceModals.cs,320,compliancemodals.build,Build
+Assets/Scripts/UI/DailyLoginClaimMoment.cs,71,dailyloginclaimmoment.modal_frame,Modal_Frame
+Assets/Scripts/UI/DailyLoginClaimMoment.cs,73,dailyloginclaimmoment.title,Title
+Assets/Scripts/UI/DailyLoginClaimMoment.cs,73,dailyloginclaimmoment.reward_claimed,REWARD CLAIMED
+Assets/Scripts/UI/DailyLoginClaimMoment.cs,81,dailyloginclaimmoment.hint,Hint
+Assets/Scripts/UI/DailyLoginClaimMoment.cs,81,dailyloginclaimmoment.tap_to_continue,Tap to continue
+Assets/Scripts/UI/DailyLoginClaimMoment.cs,115,dailyloginclaimmoment.rewardamount,RewardAmount_
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,66,dailyloginquestspresenter.text,Text
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,66,dailyloginquestspresenter.expedition_permit,EXPEDITION PERMIT
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,457,dailyloginquestspresenter.resetclock,ResetClock
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,482,dailyloginquestspresenter.header,Header
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,482,dailyloginquestspresenter.daily_login,DAILY LOGIN
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,491,dailyloginquestspresenter.streaklabel,StreakLabel
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,491,dailyloginquestspresenter.streak,STREAK
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,559,dailyloginquestspresenter.dayindex,DayIndex
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,559,dailyloginquestspresenter.day_i_1,Day {i + 1}
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,573,dailyloginquestspresenter.rewardamount,RewardAmount
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,604,dailyloginquestspresenter.streakstatus,StreakStatus
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,627,dailyloginquestspresenter.daily_quests,DAILY QUESTS
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,668,dailyloginquestspresenter.questcopy,QuestCopy
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,704,dailyloginquestspresenter.progresscopy,ProgressCopy
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,726,dailyloginquestspresenter.claim,CLAIM
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,767,dailyloginquestspresenter.gold_g_marker,{gold}g{marker}
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,780,dailyloginquestspresenter.quest_title_state,{quest.Title} — {state}
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,783,dailyloginquestspresenter.quest_progress_quest_target,{quest.Progress} / {quest.Target}
+Assets/Scripts/UI/DailyLoginQuestsPresenter.cs,796,dailyloginquestspresenter.claimed,CLAIMED
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,61,dailyloginquestspresenter_kit.resetclock,ResetClock
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,67,dailyloginquestspresenter_kit.header,Header
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,67,dailyloginquestspresenter_kit.quests,QUESTS
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,71,dailyloginquestspresenter_kit.streakstatus,StreakStatus
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,78,dailyloginquestspresenter_kit.logincaption,LoginCaption
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,78,dailyloginquestspresenter_kit.daily_login_rewards,DAILY LOGIN REWARDS
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,79,dailyloginquestspresenter_kit.logincaptionsub,LoginCaptionSub
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,79,dailyloginquestspresenter_kit.log_in_each_day_to_claim_special_rewards,Log in each day to claim special rewards
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,108,dailyloginquestspresenter_kit.panel_quests_frame,Panel_Quests_Frame
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,244,dailyloginquestspresenter_kit.claimed,CLAIMED
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,244,dailyloginquestspresenter_kit.today,TODAY
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,244,dailyloginquestspresenter_kit.locked,LOCKED
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,264,dailyloginquestspresenter_kit.claim,CLAIM
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,293,dailyloginquestspresenter_kit.row_quest_blank_normal,Row_Quest_Blank_Normal
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,304,dailyloginquestspresenter_kit.questcopy,QuestCopy
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,304,dailyloginquestspresenter_kit.quest_i_1,Quest {i + 1}
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,322,dailyloginquestspresenter_kit.progresscopy,ProgressCopy
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,330,dailyloginquestspresenter_kit.rewardamount,RewardAmount
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,352,dailyloginquestspresenter_kit.text,Text
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,358,dailyloginquestspresenter_kit.claimidlelabel,ClaimIdleLabel
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,378,dailyloginquestspresenter_kit.rewardamount,RewardAmount_
+Assets/Scripts/UI/DailyLoginQuestsPresenter.Kit.cs,401,dailyloginquestspresenter_kit.qs_questrow_plate_full,QS_QuestRow_Plate_Full
+Assets/Scripts/UI/DeckBuilderPresenter.Cards3D.cs,66,deckbuilderpresenter_cards3d.deck_1,DECK 1
+Assets/Scripts/UI/DeckBuilderPresenter.Cards3D.cs,67,deckbuilderpresenter_cards3d.deck_2,DECK 2
+Assets/Scripts/UI/DeckBuilderPresenter.Cards3D.cs,68,deckbuilderpresenter_cards3d.deck_3,DECK 3
+Assets/Scripts/UI/DeckBuilderPresenter.Cards3D.cs,127,deckbuilderpresenter_cards3d.active_deck,ACTIVE DECK
+Assets/Scripts/UI/DeckBuilderPresenter.cs,305,deckbuilderpresenter.title,Title
+Assets/Scripts/UI/DeckBuilderPresenter.cs,305,deckbuilderpresenter.deck_builder,DECK BUILDER
+Assets/Scripts/UI/DeckBuilderPresenter.cs,310,deckbuilderpresenter.counter,Counter
+Assets/Scripts/UI/DeckBuilderPresenter.cs,502,deckbuilderpresenter.panel_hero,Panel_Hero
+Assets/Scripts/UI/DeckBuilderPresenter.cs,525,deckbuilderpresenter.panel_synergy,Panel_Synergy
+Assets/Scripts/UI/DeckBuilderPresenter.cs,535,deckbuilderpresenter.bar_tab_highlight,Bar_Tab_Highlight
+Assets/Scripts/UI/DeckBuilderPresenter.cs,551,deckbuilderpresenter.tray_hand_13,Tray_Hand_13
+Assets/Scripts/UI/DeckBuilderPresenter.cs,677,deckbuilderpresenter.header,Header
+Assets/Scripts/UI/DeckBuilderPresenter.cs,677,deckbuilderpresenter.owned_cards,OWNED CARDS
+Assets/Scripts/UI/DeckBuilderPresenter.cs,729,deckbuilderpresenter.emptystate,EmptyState
+Assets/Scripts/UI/DeckBuilderPresenter.cs,729,deckbuilderpresenter.no_owned_cards_available,No owned cards available.
+Assets/Scripts/UI/DeckBuilderPresenter.cs,746,deckbuilderpresenter.active_deck,ACTIVE DECK
+Assets/Scripts/UI/DeckBuilderPresenter.cs,793,deckbuilderpresenter.emptydeckstate,EmptyDeckState
+Assets/Scripts/UI/DeckBuilderPresenter.cs,793,deckbuilderpresenter.no_cards_in_the_deck_yet_tap_an_owned_ca,No cards in the deck yet. Tap an owned card to add it.
+Assets/Scripts/UI/DeckBuilderPresenter.cs,871,deckbuilderpresenter.average_cost_avg_0_0,Average cost {avg:0.0}
+Assets/Scripts/UI/DeckBuilderPresenter.cs,875,deckbuilderpresenter.cards,Cards 
+Assets/Scripts/UI/DeckBuilderPresenter.cs,875,deckbuilderpresenter.avg_cost,Avg cost 
+Assets/Scripts/UI/DeckBuilderPresenter.cs,875,deckbuilderpresenter.atk,ATK 
+Assets/Scripts/UI/DeckBuilderPresenter.cs,875,deckbuilderpresenter.hp,  HP 
+Assets/Scripts/UI/DeckBuilderPresenter.cs,901,deckbuilderpresenter.costlabel,CostLabel_
+Assets/Scripts/UI/DeckBuilderPresenter.cs,940,deckbuilderpresenter.btn_recommended,Btn_Recommended
+Assets/Scripts/UI/DeckBuilderPresenter.cs,940,deckbuilderpresenter.auto_fill_by_stats,AUTO-FILL BY STATS
+Assets/Scripts/UI/DeckBuilderPresenter.cs,946,deckbuilderpresenter.btn_confirm,Btn_Confirm
+Assets/Scripts/UI/DeckBuilderPresenter.cs,946,deckbuilderpresenter.confirm_save_deck,CONFIRM / SAVE DECK
+Assets/Scripts/UI/DeckBuilderPresenter.cs,1088,deckbuilderpresenter.deck_color_ffd700_activedeck_count_decks,Deck: <color=#FFD700>{activeDeck.Count}/{deckSizeLimit}</color> Cards
+Assets/Scripts/UI/DeckBuilderPresenter.cs,1466,deckbuilderpresenter.text,Text
+Assets/Scripts/UI/DeckShellKit.cs,212,deckshellkit.nameplate_normal,NamePlate_Normal
+Assets/Scripts/UI/DeckShellKit.cs,445,deckshellkit.label,Label
+Assets/Scripts/UI/DeleteAccountFlow.cs,79,deleteaccountflow.steptitle,StepTitle
+Assets/Scripts/UI/DeleteAccountFlow.cs,86,deleteaccountflow.intro,Intro
+Assets/Scripts/UI/DeleteAccountFlow.cs,86,deleteaccountflow.this_will_permanently_delete_your_accoun,This will permanently delete your account and all associated data.
+Assets/Scripts/UI/DeleteAccountFlow.cs,87,deleteaccountflow.covers,Covers
+Assets/Scripts/UI/DeleteAccountFlow.cs,88,deleteaccountflow.retained,Retained
+Assets/Scripts/UI/DeleteAccountFlow.cs,89,deleteaccountflow.warning,Warning
+Assets/Scripts/UI/DeleteAccountFlow.cs,89,deleteaccountflow.this_action_cannot_be_undone,This action cannot be undone.
+Assets/Scripts/UI/DeleteAccountFlow.cs,94,deleteaccountflow.to_confirm_type_the_phrase_below_exactly,"To confirm, type the phrase below exactly as shown."
+Assets/Scripts/UI/DeleteAccountFlow.cs,95,deleteaccountflow.phrase,Phrase
+Assets/Scripts/UI/DeleteAccountFlow.cs,96,deleteaccountflow.phrasefield,PhraseField
+Assets/Scripts/UI/DeleteAccountFlow.cs,96,deleteaccountflow.type_the_phrase_here,Type the phrase here
+Assets/Scripts/UI/DeleteAccountFlow.cs,99,deleteaccountflow.status,Status
+Assets/Scripts/UI/DeleteAccountFlow.cs,104,deleteaccountflow.requested,Requested
+Assets/Scripts/UI/DeleteAccountFlow.cs,108,deleteaccountflow.inprogress,InProgress
+Assets/Scripts/UI/EmpireBasePlates.cs,224,empirebaseplates.medallion_empty,Medallion_Empty
+Assets/Scripts/UI/EmpireBasePlates.cs,231,empirebaseplates.plate_building,Plate_Building
+Assets/Scripts/UI/EmpireBasePlates.cs,259,empirebaseplates.chip_timer,Chip_Timer
+Assets/Scripts/UI/EmpireBasePlates.cs,341,empirebaseplates.value,Value
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,625,empirebuildingdetailpresenter.label,Label
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,761,empirebuildingdetailpresenter.buildingname,BuildingName
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,761,empirebuildingdetailpresenter.header_buildingname,Header_BuildingName
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,765,empirebuildingdetailpresenter.frame_sidesheet,Frame_SideSheet
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,772,empirebuildingdetailpresenter.buildinglevel,BuildingLevel
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,772,empirebuildingdetailpresenter.stack_rows5,Stack_Rows5
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,775,empirebuildingdetailpresenter.upgradecost,UpgradeCost
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,801,empirebuildingdetailpresenter.currentbenefit,CurrentBenefit
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,803,empirebuildingdetailpresenter.duration,Duration
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,803,empirebuildingdetailpresenter.ready,READY
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,806,empirebuildingdetailpresenter.prerequisites,Prerequisites
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,806,empirebuildingdetailpresenter.none,None
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,823,empirebuildingdetailpresenter.lv_quote_currentlevel_lv_quote_targetlev,Lv {quote.CurrentLevel} > Lv {quote.TargetLevel}
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,837,empirebuildingdetailpresenter.button_upgrade_clear_normal,Button_Upgrade_Clear_Normal
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,838,empirebuildingdetailpresenter.actionlabel,ActionLabel
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,875,empirebuildingdetailpresenter.tablabel,TabLabel
+Assets/Scripts/UI/EmpireBuildingDetailPresenter.cs,887,empirebuildingdetailpresenter.nothing_ready_to_claim,Nothing ready to claim.
+Assets/Scripts/UI/EmpireChapterPanel.cs,28,empirechapterpanel.collect_progress_reward,Collect Progress Reward
+Assets/Scripts/UI/EmpireChapterPanel.cs,29,empirechapterpanel.campaign_reward_ready_collect,Campaign Reward Ready - Collect
+Assets/Scripts/UI/EmpireChapterPanel.cs,30,empirechapterpanel.progress_complete_continue,Progress Complete - Continue
+Assets/Scripts/UI/EmpireChapterPanel.cs,169,empirechapterpanel.label,Label
+Assets/Scripts/UI/EmpireChapterPanel.cs,188,empirechapterpanel.title,Title
+Assets/Scripts/UI/EmpireChapterPanel.cs,194,empirechapterpanel.gobutton,GoButton
+Assets/Scripts/UI/EmpireChapterPanel.cs,195,empirechapterpanel.collectbutton,CollectButton
+Assets/Scripts/UI/EmpireChapterPanel.cs,196,empirechapterpanel.noextrareward,NoExtraReward
+Assets/Scripts/UI/EmpireChapterPanel.cs,235,empirechapterpanel.v,v 
+Assets/Scripts/UI/EmpireChapterPanel.cs,235,empirechapterpanel.of, of 
+Assets/Scripts/UI/EmpireChapterPanel.cs,235,empirechapterpanel.done, done
+Assets/Scripts/UI/EmpireChapterPanel.cs,244,empirechapterpanel.done,Done_
+Assets/Scripts/UI/EmpireCopyD112.cs,11,empirecopyd112.building_lv_level,{building} Lv {level}
+Assets/Scripts/UI/EmpireCopyD112.cs,29,empirecopyd112.raises_this_building_s_level_it_has_no_o,Raises this building's level. It has no other effect yet.
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,114,empireexpeditionpresenter.title,Title
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,114,empireexpeditionpresenter.empire_expedition,EMPIRE EXPEDITION
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,121,empireexpeditionpresenter.dailycap,DailyCap
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,121,empireexpeditionpresenter.clears_today_0_3_cost_10_stamina,CLEARS TODAY: 0 / 3    COST: 10 STAMINA
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,144,empireexpeditionpresenter.guildbonusline,GuildBonusLine
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,156,empireexpeditionpresenter.statusline,StatusLine
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,315,empireexpeditionpresenter.difficulty,Difficulty
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,315,empireexpeditionpresenter.difficulty,DIFFICULTY 
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,319,empireexpeditionpresenter.duration,Duration
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,319,empireexpeditionpresenter.instant_clear,INSTANT CLEAR
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,323,empireexpeditionpresenter.goldreward,GoldReward
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,323,empireexpeditionpresenter.gold,GOLD  
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,324,empireexpeditionpresenter.materialsreward,MaterialsReward
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,324,empireexpeditionpresenter.materials,MATERIALS  
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,343,empireexpeditionpresenter.hint,Hint
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,343,empireexpeditionpresenter.clear,CLEAR
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,349,empireexpeditionpresenter.cost,Cost
+Assets/Scripts/UI/EmpireExpeditionPresenter.cs,349,empireexpeditionpresenter.10_stamina,10 STAMINA
+Assets/Scripts/UI/EmpireHomeChrome.cs,184,empirehomechrome.role,Role
+Assets/Scripts/UI/EmpireHomeChrome.cs,198,empirehomechrome.value,Value_
+Assets/Scripts/UI/EmpireHomeChrome.cs,204,empirehomechrome.strip_resources_wide,Strip_Resources_Wide
+Assets/Scripts/UI/EmpireHomeChrome.cs,204,empirehomechrome.staminanext,StaminaNext
+Assets/Scripts/UI/EmpireHomeChrome.cs,211,empirehomechrome.reviewbuildtag,ReviewBuildTag
+Assets/Scripts/UI/EmpireHomeChrome.cs,218,empirehomechrome.quests,QUESTS
+Assets/Scripts/UI/EmpireHomeChrome.cs,218,empirehomechrome.events,EVENTS
+Assets/Scripts/UI/EmpireHomeChrome.cs,218,empirehomechrome.shop,SHOP
+Assets/Scripts/UI/EmpireHomeChrome.cs,225,empirehomechrome.railicon,RailIcon_
+Assets/Scripts/UI/EmpireHomeChrome.cs,226,empirehomechrome.label,Label_
+Assets/Scripts/UI/EmpireHomeChrome.cs,226,empirehomechrome.rail_left_body,Rail_Left_Body
+Assets/Scripts/UI/EmpireHomeChrome.cs,229,empirehomechrome.railhit,RailHit_
+Assets/Scripts/UI/EmpireHomeChrome.cs,230,empirehomechrome.count_quests,Count_QUESTS
+Assets/Scripts/UI/EmpireHomeChrome.cs,235,empirehomechrome.label_worldmap,Label_WORLDMAP
+Assets/Scripts/UI/EmpireHomeChrome.cs,235,empirehomechrome.world_map,WORLD MAP
+Assets/Scripts/UI/EmpireHomeChrome.cs,241,empirehomechrome.menubutton,MenuButton
+Assets/Scripts/UI/EmpireHomeChrome.cs,241,empirehomechrome.menu,MENU
+Assets/Scripts/UI/EmpireHomeChrome.cs,251,empirehomechrome.story,STORY
+Assets/Scripts/UI/EmpireHomeChrome.cs,251,empirehomechrome.cards,CARDS
+Assets/Scripts/UI/EmpireHomeChrome.cs,251,empirehomechrome.vanguard,VANGUARD
+Assets/Scripts/UI/EmpireHomeChrome.cs,251,empirehomechrome.spells,SPELLS
+Assets/Scripts/UI/EmpireHomeChrome.cs,297,empirehomechrome.orb_build_big,Orb_Build_Big
+Assets/Scripts/UI/EmpireHomeChrome.cs,300,empirehomechrome.label,Label
+Assets/Scripts/UI/EmpireHomeChrome.cs,302,empirehomechrome.build,BUILD
+Assets/Scripts/UI/EmpireHomeChrome.cs,337,empirehomechrome.done,DONE
+Assets/Scripts/UI/EmpireHomeChrome.cs,347,empirehomechrome.profile_ring_plate,Profile_Ring_Plate
+Assets/Scripts/UI/EmpireHomeChrome.cs,354,empirehomechrome.avatar_l,Avatar L
+Assets/Scripts/UI/EmpireHomeChrome.cs,355,empirehomechrome.avatar_l,  ·  Avatar L
+Assets/Scripts/UI/EmpireHomeChrome.cs,362,empirehomechrome.1_in,+1 in 
+Assets/Scripts/UI/EmpireLivingSceneView.cs,567,empirelivingsceneview.done,DONE
+Assets/Scripts/UI/EmpireLivingSceneView.cs,567,empirelivingsceneview.build,BUILD
+Assets/Scripts/UI/EmpireLivingSceneView.cs,647,empirelivingsceneview.label,Label
+Assets/Scripts/UI/EmpireLivingSceneView.cs,655,empirelivingsceneview.btn_buildmode,Btn_BuildMode
+Assets/Scripts/UI/EmpirePresenter.cs,164,empirepresenter.label,Label
+Assets/Scripts/UI/EmpirePresenter.cs,164,empirepresenter.debug,DEBUG
+Assets/Scripts/UI/EmpirePresenter.cs,380,empirepresenter.title,Title
+Assets/Scripts/UI/EmpirePresenter.cs,380,empirepresenter.empire,EMPIRE
+Assets/Scripts/UI/EmpirePresenter.cs,391,empirepresenter.avatarsummary,AvatarSummary
+Assets/Scripts/UI/EmpirePresenter.cs,391,empirepresenter.avatar_l1,Avatar L1
+Assets/Scripts/UI/EmpirePresenter.cs,436,empirepresenter.actionlabel,ActionLabel
+Assets/Scripts/UI/EmpirePresenter.cs,436,empirepresenter.avatar,AVATAR
+Assets/Scripts/UI/EmpirePresenter.cs,484,empirepresenter.resourcelabel,ResourceLabel
+Assets/Scripts/UI/EmpirePresenter.cs,599,empirepresenter.empiresubtitle,EmpireSubtitle
+Assets/Scripts/UI/EmpirePresenter.cs,637,empirepresenter.empirestatus,EmpireStatus
+Assets/Scripts/UI/EmpirePresenter.cs,666,empirepresenter.activeprojectdetail,ActiveProjectDetail
+Assets/Scripts/UI/EmpirePresenter.cs,677,empirepresenter.empiremessage,EmpireMessage
+Assets/Scripts/UI/EmpirePresenter.cs,867,empirepresenter.nlevel,\nLEVEL 
+Assets/Scripts/UI/EmpirePresenter.cs,910,empirepresenter.empire_data_unavailable,Empire data unavailable.
+Assets/Scripts/UI/EmpirePresenter.cs,985,empirepresenter.n,\n
+Assets/Scripts/UI/EmpirePresenter.cs,988,empirepresenter.queue_empty,QUEUE · empty · 
+Assets/Scripts/UI/EmpirePresenter.cs,1168,empirepresenter.avatar_unavailable,Avatar unavailable
+Assets/Scripts/UI/EmpirePresenter.cs,1290,empirepresenter.legacyruntime_ttf,LegacyRuntime.ttf
+Assets/Scripts/UI/EmpirePresenter.cs,1290,empirepresenter.upgrade_the_gate_to_open_this_chapter,Upgrade the Gate to open this chapter
+Assets/Scripts/UI/EmpirePresenter.cs,1558,empirepresenter.glyph,Glyph
+Assets/Scripts/UI/EmpirePresenter.cs,1580,empirepresenter.markerlabel,MarkerLabel
+Assets/Scripts/UI/EmpirePresenter.cs,1586,empirepresenter.name,Name
+Assets/Scripts/UI/EmpirePresenter.cs,2000,empirepresenter.welltext_materials,WellText_Materials
+Assets/Scripts/UI/EmpirePresenter.cs,2001,empirepresenter.welltext_gold,WellText_Gold
+Assets/Scripts/UI/EmpirePresenter.cs,2086,empirepresenter.materials,Materials  
+Assets/Scripts/UI/EmpirePresenter.cs,2087,empirepresenter.gold,Gold  
+Assets/Scripts/UI/EmpirePresenter.cs,2223,empirepresenter.goldhaveneed,GoldHaveNeed
+Assets/Scripts/UI/EmpirePresenter.cs,2229,empirepresenter.materialshaveneed,MaterialsHaveNeed
+Assets/Scripts/UI/EmpirePresenter.cs,2251,empirepresenter.level,Level
+Assets/Scripts/UI/EmpirePresenter.cs,2269,empirepresenter.timer,Timer
+Assets/Scripts/UI/EmpirePresenter.cs,2516,empirepresenter.rowsummary,RowSummary
+Assets/Scripts/UI/EventsPresenter.cs,56,eventspresenter.title,Title
+Assets/Scripts/UI/EventsPresenter.cs,56,eventspresenter.events,EVENTS
+Assets/Scripts/UI/EventsPresenter.cs,69,eventspresenter.battle_pass,BATTLE PASS
+Assets/Scripts/UI/EventsPresenter.cs,78,eventspresenter.eventname,EventName
+Assets/Scripts/UI/EventsPresenter.cs,79,eventspresenter.eventcard,EventCard
+Assets/Scripts/UI/EventsPresenter.cs,80,eventspresenter.events_bp_titleplate_heroname,Events_BP_TitlePlate_HeroName
+Assets/Scripts/UI/EventsPresenter.cs,85,eventspresenter.eventcountdown,EventCountdown
+Assets/Scripts/UI/EventsPresenter.cs,86,eventspresenter.eventtimerplate,EventTimerPlate
+Assets/Scripts/UI/EventsPresenter.cs,87,eventspresenter.events_ev_endsin_plate_timer,Events_EV_EndsIn_Plate_Timer
+Assets/Scripts/UI/EventsPresenter.cs,94,eventspresenter.battlepassname,BattlePassName
+Assets/Scripts/UI/EventsPresenter.cs,95,eventspresenter.battlepasssubtitle,BattlePassSubtitle
+Assets/Scripts/UI/EventsPresenter.cs,95,eventspresenter.tiers_quests_and_rewards,"Tiers, quests and rewards"
+Assets/Scripts/UI/EventsPresenter.cs,101,eventspresenter.xplabel,XpLabel
+Assets/Scripts/UI/EventsPresenter.cs,101,eventspresenter.season_xp,SEASON XP
+Assets/Scripts/UI/EventsPresenter.cs,104,eventspresenter.xpvalues,XpValues
+Assets/Scripts/UI/EventsPresenter.cs,109,eventspresenter.nextreward,NextReward
+Assets/Scripts/UI/EventsPresenter.cs,109,eventspresenter.free_tiers_claimed_claimed_tiers,Free tiers claimed: {claimed} / {tiers}
+Assets/Scripts/UI/EventsPresenter.cs,110,eventspresenter.nextrewardline,NextRewardLine
+Assets/Scripts/UI/EventsPresenter.cs,122,eventspresenter.text,Text
+Assets/Scripts/UI/EventsPresenter.cs,122,eventspresenter.open_battle_pass,OPEN BATTLE PASS
+Assets/Scripts/UI/EventsPresenter.cs,128,eventspresenter.seasontitle,SeasonTitle
+Assets/Scripts/UI/EventsPresenter.cs,128,eventspresenter.season,SEASON
+Assets/Scripts/UI/EventsPresenter.cs,129,eventspresenter.seasonlength,SeasonLength
+Assets/Scripts/UI/EventsPresenter.cs,132,eventspresenter.seasongrace,SeasonGrace
+Assets/Scripts/UI/EventsPresenter.cs,132,eventspresenter.tiers_can_be_claimed_for_grace_days_afte,Tiers can be claimed for {grace} days after the season ends.
+Assets/Scripts/UI/EventsPresenter.cs,135,eventspresenter.seasonreset,SeasonReset
+Assets/Scripts/UI/EventsPresenter.cs,136,eventspresenter.seasoncard,SeasonCard
+Assets/Scripts/UI/EventsPresenter.cs,137,eventspresenter.events_bp_unlockpremium_wingplate_season,Events_BP_UnlockPremium_WingPlate_Season
+Assets/Scripts/UI/EventsPresenter.cs,172,eventspresenter.moonlit_festival,MOONLIT FESTIVAL
+Assets/Scripts/UI/EventsPresenter.cs,173,eventspresenter.eventtag,EventTag
+Assets/Scripts/UI/EventsPresenter.cs,173,eventspresenter.light_together_higher_forever,LIGHT TOGETHER   *   HIGHER FOREVER
+Assets/Scripts/UI/EventsPresenter.cs,175,eventspresenter.ev_endsin_plate_empty,EV_EndsIn_Plate_Empty
+Assets/Scripts/UI/EventsPresenter.cs,176,eventspresenter.timer,Timer
+Assets/Scripts/UI/EventsPresenter.cs,176,eventspresenter.ends_in,ENDS IN 
+Assets/Scripts/UI/EventsPresenter.cs,176,eventspresenter.12d_6h,12D 6H
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.claim,CLAIM
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.ev_rewardtile_claimbutton_empty,EV_RewardTile_ClaimButton_Empty
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.available,AVAILABLE
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.ev_rewardtile_label_available_empty,EV_RewardTile_Label_Available_Empty
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.locked,LOCKED
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.ev_rewardtile_label_locked_empty,EV_RewardTile_Label_Locked_Empty
+Assets/Scripts/UI/EventsPresenter.cs,188,eventspresenter.ev_rewardtile_label_claimed_empty,EV_RewardTile_Label_Claimed_Empty
+Assets/Scripts/UI/EventsPresenter.cs,189,eventspresenter.rewardlabel,RewardLabel_
+Assets/Scripts/UI/EventsPresenter.cs,189,eventspresenter.eventsv3_3dv1,EventsV3_3DV1
+Assets/Scripts/UI/EventsPresenter.cs,191,eventspresenter.state,State
+Assets/Scripts/UI/EventsPresenter.cs,193,eventspresenter.ev_stepdiamond_empty,EV_StepDiamond_Empty
+Assets/Scripts/UI/EventsPresenter.cs,200,eventspresenter.passtitle,PassTitle
+Assets/Scripts/UI/EventsPresenter.cs,200,eventspresenter.festival_battle_pass,FESTIVAL BATTLE PASS
+Assets/Scripts/UI/EventsPresenter.cs,201,eventspresenter.passsub,PassSub
+Assets/Scripts/UI/EventsPresenter.cs,201,eventspresenter.complete_quests_earn_rewards_unlock_excl,COMPLETE QUESTS  *  EARN REWARDS  *  UNLOCK EXCLUSIVES
+Assets/Scripts/UI/EventsPresenter.cs,203,eventspresenter.ev_levelmedallion_empty,EV_LevelMedallion_Empty
+Assets/Scripts/UI/EventsPresenter.cs,203,eventspresenter.lv,Lv
+Assets/Scripts/UI/EventsPresenter.cs,206,eventspresenter.xptext,XpText
+Assets/Scripts/UI/EventsPresenter.cs,206,eventspresenter.420_1000_xp,420 / 1000 XP
+Assets/Scripts/UI/EventsPresenter.cs,207,eventspresenter.nextrewardlabel,NextRewardLabel
+Assets/Scripts/UI/EventsPresenter.cs,207,eventspresenter.next_reward_lv_30,NEXT REWARD  LV. 30
+Assets/Scripts/UI/EventsPresenter.cs,210,eventspresenter.ev_open_button_empty,EV_Open_Button_Empty
+Assets/Scripts/UI/EventsPresenter.cs,210,eventspresenter.open,OPEN
+Assets/Scripts/UI/EventsPresenter.cs,217,eventspresenter.ev_leaderboard_heading_empty,EV_Leaderboard_Heading_Empty
+Assets/Scripts/UI/EventsPresenter.cs,217,eventspresenter.event_leaderboard,EVENT LEADERBOARD
+Assets/Scripts/UI/EventsPresenter.cs,225,eventspresenter.ev_leaderboard_row_empty,EV_Leaderboard_Row_Empty
+Assets/Scripts/UI/EventsPresenter.cs,228,eventspresenter.rank,Rank_
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,49,evolutionsuccesspopup.title,Title
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,49,evolutionsuccesspopup.evolution_complete,EVOLUTION COMPLETE
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,54,evolutionsuccesspopup.plate_evolution_swap,Plate_Evolution_Swap
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,63,evolutionsuccesspopup.stepbefore,StepBefore
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,63,evolutionsuccesspopup.step,STEP 
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,64,evolutionsuccesspopup.stepafter,StepAfter
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,69,evolutionsuccesspopup.cardname,CardName
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,71,evolutionsuccesspopup.nostatchange,NoStatChange
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,71,evolutionsuccesspopup.no_stat_change,No stat change
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,75,evolutionsuccesspopup.cards3dv1,Cards3DV1
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,75,evolutionsuccesspopup.row_delta_current,Row_Delta_Current
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,75,evolutionsuccesspopup.atk,ATK 
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,75,evolutionsuccesspopup.hp,  HP 
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,75,evolutionsuccesspopup.text,Text
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,77,evolutionsuccesspopup.row_delta_next,Row_Delta_Next
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,86,evolutionsuccesspopup.evolution_button_gold,Evolution_Button_Gold
+Assets/Scripts/UI/EvolutionSuccessPopup.cs,86,evolutionsuccesspopup.continue,CONTINUE
+Assets/Scripts/UI/FieldOperationsHubKit.cs,26,fieldoperationshubkit.command_circuit,COMMAND CIRCUIT
+Assets/Scripts/UI/FieldOperationsHubKit.cs,26,fieldoperationshubkit.commandcircuit,CommandCircuit
+Assets/Scripts/UI/FieldOperationsHubKit.cs,27,fieldoperationshubkit.memory_expedition,MEMORY EXPEDITION
+Assets/Scripts/UI/FieldOperationsHubKit.cs,27,fieldoperationshubkit.memoryexpedition,MemoryExpedition
+Assets/Scripts/UI/FieldOperationsHubKit.cs,28,fieldoperationshubkit.missions,MISSIONS
+Assets/Scripts/UI/FieldOperationsHubKit.cs,28,fieldoperationshubkit.empireexpedition,EmpireExpedition
+Assets/Scripts/UI/FieldOperationsHubKit.cs,29,fieldoperationshubkit.guild_expedition,GUILD EXPEDITION
+Assets/Scripts/UI/FieldOperationsHubKit.cs,29,fieldoperationshubkit.guildexpedition,GuildExpedition
+Assets/Scripts/UI/FieldOperationsHubKit.cs,30,fieldoperationshubkit.war_room,WAR ROOM
+Assets/Scripts/UI/FieldOperationsHubKit.cs,30,fieldoperationshubkit.warroom,WarRoom
+Assets/Scripts/UI/FieldOperationsHubKit.cs,31,fieldoperationshubkit.cargo,CARGO
+Assets/Scripts/UI/FieldOperationsHubKit.cs,31,fieldoperationshubkit.cargo,Cargo
+Assets/Scripts/UI/FieldOperationsHubKit.cs,32,fieldoperationshubkit.vein_relay,VEIN RELAY
+Assets/Scripts/UI/FieldOperationsHubKit.cs,32,fieldoperationshubkit.veinrelay,VeinRelay
+Assets/Scripts/UI/FieldOperationsHubKit.cs,145,fieldoperationshubkit.hiw_titleplate_empty,HIW_TitlePlate_Empty
+Assets/Scripts/UI/FieldOperationsHubKit.cs,146,fieldoperationshubkit.title,Title
+Assets/Scripts/UI/FieldOperationsHubKit.cs,146,fieldoperationshubkit.how_it_works,HOW IT WORKS
+Assets/Scripts/UI/FieldOperationsHubKit.cs,147,fieldoperationshubkit.activity,Activity
+Assets/Scripts/UI/FieldOperationsHubKit.cs,156,fieldoperationshubkit.stepnumber,StepNumber_
+Assets/Scripts/UI/FieldOperationsHubKit.cs,158,fieldoperationshubkit.steptext,StepText_
+Assets/Scripts/UI/FieldOperationsHubKit.cs,170,fieldoperationshubkit.chiplabel,ChipLabel_
+Assets/Scripts/UI/FieldOperationsHubKit.cs,172,fieldoperationshubkit.limit,LIMIT
+Assets/Scripts/UI/FieldOperationsHubKit.cs,172,fieldoperationshubkit.limittext,LimitText
+Assets/Scripts/UI/FieldOperationsHubKit.cs,172,fieldoperationshubkit.rewardtext,RewardText
+Assets/Scripts/UI/FieldOperationsHubKit.cs,182,fieldoperationshubkit.hiw_gotitbutton_empty,HIW_GotItButton_Empty
+Assets/Scripts/UI/FieldOperationsHubKit.cs,183,fieldoperationshubkit.text,Text
+Assets/Scripts/UI/FieldOperationsHubKit.cs,183,fieldoperationshubkit.got_it,GOT IT
+Assets/Scripts/UI/FieldOperationsHubKit.cs,202,fieldoperationshubkit.fieldoperationshub,FieldOperationsHub
+Assets/Scripts/UI/FieldOperationsHubKit.cs,210,fieldoperationshubkit.hubtitle,HubTitle
+Assets/Scripts/UI/FieldOperationsHubKit.cs,278,fieldoperationshubkit.subtitle,Subtitle
+Assets/Scripts/UI/FieldOperationsHubKit.cs,291,fieldoperationshubkit.dailylimit,DailyLimit
+Assets/Scripts/UI/FriendsPresenter.cs,134,friendspresenter.tab_selected,Tab_Selected
+Assets/Scripts/UI/FriendsPresenter.cs,134,friendspresenter.friends,FRIENDS
+Assets/Scripts/UI/FriendsPresenter.cs,134,friendspresenter.title,Title
+Assets/Scripts/UI/FriendsPresenter.cs,136,friendspresenter.tab_normal,Tab_Normal
+Assets/Scripts/UI/FriendsPresenter.cs,136,friendspresenter.friends_0,Friends 0
+Assets/Scripts/UI/FriendsPresenter.cs,136,friendspresenter.friendscount,FriendsCount
+Assets/Scripts/UI/FriendsPresenter.cs,138,friendspresenter.identity,Identity
+Assets/Scripts/UI/FriendsPresenter.cs,139,friendspresenter.statusline,StatusLine
+Assets/Scripts/UI/FriendsPresenter.cs,165,friendspresenter.empty,Empty
+Assets/Scripts/UI/FriendsPresenter.cs,165,friendspresenter.displayname,DisplayName
+Assets/Scripts/UI/FriendsPresenter.cs,170,friendspresenter.icon,Icon
+Assets/Scripts/UI/FriendsPresenter.cs,181,friendspresenter.no_friends_yet,No friends yet
+Assets/Scripts/UI/FriendsPresenter.cs,181,friendspresenter.message,Message
+Assets/Scripts/UI/FriendsPresenter.cs,231,friendspresenter.empty_row_row,Empty row {row}.
+Assets/Scripts/UI/FriendsPresenter.cs,238,friendspresenter.accepted,Accepted
+Assets/Scripts/UI/FriendsPresenter.cs,245,friendspresenter.loading_friends,Loading friends…
+Assets/Scripts/UI/FriendsPresenter.cs,252,friendspresenter.friends_friends_count,Friends {_friends.Count}
+Assets/Scripts/UI/FriendsPresenter.cs,281,friendspresenter.initialbadge,InitialBadge
+Assets/Scripts/UI/FriendsPresenter.cs,311,friendspresenter.friends_friends_count_relationship_s,Friends: {_friends.Count} relationship(s).
+Assets/Scripts/UI/FriendsPresenter.cs,330,friendspresenter.gift_no_friend_selected,Gift: no friend selected.
+Assets/Scripts/UI/FriendsPresenter.cs,339,friendspresenter.gift_sent_to_selectedcounterpartid,Gift sent to {_selectedCounterpartId}.
+Assets/Scripts/UI/FriendsPresenter.cs,384,friendspresenter.text,Text
+Assets/Scripts/UI/FriendsPresenter.cs,393,friendspresenter.listtitle,ListTitle
+Assets/Scripts/UI/FriendsPresenter.cs,393,friendspresenter.friends,Friends  
+Assets/Scripts/UI/FriendsPresenter.cs,394,friendspresenter.requesttitle,RequestTitle
+Assets/Scripts/UI/FriendsPresenter.cs,394,friendspresenter.friend_requests,Friend Requests  
+Assets/Scripts/UI/FriendsPresenter.cs,405,friendspresenter.name,Name
+Assets/Scripts/UI/FriendsPresenter.cs,406,friendspresenter.presence,Presence
+Assets/Scripts/UI/FriendsPresenter.cs,406,friendspresenter.online,Online
+Assets/Scripts/UI/FriendsPresenter.cs,406,friendspresenter.offline,Offline
+Assets/Scripts/UI/FriendsPresenter.cs,408,friendspresenter.gift,GIFT
+Assets/Scripts/UI/FriendsPresenter.cs,419,friendspresenter.sub,Sub
+Assets/Scripts/UI/FriendsPresenter.cs,419,friendspresenter.wants_to_be_your_friend,Wants to be your friend
+Assets/Scripts/UI/FriendsPresenter.cs,422,friendspresenter.accepttext,AcceptText
+Assets/Scripts/UI/FriendsPresenter.cs,422,friendspresenter.accept,ACCEPT
+Assets/Scripts/UI/FriendsPresenter.cs,424,friendspresenter.declinetext,DeclineText
+Assets/Scripts/UI/FriendsPresenter.cs,424,friendspresenter.decline,DECLINE
+Assets/Scripts/UI/FriendsPresenter.cs,427,friendspresenter.addtitle,AddTitle
+Assets/Scripts/UI/FriendsPresenter.cs,427,friendspresenter.add_friend,Add Friend
+Assets/Scripts/UI/FriendsPresenter.cs,428,friendspresenter.addfield,AddField
+Assets/Scripts/UI/FriendsPresenter.cs,428,friendspresenter.search_field,Search_Field
+Assets/Scripts/UI/FriendsPresenter.cs,429,friendspresenter.enter_player_name_or_1234,Enter player name or #1234
+Assets/Scripts/UI/FriendsPresenter.cs,429,friendspresenter.hint,Hint
+Assets/Scripts/UI/FriendsPresenter.cs,430,friendspresenter.btn_addfriend,Btn_AddFriend
+Assets/Scripts/UI/FriendsPresenter.cs,430,friendspresenter.button_add_normal,Button_Add_Normal
+Assets/Scripts/UI/FriendsPresenter.cs,430,friendspresenter.request_sent,Request sent.
+Assets/Scripts/UI/FriendsPresenter.cs,432,friendspresenter.gifttitle,GiftTitle
+Assets/Scripts/UI/FriendsPresenter.cs,432,friendspresenter.send_a_gift,Send a Gift
+Assets/Scripts/UI/FriendsPresenter.cs,433,friendspresenter.giftline,GiftLine
+Assets/Scripts/UI/FriendsPresenter.cs,433,friendspresenter.send_a_gift_to_show_your_appreciation_an,Send a gift to show your appreciation and strengthen your bond.
+Assets/Scripts/UI/FriendsPresenter.cs,453,friendspresenter.avatar_large_ring,Avatar_Large_Ring
+Assets/Scripts/UI/FriendsPresenter.cs,453,friendspresenter.selfinitial,SelfInitial
+Assets/Scripts/UI/FriendsPresenter.cs,455,friendspresenter.publicsummary,PublicSummary
+Assets/Scripts/UI/FriendsPresenter.cs,459,friendspresenter.deferrednote,DeferredNote
+Assets/Scripts/UI/FriendsPresenter.cs,472,friendspresenter.add_friend_type_an_account_id_first,Add friend: type an account id first.
+Assets/Scripts/UI/FriendsPresenter.cs,481,friendspresenter.request_sent_to_targetaccountid,Request sent to {targetAccountId}.
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,41,frontierrankingsboardkit.title,Title
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,41,frontierrankingsboardkit.frontier_rankings,FRONTIER RANKINGS
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,42,frontierrankingsboardkit.tagline,Tagline
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,42,frontierrankingsboardkit.bravery_builds_a_brighter_tomorrow,BRAVERY BUILDS A BRIGHTER TOMORROW
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,47,frontierrankingsboardkit.periodlabel,PeriodLabel
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,47,frontierrankingsboardkit.scoring_period,SCORING PERIOD
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,48,frontierrankingsboardkit.perioddates,PeriodDates
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,48,frontierrankingsboardkit.apr_01_2025_apr_30_2025,"APR 01, 2025 - APR 30, 2025"
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,49,frontierrankingsboardkit.periodends,PeriodEnds
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,49,frontierrankingsboardkit.ends_in_5d_14h,Ends in 5d 14h
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,53,frontierrankingsboardkit.rewardslabel,RewardsLabel
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,53,frontierrankingsboardkit.rewards,REWARDS
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,54,frontierrankingsboardkit.rewardsline,RewardsLine
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,54,frontierrankingsboardkit.top_10_receive_exclusive_rewards,Top 10 receive exclusive rewards
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,56,frontierrankingsboardkit.fr_r_viewrewards_button_empty,FR_R_ViewRewards_Button_Empty
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,56,frontierrankingsboardkit.view_rewards,VIEW REWARDS
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,56,frontierrankingsboardkit.text,Text
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,66,frontierrankingsboardkit.name,Name
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,67,frontierrankingsboardkit.sub,Sub
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,72,frontierrankingsboardkit.measureslabel,MeasuresLabel
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,72,frontierrankingsboardkit.measures,MEASURES:
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,74,frontierrankingsboardkit.measure,Measure_
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,86,frontierrankingsboardkit.head,Head_
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,91,frontierrankingsboardkit.rank,Rank
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,93,frontierrankingsboardkit.player,Player
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,94,frontierrankingsboardkit.points,Points
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,95,frontierrankingsboardkit.acts,Acts
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,96,frontierrankingsboardkit.rarity,Rarity
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,97,frontierrankingsboardkit.coop,Coop
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,98,frontierrankingsboardkit.time,Time
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,102,frontierrankingsboardkit.you,You
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,104,frontierrankingsboardkit.aric,Aric
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,147,frontierrankingsboardkit.number,Number
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,149,frontierrankingsboardkit.fr_r_podiumname_plate_empty,FR_R_PodiumName_Plate_Empty
+Assets/Scripts/UI/FrontierRankingsBoardKit.cs,150,frontierrankingsboardkit.points,Points_
+Assets/Scripts/UI/GameBootstrap.cs,1053,gamebootstrap.normal_battle,Normal Battle
+Assets/Scripts/UI/GameBootstrap.cs,2517,gamebootstrap.skip,Skip
+Assets/Scripts/UI/GameBootstrap.cs,2530,gamebootstrap.skip_tutorial,SKIP TUTORIAL
+Assets/Scripts/UI/GameBootstrap.cs,2886,gamebootstrap.tap_a_card_then_a_lane,"Tap a card, then a lane."
+Assets/Scripts/UI/GameBootstrap.cs,2886,gamebootstrap.legacyruntime_ttf,LegacyRuntime.ttf
+Assets/Scripts/UI/GameBootstrap.cs,2949,gamebootstrap.formation_ready_tap_start_battle,Formation ready. Tap Start Battle.
+Assets/Scripts/UI/GameBootstrap.cs,3120,gamebootstrap.message,{message}
+Assets/Scripts/UI/GameBootstrap.cs,4462,gamebootstrap.myriad_of_dragons,Myriad of Dragons
+Assets/Scripts/UI/GameBootstrap.cs,4744,gamebootstrap.lanelabel_lane,LaneLabel_{lane}
+Assets/Scripts/UI/GameBootstrap.cs,4755,gamebootstrap.lanelabelplayer_lane,LaneLabelPlayer_{lane}
+Assets/Scripts/UI/GameBootstrap.cs,4772,gamebootstrap.atk_0_novf_0,ATK 0\nOVF 0
+Assets/Scripts/UI/GameBootstrap.cs,4799,gamebootstrap.lanelabelenemy_lane,LaneLabelEnemy_{lane}
+Assets/Scripts/UI/GameBootstrap.cs,5291,gamebootstrap.opponent,OPPONENT
+Assets/Scripts/UI/GameBootstrap.cs,6560,gamebootstrap.reset,Reset
+Assets/Scripts/UI/GameBootstrap.cs,6588,gamebootstrap.auto_formation,AUTO FORMATION
+Assets/Scripts/UI/GameBootstrap.cs,6933,gamebootstrap.start_battle,START BATTLE
+Assets/Scripts/UI/GameBootstrap.cs,6968,gamebootstrap.continue,Continue
+Assets/Scripts/UI/GameBootstrap.cs,6988,gamebootstrap.leave,LEAVE
+Assets/Scripts/UI/GameBootstrap.cs,7031,gamebootstrap.confirm,CONFIRM
+Assets/Scripts/UI/GameBootstrap.cs,7032,gamebootstrap.cancel,CANCEL
+Assets/Scripts/UI/GameBootstrap.cs,7107,gamebootstrap.auto_battle_active,AUTO BATTLE ACTIVE
+Assets/Scripts/UI/GameBootstrap.cs,7107,gamebootstrap.auto_battle,AUTO BATTLE
+Assets/Scripts/UI/GameBootstrap.cs,7107,gamebootstrap.unlocks_at_avatar_level_12,Unlocks at Avatar Level 12
+Assets/Scripts/UI/GameBootstrap.cs,7692,gamebootstrap.combat_resolution,COMBAT RESOLUTION
+Assets/Scripts/UI/GameBootstrap.cs,7727,gamebootstrap.spells,SPELLS
+Assets/Scripts/UI/GameBootstrap.cs,8044,gamebootstrap.reinforce,REINFORCE
+Assets/Scripts/UI/GameBootstrap.cs,8113,gamebootstrap.clash,CLASH 
+Assets/Scripts/UI/GameBootstrap.cs,8293,gamebootstrap.next,Next
+Assets/Scripts/UI/GameBootstrap.cs,8604,gamebootstrap.narrativeindex_1_narrativequeue_count_ta,{_narrativeIndex + 1} / {_narrativeQueue.Count}   (tap to continue)
+Assets/Scripts/UI/GameBootstrap.cs,8822,gamebootstrap.deployed_tap_to_take_back,Deployed - tap to take back
+Assets/Scripts/UI/GameBootstrap.cs,8852,gamebootstrap.done,Done
+Assets/Scripts/UI/GameBootstrap.cs,8893,gamebootstrap.pickerlane_tostring_toupperinvariant_lan,{_pickerLane.ToString().ToUpperInvariant()} LANE   {LaneBonusLabel(_pickerLane)}
+Assets/Scripts/UI/GameBootstrap.cs,9075,gamebootstrap.close,Close
+Assets/Scripts/UI/GameBootstrap.cs,9271,gamebootstrap.play_again,Play Again
+Assets/Scripts/UI/GameBootstrap.cs,9280,gamebootstrap.return_to_city,Return to City
+Assets/Scripts/UI/GameBootstrap.cs,9290,gamebootstrap.next_stage,Next Stage
+Assets/Scripts/UI/GameBootstrap.cs,9349,gamebootstrap.label,Label
+Assets/Scripts/UI/GameBootstrap.cs,9353,gamebootstrap.value,Value
+Assets/Scripts/UI/GameBootstrap.cs,9376,gamebootstrap.coins, Coins
+Assets/Scripts/UI/GameBootstrap.cs,9376,gamebootstrap.materials, Materials
+Assets/Scripts/UI/GameBootstrap.cs,9407,gamebootstrap.star_arc_plate,Star_Arc_Plate
+Assets/Scripts/UI/GameBootstrap.cs,9462,gamebootstrap.victory,VICTORY
+Assets/Scripts/UI/GameBootstrap.cs,9474,gamebootstrap.draw,DRAW
+Assets/Scripts/UI/GameBootstrap.cs,9474,gamebootstrap.defeat,DEFEAT
+Assets/Scripts/UI/GameBootstrap.cs,9476,gamebootstrap.banner_victory_green,Banner_Victory_Green
+Assets/Scripts/UI/GameBootstrap.cs,9476,gamebootstrap.banner_defeat,Banner_Defeat
+Assets/Scripts/UI/GameBootstrap.cs,9770,gamebootstrap.leave_this_battle,Leave this battle?
+Assets/Scripts/UI/GameBootstrap.cs,9776,gamebootstrap.leave,Leave
+Assets/Scripts/UI/GameBootstrap.cs,9777,gamebootstrap.stay,Stay
+Assets/Scripts/UI/GameBootstrap.cs,10352,gamebootstrap.speed_x2,SPEED x2
+Assets/Scripts/UI/GameBootstrap.cs,10352,gamebootstrap.speed_x1,SPEED x1
+Assets/Scripts/UI/GameBootstrap.cs,10436,gamebootstrap.atk_atk_novf_getlatestlaneoverflow_battl,"ATK {atk}\nOVF {GetLatestLaneOverflow(_battleController.CombatLedger, lane, true)}"
+Assets/Scripts/UI/GameBootstrap.cs,10678,gamebootstrap.cue_overflowdamage_cue_multiplierlabel,-{cue.OverflowDamage}  {cue.MultiplierLabel}
+Assets/Scripts/UI/GameBootstrap.cs,11509,gamebootstrap.spell_name_n_spell_energycost_energy_n_s,{spell.Name}\n{spell.EnergyCost} Energy\n{spell.Description}
+Assets/Scripts/UI/GameBootstrap.cs,12048,gamebootstrap.retry_battle,Retry Battle
+Assets/Scripts/UI/GameBootstrap.cs,12088,gamebootstrap.the_enemy_avatar_has_fallen,The enemy Avatar has fallen.
+Assets/Scripts/UI/GameBootstrap.cs,12088,gamebootstrap.your_avatar_has_fallen,Your Avatar has fallen.
+Assets/Scripts/UI/GameBootstrap.cs,12239,gamebootstrap.replay,Replay
+Assets/Scripts/UI/GameBootstrap.cs,12240,gamebootstrap.retry,Retry
+Assets/Scripts/UI/GameBootstrap.cs,12241,gamebootstrap.home,Home
+Assets/Scripts/UI/GameBootstrap.cs,12243,gamebootstrap.campaign_map,Campaign Map
+Assets/Scripts/UI/GameBootstrap.cs,12792,gamebootstrap.energy_battlecontroller_energy_battlecon,Energy: {_battleController.Energy}/{_battleController.MaxEnergy}
+Assets/Scripts/UI/GameBootstrap.cs,12803,gamebootstrap.resource_player_resource_player_resource,Resource: {player.Resource}/{player.ResourceCap}
+Assets/Scripts/UI/GameBootstrap.cs,12805,gamebootstrap.formatcampaignmodelabel_pendingcampaigns,{FormatCampaignModeLabel(_pendingCampaignStage.stageId)}\nFormation
+Assets/Scripts/UI/GameBootstrap.cs,12807,gamebootstrap.formation,Formation
+Assets/Scripts/UI/GameBootstrap.cs,12811,gamebootstrap.battle_result,Battle Result
+Assets/Scripts/UI/GameBootstrap.cs,12814,gamebootstrap.deck_player_drawpile_count,Deck: {player.DrawPile.Count}
+Assets/Scripts/UI/GameBootstrap.cs,12840,gamebootstrap.hand_player_hand_count,HAND {player.Hand.Count}
+Assets/Scripts/UI/GameBootstrap.cs,13051,gamebootstrap.spells_ready_to_cast,SPELLS - READY TO CAST
+Assets/Scripts/UI/GameBootstrap.cs,13174,gamebootstrap.atk_totalattack_novf_overflow,ATK {totalAttack}\nOVF {overflow}
+Assets/Scripts/UI/GameBootstrap.cs,13638,gamebootstrap.lanelabel_front,LaneLabel_Front
+Assets/Scripts/UI/GameBootstrap.cs,13638,gamebootstrap.lanelabel_middle,LaneLabel_Middle
+Assets/Scripts/UI/GameBootstrap.cs,13638,gamebootstrap.lanelabel_back,LaneLabel_Back
+Assets/Scripts/UI/GameBootstrap.cs,13638,gamebootstrap.lanelabelenemy_front,LaneLabelEnemy_Front
+Assets/Scripts/UI/GameBootstrap.cs,13638,gamebootstrap.lanelabelenemy_middle,LaneLabelEnemy_Middle
+Assets/Scripts/UI/GameBootstrap.cs,13638,gamebootstrap.lanelabelenemy_back,LaneLabelEnemy_Back
+Assets/Scripts/UI/GameBootstrap.cs,13813,gamebootstrap.hand,Hand 
+Assets/Scripts/UI/GameBootstrap.cs,13974,gamebootstrap.drag_a_card_onto_a_row,Drag a card onto a row
+Assets/Scripts/UI/GameBootstrap.cs,14009,gamebootstrap.card_element_card_class,{card.Element} - {card.Class}
+Assets/Scripts/UI/GameBootstrap.cs,14024,gamebootstrap.cost_card_resourcecost_attack_card_attac,Cost {card.ResourceCost}   Attack {card.Attack}   Health {card.Health}\n{resourceLine}
+Assets/Scripts/UI/GameBootstrap.cs,14028,gamebootstrap.deselect,Deselect
+Assets/Scripts/UI/GameBootstrap.cs,14033,gamebootstrap.select_for_play,Select for Play
+Assets/Scripts/UI/GameBootstrap.cs,14038,gamebootstrap.need_card_resourcecost_have_resource,"Need {card.ResourceCost}, have {resource}"
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,138,guildexpeditionpresenter.milestone_playerfacingmilestonelabels_id,Milestone: {PlayerFacingMilestoneLabels[idx]}
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,381,guildexpeditionpresenter.title,Title
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,381,guildexpeditionpresenter.guild_expedition,GUILD EXPEDITION
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,396,guildexpeditionpresenter.statusline,StatusLine
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,441,guildexpeditionpresenter.details,Details
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,493,guildexpeditionpresenter.label,Label
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,536,guildexpeditionpresenter.milestonelabel,MilestoneLabel_
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,799,guildexpeditionpresenter.objective_playerfacingobjectivelabels_se,Objective: {PlayerFacingObjectiveLabels[_selectedObjectiveIndex]}
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,856,guildexpeditionpresenter.text,Text
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,914,guildexpeditionpresenter.consume_failed,Consume failed.
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,919,guildexpeditionpresenter.attempt_consumed_remaining_result_remain,Attempt consumed. Remaining={result.remaining}
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,965,guildexpeditionpresenter.submit_failed,Submit failed.
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,973,guildexpeditionpresenter.scored_result_pointsawarded_total_result,Scored +{result.pointsAwarded} (total {result.totalPoints})
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,1020,guildexpeditionpresenter.claim_failed,Claim failed.
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,1026,guildexpeditionpresenter.claimed_threshold_result_guildcontributi,Claimed {threshold}: +{result.guildContributionGranted} GC
+Assets/Scripts/UI/GuildExpeditionPresenter.cs,1073,guildexpeditionpresenter.objective_nselected_milestone_milestonel,{objective}\nSelected milestone: {MilestoneLabelForThreshold(_selectedMilestone)}
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,279,guildhallentrypresenter.header_strip,Header_Strip
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,280,guildhallentrypresenter.portraitstatus,PortraitStatus
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,284,guildhallentrypresenter.guildsubtitle,GuildSubtitle
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,287,guildhallentrypresenter.available,Available
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,287,guildhallentrypresenter.available,AVAILABLE
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,288,guildhallentrypresenter.lifetime,Lifetime
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,288,guildhallentrypresenter.lifetime,LIFETIME
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,296,guildhallentrypresenter.developmenttext,DevelopmentText
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,296,guildhallentrypresenter.guild_development,GUILD DEVELOPMENT
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,299,guildhallentrypresenter.btn_officeinfo,Btn_OfficeInfo
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,299,guildhallentrypresenter.info,Info
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,299,guildhallentrypresenter.guild_info,GUILD INFO
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,337,guildhallentrypresenter.caption,Caption
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,339,guildhallentrypresenter.value,Value
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,349,guildhallentrypresenter.text,Text
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,371,guildhallentrypresenter.subtitle,Subtitle
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,406,guildhallentrypresenter.nav_bar_bottom,Nav_Bar_Bottom
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,407,guildhallentrypresenter.navlabel,NavLabel_
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,452,guildhallentrypresenter.modaltitle,ModalTitle
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,468,guildhallentrypresenter.title,Title
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,469,guildhallentrypresenter.line,Line
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,469,guildhallentrypresenter.not_available_yet,Not available yet.
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,471,guildhallentrypresenter.button_red_normal,Button_Red_Normal
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,471,guildhallentrypresenter.close,CLOSE
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,492,guildhallentrypresenter.label,Label
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,577,guildhallentrypresenter.row_charge,Row_Charge
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,582,guildhallentrypresenter.row_contribution,Row_Contribution
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,587,guildhallentrypresenter.bar_timer,Bar_Timer
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,587,guildhallentrypresenter.nexttext,NextText
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,595,guildhallentrypresenter.button_blue_normal,Button_Blue_Normal
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,595,guildhallentrypresenter.donate,DONATE
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,636,guildhallentrypresenter.row_help_done_disabled,Row_Help_Done_Disabled
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,636,guildhallentrypresenter.row_help_available,Row_Help_Available
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,639,guildhallentrypresenter.action,Action
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,639,guildhallentrypresenter.done,DONE
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,639,guildhallentrypresenter.help,HELP
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,654,guildhallentrypresenter.doncharges,DonCharges
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,654,guildhallentrypresenter.charges,CHARGES  
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,654,guildhallentrypresenter.12_contribution, / 12     CONTRIBUTION  
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,707,guildhallentrypresenter.storetitle,StoreTitle
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,707,guildhallentrypresenter.guild_store,GUILD STORE
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,715,guildhallentrypresenter.search,Search
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,715,guildhallentrypresenter.search_field,Search_Field
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,719,guildhallentrypresenter.search_items,Search items...
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,719,guildhallentrypresenter.placeholder,Placeholder
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,787,guildhallentrypresenter.panel_frame,Panel_Frame
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,787,guildhallentrypresenter.storestatus,StoreStatus
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,795,guildhallentrypresenter.stock_counter,Stock_Counter
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,795,guildhallentrypresenter.in_stock, IN STOCK
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,799,guildhallentrypresenter.my_contribution,MY CONTRIBUTION 
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,813,guildhallentrypresenter.sort_dropdown,Sort_Dropdown
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,813,guildhallentrypresenter.a_z,A-Z
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,813,guildhallentrypresenter.stock,STOCK
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,847,guildhallentrypresenter.nomatch,NoMatch
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,847,guildhallentrypresenter.no_items_match,No items match.
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,861,guildhallentrypresenter.name,Name
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,862,guildhallentrypresenter.gold, Gold
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,862,guildhallentrypresenter.in_stock,In stock
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,862,guildhallentrypresenter.out_of_stock,Out of stock
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,862,guildhallentrypresenter.state,State
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,872,guildhallentrypresenter.detail_frame,Detail_Frame
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,876,guildhallentrypresenter.selectedtitle,SelectedTitle
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,877,guildhallentrypresenter.selectedstate,SelectedState
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,878,guildhallentrypresenter.selectednote,SelectedNote
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,882,guildhallentrypresenter.selectedcost,SelectedCost
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,882,guildhallentrypresenter.cost,COST   
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,886,guildhallentrypresenter.buynote,BuyNote
+Assets/Scripts/UI/GuildHallEntryPresenter.cs,886,guildhallentrypresenter.added_to_the_guild_stores,Added to the guild stores.
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,232,guildhallmanagementpresenter.row_member,Row_Member
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,233,guildhallmanagementpresenter.status,Status
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,273,guildhallmanagementpresenter.header_members,Header_Members
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,273,guildhallmanagementpresenter.rank_authority,RANK AUTHORITY
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,284,guildhallmanagementpresenter.card_office_held,Card_Office_Held
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,284,guildhallmanagementpresenter.text,Text
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,286,guildhallmanagementpresenter.plate_appoint_timer,Plate_Appoint_Timer
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,286,guildhallmanagementpresenter.close,CLOSE
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,293,guildhallmanagementpresenter.portraitinitial,PortraitInitial
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,325,guildhallmanagementpresenter.members,MEMBERS
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,325,guildhallmanagementpresenter.memberstitle,MembersTitle
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,331,guildhallmanagementpresenter.members,MEMBERS  
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,334,guildhallmanagementpresenter.authority,AUTHORITY
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,407,guildhallmanagementpresenter.empty,Empty
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,407,guildhallmanagementpresenter.none_reported,None reported.
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,413,guildhallmanagementpresenter.strip_selectedmember,Strip_SelectedMember
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,413,guildhallmanagementpresenter.selectedname,SelectedName
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,414,guildhallmanagementpresenter.selectedrank,SelectedRank
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,420,guildhallmanagementpresenter.selecteddetail,SelectedDetail
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,431,guildhallmanagementpresenter.caption,Caption
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,433,guildhallmanagementpresenter.controlsreason,ControlsReason
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,447,guildhallmanagementpresenter.header_offices,Header_Offices
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,447,guildhallmanagementpresenter.offices,OFFICES
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,447,guildhallmanagementpresenter.officestitle,OfficesTitle
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,490,guildhallmanagementpresenter.seatname,SeatName_
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,492,guildhallmanagementpresenter.seattimertext,SeatTimerText_
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,492,guildhallmanagementpresenter.vacant,VACANT
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,501,guildhallmanagementpresenter.selectedoffice,SelectedOffice
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,502,guildhallmanagementpresenter.selectedholder,SelectedHolder
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,502,guildhallmanagementpresenter.holder,Holder: 
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,502,guildhallmanagementpresenter.vacant,Vacant
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,504,guildhallmanagementpresenter.selectedreason,SelectedReason
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,504,guildhallmanagementpresenter.held,Held
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,509,guildhallmanagementpresenter.appoint,APPOINT
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,518,guildhallmanagementpresenter.strip_r5command,Strip_R5Command
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,525,guildhallmanagementpresenter.confirmnote,ConfirmNote
+Assets/Scripts/UI/GuildHallManagementPresenter.cs,525,guildhallmanagementpresenter.each_of_these_needs_confirmation,Each of these needs confirmation.
+Assets/Scripts/UI/GuildKit.cs,64,guildkit.text,Text_
+Assets/Scripts/UI/GuildKit.cs,166,guildkit.title,Title
+Assets/Scripts/UI/GuildKit.cs,230,guildkit.text,Text
+Assets/Scripts/UI/GuildKit.cs,249,guildkit.placeholder,Placeholder
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,16,guildsocialactionspresenter.guildmembers3dv1,GuildMembers3DV1
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,16,guildsocialactionspresenter.friends3dv1,Friends3DV1
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,29,guildsocialactionspresenter.header_members,Header_Members
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,29,guildsocialactionspresenter.guild,GUILD
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,34,guildsocialactionspresenter.button_add_normal,Button_Add_Normal
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,35,guildsocialactionspresenter.text,Text
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,35,guildsocialactionspresenter.back,BACK
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,45,guildsocialactionspresenter.panel_offices_clean,Panel_Offices_Clean
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,47,guildsocialactionspresenter.createtitle,CreateTitle
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,47,guildsocialactionspresenter.create_guild,CREATE GUILD
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,48,guildsocialactionspresenter.namelabel,NameLabel
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,48,guildsocialactionspresenter.guild_name,Guild name
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,50,guildsocialactionspresenter.namefield,NameField
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,50,guildsocialactionspresenter.search_field,Search_Field
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,51,guildsocialactionspresenter.myriad_guild,Myriad Guild
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,51,guildsocialactionspresenter.value,Value
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,53,guildsocialactionspresenter.emblemlabel,EmblemLabel
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,53,guildsocialactionspresenter.emblem,Emblem
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,72,guildsocialactionspresenter.join_a_guild,JOIN A GUILD
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,73,guildsocialactionspresenter.searchfield,SearchField
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,74,guildsocialactionspresenter.search_guilds,Search guilds
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,74,guildsocialactionspresenter.hint,Hint
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,80,guildsocialactionspresenter.row_member,Row_Member
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,83,guildsocialactionspresenter.leader,Leader_
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,83,guildsocialactionspresenter.leader,Leader 
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,93,guildsocialactionspresenter.my_guild,MY GUILD
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,120,guildsocialactionspresenter.roletitle,RoleTitle
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,120,guildsocialactionspresenter.role_management,ROLE MANAGEMENT
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,121,guildsocialactionspresenter.rolenote,RoleNote
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,121,guildsocialactionspresenter.selected_rorik_r2_member,Selected: Rorik  -  R2 Member
+Assets/Scripts/UI/GuildSocialActionsPresenter.cs,129,guildsocialactionspresenter.cap,Cap_
+Assets/Scripts/UI/HomeArtBoundLayout.cs,233,homeartboundlayout.count,Count
+Assets/Scripts/UI/HomeArtBoundLayout.cs,265,homeartboundlayout.label,Label
+Assets/Scripts/UI/HomeArtBoundLayout.cs,563,homeartboundlayout.story,STORY
+Assets/Scripts/UI/HomeArtBoundLayout.cs,563,homeartboundlayout.cards,CARDS
+Assets/Scripts/UI/HomeArtBoundLayout.cs,563,homeartboundlayout.empire,EMPIRE
+Assets/Scripts/UI/HomeArtBoundLayout.cs,563,homeartboundlayout.vanguard,VANGUARD
+Assets/Scripts/UI/HomePagePresenter.cs,269,homepagepresenter.bannername,BannerName
+Assets/Scripts/UI/HomePagePresenter.cs,281,homepagepresenter.bannercountdown,BannerCountdown
+Assets/Scripts/UI/HomePagePresenter.cs,874,homepagepresenter.legacyruntime_ttf,LegacyRuntime.ttf
+Assets/Scripts/UI/HomePagePresenter.cs,1049,homepagepresenter.label,Label
+Assets/Scripts/UI/HomePagePresenter.cs,1433,homepagepresenter.mail,MAIL
+Assets/Scripts/UI/HomePagePresenter.cs,1433,homepagepresenter.inbox,INBOX
+Assets/Scripts/UI/HomePagePresenter.cs,1792,homepagepresenter.global,Global
+Assets/Scripts/UI/HomePagePresenter.cs,1792,homepagepresenter.guild,Guild
+Assets/Scripts/UI/HomePagePresenter.cs,1797,homepagepresenter.text,Text
+Assets/Scripts/UI/HomePagePresenter.cs,1826,homepagepresenter.line,Line_
+Assets/Scripts/UI/HomePagePresenter.cs,1854,homepagepresenter.demo_translation,DEMO translation
+Assets/Scripts/UI/HomePagePresenter.cs,1854,homepagepresenter.demo_translation,DEMO translation: 
+Assets/Scripts/UI/HomePagePresenter.cs,1864,homepagepresenter.chatpmnote,ChatPmNote
+Assets/Scripts/UI/HomePagePresenter.cs,2034,homepagepresenter.hubtitle,HubTitle
+Assets/Scripts/UI/HomePagePresenter.cs,2108,homepagepresenter.title,Title
+Assets/Scripts/UI/HomePagePresenter.cs,2115,homepagepresenter.subtitle,Subtitle
+Assets/Scripts/UI/HomeV3UiLibrary.cs,275,homev3uilibrary.resourcelabel,ResourceLabel
+Assets/Scripts/UI/LevelProgressKit.cs,154,levelprogresskit.panel_levelup_wide,Panel_LevelUp_Wide
+Assets/Scripts/UI/LevelProgressKit.cs,158,levelprogresskit.leveluptitle,LevelUpTitle
+Assets/Scripts/UI/LevelProgressKit.cs,158,levelprogresskit.level_up,LEVEL UP
+Assets/Scripts/UI/LevelProgressKit.cs,168,levelprogresskit.next_bonus_level,Next bonus level
+Assets/Scripts/UI/LevelProgressKit.cs,196,levelprogresskit.level_reward_gold,Level reward: Gold
+Assets/Scripts/UI/LevelProgressKit.cs,197,levelprogresskit.next_reward_gold,Next reward: Gold
+Assets/Scripts/UI/LevelProgressKit.cs,159,levelprogresskit.levelnumber,LevelNumber
+Assets/Scripts/UI/LevelProgressKit.cs,161,levelprogresskit.bannerleft,BannerLeft
+Assets/Scripts/UI/LevelProgressKit.cs,161,levelprogresskit.you_gained,YOU GAINED
+Assets/Scripts/UI/LevelProgressKit.cs,161,levelprogresskit.new_level,NEW LEVEL
+Assets/Scripts/UI/LevelProgressKit.cs,162,levelprogresskit.bannerright,BannerRight
+Assets/Scripts/UI/LevelProgressKit.cs,162,levelprogresskit.avatar_level,AVATAR LEVEL 
+Assets/Scripts/UI/LevelProgressKit.cs,180,levelprogresskit.nexttext,NextText
+Assets/Scripts/UI/LevelProgressKit.cs,180,levelprogresskit.maximum_bonus_reached,Maximum bonus reached
+Assets/Scripts/UI/LevelProgressKit.cs,184,levelprogresskit.nochange,NoChange
+Assets/Scripts/UI/LevelProgressKit.cs,184,levelprogresskit.no_stat_change,No stat change
+Assets/Scripts/UI/LevelProgressKit.cs,196,levelprogresskit.label,Label
+Assets/Scripts/UI/LevelProgressKit.cs,196,levelprogresskit.continue,CONTINUE
+Assets/Scripts/UI/LevelProgressKit.cs,219,levelprogresskit.value,Value_
+Assets/Scripts/UI/LevelProgressKit.cs,221,levelprogresskit.label,Label_
+Assets/Scripts/UI/LevelProgressKit.cs,248,levelprogresskit.strip_progress_rings,Strip_Progress_Rings
+Assets/Scripts/UI/LevelProgressKit.cs,253,levelprogresskit.nextbonus,NextBonus
+Assets/Scripts/UI/LevelProgressKit.cs,264,levelprogresskit.striptext,StripText
+Assets/Scripts/UI/LevelProgressKit.cs,287,levelprogresskit.panel_nextreward_3,Panel_NextReward_3
+Assets/Scripts/UI/Login3D.cs,23,login3d.frame_panel,Frame_Panel
+Assets/Scripts/UI/Login3D.cs,41,login3d.header_primary,Header_Primary
+Assets/Scripts/UI/Login3D.cs,41,login3d.label,Label
+Assets/Scripts/UI/Login3D.cs,49,login3d.button_primary_normal,Button_Primary_Normal
+Assets/Scripts/UI/Login3D.cs,49,login3d.text,Text
+Assets/Scripts/UI/Login3D.cs,67,login3d.field_input_normal,Field_Input_Normal
+Assets/Scripts/UI/Login3D.cs,69,login3d.placeholder,Placeholder
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,15,logincreateaccountpresenter.date_of_birth,DATE OF BIRTH
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,16,logincreateaccountpresenter.i_agree_to_the_terms_of_service_and_priv,I agree to the Terms of Service and Privacy Policy.
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,18,logincreateaccountpresenter.create_account,CREATE ACCOUNT
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,39,logincreateaccountpresenter.doblabel,DobLabel
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,40,logincreateaccountpresenter.monthfield,MonthField
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,41,logincreateaccountpresenter.yearfield,YearField
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,41,logincreateaccountpresenter.yyyy,YYYY
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,44,logincreateaccountpresenter.termscheck,TermsCheck
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,45,logincreateaccountpresenter.error,Error
+Assets/Scripts/UI/LoginCreateAccountPresenter.cs,46,logincreateaccountpresenter.btn_createaccount,Btn_CreateAccount
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,14,loginlinkprogresspresenter.link_this_account_to_my_progress,LINK THIS ACCOUNT TO MY PROGRESS
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,16,loginlinkprogresspresenter.use_the_other_account,USE THE OTHER ACCOUNT
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,31,loginlinkprogresspresenter.body,Body
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,35,loginlinkprogresspresenter.btn_linkthis,Btn_LinkThis
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,36,loginlinkprogresspresenter.linkhint,LinkHint
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,38,loginlinkprogresspresenter.btn_useother,Btn_UseOther
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,39,loginlinkprogresspresenter.useotherhint,UseOtherHint
+Assets/Scripts/UI/LoginLinkProgressPresenter.cs,40,loginlinkprogresspresenter.note,Note
+Assets/Scripts/UI/LoginModalKit.cs,64,loginmodalkit.title,Title
+Assets/Scripts/UI/LoginModalKit.cs,68,loginmodalkit.subtitle,Subtitle
+Assets/Scripts/UI/LoginModalKit.cs,81,loginmodalkit.text,Text
+Assets/Scripts/UI/LoginModalKit.cs,110,loginmodalkit.avatar_medallion_frame,Avatar_Medallion_Frame
+Assets/Scripts/UI/LoginRestrictedPresenter.cs,27,loginrestrictedpresenter.body,Body
+Assets/Scripts/UI/LoginRestrictedPresenter.cs,28,loginrestrictedpresenter.btn_ok,Btn_Ok
+Assets/Scripts/UI/LoginReturningPresenter.cs,15,loginreturningpresenter.switch_account,SWITCH ACCOUNT
+Assets/Scripts/UI/LoginReturningPresenter.cs,42,loginreturningpresenter.playername,PlayerName
+Assets/Scripts/UI/LoginReturningPresenter.cs,43,loginreturningpresenter.lastplayed,LastPlayed
+Assets/Scripts/UI/LoginReturningPresenter.cs,45,loginreturningpresenter.btn_continue,Btn_Continue
+Assets/Scripts/UI/LoginReturningPresenter.cs,48,loginreturningpresenter.btn_switch,Btn_Switch
+Assets/Scripts/UI/LoginSignOutPresenter.cs,15,loginsignoutpresenter.sign_out,SIGN OUT
+Assets/Scripts/UI/LoginSignOutPresenter.cs,16,loginsignoutpresenter.cancel,CANCEL
+Assets/Scripts/UI/LoginSignOutPresenter.cs,29,loginsignoutpresenter.question,Question
+Assets/Scripts/UI/LoginSignOutPresenter.cs,30,loginsignoutpresenter.warning,Warning
+Assets/Scripts/UI/LoginSignOutPresenter.cs,31,loginsignoutpresenter.btn_signout,Btn_SignOut
+Assets/Scripts/UI/LoginSignOutPresenter.cs,32,loginsignoutpresenter.btn_cancel,Btn_Cancel
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,15,loginunlinkpresenter.unlink,UNLINK
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,16,loginunlinkpresenter.cancel,CANCEL
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,39,loginunlinkpresenter.question,Question
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,40,loginunlinkpresenter.body,Body
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,41,loginunlinkpresenter.onlysignin,OnlySignIn
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,42,loginunlinkpresenter.status,Status
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,43,loginunlinkpresenter.btn_unlink,Btn_Unlink
+Assets/Scripts/UI/LoginUnlinkPresenter.cs,44,loginunlinkpresenter.btn_cancel,Btn_Cancel
+Assets/Scripts/UI/LoginWelcomePresenter.cs,16,loginwelcomepresenter.play_as_guest,PLAY AS GUEST
+Assets/Scripts/UI/LoginWelcomePresenter.cs,38,loginwelcomepresenter.btn,Btn_
+Assets/Scripts/UI/LoginWelcomePresenter.cs,38,loginwelcomepresenter.button_provider_email_normal,Button_Provider_Email_Normal
+Assets/Scripts/UI/LoginWelcomePresenter.cs,44,loginwelcomepresenter.text,Text
+Assets/Scripts/UI/LoginWelcomePresenter.cs,69,loginwelcomepresenter.btn_playasguest,Btn_PlayAsGuest
+Assets/Scripts/UI/LoginWelcomePresenter.cs,72,loginwelcomepresenter.footer,Footer
+Assets/Scripts/UI/MailInboxPresenter.cs,156,mailinboxpresenter.row_parchment_normal,Row_Parchment_Normal
+Assets/Scripts/UI/MailInboxPresenter.cs,176,mailinboxpresenter.panel_letter,Panel_Letter
+Assets/Scripts/UI/MailInboxPresenter.cs,202,mailinboxpresenter.btn_mailclaim,Btn_MailClaim
+Assets/Scripts/UI/MailInboxPresenter.cs,202,mailinboxpresenter.mailchat3dv1,MailChat3DV1
+Assets/Scripts/UI/MailInboxPresenter.cs,202,mailinboxpresenter.button_send_normal,Button_Send_Normal
+Assets/Scripts/UI/MailInboxPresenter.cs,202,mailinboxpresenter.attachments_claimed,Attachments claimed
+Assets/Scripts/UI/MailInboxPresenter.cs,204,mailinboxpresenter.claim,CLAIM
+Assets/Scripts/UI/MailInboxPresenter.cs,204,mailinboxpresenter.text,Text
+Assets/Scripts/UI/MailInboxPresenter.cs,205,mailinboxpresenter.btn_maildelete,Btn_MailDelete
+Assets/Scripts/UI/MailInboxPresenter.cs,205,mailinboxpresenter.button_delete_red,Button_Delete_Red
+Assets/Scripts/UI/MailInboxPresenter.cs,205,mailinboxpresenter.deleted,Deleted
+Assets/Scripts/UI/MailInboxPresenter.cs,207,mailinboxpresenter.delete,DELETE
+Assets/Scripts/UI/MailInboxPresenter.cs,224,mailinboxpresenter.loading,Loading...
+Assets/Scripts/UI/MailInboxPresenter.cs,289,mailinboxpresenter.unread, unread
+Assets/Scripts/UI/MailInboxPresenter.cs,300,mailinboxpresenter.empty_inbox,Empty inbox
+Assets/Scripts/UI/MailInboxPresenter.cs,315,mailinboxpresenter.no_messages,No messages.
+Assets/Scripts/UI/MailInboxUiLibrary.cs,28,mailinboxuilibrary.panel_letter,Panel_Letter
+Assets/Scripts/UI/MailInboxUiLibrary.cs,78,mailinboxuilibrary.row_parchment_normal,Row_Parchment_Normal
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,43,memoryexpeditionpresenter.claim_rewards,CLAIM REWARDS
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,44,memoryexpeditionpresenter.rewards_claimed,REWARDS CLAIMED
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,148,memoryexpeditionpresenter.title,Title
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,148,memoryexpeditionpresenter.memory_expedition,MEMORY EXPEDITION
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,159,memoryexpeditionpresenter.statusline,StatusLine
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,184,memoryexpeditionpresenter.roundringtext,RoundRingText
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,259,memoryexpeditionpresenter.roundline,RoundLine
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,482,memoryexpeditionpresenter.text,Text
+Assets/Scripts/UI/MemoryExpeditionPresenter.cs,482,memoryexpeditionpresenter.route,ROUTE 
+Assets/Scripts/UI/MetagameShellProfileBinding.cs,14,metagameshellprofilebinding.open,OPEN
+Assets/Scripts/UI/PackOddsCopy.cs,19,packoddscopy.star, star
+Assets/Scripts/UI/PackOddsCopy.cs,62,packoddscopy.this_cache_contains_randomized_virtual_i,"This cache contains randomized virtual items. Tap Odds & Contents to view the probability of every reward, eligible cards, duplicate conversion and guarantee rules. Results are granted after purchase confirmation."
+Assets/Scripts/UI/PackOddsCopy.cs,65,packoddscopy.a_duplicate_raises_that_card_s_copy_coun,A duplicate raises that card's copy count. Evolution still needs its requirements.
+Assets/Scripts/UI/PackOpenKitView.cs,100,packopenkitview.counter_revealed,Counter_Revealed
+Assets/Scripts/UI/PackOpenKitView.cs,102,packopenkitview.po_counterleft,PO_CounterLeft
+Assets/Scripts/UI/PackOpenKitView.cs,102,packopenkitview.revealed,REVEALED
+Assets/Scripts/UI/PackOpenKitView.cs,103,packopenkitview.po_counternumber,PO_CounterNumber
+Assets/Scripts/UI/PackOpenKitView.cs,104,packopenkitview.po_counterright,PO_CounterRight
+Assets/Scripts/UI/PackOpenKitView.cs,104,packopenkitview.of_0,OF 0
+Assets/Scripts/UI/PackOpenKitView.cs,106,packopenkitview.po_revealhint,PO_RevealHint
+Assets/Scripts/UI/PackOpenKitView.cs,255,packopenkitview.tag_highpull,Tag_HighPull
+Assets/Scripts/UI/PackOpenKitView.cs,256,packopenkitview.po_highpulltagtext,PO_HighPullTagText
+Assets/Scripts/UI/PackOpenKitView.cs,256,packopenkitview.high_pull,HIGH PULL
+Assets/Scripts/UI/PackOpenKitView.cs,262,packopenkitview.po_statatktext,PO_StatAtkText
+Assets/Scripts/UI/PackOpenKitView.cs,265,packopenkitview.po_stathptext,PO_StatHpText
+Assets/Scripts/UI/PackOpenKitView.cs,275,packopenkitview.of,OF 
+Assets/Scripts/UI/PackOpenKitView.cs,276,packopenkitview.all,All 
+Assets/Scripts/UI/PackOpenKitView.cs,276,packopenkitview.all_d,All (\d+)
+Assets/Scripts/UI/PackOpenKitView.cs,277,packopenkitview.of_1,OF 1
+Assets/Scripts/UI/PackOpenOverlayPresenter.cs,96,packopenoverlaypresenter.continue,CONTINUE
+Assets/Scripts/UI/PackOpenOverlayPresenter.cs,98,packopenoverlaypresenter.btncontinue,BtnContinue
+Assets/Scripts/UI/PackOpenOverlayPresenter.cs,452,packopenoverlaypresenter.meta,Meta
+Assets/Scripts/UI/PackOpenOverlayPresenter.cs,452,packopenoverlaypresenter.stars_n_drawkindlabel,{stars}\n{drawKindLabel}
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,108,permitweekkeypresenter.title,Title
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,108,permitweekkeypresenter.expedition_permit,EXPEDITION PERMIT
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,114,permitweekkeypresenter.statusline,StatusLine
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,114,permitweekkeypresenter.ready,Ready.
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,145,permitweekkeypresenter.details,Details
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,167,permitweekkeypresenter.text,Text
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,192,permitweekkeypresenter.status_error,Status error.
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,218,permitweekkeypresenter.status_failed,Status failed.
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,238,permitweekkeypresenter.claim_failed,Claim failed.
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,244,permitweekkeypresenter.claim_error,Claim error.
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,250,permitweekkeypresenter.already_claimed_result_weekkey_balance_r,Already claimed {result.weekKey}. Balance {result.balance}
+Assets/Scripts/UI/PermitWeekKeyPresenter.cs,260,permitweekkeypresenter.granted_result_granted_balance_result_ba,Granted {result.granted}. Balance {result.balance} ({result.weekKey})
+Assets/Scripts/UI/PurchaseSuccessRevealPresenter.cs,39,purchasesuccessrevealpresenter.headline,Headline
+Assets/Scripts/UI/PurchaseSuccessRevealPresenter.cs,47,purchasesuccessrevealpresenter.item,Item
+Assets/Scripts/UI/ReportBlockModal.cs,61,reportblockmodal.title,Title
+Assets/Scripts/UI/ReportBlockModal.cs,61,reportblockmodal.report_block,REPORT & BLOCK
+Assets/Scripts/UI/ReportBlockModal.cs,66,reportblockmodal.alias,Alias
+Assets/Scripts/UI/ReportBlockModal.cs,67,reportblockmodal.message,Message
+Assets/Scripts/UI/ReportBlockModal.cs,69,reportblockmodal.time,Time
+Assets/Scripts/UI/ReportBlockModal.cs,71,reportblockmodal.reasonheading,ReasonHeading
+Assets/Scripts/UI/ReportBlockModal.cs,71,reportblockmodal.report_reason,Report reason
+Assets/Scripts/UI/ReportBlockModal.cs,81,reportblockmodal.text,Text
+Assets/Scripts/UI/ReportBlockModal.cs,86,reportblockmodal.blocklabel,BlockLabel
+Assets/Scripts/UI/ReportBlockModal.cs,92,reportblockmodal.status,Status
+Assets/Scripts/UI/ServiceStatusCopy.cs,9,servicestatuscopy.unavailable_right_now_try_again_later,Unavailable right now. Try again later.
+Assets/Scripts/UI/SettingsPresenter.cs,204,settingspresenter.title,Title
+Assets/Scripts/UI/SettingsPresenter.cs,204,settingspresenter.settings_options,SETTINGS & OPTIONS
+Assets/Scripts/UI/SettingsPresenter.cs,327,settingspresenter.title,Title_
+Assets/Scripts/UI/SettingsPresenter.cs,340,settingspresenter.value,Value
+Assets/Scripts/UI/SettingsPresenter.cs,415,settingspresenter.icon_section_music_64,Icon_Section_Music_64
+Assets/Scripts/UI/SettingsPresenter.cs,415,settingspresenter.audio,AUDIO
+Assets/Scripts/UI/SettingsPresenter.cs,417,settingspresenter.musiclabel,MusicLabel
+Assets/Scripts/UI/SettingsPresenter.cs,417,settingspresenter.music,Music
+Assets/Scripts/UI/SettingsPresenter.cs,418,settingspresenter.musicslider,MusicSlider
+Assets/Scripts/UI/SettingsPresenter.cs,419,settingspresenter.musicpct,MusicPct
+Assets/Scripts/UI/SettingsPresenter.cs,421,settingspresenter.effectslabel,EffectsLabel
+Assets/Scripts/UI/SettingsPresenter.cs,421,settingspresenter.effects,Effects
+Assets/Scripts/UI/SettingsPresenter.cs,422,settingspresenter.effectsslider,EffectsSlider
+Assets/Scripts/UI/SettingsPresenter.cs,423,settingspresenter.effectspct,EffectsPct
+Assets/Scripts/UI/SettingsPresenter.cs,433,settingspresenter.icon_section_display_64,Icon_Section_Display_64
+Assets/Scripts/UI/SettingsPresenter.cs,433,settingspresenter.display_and_accessibility,DISPLAY AND ACCESSIBILITY
+Assets/Scripts/UI/SettingsPresenter.cs,434,settingspresenter.caption,Caption
+Assets/Scripts/UI/SettingsPresenter.cs,434,settingspresenter.reduced_motion,Reduced Motion
+Assets/Scripts/UI/SettingsPresenter.cs,435,settingspresenter.sub,Sub
+Assets/Scripts/UI/SettingsPresenter.cs,435,settingspresenter.minimize_motion_effects_and_screen_shake,Minimize motion effects and screen shake.
+Assets/Scripts/UI/SettingsPresenter.cs,442,settingspresenter.icon_section_notifications_64,Icon_Section_Notifications_64
+Assets/Scripts/UI/SettingsPresenter.cs,442,settingspresenter.notifications,NOTIFICATIONS
+Assets/Scripts/UI/SettingsPresenter.cs,443,settingspresenter.in_game_notifications,In-Game Notifications
+Assets/Scripts/UI/SettingsPresenter.cs,444,settingspresenter.receive_alerts_for_rewards_events_and_me,"Receive alerts for rewards, events and messages."
+Assets/Scripts/UI/SettingsPresenter.cs,447,settingspresenter.haptics,Haptics
+Assets/Scripts/UI/SettingsPresenter.cs,448,settingspresenter.vibration_for_key_events,Vibration for key events.
+Assets/Scripts/UI/SettingsPresenter.cs,455,settingspresenter.icon_section_language_64,Icon_Section_Language_64
+Assets/Scripts/UI/SettingsPresenter.cs,455,settingspresenter.language,LANGUAGE
+Assets/Scripts/UI/SettingsPresenter.cs,464,settingspresenter.text,Text
+Assets/Scripts/UI/SettingsPresenter.cs,474,settingspresenter.check,Check
+Assets/Scripts/UI/SettingsPresenter.cs,480,settingspresenter.languagessoon,LanguagesSoon
+Assets/Scripts/UI/SettingsPresenter.cs,480,settingspresenter.more_languages_soon,More languages soon  •••
+Assets/Scripts/UI/SettingsPresenter.cs,487,settingspresenter.icon_section_account_64,Icon_Section_Account_64
+Assets/Scripts/UI/SettingsPresenter.cs,487,settingspresenter.account,ACCOUNT
+Assets/Scripts/UI/SettingsPresenter.cs,489,settingspresenter.acctname,AcctName
+Assets/Scripts/UI/SettingsPresenter.cs,491,settingspresenter.acctemail,AcctEmail
+Assets/Scripts/UI/SettingsPresenter.cs,491,settingspresenter.player_example_com,player@example.com
+Assets/Scripts/UI/SettingsPresenter.cs,491,settingspresenter.guest_account,Guest account
+Assets/Scripts/UI/SettingsPresenter.cs,496,settingspresenter.pill_linked,Pill_Linked
+Assets/Scripts/UI/SettingsPresenter.cs,496,settingspresenter.link_account,LINK ACCOUNT
+Assets/Scripts/UI/SettingsPresenter.cs,496,settingspresenter.linked,LINKED
+Assets/Scripts/UI/SettingsPresenter.cs,496,settingspresenter.guest,GUEST
+Assets/Scripts/UI/SettingsPresenter.cs,496,settingspresenter.label,Label
+Assets/Scripts/UI/SettingsPresenter.cs,506,settingspresenter.header_secondary_grey,Header_Secondary_Grey
+Assets/Scripts/UI/SettingsPresenter.cs,506,settingspresenter.log_out,LOG OUT
+Assets/Scripts/UI/SettingsPresenter.cs,510,settingspresenter.delete,DELETE
+Assets/Scripts/UI/SettingsPresenter.cs,512,settingspresenter.textaccount,TextAccount
+Assets/Scripts/UI/SettingsPresenter.cs,517,settingspresenter.cloudsavestatus,CloudSaveStatus
+Assets/Scripts/UI/SettingsPresenter.cs,528,settingspresenter.icon_section_terms_64,Icon_Section_Terms_64
+Assets/Scripts/UI/SettingsPresenter.cs,528,settingspresenter.help_and_legal,HELP AND LEGAL
+Assets/Scripts/UI/SettingsPresenter.cs,529,settingspresenter.help_center,HELP CENTER
+Assets/Scripts/UI/SettingsPresenter.cs,529,settingspresenter.terms_of_service,TERMS OF SERVICE
+Assets/Scripts/UI/SettingsPresenter.cs,529,settingspresenter.privacy_policy,PRIVACY POLICY
+Assets/Scripts/UI/SettingsPresenter.cs,529,settingspresenter.icon_help_question,Icon_Help_Question
+Assets/Scripts/UI/SettingsPresenter.cs,529,settingspresenter.icon_help_document,Icon_Help_Document
+Assets/Scripts/UI/SettingsPresenter.cs,529,settingspresenter.icon_help_shield,Icon_Help_Shield
+Assets/Scripts/UI/SettingsPresenter.cs,538,settingspresenter.rail_row_normal,Rail_Row_Normal
+Assets/Scripts/UI/SettingsPresenter.cs,540,settingspresenter.settingsstatus,SettingsStatus
+Assets/Scripts/UI/SettingsPresenter.cs,546,settingspresenter.icon_section_info_64,Icon_Section_Info_64
+Assets/Scripts/UI/SettingsPresenter.cs,546,settingspresenter.about,ABOUT
+Assets/Scripts/UI/SettingsPresenter.cs,547,settingspresenter.aboutline,AboutLine
+Assets/Scripts/UI/SettingsPresenter.cs,547,settingspresenter.myriad_of_dragons_version,Myriad of Dragons  ·  Version 
+Assets/Scripts/UI/SettingsPresenter.cs,555,settingspresenter.replay_tutorial,REPLAY TUTORIAL
+Assets/Scripts/UI/SettingsPresenter.cs,562,settingspresenter.frame_hero_arch,Frame_Hero_Arch
+Assets/Scripts/UI/SettingsPresenter.cs,569,settingspresenter.profileportrait,ProfilePortrait
+Assets/Scripts/UI/SettingsPresenter.cs,569,settingspresenter.profile_card,Profile_Card
+Assets/Scripts/UI/SettingsPresenter.cs,570,settingspresenter.profilename,ProfileName
+Assets/Scripts/UI/SettingsPresenter.cs,571,settingspresenter.level,Level 
+Assets/Scripts/UI/SettingsPresenter.cs,571,settingspresenter.profileemail,ProfileEmail
+Assets/Scripts/UI/SettingsPresenter.cs,575,settingspresenter.joined_apr_2024,JOINED APR 2024
+Assets/Scripts/UI/SettingsPresenter.cs,577,settingspresenter.quote,Quote
+Assets/Scripts/UI/SettingsPresenter.cs,577,settingspresenter.different_paths_the_same_greater_story,"“Different paths, the same greater story.”"
+Assets/Scripts/UI/SettingsPresenter.cs,580,settingspresenter.needhelptitle,NeedHelpTitle
+Assets/Scripts/UI/SettingsPresenter.cs,580,settingspresenter.need_help,NEED HELP?
+Assets/Scripts/UI/SettingsPresenter.cs,581,settingspresenter.needhelpbody,NeedHelpBody
+Assets/Scripts/UI/SettingsPresenter.cs,581,settingspresenter.our_support_team_is_here_for_you_on_your,Our support team is here for you on your adventure.
+Assets/Scripts/UI/SettingsPresenter.cs,583,settingspresenter.contact_support,CONTACT SUPPORT
+Assets/Scripts/UI/SettingsPresenter.cs,584,settingspresenter.footer,Footer
+Assets/Scripts/UI/SettingsPresenter.cs,584,settingspresenter.thank_you_for_being_part_of_our_world,Thank you for being part of our world.
+Assets/Scripts/UI/SettingsPresenter.cs,586,settingspresenter.backlabel,BackLabel
+Assets/Scripts/UI/SettingsPresenter.cs,586,settingspresenter.back,BACK
+Assets/Scripts/UI/SettingsPresenter.cs,594,settingspresenter.ring_small,Ring_Small
+Assets/Scripts/UI/SettingsPresenter.cs,632,settingspresenter.that_link_is_not_available_yet,That link is not available yet.
+Assets/Scripts/UI/SettingsPresenter.cs,835,settingspresenter.row_language,Row_Language
+Assets/Scripts/UI/SettingsPresenter.cs,835,settingspresenter.titletext,TitleText
+Assets/Scripts/UI/SettingsPresenter.cs,836,settingspresenter.body,Body
+Assets/Scripts/UI/SettingsPresenter.cs,880,settingspresenter.selected_display_code,Selected: {display} ({code})
+Assets/Scripts/UI/ShopGemsPresenter.cs,21,shopgemspresenter.shop3dv1,Shop3DV1
+Assets/Scripts/UI/ShopGemsPresenter.cs,35,shopgemspresenter.title,Title
+Assets/Scripts/UI/ShopGemsPresenter.cs,35,shopgemspresenter.gems,GEMS
+Assets/Scripts/UI/ShopGemsPresenter.cs,48,shopgemspresenter.plate_name_gold,Plate_Name_Gold
+Assets/Scripts/UI/ShopGemsPresenter.cs,49,shopgemspresenter.name,Name
+Assets/Scripts/UI/ShopGemsPresenter.cs,52,shopgemspresenter.plate_price_blue,Plate_Price_Blue
+Assets/Scripts/UI/ShopGemsPresenter.cs,54,shopgemspresenter.price,Price
+Assets/Scripts/UI/ShopGemsPresenter.cs,69,shopgemspresenter.text,Text
+Assets/Scripts/UI/ShopGemsPresenter.cs,79,shopgemspresenter.strip_agespend_limit,Strip_AgeSpend_Limit
+Assets/Scripts/UI/ShopGemsPresenter.cs,80,shopgemspresenter.account,Account
+Assets/Scripts/UI/ShopGemsPresenter.cs,80,shopgemspresenter.spending_limit,Spending limit
+Assets/Scripts/UI/ShopGemsPresenter.cs,81,shopgemspresenter.rolling,Rolling
+Assets/Scripts/UI/ShopGemsPresenter.cs,81,shopgemspresenter.49_99_per_rolling_30_days,$49.99 per rolling 30 days
+Assets/Scripts/UI/ShopGemsPresenter.cs,83,shopgemspresenter.restore,RESTORE
+Assets/Scripts/UI/ShopGemsPresenter.cs,87,shopgemspresenter.odds,ODDS
+Assets/Scripts/UI/ShopGemsPresenter.cs,92,shopgemspresenter.buy_normal,Buy_Normal
+Assets/Scripts/UI/ShopGemsPresenter.cs,93,shopgemspresenter.back,BACK
+Assets/Scripts/UI/ShopGemsPresenter.cs,178,shopgemspresenter.strip_state_toast,Strip_State_Toast
+Assets/Scripts/UI/ShopGemsPresenter.cs,179,shopgemspresenter.label,Label
+Assets/Scripts/UI/ShopGemsPresenter.cs,203,shopgemspresenter.panel_odds_tall,Panel_Odds_Tall
+Assets/Scripts/UI/ShopGemsPresenter.cs,204,shopgemspresenter.row,Row_
+Assets/Scripts/UI/ShopOddsOverlay.cs,25,shopoddsoverlay.title,Title
+Assets/Scripts/UI/ShopOddsOverlay.cs,25,shopoddsoverlay.odds_contents,  -  ODDS & CONTENTS
+Assets/Scripts/UI/ShopOddsOverlay.cs,29,shopoddsoverlay.hdrrarity,HdrRarity
+Assets/Scripts/UI/ShopOddsOverlay.cs,29,shopoddsoverlay.rarity,Rarity
+Assets/Scripts/UI/ShopOddsOverlay.cs,30,shopoddsoverlay.hdrstd,HdrStd
+Assets/Scripts/UI/ShopOddsOverlay.cs,31,shopoddsoverlay.hdrhigh,HdrHigh
+Assets/Scripts/UI/ShopOddsOverlay.cs,35,shopoddsoverlay.rar,Rar
+Assets/Scripts/UI/ShopOddsOverlay.cs,36,shopoddsoverlay.std,Std
+Assets/Scripts/UI/ShopOddsOverlay.cs,37,shopoddsoverlay.high,High
+Assets/Scripts/UI/ShopOddsOverlay.cs,39,shopoddsoverlay.perdraw,PerDraw
+Assets/Scripts/UI/ShopOddsOverlay.cs,39,shopoddsoverlay.chance_of_each_rarity_on_one_draw,Chance of each rarity on one draw.
+Assets/Scripts/UI/ShopOddsOverlay.cs,57,shopoddsoverlay.line,Line
+Assets/Scripts/UI/ShopOddsOverlay.cs,62,shopoddsoverlay.sentence,Sentence
+Assets/Scripts/UI/ShopOddsOverlay.cs,67,shopoddsoverlay.buy_normal,Buy_Normal
+Assets/Scripts/UI/ShopOddsOverlay.cs,68,shopoddsoverlay.text,Text
+Assets/Scripts/UI/ShopOddsOverlay.cs,68,shopoddsoverlay.close,CLOSE
+Assets/Scripts/UI/ShopPresenter.cs,385,shoppresenter.shop,Shop
+Assets/Scripts/UI/ShopPresenter.cs,452,shoppresenter.title,Title
+Assets/Scripts/UI/ShopPresenter.cs,452,shoppresenter.shop_supplies,SHOP & SUPPLIES
+Assets/Scripts/UI/ShopPresenter.cs,486,shoppresenter.shopstatus,ShopStatus
+Assets/Scripts/UI/ShopPresenter.cs,486,shoppresenter.select_a_product_then_press_buy,"Select a product, then press BUY."
+Assets/Scripts/UI/ShopPresenter.cs,515,shoppresenter.text,Text
+Assets/Scripts/UI/ShopPresenter.cs,716,shoppresenter.artunavailable,ArtUnavailable
+Assets/Scripts/UI/ShopPresenter.cs,716,shoppresenter.art_nunavailable,ART\nUNAVAILABLE
+Assets/Scripts/UI/ShopPresenter.cs,747,shoppresenter.pricetext,PriceText
+Assets/Scripts/UI/ShopPresenter.cs,749,shoppresenter.shop_stamina_nextbutton_buy,Shop_Stamina_NextButton_BUY
+Assets/Scripts/UI/ShopPresenter.cs,806,shoppresenter.claim_weekly,CLAIM WEEKLY
+Assets/Scripts/UI/ShopPresenter.cs,901,shoppresenter.owned_balance_collectionschemarules_asce,Owned: {balance} / {CollectionSchemaRules.AscensionPermitHoardCap}
+Assets/Scripts/UI/ShopPresenter.cs,960,shoppresenter.rarity_n,Rarity\n
+Assets/Scripts/UI/ShopPresenter.cs,961,shoppresenter.n,\n
+Assets/Scripts/UI/ShopPresenter.cs,1033,shoppresenter.sh_plate_diamondlong,SH_Plate_DiamondLong
+Assets/Scripts/UI/ShopPresenter.cs,1087,shoppresenter.select_a_product,Select a product
+Assets/Scripts/UI/ShopPresenter.cs,1107,shoppresenter.stamina_refill_shopstaminacatalog_stamin,Stamina Refill +{ShopStaminaCatalog.StaminaGrantPerPotion}
+Assets/Scripts/UI/ShopPresenter.cs,1221,shoppresenter.copy,Copy
+Assets/Scripts/UI/ShopPresenter.cs,1227,shoppresenter.stamina, STAMINA
+Assets/Scripts/UI/ShopPresenter.cs,1232,shoppresenter.item_goldcost_gold,{item.goldCost} Gold
+Assets/Scripts/UI/ShopPresenter.cs,1232,shoppresenter.item_gemcost_gems,{item.gemCost} Gems
+Assets/Scripts/UI/ShopPresenter.cs,1233,shoppresenter.price,Price
+Assets/Scripts/UI/ShopPresenter.cs,1307,shoppresenter.pricelabel,PriceLabel
+Assets/Scripts/UI/ShopPresenter.cs,1317,shoppresenter.pityline,PityLine
+Assets/Scripts/UI/ShopPresenter.cs,1361,shoppresenter.label,Label
+Assets/Scripts/UI/ShopPresenter.cs,1361,shoppresenter.select,SELECT
+Assets/Scripts/UI/ShopPresenter.cs,1361,shoppresenter.select,SELECT  
+Assets/Scripts/UI/ShopPresenter.Kit.cs,180,shoppresenter_kit.rewardsheadertext,RewardsHeaderText
+Assets/Scripts/UI/ShopPresenter.Kit.cs,180,shoppresenter_kit.rewards_header,Rewards_Header
+Assets/Scripts/UI/ShopPresenter.Kit.cs,180,shoppresenter_kit.odds_contents,ODDS & CONTENTS
+Assets/Scripts/UI/ShopPresenter.Kit.cs,209,shoppresenter_kit.buylabel,BuyLabel
+Assets/Scripts/UI/ShopPresenter.Kit.cs,219,shoppresenter_kit.guaranteelabel,GuaranteeLabel
+Assets/Scripts/UI/ShopPresenter.Kit.cs,219,shoppresenter_kit.guaranteed_featured_item_in,Guaranteed featured item in
+Assets/Scripts/UI/ShopPresenter.Kit.cs,248,shoppresenter_kit.a_pack_of_seven_possible_rewards,A pack of seven possible rewards.
+Assets/Scripts/UI/ShopPresenter.Kit.cs,249,shoppresenter_kit.1_normal_draw_150_gems_card,1 Normal draw (150 Gems/card).
+Assets/Scripts/UI/ShopPresenter.Kit.cs,347,shoppresenter_kit.tablabelv2,TabLabelV2_
+Assets/Scripts/UI/ShopPresenter.Kit.cs,356,shoppresenter_kit.goldvalue,GoldValue
+Assets/Scripts/UI/ShopPresenter.Kit.cs,356,shoppresenter_kit.sx_pill_gold_coin,SX_Pill_Gold_Coin
+Assets/Scripts/UI/ShopPresenter.Kit.cs,357,shoppresenter_kit.gemvalue,GemValue
+Assets/Scripts/UI/ShopPresenter.Kit.cs,357,shoppresenter_kit.sx_pill_blue_gem,SX_Pill_Blue_Gem
+Assets/Scripts/UI/ShopPresenter.Kit.cs,358,shoppresenter_kit.staminavalue,StaminaValue
+Assets/Scripts/UI/ShopPresenter.Kit.cs,358,shoppresenter_kit.sx_pill_red_ruby,SX_Pill_Red_Ruby
+Assets/Scripts/UI/ShopPresenter.Kit.cs,382,shoppresenter_kit.packnametextv2,PackNameTextV2_
+Assets/Scripts/UI/ShopPresenter.Kit.cs,385,shoppresenter_kit.packpricetextv2,PackPriceTextV2_
+Assets/Scripts/UI/ShopPresenter.Kit.cs,958,shoppresenter_kit.pitycaption,PityCaption
+Assets/Scripts/UI/ShopPresenter.Kit.cs,964,shoppresenter_kit.pitycount,PityCount
+Assets/Scripts/UI/ShopPresenter.Kit.cs,982,shoppresenter_kit.sxb_guaranteebar_chestcap,SXB_GuaranteeBar_ChestCap
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1007,shoppresenter_kit.banner_hang_blue,Banner_Hang_Blue
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1018,shoppresenter_kit.gems, Gems
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1018,shoppresenter_kit.gold, Gold
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1135,shoppresenter_kit.tierbuttonlabel,TierButtonLabel
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1137,shoppresenter_kit.shop_stamina_nextbutton_buy,Shop_Stamina_NextButton_BUY
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1180,shoppresenter_kit.bought,BOUGHT
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1184,shoppresenter_kit.buy,BUY 
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1184,shoppresenter_kit.gem_refill_next,-GEM REFILL NEXT
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1196,shoppresenter_kit.refills_reset_in,REFILLS RESET IN 
+Assets/Scripts/UI/ShopPresenter.Kit.cs,1196,shoppresenter_kit.h,H 
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,11,shopsuppliesreviewkit.shop3dv1,Shop3DV1
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,41,shopsuppliesreviewkit.name,Name_
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,42,shopsuppliesreviewkit.amount,Amount_
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,43,shopsuppliesreviewkit.line,Line_
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,49,shopsuppliesreviewkit.text,Text
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,57,shopsuppliesreviewkit.detail_panel_tall_supplies,Detail_Panel_Tall_Supplies
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,59,shopsuppliesreviewkit.permittitle,PermitTitle
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,59,shopsuppliesreviewkit.evolution_permit,EVOLUTION PERMIT
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,62,shopsuppliesreviewkit.permitstars,PermitStars
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,62,shopsuppliesreviewkit.legacyruntime_ttf,LegacyRuntime.ttf
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,63,shopsuppliesreviewkit.permitcount,PermitCount
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,64,shopsuppliesreviewkit.weeklyclaim,WeeklyClaim
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,64,shopsuppliesreviewkit.weekly_claim,Weekly Claim
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,67,shopsuppliesreviewkit.claim,CLAIM
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,73,shopsuppliesreviewkit.resets,Resets
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,73,shopsuppliesreviewkit.resets_in_2d_14h,Resets in 2d 14h
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,79,shopsuppliesreviewkit.infotitle,InfoTitle
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,80,shopsuppliesreviewkit.infoowned,InfoOwned
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,80,shopsuppliesreviewkit.owned_5_8,Owned  5 / 8
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,81,shopsuppliesreviewkit.infobody,InfoBody
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,81,shopsuppliesreviewkit.an_official_permit_issued_by_the_royal_c,"An official permit issued by the Royal Council, used to perform Hero Evolution. Evolution allows a hero to break beyond their current limits, increasing their max level and unlocking new potential."
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,83,shopsuppliesreviewkit.infohow,InfoHow
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,83,shopsuppliesreviewkit.how_to_obtain,How to Obtain
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,84,shopsuppliesreviewkit.infohowbody,InfoHowBody
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,84,shopsuppliesreviewkit.claim_up_to_8_per_week_from_the_shop_nal,Claim up to 8 per week from the Shop.\nAlso available in special events and limited offers.
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,101,shopsuppliesreviewkit.tierbuttonlabel,TierButtonLabel
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,133,shopsuppliesreviewkit.missing, missing
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,133,shopsuppliesreviewkit.anchored, anchored=
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,133,shopsuppliesreviewkit.size, size=
+Assets/Scripts/UI/ShopSuppliesReviewKit.cs,133,shopsuppliesreviewkit.active, active=
+Assets/Scripts/UI/SocialBoardShell.cs,153,socialboardshell.text,Text
+Assets/Scripts/UI/SocialKit.cs,27,socialkit.chat_inputbar_empty,Chat_InputBar_Empty
+Assets/Scripts/UI/SocialKit.cs,27,socialkit.field_input_110_0_110_0,Field_Input|110|0|110|0
+Assets/Scripts/UI/SocialKit.cs,158,socialkit.friendsraillabel,FriendsRailLabel
+Assets/Scripts/UI/SocialKit.cs,158,socialkit.friends,Friends
+Assets/Scripts/UI/SoloCircuitPresenter.cs,229,solocircuitpresenter.dailytrials,DailyTrials
+Assets/Scripts/UI/SoloCircuitPresenter.cs,229,solocircuitpresenter.daily_trials,DAILY TRIALS
+Assets/Scripts/UI/SoloCircuitPresenter.cs,297,solocircuitpresenter.read_the_field,Read the Field
+Assets/Scripts/UI/SoloCircuitPresenter.cs,297,solocircuitpresenter.solve_today_s_puzzle,Solve today's puzzle.
+Assets/Scripts/UI/SoloCircuitPresenter.cs,354,solocircuitpresenter.label,Label
+Assets/Scripts/UI/SoloCircuitPresenter.cs,377,solocircuitpresenter.value,Value
+Assets/Scripts/UI/SoloCircuitPresenter.cs,407,solocircuitpresenter.win_a_formation_battle,Win a Formation battle. 
+Assets/Scripts/UI/SoloCircuitPresenter.cs,477,solocircuitpresenter.lockedlabel,LockedLabel
+Assets/Scripts/UI/SoloCircuitPresenter.cs,477,solocircuitpresenter.locked,LOCKED
+Assets/Scripts/UI/SoloCircuitPresenter.cs,483,solocircuitpresenter.btn_gocampaign,Btn_GoCampaign
+Assets/Scripts/UI/SoloCircuitPresenter.cs,483,solocircuitpresenter.go_to_campaign,GO TO CAMPAIGN
+Assets/Scripts/UI/SoloCircuitPresenter.cs,531,solocircuitpresenter.claim,Claim
+Assets/Scripts/UI/SoloCircuitPresenter.cs,531,solocircuitpresenter.claim,CLAIM
+Assets/Scripts/UI/SoloCircuitPresenter.cs,544,solocircuitpresenter.cycletext,CycleText
+Assets/Scripts/UI/SoloCircuitPresenter.cs,544,solocircuitpresenter.7_day_cycle_0_7_a_missed_day_resets_it,7-DAY CYCLE  0 / 7  ·  a missed day resets it.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,345,spellloadoutpickerpresenter.picklabel,PickLabel
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,345,spellloadoutpickerpresenter.slot_i_1_nchoose_a_spell,Slot {i + 1}\nChoose a spell
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,391,spellloadoutpickerpresenter.detailenergyrow,DetailEnergyRow
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,391,spellloadoutpickerpresenter.sl_detailpanel_fieldrow_empty,SL_DetailPanel_FieldRow_Empty
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,395,spellloadoutpickerpresenter.detailenergylabel,DetailEnergyLabel
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,395,spellloadoutpickerpresenter.energy,Energy
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,396,spellloadoutpickerpresenter.detailenergy,DetailEnergy
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,397,spellloadoutpickerpresenter.detailmagnituderow,DetailMagnitudeRow
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,401,spellloadoutpickerpresenter.detailmagnitudelabel,DetailMagnitudeLabel
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,401,spellloadoutpickerpresenter.magnitude,Magnitude
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,402,spellloadoutpickerpresenter.detailmagnitude,DetailMagnitude
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,427,spellloadoutpickerpresenter.no_spell_chosen,No spell chosen
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,585,spellloadoutpickerpresenter.locklabel,LockLabel
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,596,spellloadoutpickerpresenter.label,Label
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,623,spellloadoutpickerpresenter.button_equip,Button_Equip
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,636,spellloadoutpickerpresenter.slot_selectedslot_1_selected_tap_a_spell,Slot {_selectedSlot + 1} selected: tap a spell to equip it here.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,644,spellloadoutpickerpresenter.not_selectable_spellid,Not selectable: {spellId}
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,654,spellloadoutpickerpresenter.spell_name_is_locked_spellunlockresolver,{spell.Name} is locked: {SpellUnlockResolver.UnlockRequirementLabel(spell)}.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,746,spellloadoutpickerpresenter.spell_name_nenergy_spell_energycost_magn,{spell.Name}\nEnergy {spell.EnergyCost}  Magnitude {spell.Magnitude}
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,769,spellloadoutpickerpresenter.filledslotcount_requiredslots,{FilledSlotCount()} / {_requiredSlots}
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,776,spellloadoutpickerpresenter.unlocked_pool_cannot_yet_fill_requiredsl,Unlocked pool cannot yet fill {_requiredSlots} distinct effect types — progress further.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,781,spellloadoutpickerpresenter.slot_selectedslot_1_selected_choose_requ,"Slot {_selectedSlot + 1} selected. Choose {_requiredSlots} spells, one per effect type ({filled}/{_requiredSlots})."
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.cs,783,spellloadoutpickerpresenter.ready_confirm_to_save_loadout,Ready — confirm to save loadout.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,189,spellloadoutpickerpresenter_library3d.heal,HEAL
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,189,spellloadoutpickerpresenter_library3d.buff,BUFF
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,189,spellloadoutpickerpresenter_library3d.ctrl,CTRL
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,189,spellloadoutpickerpresenter_library3d.util,UTIL
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,195,spellloadoutpickerpresenter_library3d.filter,Filter_
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,204,spellloadoutpickerpresenter_library3d.pill_search,Pill_Search
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,204,spellloadoutpickerpresenter_library3d.search,Search
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,205,spellloadoutpickerpresenter_library3d.searchinput,SearchInput
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,214,spellloadoutpickerpresenter_library3d.pill_sort,Pill_Sort
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,214,spellloadoutpickerpresenter_library3d.sort,Sort
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,361,spellloadoutpickerpresenter_library3d.spell_name_is_locked_spellunlockresolver,{spell.Name} is locked: {SpellUnlockResolver.UnlockRequirementLabel(spell)}.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,372,spellloadoutpickerpresenter_library3d.a_z,A-Z
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,372,spellloadoutpickerpresenter_library3d.power,Power
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,372,spellloadoutpickerpresenter_library3d.energy,Energy
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,435,spellloadoutpickerpresenter_library3d.energy,Energy 
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,436,spellloadoutpickerpresenter_library3d.magnitude,Magnitude 
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,437,spellloadoutpickerpresenter_library3d.cooldown,Cooldown 
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,438,spellloadoutpickerpresenter_library3d.unlocked,Unlocked
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.Library3D.cs,449,spellloadoutpickerpresenter_library3d.loadout,LOADOUT 
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,60,spellloadoutpickerpresenter_libraryv2.title,Title
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,60,spellloadoutpickerpresenter_libraryv2.spell_library,SPELL LIBRARY
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,61,spellloadoutpickerpresenter_libraryv2.tagline,Tagline
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,61,spellloadoutpickerpresenter_libraryv2.discover_master_equip_shape_your_magic,DISCOVER  ·  MASTER  ·  EQUIP  ·  SHAPE YOUR MAGIC
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,65,spellloadoutpickerpresenter_libraryv2.loadouttitle,LoadoutTitle
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,65,spellloadoutpickerpresenter_libraryv2.loadout,LOADOUT
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,66,spellloadoutpickerpresenter_libraryv2.loadoutcounter,LoadoutCounter
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,74,spellloadoutpickerpresenter_libraryv2.num,Num
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,77,spellloadoutpickerpresenter_libraryv2.name,Name
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,77,spellloadoutpickerpresenter_libraryv2.empty_slot,EMPTY SLOT
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,333,spellloadoutpickerpresenter_libraryv2.slot_locked,Spell Slot {0} - Unlocks at Avatar Level {1}
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,77,spellloadoutpickerpresenter_libraryv2.locked,LOCKED
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,78,spellloadoutpickerpresenter_libraryv2.kind,Kind
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,78,spellloadoutpickerpresenter_libraryv2.equip_a_spell,Equip a spell.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,78,spellloadoutpickerpresenter_libraryv2.locked,Locked.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,79,spellloadoutpickerpresenter_libraryv2.energy,Energy
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,90,spellloadoutpickerpresenter_libraryv2.filter,Filter_
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,90,spellloadoutpickerpresenter_libraryv2.pill_sort,Pill_Sort
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,93,spellloadoutpickerpresenter_libraryv2.text,Text
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,98,spellloadoutpickerpresenter_libraryv2.search_spells,Search spells...
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,100,spellloadoutpickerpresenter_libraryv2.searchinput,SearchInput
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,108,spellloadoutpickerpresenter_libraryv2.sortby,SortBy
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,108,spellloadoutpickerpresenter_libraryv2.sort_by,Sort by:
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,110,spellloadoutpickerpresenter_libraryv2.default,Default
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,114,spellloadoutpickerpresenter_libraryv2.owned,Owned
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,117,spellloadoutpickerpresenter_libraryv2.all,All
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,133,spellloadoutpickerpresenter_libraryv2.tilename,TileName_
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,134,spellloadoutpickerpresenter_libraryv2.tilesub,TileSub_
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,138,spellloadoutpickerpresenter_libraryv2.pagetext,PageText
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,144,spellloadoutpickerpresenter_libraryv2.detailname,DetailName
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,145,spellloadoutpickerpresenter_libraryv2.detailkind,DetailKind
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,146,spellloadoutpickerpresenter_libraryv2.detailenergy,DetailEnergy
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,147,spellloadoutpickerpresenter_libraryv2.detaildesc,DetailDesc
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,148,spellloadoutpickerpresenter_libraryv2.stata,StatA
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,149,spellloadoutpickerpresenter_libraryv2.statb,StatB
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,150,spellloadoutpickerpresenter_libraryv2.statc,StatC
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,175,spellloadoutpickerpresenter_libraryv2.label,Label
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,195,spellloadoutpickerpresenter_libraryv2.spell_name_is_locked_spellunlockresolver,{spell.Name} is locked: {SpellUnlockResolver.UnlockRequirementLabel(spell)}.
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,205,spellloadoutpickerpresenter_libraryv2.name_a_z,Name A-Z
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,205,spellloadoutpickerpresenter_libraryv2.power,Power
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,244,spellloadoutpickerpresenter_libraryv2.energy,Energy 
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,267,spellloadoutpickerpresenter_libraryv2.energy_cost,Energy Cost  
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,269,spellloadoutpickerpresenter_libraryv2.magnitude,Magnitude   
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,270,spellloadoutpickerpresenter_libraryv2.cooldown,Cooldown   
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,271,spellloadoutpickerpresenter_libraryv2.unlocked,Unlocked
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,140,startupsoftlandingpresenter.frame_panel,Frame_Panel
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,146,startupsoftlandingpresenter.header_primary,Header_Primary
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,147,startupsoftlandingpresenter.title,Title
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,147,startupsoftlandingpresenter.myriad_of_dragons,MYRIAD OF DRAGONS
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,158,startupsoftlandingpresenter.subtitle,Subtitle
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,177,startupsoftlandingpresenter.signoutnotice,SignOutNotice
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,201,startupsoftlandingpresenter.button_primary_normal,Button_Primary_Normal
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,202,startupsoftlandingpresenter.text,Text
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,202,startupsoftlandingpresenter.continue,CONTINUE
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,212,startupsoftlandingpresenter.guestprogressnote,GuestProgressNote
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,212,startupsoftlandingpresenter.progress_is_saved_on_this_device_only,Progress is saved on this device only.
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,223,startupsoftlandingpresenter.reviewbuildtag,ReviewBuildTag
+Assets/Scripts/UI/StartupSoftLandingPresenter.cs,252,startupsoftlandingpresenter.disclaimer,Disclaimer
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,517,tacticalpuzzlepresenter.intro,Intro
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,517,tacticalpuzzlepresenter.study_each_record_then_find_the_better_c,"Study each record, then find the better command."
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,538,tacticalpuzzlepresenter.introstep,IntroStep_
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,551,tacticalpuzzlepresenter.emptystate,EmptyState
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,581,tacticalpuzzlepresenter.sealedsummary,SealedSummary
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,612,tacticalpuzzlepresenter.warroomsubtitle,WarRoomSubtitle
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,665,tacticalpuzzlepresenter.recordtitle,RecordTitle
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,673,tacticalpuzzlepresenter.recordstate,RecordState
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,684,tacticalpuzzlepresenter.recordprogresslabel,RecordProgressLabel
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,738,tacticalpuzzlepresenter.label,Label
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,772,tacticalpuzzlepresenter.state,State
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,785,tacticalpuzzlepresenter.best,Best
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,805,tacticalpuzzlepresenter.boardtitle,BoardTitle
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,813,tacticalpuzzlepresenter.objective,Objective
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,819,tacticalpuzzlepresenter.budget,Budget
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,830,tacticalpuzzlepresenter.btn_windstep,Btn_Windstep
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,830,tacticalpuzzlepresenter.order_windstep,ORDER: WINDSTEP
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,838,tacticalpuzzlepresenter.btn_seismicswap,Btn_SeismicSwap
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,838,tacticalpuzzlepresenter.order_swap,ORDER: SWAP
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,846,tacticalpuzzlepresenter.btn_cancelorder,Btn_CancelOrder
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,846,tacticalpuzzlepresenter.cancel_order,CANCEL ORDER
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,852,tacticalpuzzlepresenter.btn_undo,Btn_Undo
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,852,tacticalpuzzlepresenter.take_back,TAKE BACK
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,858,tacticalpuzzlepresenter.btn_reset,Btn_Reset
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,858,tacticalpuzzlepresenter.reset_position,RESET POSITION
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,865,tacticalpuzzlepresenter.btn_commit,Btn_Commit
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,865,tacticalpuzzlepresenter.commit,COMMIT
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,927,tacticalpuzzlepresenter.hint,HINT
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,928,tacticalpuzzlepresenter.reset,RESET
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,929,tacticalpuzzlepresenter.complete,COMPLETE
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,944,tacticalpuzzlepresenter.panel_objective_tall,Panel_Objective_Tall
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1019,tacticalpuzzlepresenter.platelabel,PlateLabel
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1029,tacticalpuzzlepresenter.laneplaque,LanePlaque_
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1067,tacticalpuzzlepresenter.tray_cards4,Tray_Cards4
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1119,tacticalpuzzlepresenter.contents,Contents
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1191,tacticalpuzzlepresenter.handheader,HandHeader
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1215,tacticalpuzzlepresenter.text,Text
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1223,tacticalpuzzlepresenter.resourceline,ResourceLine
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1233,tacticalpuzzlepresenter.verdict,Verdict
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1248,tacticalpuzzlepresenter.scoreinputs,ScoreInputs
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1254,tacticalpuzzlepresenter.btn_retry,Btn_Retry
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,1266,tacticalpuzzlepresenter.statusline,StatusLine
+Assets/Scripts/UI/TutorialCalloutView.cs,122,tutorialcalloutview.callout_frame,Callout_Frame
+Assets/Scripts/UI/UiBackButton.cs,38,uibackbutton.text,Text
+Assets/Scripts/UI/UiBackButton.cs,38,uibackbutton.back,< BACK
+Assets/Scripts/UI/UIEmptyState.cs,172,uiemptystate.emptystate_action,EmptyState_Action
+Assets/Scripts/UI/UISharedFoundation.cs,218,uisharedfoundation.text,Text
+Assets/Scripts/UI/UISharedFoundation.cs,240,uisharedfoundation.createbutton_nav_skin_highlighted,"CreateButton (nav skin, highlighted)"
+Assets/Scripts/UI/UISharedFoundation.cs,241,uisharedfoundation.createbutton_nav_skin_pressed,"CreateButton (nav skin, pressed)"
+Assets/Scripts/UI/UISharedFoundation.cs,242,uisharedfoundation.createbutton_nav_skin_disabled,"CreateButton (nav skin, disabled)"
+Assets/Scripts/UI/UISharedFoundation.cs,259,uisharedfoundation.createbutton,CreateButton
+Assets/Scripts/UI/UiWhiteImageAudit.cs,37,uiwhiteimageaudit.textoutsideplate, textOutsidePlate=
+Assets/Scripts/UI/UiWhiteImageAudit.cs,37,uiwhiteimageaudit.buttonlabelsoutside, buttonLabelsOutside=
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,130,vipsubscriptionpresenter.text,Text
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,130,vipsubscriptionpresenter.back,< BACK
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,135,vipsubscriptionpresenter.title,Title
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,142,vipsubscriptionpresenter.statusline,StatusLine
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,165,vipsubscriptionpresenter.entitlementstate,EntitlementState
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,173,vipsubscriptionpresenter.description,Description
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,206,vipsubscriptionpresenter.planprice,PlanPrice
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,263,vipsubscriptionpresenter.label,Label
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,313,vipsubscriptionpresenter.milestonestatus,MilestoneStatus
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,339,vipsubscriptionpresenter.subscribe,SUBSCRIBE
+Assets/Scripts/UI/VipSubscriptionPresenter.cs,355,vipsubscriptionpresenter.restore_purchase,RESTORE PURCHASE
+Assets/Scripts/UI/WorldMapReviewKit.cs,13,worldmapreviewkit.worldmap3dv1,WorldMap3DV1
+Assets/Scripts/UI/WorldMapReviewKit.cs,102,worldmapreviewkit.labelplate,LabelPlate_
+Assets/Scripts/UI/WorldMapReviewKit.cs,102,worldmapreviewkit.plate_nodename_short,Plate_NodeName_Short
+Assets/Scripts/UI/WorldMapReviewKit.cs,103,worldmapreviewkit.label,Label
+Assets/Scripts/UI/WorldMapReviewKit.cs,110,worldmapreviewkit.tab,Tab_
+Assets/Scripts/UI/WorldMapReviewKit.cs,115,worldmapreviewkit.title,Title
+Assets/Scripts/UI/WorldMapReviewKit.cs,115,worldmapreviewkit.territory_layer,TERRITORY LAYER
+Assets/Scripts/UI/WorldMapReviewKit.cs,121,worldmapreviewkit.name,Name_
+Assets/Scripts/UI/WorldMapReviewKit.cs,128,worldmapreviewkit.text,Text
+Assets/Scripts/UI/WorldMapReviewKit.cs,133,worldmapreviewkit.button_expand_normal,Button_Expand_Normal
+Assets/Scripts/UI/WorldMapReviewKit.cs,134,worldmapreviewkit.realm,REALM
+Assets/Scripts/UI/WorldMapReviewKit.cs,147,worldmapreviewkit.panel_detail,Panel_Detail
+Assets/Scripts/UI/WorldMapReviewKit.cs,161,worldmapreviewkit.lv,Lv
+Assets/Scripts/UI/WorldMapReviewKit.cs,161,worldmapreviewkit.lv_8_region_node,Lv. 8 Region Node
+Assets/Scripts/UI/WorldMapReviewKit.cs,163,worldmapreviewkit.owned,OWNED
+Assets/Scripts/UI/WorldMapReviewKit.cs,164,worldmapreviewkit.description,Description
+Assets/Scripts/UI/WorldMapReviewKit.cs,164,worldmapreviewkit.riverside_stronghold,Riverside stronghold.
+Assets/Scripts/UI/WorldMapReviewKit.cs,166,worldmapreviewkit.requirement,Requirement
+Assets/Scripts/UI/WorldMapReviewKit.cs,166,worldmapreviewkit.clear_nearby_patrols_3_3,Clear nearby patrols (3/3)
+Assets/Scripts/UI/WorldMapReviewKit.cs,174,worldmapreviewkit.row_rewards_blank,Row_Rewards_Blank
+Assets/Scripts/UI/WorldMapReviewKit.cs,177,worldmapreviewkit.rewardkind,RewardKind_
+Assets/Scripts/UI/WorldMapReviewKit.cs,178,worldmapreviewkit.rewardvalue,RewardValue_
+Assets/Scripts/UI/WorldMapReviewKit.cs,182,worldmapreviewkit.expandlabel,ExpandLabel
+Assets/Scripts/UI/WorldMapReviewKit.cs,182,worldmapreviewkit.expand,EXPAND
+Assets/Scripts/UI/GuidedTutorial/GuidedTutorialOverlay.cs,167,guidedtutorialoverlay.prompt,Prompt
+Assets/Scripts/UI/GuidedTutorial/GuidedTutorialOverlay.cs,174,guidedtutorialoverlay.feedback,Feedback
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,168,mailmockcomposerpresenter.label,Label
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,168,mailmockcomposerpresenter.compose_mock,COMPOSE (MOCK)
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,190,mailmockcomposerpresenter.from,From: 
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,190,mailmockcomposerpresenter.n,\n
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,190,mailmockcomposerpresenter.n_n,\n\n
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,216,mailmockcomposerpresenter.select_a_mock_message_or_tap_compose_moc,"Select a mock message, or tap COMPOSE (MOCK) to try the mock Send flow."
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,252,mailmockcomposerpresenter.to_mock,To (mock)
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,253,mailmockcomposerpresenter.subject,Subject
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,254,mailmockcomposerpresenter.body,Body
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,284,mailmockcomposerpresenter.send_mock,SEND (MOCK)
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,303,mailmockcomposerpresenter.close,CLOSE
+Assets/Scripts/UI/MailMockDev/MailMockComposerPresenter.cs,310,mailmockcomposerpresenter.field,Field_
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,12,worldmaprealmscreen.worldmap3dv1,WorldMap3DV1
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,50,worldmaprealmscreen.text,Text
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,50,worldmaprealmscreen.frontier_action,FRONTIER ACTION  
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,59,worldmaprealmscreen.button_expand_normal,Button_Expand_Normal
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,60,worldmaprealmscreen.home,HOME
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,68,worldmaprealmscreen.filtertitle,FilterTitle
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,68,worldmaprealmscreen.layers,LAYERS
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,95,worldmaprealmscreen.minimapcap,MinimapCap
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,95,worldmaprealmscreen.overview,OVERVIEW
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,111,worldmaprealmscreen.panel_detail,Panel_Detail
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,121,worldmaprealmscreen.title,Title
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,122,worldmaprealmscreen.terrain,Terrain
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,123,worldmaprealmscreen.territory,Territory
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,123,worldmaprealmscreen.guild_enclave_territory,Guild enclave territory
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,123,worldmaprealmscreen.outside_any_enclave,Outside any enclave
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,124,worldmaprealmscreen.version,Version
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,124,worldmaprealmscreen.open_to_settle,Open to settle
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,124,worldmaprealmscreen.your_command_post,Your command post
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,124,worldmaprealmscreen.held_by_a_player,Held by a player
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,126,worldmaprealmscreen.chip_coordinates,Chip_Coordinates
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,139,worldmaprealmscreen.relocatehint,RelocateHint
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,139,worldmaprealmscreen.to_move_your_base_tap_an_open_cell_then_,"To move your base, tap an open cell, then press RELOCATE."
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,148,worldmaprealmscreen.error,Error
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,148,worldmaprealmscreen.not_enough_action,NOT_ENOUGH_ACTION
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,148,worldmaprealmscreen.not_enough_frontier_action,Not enough Frontier Action.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,148,worldmaprealmscreen.not_eligible,NOT_ELIGIBLE
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,148,worldmaprealmscreen.no_free_march_slot,No free march slot.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,148,worldmaprealmscreen.try_again,Try again.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,170,worldmaprealmscreen.choose_your_base,CHOOSE YOUR BASE
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,172,worldmaprealmscreen.countdown,Countdown
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,172,worldmaprealmscreen.offer_ends_in,Offer ends in 
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,172,worldmaprealmscreen.m,m 
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,179,worldmaprealmscreen.option,OPTION 
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,179,worldmaprealmscreen.cell,  -  Cell 
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,180,worldmaprealmscreen.sub,Sub
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,184,worldmaprealmscreen.confirm,CONFIRM
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,189,worldmaprealmscreen.occupied,OCCUPIED
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,189,worldmaprealmscreen.that_cell_was_just_taken_pick_another,That cell was just taken. Pick another.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,189,worldmaprealmscreen.offer_expired,OFFER_EXPIRED
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,189,worldmaprealmscreen.the_offer_expired,The offer expired.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,189,worldmaprealmscreen.could_not_place_the_base,Could not place the base.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,199,worldmaprealmscreen.relocate_base,RELOCATE BASE
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,200,worldmaprealmscreen.target,Target
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,200,worldmaprealmscreen.to_cell,To cell 
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,205,worldmaprealmscreen.name,Name
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,206,worldmaprealmscreen.price,Price
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,208,worldmaprealmscreen.cooldown,Cooldown
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,208,worldmaprealmscreen.after_a_move_you_cannot_relocate_again_f,After a move you cannot relocate again for 7 days. A base with an active march cannot move.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,211,worldmaprealmscreen.relocate,RELOCATE
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,216,worldmaprealmscreen.recall_your_marches_first,Recall your marches first.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,216,worldmaprealmscreen.that_cell_is_taken,That cell is taken.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,216,worldmaprealmscreen.could_not_relocate,Could not relocate.
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,240,worldmaprealmscreen.marches,MARCHES
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,242,worldmaprealmscreen.march_slot_ring,March_Slot_Ring
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,263,worldmaprealmscreen.slotname,SlotName_
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,263,worldmaprealmscreen.slot,SLOT 
+Assets/Scripts/WorldMap/WorldMapRealmScreen.cs,265,worldmaprealmscreen.state,State_
+Assets/Scripts/WorldMap/WorldMapRealmView.cs,227,worldmaprealmview.legacyruntime_ttf,LegacyRuntime.ttf
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,160,tacticalpuzzlepresenter.intro_title,HOW THE WAR ROOM WORKS
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,160,tacticalpuzzlepresenter.intro_objective,"THE GOAL: every record shows an objective at the top: survive the clashes, defeat a target, hold a lane or stay under budget. Read it first."
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,160,tacticalpuzzlepresenter.intro_pieces,"THE PIECES: pick a unit from the tray, then tap a lane slot to place it. Tap a placed unit to swap or remove it. Each order spends your Orders budget."
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,160,tacticalpuzzlepresenter.intro_win,"HOW TO WIN: press PLAY and watch the clashes. Meet the objective to solve the record. If not, RESET and try another formation."
+Assets/Scripts/UI/TacticalPuzzlePresenter.cs,160,tacticalpuzzlepresenter.intro_got_it,GOT IT
+Assets/Scripts/UI/GameBootstrap.cs,14400,battle.ui.spell_tip_cooldown,Cooldown: {0} ticks left
+Assets/Scripts/UI/GameBootstrap.cs,14400,battle.ui.spell_tip_ready,Ready
+Assets/Scripts/UI/GameBootstrap.cs,14400,battle.ui.spell_tip_target_friendly,Target: one of your lanes
+Assets/Scripts/UI/GameBootstrap.cs,14400,battle.ui.spell_tip_target_enemy,Target: an enemy lane
+Assets/Scripts/UI/GameBootstrap.cs,14400,battle.ui.spell_tip_energy,{0} Energy
+Assets/Scripts/UI/GameBootstrap.cs,11830,battle.ui.hand_resource,RESOURCE {0}/{1}
+Assets/Scripts/UI/GameBootstrap.cs,11830,battle.ui.hand_energy,ENERGY {0}/{1}
+Assets/Scripts/UI/GameBootstrap.cs,11830,battle.ui.energy_recharge,Back lane: +{0} Energy per card each clash
+Assets/Scripts/UI/GameBootstrap.cs,11830,battle.ui.done_window_countdown,DONE  {0}
+Assets/Scripts/UI/ResearchNodePresentation.cs,0,research.fd_01.name,Formation Doctrine
+Assets/Scripts/UI/ResearchNodePresentation.cs,0,research.fd_01.effect,Unlocks spell slot 2
+Assets/Scripts/UI/SpellLoadoutPickerPresenter.LibraryV2.cs,332,spellloadoutpickerpresenter_libraryv2.slot_locked_research,Spell Slot {0} - Research FD-01 in the Academy
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,171,avatarpresenter_summaryv2.slot_research,Slot {0}: research FD-01 in the Academy
+Assets/Scripts/UI/AvatarPresenter.SummaryV2.cs,171,avatarpresenter_summaryv2.slot_level,Slot {0}: Avatar level {1}
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.time_dh,{0}d {1}h
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.time_hm,{0}h {1}m
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.time_m,{0}m
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_max,Highest level reached
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_ready,Training complete
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_waits_day,Ready after UTC midnight
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_remaining,{0} left
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_takes,Takes {0}
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_max_title,Training: highest level
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_title,Training: level {0} to {1}
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_limit_break,Limit Break required
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_collect,COLLECT
+Assets/Scripts/UI/AvatarPresenter.Training.cs,40,avatarpresenter_summaryv2.training_start,START
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.back_caption,+{0} Resource per clash
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.back_rule,"While a Back card lives, gain +{0} Resource each clash."
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.clash,CLASH {0}/{1}
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.combat_time,Combat {0}
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.cooldown_seconds,Cooldown: {0} seconds
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.cooling_down,Cooling Down
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.cooling_seconds,{0} is cooling down - {1} seconds left.
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.player_holds,Player holds +{0}
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.ready,Ready
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.reinforcement_available,REINFORCEMENT AVAILABLE
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.resource,RESOURCE {0} / {1}
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.seconds_short,{0}s
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.speed_locked,SPEED x1  |  x2 LOCKED
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.speed_locked_tip,x2 speed unlocks after your first completed battle.
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.speed_x1,SPEED x1
+Assets/Scripts/UI/BattleV2Hud.cs,0,battle.v2.speed_x2,SPEED x2
+Assets/Scripts/Battle/BattleController.cs,0,battle.v2.siege_victory,Victory - You survived the siege.
+Assets/Scripts/Battle/BattleController.cs,0,battle.v2.siege_defeat,Defeat - Your Avatar was overwhelmed by the siege.

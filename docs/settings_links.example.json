@@ -1,0 +1,7 @@
+{
+  "terms": "https://example.com/terms",
+  "privacy_policy": "https://example.com/privacy",
+  "support": "https://example.com/support",
+  "deletion_request": "https://example.com/delete-account",
+  "licences": "https://example.com/licences"
+}

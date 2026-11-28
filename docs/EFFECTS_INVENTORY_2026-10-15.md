@@ -1,0 +1,7 @@
+# Effects that ALREADY exist (CC12 inventory 2026-10-15, before assigning AN-7)
+Assets/Resources/UI/Empire/Fx (sheet+json): banner, chimney smoke, forge fire glow, sparks/embers, torch flame.
+Assets/Resources/UI/Empire/Ambient (8-frame loops): Birds_Crossing, Empire_Banner_Flutter, Quarry_Workers, Road_Walk_West, Torch_Flicker, Training_Sparring.
+Assets/Resources/UI/Home/Ambient: two cloud layers, three dragon flights (crimson, far, red), light shafts.
+Assets/Resources/UI/VFX/Sheets (8-frame spell/battle sheets, 17+): Area_Damage, Blood_Splash, Cleanse_Dispel, Critical_Slash, Draw_Movement, Fire_Explosion, Firestorm_Impact, Heal_Ring, Holy_Beam, Kill_Burst, Lane_Boost_Glow, Lightning_Strike, Magic_Circle, Mark_Silence, Reinforcement_Banner_Sweep, Shadow_Explosion, Shield_Bubble, Poison_Cloud, Ice_Explosion, Resurrection_Glow; Assets/Resources/VFX: particle_medium, particle_heavy, avatarstrike_bespoke_sheet.
+Engine (procedural, no art): ShineSweepDriver (tier 2 glare sweep), AmbientParticlesDriver (gold dust / green / blue embers / mist motes), PressFeedback (tier 3 press squash), RewardEffectDriver (coin burst), ScreenMotion (Reduced Motion), HomeAmbientLayer/EmpireAmbientLayer.
+NOT FOUND: rain, snow, falling leaves, river/waterfall water shimmer+foam, ground fog drift, tap ripple ring, victory banner pop, found-item burst, level-up pillar, pack-reveal rarity bursts, upgrade-complete dust cloud.

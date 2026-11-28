@@ -1,0 +1,2037 @@
+{
+ "kit": "WorldMap3DV1",
+ "source": "UX168_WorldMapNodesPanels_PieceBoard_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Node_Selected_Castle",
+   "role": "Node_Selected_Castle",
+   "file": "pieces/Node_Selected_Castle.png",
+   "source_rect_px": [
+    592,
+    3,
+    839,
+    277
+   ],
+   "size": [
+    247,
+    274
+   ]
+  },
+  {
+   "piece": "Node_Battle",
+   "role": "Node_Battle",
+   "file": "pieces/Node_Battle.png",
+   "source_rect_px": [
+    1116,
+    19,
+    1349,
+    263
+   ],
+   "size": [
+    233,
+    244
+   ]
+  },
+  {
+   "piece": "Node_Alert",
+   "role": "Node_Alert",
+   "file": "pieces/Node_Alert.png",
+   "source_rect_px": [
+    1364,
+    18,
+    1596,
+    264
+   ],
+   "size": [
+    232,
+    246
+   ]
+  },
+  {
+   "piece": "Node_Available",
+   "role": "Node_Available",
+   "file": "pieces/Node_Available.png",
+   "source_rect_px": [
+    333,
+    23,
+    572,
+    258
+   ],
+   "size": [
+    239,
+    235
+   ]
+  },
+  {
+   "piece": "Node_Owned_Claimed",
+   "role": "Node_Owned_Claimed",
+   "file": "pieces/Node_Owned_Claimed.png",
+   "source_rect_px": [
+    859,
+    22,
+    1097,
+    259
+   ],
+   "size": [
+    238,
+    237
+   ]
+  },
+  {
+   "piece": "Node_Locked",
+   "role": "Node_Locked",
+   "file": "pieces/Node_Locked.png",
+   "source_rect_px": [
+    78,
+    29,
+    311,
+    254
+   ],
+   "size": [
+    233,
+    225
+   ]
+  },
+  {
+   "piece": "Panel_Detail",
+   "role": "Panel_Detail",
+   "file": "pieces/Panel_Detail.png",
+   "source_rect_px": [
+    41,
+    268,
+    603,
+    903
+   ],
+   "size": [
+    562,
+    635
+   ]
+  },
+  {
+   "piece": "Plate_TerritoryFuture",
+   "role": "Plate_TerritoryFuture",
+   "file": "pieces/Plate_TerritoryFuture.png",
+   "source_rect_px": [
+    1185,
+    271,
+    1630,
+    482
+   ],
+   "size": [
+    445,
+    211
+   ]
+  },
+  {
+   "piece": "Plate_Legend",
+   "role": "Plate_Legend",
+   "file": "pieces/Plate_Legend.png",
+   "source_rect_px": [
+    627,
+    301,
+    1147,
+    434
+   ],
+   "size": [
+    520,
+    133
+   ]
+  },
+  {
+   "piece": "Row_Node_Normal",
+   "role": "Row_Node_Normal",
+   "file": "pieces/Row_Node_Normal.png",
+   "source_rect_px": [
+    623,
+    460,
+    1128,
+    579
+   ],
+   "size": [
+    505,
+    119
+   ]
+  },
+  {
+   "piece": "Fog_Veil",
+   "role": "Fog_Veil",
+   "file": "pieces/Fog_Veil.png",
+   "source_rect_px": [
+    1169,
+    497,
+    1621,
+    719
+   ],
+   "size": [
+    452,
+    222
+   ]
+  },
+  {
+   "piece": "Row_Node_Selected",
+   "role": "Row_Node_Selected",
+   "file": "pieces/Row_Node_Selected.png",
+   "source_rect_px": [
+    623,
+    585,
+    1128,
+    709
+   ],
+   "size": [
+    505,
+    124
+   ]
+  },
+  {
+   "piece": "Frame_Minimap",
+   "role": "Frame_Minimap",
+   "file": "pieces/Frame_Minimap.png",
+   "source_rect_px": [
+    644,
+    736,
+    1510,
+    895
+   ],
+   "size": [
+    866,
+    159
+   ]
+  },
+  {
+   "piece": "Button_Expand_Pressed",
+   "role": "Button_Expand_Pressed",
+   "file": "pieces/Button_Expand_Pressed.png",
+   "source_rect_px": [
+    557,
+    87,
+    1110,
+    283
+   ],
+   "size": [
+    553,
+    196
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Expand_Normal",
+   "role": "Button_Expand_Normal",
+   "file": "pieces/Button_Expand_Normal.png",
+   "source_rect_px": [
+    21,
+    88,
+    553,
+    283
+   ],
+   "size": [
+    532,
+    195
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Expand_Disabled",
+   "role": "Button_Expand_Disabled",
+   "file": "pieces/Button_Expand_Disabled.png",
+   "source_rect_px": [
+    1114,
+    88,
+    1656,
+    283
+   ],
+   "size": [
+    542,
+    195
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_NodeName_Long",
+   "role": "Plate_NodeName_Long",
+   "file": "pieces/Plate_NodeName_Long.png",
+   "source_rect_px": [
+    53,
+    324,
+    988,
+    532
+   ],
+   "size": [
+    935,
+    208
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_NodeName_Short",
+   "role": "Plate_NodeName_Short",
+   "file": "pieces/Plate_NodeName_Short.png",
+   "source_rect_px": [
+    1036,
+    333,
+    1626,
+    529
+   ],
+   "size": [
+    590,
+    196
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Compass_Rose",
+   "role": "Compass_Rose",
+   "file": "pieces/Compass_Rose.png",
+   "source_rect_px": [
+    1283,
+    525,
+    1631,
+    865
+   ],
+   "size": [
+    348,
+    340
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Wide_Title",
+   "role": "Plate_Wide_Title",
+   "file": "pieces/Plate_Wide_Title.png",
+   "source_rect_px": [
+    23,
+    588,
+    1244,
+    827
+   ],
+   "size": [
+    1221,
+    239
+   ],
+   "source": "UX187_WorldMapPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Discover_Normal",
+   "role": "Button_Discover_Normal",
+   "file": "pieces/Button_Discover_Normal.png",
+   "source_rect_px": [
+    39,
+    27,
+    1068,
+    377
+   ],
+   "size": [
+    1029,
+    350
+   ],
+   "source": "UX190_Button_Discover_PieceBoard_Magenta_3D.png",
+   "note": "magnifier baked in the centre of the plate: no label area; label text goes beside or below. icon_window = magnifier (lens + handle). Normal and Pressed touched at the spike tips on the board and were split at the thinnest column."
+  },
+  {
+   "piece": "Button_Discover_Pressed",
+   "role": "Button_Discover_Pressed",
+   "file": "pieces/Button_Discover_Pressed.png",
+   "source_rect_px": [
+    1056,
+    27,
+    2069,
+    377
+   ],
+   "size": [
+    1013,
+    350
+   ],
+   "source": "UX190_Button_Discover_PieceBoard_Magenta_3D.png",
+   "note": "magnifier baked in the centre of the plate: no label area; label text goes beside or below. icon_window = magnifier (lens + handle). Normal and Pressed touched at the spike tips on the board and were split at the thinnest column."
+  },
+  {
+   "piece": "Button_Discover_Disabled",
+   "role": "Button_Discover_Disabled",
+   "file": "pieces/Button_Discover_Disabled.png",
+   "source_rect_px": [
+    526,
+    367,
+    1582,
+    719
+   ],
+   "size": [
+    1056,
+    352
+   ],
+   "source": "UX190_Button_Discover_PieceBoard_Magenta_3D.png",
+   "note": "magnifier baked in the centre of the plate: no label area; label text goes beside or below. icon_window = magnifier (lens + handle)."
+  },
+  {
+   "piece": "Row_Rewards_Blank",
+   "role": "Row_Rewards_Blank",
+   "file": "pieces/Row_Rewards_Blank.png",
+   "source_rect_px": [
+    373,
+    330,
+    1800,
+    682
+   ],
+   "size": [
+    1427,
+    352
+   ],
+   "source": "UX197_ProvenGaps_Magenta_3D.png",
+   "note": "blue plate with four reward wells; well_1..4 are true squares inset 10 percent"
+  },
+  {
+   "piece": "Backdrop_World_Clean",
+   "role": "Backdrop_World_Clean",
+   "file": "pieces/Backdrop_World_Clean.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "source": "UX207_WorldMap_CleanPlate_Normal_1920x1080.png",
+   "note": "copied unmodified; real size 1920x1080, scale x1.0 (fills the landscape canvas); opaque full-screen clean plate"
+  },
+  {
+   "piece": "Backdrop_World_Clean_ReducedMotion",
+   "role": "Backdrop_World_Clean_ReducedMotion",
+   "file": "pieces/Backdrop_World_Clean_ReducedMotion.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "source": "UX207_WorldMap_CleanPlate_ReducedMotion_1920x1080.png",
+   "note": "copied unmodified; real size 1920x1080, scale x1.0 (fills the landscape canvas); opaque full-screen clean plate"
+  },
+  {
+   "piece": "node_positions_ux74",
+   "file": "node_positions_ux74.json",
+   "source": "UX207_WorldMap_UX74_NodePositions.json",
+   "note": "copied unmodified; node centres as fractions of the 1920x1080 backdrop, origin top-left"
+  },
+  {
+   "piece": "Terrain_Grass",
+   "role": "Terrain_Grass",
+   "file": "pieces/Terrain_Grass.png",
+   "source_rect_px": [
+    26,
+    20,
+    322,
+    209
+   ],
+   "size": [
+    296,
+    189
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Forest",
+   "role": "Terrain_Forest",
+   "file": "pieces/Terrain_Forest.png",
+   "source_rect_px": [
+    350,
+    0,
+    650,
+    209
+   ],
+   "size": [
+    300,
+    209
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Snow",
+   "role": "Terrain_Snow",
+   "file": "pieces/Terrain_Snow.png",
+   "source_rect_px": [
+    681,
+    20,
+    980,
+    209
+   ],
+   "size": [
+    299,
+    189
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Desert",
+   "role": "Terrain_Desert",
+   "file": "pieces/Terrain_Desert.png",
+   "source_rect_px": [
+    1013,
+    12,
+    1316,
+    211
+   ],
+   "size": [
+    303,
+    199
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Ash",
+   "role": "Terrain_Ash",
+   "file": "pieces/Terrain_Ash.png",
+   "source_rect_px": [
+    1342,
+    5,
+    1635,
+    209
+   ],
+   "size": [
+    293,
+    204
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Water",
+   "role": "Terrain_Water",
+   "file": "pieces/Terrain_Water.png",
+   "source_rect_px": [
+    22,
+    224,
+    324,
+    415
+   ],
+   "size": [
+    302,
+    191
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Coast",
+   "role": "Terrain_Coast",
+   "file": "pieces/Terrain_Coast.png",
+   "source_rect_px": [
+    356,
+    224,
+    665,
+    416
+   ],
+   "size": [
+    309,
+    192
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Terrain_Fog",
+   "role": "Terrain_Fog",
+   "file": "pieces/Terrain_Fog.png",
+   "source_rect_px": [
+    696,
+    226,
+    1008,
+    415
+   ],
+   "size": [
+    312,
+    189
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "iso terrain tile with rock edge, transparent corners kept; resized to <=384 px"
+  },
+  {
+   "piece": "Marker_Base_Own",
+   "role": "Marker_Base_Own",
+   "file": "pieces/Marker_Base_Own.png",
+   "source_rect_px": [
+    52,
+    414,
+    402,
+    680
+   ],
+   "size": [
+    256,
+    194
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px; well = the gold socket ring (hand-set)"
+  },
+  {
+   "piece": "Marker_Base_Ally",
+   "role": "Marker_Base_Ally",
+   "file": "pieces/Marker_Base_Ally.png",
+   "source_rect_px": [
+    507,
+    435,
+    792,
+    672
+   ],
+   "size": [
+    256,
+    212
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px; well = the gold socket ring (hand-set)"
+  },
+  {
+   "piece": "Marker_Base_Guild",
+   "role": "Marker_Base_Guild",
+   "file": "pieces/Marker_Base_Guild.png",
+   "source_rect_px": [
+    882,
+    442,
+    1158,
+    670
+   ],
+   "size": [
+    256,
+    211
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px; well = the gold socket ring (hand-set)"
+  },
+  {
+   "piece": "Marker_Enclave_Corner",
+   "role": "Marker_Enclave_Corner",
+   "file": "pieces/Marker_Enclave_Corner.png",
+   "source_rect_px": [
+    1238,
+    422,
+    1632,
+    670
+   ],
+   "size": [
+    255,
+    161
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_Hotspot_Patrol",
+   "role": "Marker_Hotspot_Patrol",
+   "file": "pieces/Marker_Hotspot_Patrol.png",
+   "source_rect_px": [
+    35,
+    670,
+    204,
+    899
+   ],
+   "size": [
+    169,
+    229
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_Hotspot_Relic",
+   "role": "Marker_Hotspot_Relic",
+   "file": "pieces/Marker_Hotspot_Relic.png",
+   "source_rect_px": [
+    247,
+    685,
+    425,
+    907
+   ],
+   "size": [
+    178,
+    222
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_Hotspot_Convoy",
+   "role": "Marker_Hotspot_Convoy",
+   "file": "pieces/Marker_Hotspot_Convoy.png",
+   "source_rect_px": [
+    465,
+    689,
+    678,
+    906
+   ],
+   "size": [
+    213,
+    217
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_Cargo_Squad",
+   "role": "Marker_Cargo_Squad",
+   "file": "pieces/Marker_Cargo_Squad.png",
+   "source_rect_px": [
+    718,
+    663,
+    915,
+    907
+   ],
+   "size": [
+    197,
+    244
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_Raider",
+   "role": "Marker_Raider",
+   "file": "pieces/Marker_Raider.png",
+   "source_rect_px": [
+    945,
+    686,
+    1135,
+    911
+   ],
+   "size": [
+    190,
+    225
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_ScoutCamp",
+   "role": "Marker_ScoutCamp",
+   "file": "pieces/Marker_ScoutCamp.png",
+   "source_rect_px": [
+    1163,
+    674,
+    1386,
+    906
+   ],
+   "size": [
+    223,
+    232
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px"
+  },
+  {
+   "piece": "Marker_Placement_Wells",
+   "role": "Marker_Placement_Wells",
+   "file": "pieces/Marker_Placement_Wells.png",
+   "source_rect_px": [
+    1407,
+    699,
+    1642,
+    907
+   ],
+   "size": [
+    235,
+    208
+   ],
+   "source": "UX232_A_WorldMapMarkersTerrain_Magenta_1920x1080.png",
+   "note": "marker/base; resized to <=256 px; well = the gold socket ring (hand-set)"
+  },
+  {
+   "piece": "March_Slot_Ring",
+   "role": "March_Slot_Ring",
+   "file": "pieces/March_Slot_Ring.png",
+   "source_rect_px": [
+    32,
+    39,
+    368,
+    353
+   ],
+   "size": [
+    336,
+    314
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "ring_window = the whole timer ring (blue segmented arc runs round its outer band); slot_window = true square inside the dark icon disc (hand-set)"
+  },
+  {
+   "piece": "Layer_Toggle_On",
+   "role": "Layer_Toggle_On",
+   "file": "pieces/Layer_Toggle_On.png",
+   "source_rect_px": [
+    414,
+    65,
+    803,
+    186
+   ],
+   "size": [
+    389,
+    121
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "text_window = plate area right of the layers icon (hand-set)"
+  },
+  {
+   "piece": "Layer_Toggle_Off",
+   "role": "Layer_Toggle_Off",
+   "file": "pieces/Layer_Toggle_Off.png",
+   "source_rect_px": [
+    414,
+    210,
+    803,
+    331
+   ],
+   "size": [
+    389,
+    121
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "text_window = plate area right of the layers icon (hand-set)"
+  },
+  {
+   "piece": "Marker_Level_Badge",
+   "role": "Marker_Level_Badge",
+   "file": "pieces/Marker_Level_Badge.png",
+   "source_rect_px": [
+    868,
+    38,
+    1041,
+    346
+   ],
+   "size": [
+    173,
+    308
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "number_window = true square in the round window"
+  },
+  {
+   "piece": "Token_March_Spear",
+   "role": "Token_March_Spear",
+   "file": "pieces/Token_March_Spear.png",
+   "source_rect_px": [
+    1097,
+    90,
+    1256,
+    331
+   ],
+   "size": [
+    63,
+    96
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "squad figure on base, resized to 96 px max"
+  },
+  {
+   "piece": "Token_March_Cavalry",
+   "role": "Token_March_Cavalry",
+   "file": "pieces/Token_March_Cavalry.png",
+   "source_rect_px": [
+    1290,
+    70,
+    1450,
+    331
+   ],
+   "size": [
+    58,
+    96
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "squad figure on base, resized to 96 px max"
+  },
+  {
+   "piece": "Token_March_Archer",
+   "role": "Token_March_Archer",
+   "file": "pieces/Token_March_Archer.png",
+   "source_rect_px": [
+    1469,
+    104,
+    1637,
+    331
+   ],
+   "size": [
+    71,
+    96
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "squad figure on base, resized to 96 px max"
+  },
+  {
+   "piece": "Chip_Coordinates",
+   "role": "Chip_Coordinates",
+   "file": "pieces/Chip_Coordinates.png",
+   "source_rect_px": [
+    1030,
+    375,
+    1198,
+    534
+   ],
+   "size": [
+    168,
+    159
+   ],
+   "source": "UX239_ProvenGaps_Magenta_1920x1080.png",
+   "note": "text_window = inner area around the centre cross (hand-set)"
+  },
+  {
+   "piece": "Fog_Edge_Strip",
+   "role": "Fog_Edge_Strip",
+   "file": "pieces/Fog_Edge_Strip.png",
+   "size": [
+    1024,
+    192
+   ],
+   "real_size_px": [
+    1024,
+    192
+   ],
+   "source": "UX241_FogEdgeStrip_Transparent_1024x192.png",
+   "note": "REPLACES the GUI-176 keyed strip. UX241 true RGBA copied unmodified; alpha 0 at top, ~252 at bottom (verified). Left/right edge colour difference is only ~4.5/255 so no crossfade was applied: tiles horizontally without a visible seam. Nothing in code referenced the old strip (only manifests)."
+  },
+  {
+   "piece": "Castle_Blue_B1",
+   "role": "Castle_Blue_B1",
+   "file": "buildings/Castle_Blue_B1.png",
+   "size": [
+    157,
+    142
+   ],
+   "real_size_px": [
+    157,
+    142
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    123,
+    20,
+    280,
+    162
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5,
+    0.8907
+   ],
+   "footprint_width_frac": 0.7898,
+   "band": "B1",
+   "levels": "levels 1-5"
+  },
+  {
+   "piece": "Castle_Red_B1",
+   "role": "Castle_Red_B1",
+   "file": "buildings/Castle_Red_B1.png",
+   "size": [
+    157,
+    143
+   ],
+   "real_size_px": [
+    157,
+    143
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    412,
+    19,
+    569,
+    162
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4968,
+    0.891
+   ],
+   "footprint_width_frac": 0.7962,
+   "band": "B1",
+   "levels": "levels 1-5"
+  },
+  {
+   "piece": "Castle_Grey_B1",
+   "role": "Castle_Grey_B1",
+   "file": "buildings/Castle_Grey_B1.png",
+   "size": [
+    157,
+    143
+   ],
+   "real_size_px": [
+    157,
+    143
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    704,
+    19,
+    861,
+    162
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4968,
+    0.891
+   ],
+   "footprint_width_frac": 0.7962,
+   "band": "B1",
+   "levels": "levels 1-5"
+  },
+  {
+   "piece": "Castle_Blue_B2",
+   "role": "Castle_Blue_B2",
+   "file": "buildings/Castle_Blue_B2.png",
+   "size": [
+    207,
+    160
+   ],
+   "real_size_px": [
+    207,
+    160
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1045,
+    13,
+    1252,
+    173
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4638,
+    0.8962
+   ],
+   "footprint_width_frac": 0.6908,
+   "band": "B2",
+   "levels": "levels 6-10"
+  },
+  {
+   "piece": "Castle_Red_B2",
+   "role": "Castle_Red_B2",
+   "file": "buildings/Castle_Red_B2.png",
+   "size": [
+    206,
+    160
+   ],
+   "real_size_px": [
+    206,
+    160
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1343,
+    13,
+    1549,
+    173
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4684,
+    0.8962
+   ],
+   "footprint_width_frac": 0.6893,
+   "band": "B2",
+   "levels": "levels 6-10"
+  },
+  {
+   "piece": "Castle_Grey_B2",
+   "role": "Castle_Grey_B2",
+   "file": "buildings/Castle_Grey_B2.png",
+   "size": [
+    206,
+    161
+   ],
+   "real_size_px": [
+    206,
+    161
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1638,
+    12,
+    1844,
+    173
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4684,
+    0.8965
+   ],
+   "footprint_width_frac": 0.6893,
+   "band": "B2",
+   "levels": "levels 6-10"
+  },
+  {
+   "piece": "Castle_Blue_B3",
+   "role": "Castle_Blue_B3",
+   "file": "buildings/Castle_Blue_B3.png",
+   "size": [
+    246,
+    160
+   ],
+   "real_size_px": [
+    246,
+    160
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    161,
+    168,
+    407,
+    328
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5041,
+    0.8962
+   ],
+   "footprint_width_frac": 0.7602,
+   "band": "B3",
+   "levels": "levels 11-15"
+  },
+  {
+   "piece": "Castle_Red_B3",
+   "role": "Castle_Red_B3",
+   "file": "buildings/Castle_Red_B3.png",
+   "size": [
+    247,
+    159
+   ],
+   "real_size_px": [
+    247,
+    159
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    609,
+    169,
+    856,
+    328
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.504,
+    0.896
+   ],
+   "footprint_width_frac": 0.753,
+   "band": "B3",
+   "levels": "levels 11-15"
+  },
+  {
+   "piece": "Castle_BlueB_B3",
+   "role": "Castle_BlueB_B3",
+   "file": "buildings/Castle_BlueB_B3.png",
+   "size": [
+    280,
+    174
+   ],
+   "real_size_px": [
+    280,
+    174
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1054,
+    169,
+    1334,
+    343
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4982,
+    0.8998
+   ],
+   "footprint_width_frac": 0.7143,
+   "band": "B3",
+   "levels": "levels 11-15"
+  },
+  {
+   "piece": "Castle_Grey_B3",
+   "role": "Castle_Grey_B3",
+   "file": "buildings/Castle_Grey_B3.png",
+   "size": [
+    279,
+    173
+   ],
+   "real_size_px": [
+    279,
+    173
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1509,
+    170,
+    1788,
+    343
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5,
+    0.8995
+   ],
+   "footprint_width_frac": 0.7097,
+   "band": "B3",
+   "levels": "levels 11-15"
+  },
+  {
+   "piece": "Castle_Blue_B4",
+   "role": "Castle_Blue_B4",
+   "file": "buildings/Castle_Blue_B4.png",
+   "size": [
+    375,
+    180
+   ],
+   "real_size_px": [
+    375,
+    180
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    84,
+    335,
+    459,
+    515
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4493,
+    0.9011
+   ],
+   "footprint_width_frac": 0.7573,
+   "band": "B4",
+   "levels": "levels 16-20"
+  },
+  {
+   "piece": "Castle_Red_B4",
+   "role": "Castle_Red_B4",
+   "file": "buildings/Castle_Red_B4.png",
+   "size": [
+    376,
+    180
+   ],
+   "real_size_px": [
+    376,
+    180
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    548,
+    335,
+    924,
+    515
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4508,
+    0.9011
+   ],
+   "footprint_width_frac": 0.7553,
+   "band": "B4",
+   "levels": "levels 16-20"
+  },
+  {
+   "piece": "Castle_BlueB_B4",
+   "role": "Castle_BlueB_B4",
+   "file": "buildings/Castle_BlueB_B4.png",
+   "size": [
+    420,
+    194
+   ],
+   "real_size_px": [
+    420,
+    194
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    997,
+    340,
+    1417,
+    534
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4476,
+    0.9039
+   ],
+   "footprint_width_frac": 0.7595,
+   "band": "B4",
+   "levels": "levels 16-20"
+  },
+  {
+   "piece": "Castle_Grey_B4",
+   "role": "Castle_Grey_B4",
+   "file": "buildings/Castle_Grey_B4.png",
+   "size": [
+    408,
+    205
+   ],
+   "real_size_px": [
+    408,
+    205
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1457,
+    330,
+    1865,
+    535
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4669,
+    0.9059
+   ],
+   "footprint_width_frac": 0.8088,
+   "band": "B4",
+   "levels": "levels 16-20"
+  },
+  {
+   "piece": "Castle_Blue_B5",
+   "role": "Castle_Blue_B5",
+   "file": "buildings/Castle_Blue_B5.png",
+   "size": [
+    431,
+    259
+   ],
+   "real_size_px": [
+    431,
+    259
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    38,
+    509,
+    469,
+    768
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.536,
+    0.913
+   ],
+   "footprint_width_frac": 0.6937,
+   "band": "B5",
+   "levels": "levels 21-25"
+  },
+  {
+   "piece": "Castle_Red_B5",
+   "role": "Castle_Red_B5",
+   "file": "buildings/Castle_Red_B5.png",
+   "size": [
+    429,
+    261
+   ],
+   "real_size_px": [
+    429,
+    261
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    527,
+    510,
+    956,
+    771
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5233,
+    0.9132
+   ],
+   "footprint_width_frac": 0.7133,
+   "band": "B5",
+   "levels": "levels 21-25"
+  },
+  {
+   "piece": "Castle_BlueB_B5",
+   "role": "Castle_BlueB_B5",
+   "file": "buildings/Castle_BlueB_B5.png",
+   "size": [
+    422,
+    261
+   ],
+   "real_size_px": [
+    422,
+    261
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    989,
+    524,
+    1411,
+    785
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5355,
+    0.9132
+   ],
+   "footprint_width_frac": 0.7085,
+   "band": "B5",
+   "levels": "levels 21-25"
+  },
+  {
+   "piece": "Castle_Grey_B5",
+   "role": "Castle_Grey_B5",
+   "file": "buildings/Castle_Grey_B5.png",
+   "size": [
+    423,
+    261
+   ],
+   "real_size_px": [
+    423,
+    261
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1463,
+    524,
+    1886,
+    785
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5272,
+    0.9132
+   ],
+   "footprint_width_frac": 0.7258,
+   "band": "B5",
+   "levels": "levels 21-25"
+  },
+  {
+   "piece": "Citadel_Blue_B6",
+   "role": "Citadel_Blue_B6",
+   "file": "buildings/Citadel_Blue_B6.png",
+   "size": [
+    376,
+    299
+   ],
+   "real_size_px": [
+    376,
+    299
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    31,
+    765,
+    407,
+    1064
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.488,
+    0.9166
+   ],
+   "footprint_width_frac": 0.8617,
+   "band": "B6",
+   "levels": "citadel"
+  },
+  {
+   "piece": "Banner_Blue",
+   "role": "Banner_Blue",
+   "file": "buildings/Banner_Blue.png",
+   "size": [
+    97,
+    232
+   ],
+   "real_size_px": [
+    97,
+    232
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    400,
+    800,
+    497,
+    1032
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 6 percent",
+   "ground_contact": [
+    0.4948,
+    0.9398
+   ],
+   "footprint_width_frac": 0.8763
+  },
+  {
+   "piece": "Banner_Red",
+   "role": "Banner_Red",
+   "file": "buildings/Banner_Red.png",
+   "size": [
+    99,
+    258
+   ],
+   "real_size_px": [
+    99,
+    258
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    543,
+    776,
+    642,
+    1034
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 6 percent",
+   "ground_contact": [
+    0.4949,
+    0.9429
+   ],
+   "footprint_width_frac": 0.8788
+  },
+  {
+   "piece": "Banner_Grey",
+   "role": "Banner_Grey",
+   "file": "buildings/Banner_Grey.png",
+   "size": [
+    97,
+    259
+   ],
+   "real_size_px": [
+    97,
+    259
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    687,
+    775,
+    784,
+    1034
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 6 percent",
+   "ground_contact": [
+    0.4948,
+    0.943
+   ],
+   "footprint_width_frac": 0.8763
+  },
+  {
+   "piece": "Tent_Camp",
+   "role": "Tent_Camp",
+   "file": "buildings/Tent_Camp.png",
+   "size": [
+    280,
+    199
+   ],
+   "real_size_px": [
+    280,
+    199
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    827,
+    820,
+    1107,
+    1019
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4554,
+    0.9048
+   ],
+   "footprint_width_frac": 0.6714
+  },
+  {
+   "piece": "LumberCamp",
+   "role": "LumberCamp",
+   "file": "buildings/LumberCamp.png",
+   "size": [
+    245,
+    186
+   ],
+   "real_size_px": [
+    245,
+    186
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1391,
+    834,
+    1636,
+    1020
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4918,
+    0.9024
+   ],
+   "footprint_width_frac": 0.7347
+  },
+  {
+   "piece": "CrystalNode",
+   "role": "CrystalNode",
+   "file": "buildings/CrystalNode.png",
+   "size": [
+    248,
+    193
+   ],
+   "real_size_px": [
+    248,
+    193
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1647,
+    825,
+    1895,
+    1018
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.4919,
+    0.9037
+   ],
+   "footprint_width_frac": 0.7621
+  },
+  {
+   "piece": "GoldMine",
+   "role": "GoldMine",
+   "file": "buildings/GoldMine.png",
+   "size": [
+    247,
+    180
+   ],
+   "real_size_px": [
+    247,
+    180
+   ],
+   "source": "UX275_WorldMapBuildings_SharedMapSheet_Magenta.png",
+   "source_rect_px": [
+    1125,
+    849,
+    1372,
+    1029
+   ],
+   "note": "map sprite, 6 px margin; ground_contact = base centre (estimated half a base band above the bottom edge); footprint = opaque span of the bottom 12 percent",
+   "ground_contact": [
+    0.5182,
+    0.9011
+   ],
+   "footprint_width_frac": 0.6842
+  },
+  {
+   "piece": "Ground_Grass",
+   "role": "Ground_Grass",
+   "file": "ground/Ground_Grass.png",
+   "size": [
+    414,
+    414
+   ],
+   "real_size_px": [
+    414,
+    414
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    208,
+    29,
+    622,
+    443
+   ],
+   "note": "opaque, NATIVE size 414x414 (no resample). Tiling: wrap-edge difference / neighbour-pixel difference = 1.79 -> above 1.5: SEAM, use Ground_Grass_Blended (half-offset crossfade, 25% band, centre softened)"
+  },
+  {
+   "piece": "Ground_Grass_Blended",
+   "role": "Ground_Grass_Blended",
+   "file": "ground/Ground_Grass_Blended.png",
+   "size": [
+    414,
+    414
+   ],
+   "real_size_px": [
+    414,
+    414
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    208,
+    29,
+    622,
+    443
+   ],
+   "note": "half-offset crossfade of Ground_Grass so it tiles without a seam; softer cross in the middle"
+  },
+  {
+   "piece": "Ground_DryEarth",
+   "role": "Ground_DryEarth",
+   "file": "ground/Ground_DryEarth.png",
+   "size": [
+    413,
+    413
+   ],
+   "real_size_px": [
+    413,
+    413
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    750,
+    30,
+    1163,
+    443
+   ],
+   "note": "opaque, NATIVE size 413x413 (no resample). Tiling: wrap-edge difference / neighbour-pixel difference = 2.36 -> above 1.5: SEAM, use Ground_DryEarth_Blended (half-offset crossfade, 25% band, centre softened)"
+  },
+  {
+   "piece": "Ground_DryEarth_Blended",
+   "role": "Ground_DryEarth_Blended",
+   "file": "ground/Ground_DryEarth_Blended.png",
+   "size": [
+    413,
+    413
+   ],
+   "real_size_px": [
+    413,
+    413
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    750,
+    30,
+    1163,
+    443
+   ],
+   "note": "half-offset crossfade of Ground_DryEarth so it tiles without a seam; softer cross in the middle"
+  },
+  {
+   "piece": "Ground_Rocky",
+   "role": "Ground_Rocky",
+   "file": "ground/Ground_Rocky.png",
+   "size": [
+    413,
+    413
+   ],
+   "real_size_px": [
+    413,
+    413
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1294,
+    30,
+    1707,
+    443
+   ],
+   "note": "opaque, NATIVE size 413x413 (no resample). Tiling: wrap-edge difference / neighbour-pixel difference = 3.14 -> above 1.5: SEAM, use Ground_Rocky_Blended (half-offset crossfade, 25% band, centre softened)"
+  },
+  {
+   "piece": "Ground_Rocky_Blended",
+   "role": "Ground_Rocky_Blended",
+   "file": "ground/Ground_Rocky_Blended.png",
+   "size": [
+    413,
+    413
+   ],
+   "real_size_px": [
+    413,
+    413
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1294,
+    30,
+    1707,
+    443
+   ],
+   "note": "half-offset crossfade of Ground_Rocky so it tiles without a seam; softer cross in the middle"
+  },
+  {
+   "piece": "Tree_A",
+   "role": "Tree_A",
+   "file": "props/Tree_A.png",
+   "size": [
+    304,
+    300
+   ],
+   "real_size_px": [
+    304,
+    300
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    20,
+    467,
+    324,
+    767
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.5247,
+    0.9067
+   ],
+   "footprint_width_frac": 0.7566
+  },
+  {
+   "piece": "Tree_Pine",
+   "role": "Tree_Pine",
+   "file": "props/Tree_Pine.png",
+   "size": [
+    285,
+    279
+   ],
+   "real_size_px": [
+    285,
+    279
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    354,
+    475,
+    639,
+    754
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.4877,
+    0.9049
+   ],
+   "footprint_width_frac": 0.8456
+  },
+  {
+   "piece": "Tree_Autumn",
+   "role": "Tree_Autumn",
+   "file": "props/Tree_Autumn.png",
+   "size": [
+    292,
+    272
+   ],
+   "real_size_px": [
+    292,
+    272
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    666,
+    480,
+    958,
+    752
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.4589,
+    0.9043
+   ],
+   "footprint_width_frac": 0.7911
+  },
+  {
+   "piece": "Rock_Small",
+   "role": "Rock_Small",
+   "file": "props/Rock_Small.png",
+   "size": [
+    256,
+    161
+   ],
+   "real_size_px": [
+    256,
+    161
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    990,
+    575,
+    1246,
+    736
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.4082,
+    0.8865
+   ],
+   "footprint_width_frac": 0.4453
+  },
+  {
+   "piece": "Rock_Peak",
+   "role": "Rock_Peak",
+   "file": "props/Rock_Peak.png",
+   "size": [
+    321,
+    234
+   ],
+   "real_size_px": [
+    321,
+    234
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1278,
+    506,
+    1599,
+    740
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.5016,
+    0.9001
+   ],
+   "footprint_width_frac": 0.7259
+  },
+  {
+   "piece": "Rock_Slab",
+   "role": "Rock_Slab",
+   "file": "props/Rock_Slab.png",
+   "size": [
+    292,
+    179
+   ],
+   "real_size_px": [
+    292,
+    179
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1616,
+    559,
+    1908,
+    738
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.476,
+    0.8909
+   ],
+   "footprint_width_frac": 0.5856
+  },
+  {
+   "piece": "Hill_A",
+   "role": "Hill_A",
+   "file": "props/Hill_A.png",
+   "size": [
+    417,
+    225
+   ],
+   "real_size_px": [
+    417,
+    225
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    20,
+    809,
+    437,
+    1034
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.5,
+    0.8989
+   ],
+   "footprint_width_frac": 0.5612
+  },
+  {
+   "piece": "Hill_B",
+   "role": "Hill_B",
+   "file": "props/Hill_B.png",
+   "size": [
+    427,
+    227
+   ],
+   "real_size_px": [
+    427,
+    227
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    408,
+    806,
+    835,
+    1033
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.2951,
+    0.8992
+   ],
+   "footprint_width_frac": 0.5644
+  },
+  {
+   "piece": "Lake",
+   "role": "Lake",
+   "file": "props/Lake.png",
+   "size": [
+    336,
+    198
+   ],
+   "real_size_px": [
+    336,
+    198
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    843,
+    808,
+    1179,
+    1006
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.4881,
+    0.8946
+   ],
+   "footprint_width_frac": 0.5982
+  },
+  {
+   "piece": "River_Bend",
+   "role": "River_Bend",
+   "file": "props/River_Bend.png",
+   "size": [
+    239,
+    263
+   ],
+   "real_size_px": [
+    239,
+    263
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1193,
+    777,
+    1432,
+    1040
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.3619,
+    0.9034
+   ],
+   "footprint_width_frac": 0.6527
+  },
+  {
+   "piece": "Ruin_Wall",
+   "role": "Ruin_Wall",
+   "file": "props/Ruin_Wall.png",
+   "size": [
+    281,
+    206
+   ],
+   "real_size_px": [
+    281,
+    206
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1431,
+    811,
+    1712,
+    1017
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.5125,
+    0.896
+   ],
+   "footprint_width_frac": 0.9217
+  },
+  {
+   "piece": "Campfire",
+   "role": "Campfire",
+   "file": "props/Campfire.png",
+   "size": [
+    176,
+    159
+   ],
+   "real_size_px": [
+    176,
+    159
+   ],
+   "source": "UX274b_WorldMapGround_TexturesAndScatter_Magenta.png",
+   "source_rect_px": [
+    1720,
+    836,
+    1896,
+    995
+   ],
+   "note": "scatter prop, 6 px margin; water on Lake/River keeps its own shape (shader later). ground_contact = estimated base centre, footprint = opaque span of the bottom 14%",
+   "ground_contact": [
+    0.5028,
+    0.886
+   ],
+   "footprint_width_frac": 0.75
+  }
+ ],
+ "map_sprites_note": "Revised GUI-17: buildings in buildings/, ground textures in ground/, scatter in props/. Earlier TerrainTile_* (UX274 atlas, unused) and the pieces/ copies of the sprites were removed. Bands by sprite width: B1 145px, B2 195px, B3 234-268px, B4 363-408px, B5 410-419px, B6 citadel; the sheet has 19 castles (bands 3-5 have four: Blue, Red, BlueB, Grey; B1-B2 three), sizes->bands and colour names are inferred, levels beyond B1 assume 5-level steps.",
+ "ground_props_note": "GUI-17b: ground squares at native size (Ground_Grass, Ground_DryEarth, Ground_Rocky) and 12 props (Tree_A, Tree_Pine, Tree_Autumn, Rock_Small, Rock_Peak, Rock_Slab, Hill_A, Hill_B, Lake, River_Bend, Ruin_Wall, Campfire). Building sprites and their manifest entries are unchanged."
+}

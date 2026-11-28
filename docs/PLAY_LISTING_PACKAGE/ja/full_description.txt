@@ -1,0 +1,2 @@
+Myriad of Dragonsは、Bridgedが提供するAndroid向けファンタジーカードバトルゲームです。Empireを築き、デッキを整え、Avatarを率いて闇の幻想世界の戦いへ挑みます。バトル、カード管理、成長要素を楽しみ、Guildのチャットやメール機能を利用できます。ゲストプレイは常に利用できます。Google Sign-InとFacebook Loginを利用できます。クラウドセーブとアカウント機能にはUnity Gaming ServicesとBridgedのゲームサービスを使用します。GemsはGoogle Play Billingで購入する仮想通貨です。
+

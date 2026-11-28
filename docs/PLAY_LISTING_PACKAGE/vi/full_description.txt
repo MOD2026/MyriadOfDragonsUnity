@@ -1,0 +1,3 @@
+Myriad of Dragons là game thẻ bài fantasy trên di động cho Android của Bridged.
+
+Xây dựng Vương Quốc, chuẩn bị Bộ Bài và dẫn dắt Hóa Thân qua một chiến dịch fantasy đen tối. Chiến đấu, quản lý các lá bài và sử dụng tính năng Bang Hội, gồm trò chuyện và thư. Chơi với tư cách khách được hỗ trợ. Lưu trữ đám mây và tính năng tài khoản dùng Unity Gaming Services cùng dịch vụ game của Bridged. Gem là tiền tệ ảo được mua qua Google Play Billing.

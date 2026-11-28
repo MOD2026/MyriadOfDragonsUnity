@@ -1,0 +1,12 @@
+services:
+  realm-postgres:
+    image: postgres:16
+    environment: { POSTGRES_DB: realm, POSTGRES_USER: realm, POSTGRES_PASSWORD: realm-local-only }
+    ports: ["55432:5432"]
+    volumes: [realm-pg:/var/lib/postgresql/data, ./schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro]
+  realm-service:
+    build: .
+    environment: { ConnectionStrings__Realm: Host=realm-postgres;Port=5432;Database=realm;Username=realm;Password=realm-local-only }
+    ports: ["58080:8080"]
+    depends_on: [realm-postgres]
+volumes: { realm-pg: }

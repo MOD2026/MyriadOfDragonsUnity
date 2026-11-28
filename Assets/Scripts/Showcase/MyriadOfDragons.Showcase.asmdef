@@ -1,0 +1,21 @@
+{
+    "name": "MyriadOfDragons.Showcase",
+    "rootNamespace": "MyriadOfDragons.Showcase",
+    "references": [
+        "MyriadOfDragons.Runtime",
+        "glTFast",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "WindowsStandalone64"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [ "DEVELOPMENT_BUILD || UNITY_EDITOR" ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

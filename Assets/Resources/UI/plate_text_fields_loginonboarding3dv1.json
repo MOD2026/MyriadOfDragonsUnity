@@ -1,0 +1,354 @@
+{
+  "Frame_Panel": {
+    "content": [
+      0.1405,
+      0.1242,
+      0.8409,
+      0.8262
+    ]
+  },
+  "Header_Primary": {
+    "label": [
+      0.1004,
+      0.2,
+      0.905,
+      0.7947
+    ]
+  },
+  "Checkbox_Off": {
+    "icon_window": [
+      0.1736,
+      0.1714,
+      0.8194,
+      0.8214
+    ]
+  },
+  "Checkbox_On": {
+    "icon_window": [
+      0.1736,
+      0.1631,
+      0.8194,
+      0.8156
+    ]
+  },
+  "Button_Primary_Normal": {
+    "label": [
+      0.1255,
+      0.2386,
+      0.8799,
+      0.7898
+    ]
+  },
+  "Button_Primary_Pressed": {
+    "label": [
+      0.1255,
+      0.1775,
+      0.9086,
+      0.7929
+    ]
+  },
+  "Button_Primary_Disabled": {
+    "label": [
+      0.1241,
+      0.2254,
+      0.9031,
+      0.7919
+    ]
+  },
+  "Button_Provider_Email_Normal": {
+    "icon_window": [
+      0.0986,
+      0.2333,
+      0.2796,
+      0.7722
+    ],
+    "label": [
+      0.3044,
+      0.2527,
+      0.8672,
+      0.7198
+    ]
+  },
+  "Button_Provider_Facebook_Normal": {
+    "icon_window": [
+      0.0881,
+      0.1859,
+      0.2931,
+      0.7977
+    ],
+    "label": [
+      0.4,
+      0.25,
+      0.9,
+      0.75
+    ]
+  },
+  "Button_Provider_Third_Normal": {
+    "icon_window": [
+      0.1104,
+      0.2322,
+      0.2797,
+      0.7403
+    ],
+    "label": [
+      0.3059,
+      0.2527,
+      0.8773,
+      0.7198
+    ]
+  },
+  "Button_Provider_Email_Pressed": {
+    "icon_window": [
+      0.1056,
+      0.209,
+      0.28,
+      0.7255
+    ],
+    "label": [
+      0.3137,
+      0.2951,
+      0.8598,
+      0.7104
+    ]
+  },
+  "Button_Provider_Facebook_Pressed": {
+    "icon_window": [
+      0.1038,
+      0.2274,
+      0.281,
+      0.7561
+    ],
+    "label": [
+      0.3168,
+      0.2967,
+      0.8619,
+      0.7143
+    ]
+  },
+  "Button_Provider_Third_Pressed": {
+    "icon_window": [
+      0.1014,
+      0.2219,
+      0.2777,
+      0.7506
+    ],
+    "label": [
+      0.315,
+      0.2912,
+      0.8608,
+      0.7088
+    ]
+  },
+  "Button_Provider_Email_Disabled": {
+    "icon_window": [
+      0.1093,
+      0.2431,
+      0.2837,
+      0.7624
+    ],
+    "label": [
+      0.3044,
+      0.2473,
+      0.8764,
+      0.7253
+    ]
+  },
+  "Button_Provider_Facebook_Disabled": {
+    "icon_window": [
+      0.1109,
+      0.2431,
+      0.285,
+      0.7624
+    ],
+    "label": [
+      0.3076,
+      0.2527,
+      0.8674,
+      0.7198
+    ]
+  },
+  "Button_Provider_Third_Disabled": {
+    "icon_window": [
+      0.1081,
+      0.253,
+      0.271,
+      0.7415
+    ],
+    "label": [
+      0.3059,
+      0.2527,
+      0.8755,
+      0.7198
+    ]
+  },
+  "Rule_Or": {
+    "icon_window": [
+      0.4,
+      0.1,
+      0.6,
+      0.9
+    ]
+  },
+  "Field_Input_Normal": {
+    "label": [
+      0.0792,
+      0.1935,
+      0.919,
+      0.7742
+    ]
+  },
+  "Field_Input_Focus": {
+    "label": [
+      0.0882,
+      0.2419,
+      0.9118,
+      0.7581
+    ]
+  },
+  "Field_Input_Error": {
+    "label": [
+      0.0864,
+      0.1935,
+      0.9099,
+      0.7742
+    ]
+  },
+  "Scene_Castle_Moon": {},
+  "Scene_Hero_Sunrise": {},
+  "Scene_Hero_Cloak": {},
+  "Scene_Bridge_Night": {},
+  "Provider_Frame_Apple": {
+    "logo_window": [
+      0.087,
+      0.1031,
+      0.2384,
+      0.8969
+    ],
+    "text_window": [
+      0.2665,
+      0.2405,
+      0.9018,
+      0.7595
+    ]
+  },
+  "Provider_Frame_Google": {
+    "logo_window": [
+      0.0871,
+      0.1031,
+      0.2388,
+      0.8969
+    ],
+    "text_window": [
+      0.2669,
+      0.2405,
+      0.9017,
+      0.7595
+    ]
+  },
+  "Provider_Frame_Facebook": {
+    "logo_window": [
+      0.087,
+      0.1031,
+      0.2384,
+      0.8969
+    ],
+    "text_window": [
+      0.2665,
+      0.2405,
+      0.9018,
+      0.7595
+    ]
+  },
+  "Avatar_Medallion_Frame": {
+    "avatar_window": [
+      0.1852,
+      0.2129,
+      0.8148,
+      0.816
+    ]
+  },
+  "Banner_Lion_Left": {},
+  "Crest_Lion_Shield": {},
+  "Banner_Lion_Right": {},
+  "Divider_Flourish": {},
+  "Delete_Step1_Card": {
+    "title_band": [
+      0.1253,
+      0.1487,
+      0.8725,
+      0.2457
+    ],
+    "body_well": [
+      0.1275,
+      0.2988,
+      0.8523,
+      0.7942
+    ],
+    "bottom_band": [
+      0.1298,
+      0.8566,
+      0.8702,
+      0.9429
+    ]
+  },
+  "Delete_Step2_Card": {
+    "title_band": [
+      0.1135,
+      0.1535,
+      0.8865,
+      0.2483
+    ],
+    "body_well": [
+      0.1397,
+      0.3004,
+      0.8472,
+      0.8051
+    ],
+    "bottom_band": [
+      0.1376,
+      0.8652,
+      0.8624,
+      0.9479
+    ]
+  },
+  "Delete_Step3_Card": {
+    "title_band": [
+      0.1347,
+      0.16,
+      0.8675,
+      0.2493
+    ],
+    "body_well": [
+      0.1347,
+      0.3067,
+      0.8631,
+      0.7933
+    ],
+    "bottom_band": [
+      0.1325,
+      0.852,
+      0.8698,
+      0.9373
+    ]
+  },
+  "Delete_Step4_Card": {
+    "title_band": [
+      0.1193,
+      0.174,
+      0.8785,
+      0.2655
+    ],
+    "body_well": [
+      0.1475,
+      0.317,
+      0.8373,
+      0.8028
+    ],
+    "bottom_band": [
+      0.1475,
+      0.8621,
+      0.8547,
+      0.9459
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Myriad of Dragons is een mobiele fantasykaartgame voor Android, ontwikkeld door Bridged.
+
+Bouw je Rijk, bereid je deck voor en leid je Avatar door een duistere fantasycampagne. Voer gevechten, beheer je kaarten en gebruik Gilde-functies, waaronder chat en post. Gastspel is beschikbaar. Cloudopslag en accountfuncties gebruiken Unity Gaming Services en de gameservices van Bridged. Gems zijn virtuele valuta die via Google Play Billing worden gekocht.

@@ -1,0 +1,54 @@
+{
+ "kit": "StoreListing3DV1",
+ "note": "NOT shipped in the game: kept under Assets/_StoreAssets, outside Resources",
+ "pieces": [
+  {
+   "piece": "App_Icon_512",
+   "file": "pieces/App_Icon_512.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "UX232_C_StoreListing_Magenta_1920x1080.png",
+   "source_rect_px": [
+    73,
+    69,
+    459,
+    442
+   ],
+   "note": "padded to a square with transparent margin then resized to exactly 512x512; keyed so the rounded corners are transparent"
+  },
+  {
+   "piece": "Feature_Graphic_1024x500",
+   "file": "pieces/Feature_Graphic_1024x500.png",
+   "size": [
+    1024,
+    500
+   ],
+   "source": "UX232_C_StoreListing_Magenta_1920x1080.png",
+   "source_rect_px": [
+    577,
+    48,
+    1437,
+    468
+   ],
+   "note": "opaque; painted 2.55:1 picture cropped to 2.05:1 (40 px trimmed on the left, 175 px on the right, which cuts the far right of the castle) and resized to exactly 1024x500"
+  },
+  {
+   "piece": "Screenshot_Frame",
+   "file": "pieces/Screenshot_Frame.png",
+   "size": [
+    1160,
+    384
+   ],
+   "source": "UX232_C_StoreListing_Magenta_1920x1080.png",
+   "source_rect_px": [
+    254,
+    493,
+    1418,
+    879
+   ],
+   "note": "frame with a transparent screen hole; screen_window = the hole"
+  }
+ ]
+}

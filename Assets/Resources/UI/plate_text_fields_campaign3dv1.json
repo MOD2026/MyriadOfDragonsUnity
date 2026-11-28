@@ -1,0 +1,228 @@
+{
+  "Frame_StageCard": {
+    "content": [
+      0.173,
+      0.1873,
+      0.8432,
+      0.7926
+    ]
+  },
+  "Node_Locked": {
+    "label": [
+      0.293,
+      0.7763,
+      0.7209,
+      0.8947
+    ]
+  },
+  "Node_Open": {
+    "label": [
+      0.285,
+      0.777,
+      0.7103,
+      0.8951
+    ]
+  },
+  "Node_Current": {
+    "label": [
+      0.2884,
+      0.777,
+      0.7116,
+      0.8951
+    ]
+  },
+  "Node_Cleared": {
+    "label": [
+      0.287,
+      0.777,
+      0.7083,
+      0.8951
+    ]
+  },
+  "Stage_Card_Parchment": {
+    "content": [
+      0.1493,
+      0.241,
+      0.8486,
+      0.7049
+    ],
+    "title": [
+      0.2207,
+      0.0951,
+      0.7804,
+      0.1918
+    ],
+    "footer_plate": [
+      0.28,
+      0.727,
+      0.718,
+      0.815
+    ]
+  },
+  "Button_Enter_Normal": {
+    "label": [
+      0.1136,
+      0.2361,
+      0.9046,
+      0.7639
+    ]
+  },
+  "Next_Stage_Arrow_Hover": {
+    "label": [
+      0.3606,
+      0.3289,
+      0.8958,
+      0.6779
+    ]
+  },
+  "Next_Stage_Arrow_Normal": {
+    "label": [
+      0.338,
+      0.2778,
+      0.9211,
+      0.7361
+    ]
+  },
+  "Next_Stage_Arrow_Disabled": {
+    "label": [
+      0.3343,
+      0.2345,
+      0.927,
+      0.7379
+    ]
+  },
+  "Chapter_Title_Plate": {
+    "label": [
+      0.1398,
+      0.2566,
+      0.887,
+      0.7368
+    ]
+  },
+  "Button_Enter_Pressed": {
+    "label": [
+      0.12,
+      0.24,
+      0.865,
+      0.76
+    ]
+  },
+  "Button_Enter_Disabled": {
+    "label": [
+      0.12,
+      0.24,
+      0.865,
+      0.76
+    ]
+  },
+  "Card_Stone_1": {
+    "title_band": [
+      0.14,
+      0.14,
+      0.86,
+      0.3
+    ],
+    "body_well": [
+      0.12,
+      0.32,
+      0.88,
+      0.9
+    ]
+  },
+  "Card_Stone_2": {
+    "title_band": [
+      0.14,
+      0.14,
+      0.86,
+      0.3
+    ],
+    "body_well": [
+      0.12,
+      0.32,
+      0.88,
+      0.9
+    ]
+  },
+  "Card_Stone_3": {
+    "title_band": [
+      0.14,
+      0.14,
+      0.86,
+      0.3
+    ],
+    "body_well": [
+      0.12,
+      0.32,
+      0.88,
+      0.9
+    ]
+  },
+  "Card_Stone_4": {
+    "title_band": [
+      0.14,
+      0.14,
+      0.86,
+      0.3
+    ],
+    "body_well": [
+      0.12,
+      0.32,
+      0.88,
+      0.9
+    ]
+  },
+  "Card_Stone_5": {
+    "title_band": [
+      0.14,
+      0.14,
+      0.86,
+      0.3
+    ],
+    "body_well": [
+      0.12,
+      0.32,
+      0.88,
+      0.9
+    ]
+  },
+  "Pedestal_Stage_Locked": {
+    "medallion_window": [
+      0.3,
+      0.06,
+      0.7,
+      0.52
+    ]
+  },
+  "Pedestal_Stage_Empty": {
+    "medallion_window": [
+      0.3,
+      0.06,
+      0.7,
+      0.52
+    ]
+  },
+  "Pedestal_Stage_Active": {
+    "medallion_window": [
+      0.3,
+      0.06,
+      0.7,
+      0.52
+    ]
+  },
+  "Pedestal_Stage_Cleared": {
+    "medallion_window": [
+      0.3,
+      0.06,
+      0.7,
+      0.52
+    ]
+  },
+  "Ring_Stone_Socket": {
+    "icon_window": [
+      0.2,
+      0.2,
+      0.8,
+      0.8
+    ]
+  }
+}

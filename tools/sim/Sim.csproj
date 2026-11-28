@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>CS0169;CS0414;CS0649;CS0219;CS0162;CS0168;CS1591;CS8632;CS0108;CS0114</NoWarn>
+    <DefineConstants>MOD_SIM</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="UnityShim.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Validation.cs" />
+    <Compile Include="SheetAB.cs" />
+    <Compile Include="Facts.cs" />
+    <Compile Include="SheetCEF.cs" />
+    <Compile Include="Checks.cs" />
+    <Compile Include="Checks2.cs" />
+    <Compile Include="Variants.cs" />
+    <Compile Include="Levers.cs" />
+    <Compile Include="Smoke.cs" />
+    <Compile Include="Decisions.cs" />
+    <Compile Include="obj/patched/AvatarSpell.cs" />
+    <Compile Include="obj/patched/EmpireUpgradeQuote.cs" />
+    <Compile Include="obj/patched/PlayerEmpireData.cs" />
+    <Compile Include="obj/patched/EmpireConstructionRules.cs" />
+    <Compile Include="../../Assets/Scripts/Battle/**/*.cs" Exclude="../../Assets/Scripts/Battle/AvatarSpell.cs;../../Assets/Scripts/Battle/BattleArtSet.cs;../../Assets/Scripts/Battle/BattleResultIconSet.cs;../../Assets/Scripts/Battle/CinematicSequence.cs;../../Assets/Scripts/Battle/TacticalPuzzleLibrary.cs" />
+    <Compile Include="../../Assets/Scripts/Cards/*.cs" />
+    <Compile Include="../../Assets/Scripts/Empire/*.cs" Exclude="../../Assets/Scripts/Empire/PlayerEmpireData.cs;../../Assets/Scripts/Empire/EmpireUpgradeQuote.cs;../../Assets/Scripts/Empire/EmpireConstructionRules.cs;../../Assets/Scripts/Empire/GuildExpeditionGateway.cs;../../Assets/Scripts/Empire/PermitWeekKeyGateway.cs;../../Assets/Scripts/Empire/MaterialsFaucetMeasurement.cs" />
+    <Compile Include="../../Assets/Scripts/AI/*.cs" />
+    <Compile Include="../../Assets/Scripts/Save/*.cs" />
+    <Compile Include="../../Assets/Scripts/Data/*.cs" Exclude="../../Assets/Scripts/Data/SaveManager.cs" />
+    <Compile Include="../../Assets/Scripts/Economy/*.cs" />
+    <Compile Include="../../Assets/Scripts/Season/*.cs" />
+    <Compile Include="../../Assets/Scripts/UI/CampaignStageData.cs" />
+    <Compile Include="../../Assets/Scripts/UI/EmpireBaseMap.cs" />
+    <Compile Include="../../Assets/Scripts/UI/EmpireBuildMode.cs" />
+    <Compile Include="../../Assets/Scripts/UI/ServiceStatusCopy.cs" />
+    <Compile Include="../../Assets/Scripts/UI/EmpireLivingPaths.cs" />
+    <Compile Include="../../Assets/Scripts/Story/*.cs" Exclude="../../Assets/Scripts/Story/StoryOverlayPresenter.cs;../../Assets/Scripts/Story/StoryKit3D.cs" />
+    <Compile Include="../../Assets/Scripts/Metagame/*.cs" Exclude="../../Assets/Scripts/Metagame/*Gateway*.cs;../../Assets/Scripts/Metagame/TelemetrySwitch.cs;../../Assets/Scripts/Metagame/RetentionTelemetry*.cs" />
+  </ItemGroup>
+  <Target Name="PatchGameCopies" BeforeTargets="CoreCompile;ResolveAssemblyReferences">
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)/patch_sources.ps1&quot;" />
+  </Target>
+</Project>

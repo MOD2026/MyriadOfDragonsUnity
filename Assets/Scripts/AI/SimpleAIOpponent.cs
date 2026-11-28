@@ -29,9 +29,11 @@ namespace MyriadOfDragons.AI
         /// Plays out the AI's whole turn. `archetype` defaults to Balanced so existing callers
         /// and tests that predate archetypes keep their previous "spread out" behaviour.
         /// </summary>
+        /// <summary>P2496: the frozen Battle V2 opening-board cap of the stage band (chapter 1: 3, 4 or 5 units); 0 = none. Applies only under the V2 geometry.</summary>
+        public static int StartUnitsCap;
         public static void TakeTurn(BattleController controller, AIArchetype archetype = AIArchetype.Balanced)
         {
-            while (PlayNextCard(controller, archetype)) { }
+            while ((StartUnitsCap <= 0 || !BattleRules.V2 || controller.EnemyState.Lanes.Values.Sum(l => l.Cards.Count(u => u != null)) < StartUnitsCap) && PlayNextCard(controller, archetype)) { }
         }
 
         /// <summary>
@@ -49,6 +51,7 @@ namespace MyriadOfDragons.AI
             List<Cards.Card> affordable = enemy.Hand
                 .Where(c => c.ResourceCost <= enemy.Resource)
                 .OrderByDescending(c => c.ResourceCost)
+                .ThenBy(c => c.Id)
                 .ToList();
 
             foreach (Cards.Card card in affordable)

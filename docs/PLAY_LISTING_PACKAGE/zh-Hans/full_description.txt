@@ -1,0 +1,3 @@
+Myriad of Dragons 是 Bridged 为 Android 打造的移动奇幻卡牌游戏。
+
+建立你的王国，准备卡组，带领化身踏上黑暗奇幻战役。参与战斗，管理卡牌，并使用公会功能，包括聊天和邮件。支持游客游玩。云端保存和账户功能使用 Unity Gaming Services 及 Bridged 的游戏服务。宝石是通过 Google Play Billing 购买的虚拟货币。

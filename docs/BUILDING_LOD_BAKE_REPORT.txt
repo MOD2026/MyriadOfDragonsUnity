@@ -1,0 +1,19 @@
+CR-1639 building LOD bake (vertex clustering; targets 8000 / 3000 triangles)
+Castle_S1: source 25000 tris 20694 verts | _lod1 8001 tris 8741 verts cell 0.0272 | _lod2 3000 tris 4004 verts cell 0.0679
+Castle_S2: source 25000 tris 26977 verts | _lod1 8002 tris 10594 verts cell 0.0332 | _lod2 3000 tris 4618 verts cell 0.0785
+Castle_S3: source 24998 tris 24744 verts | _lod1 8000 tris 9818 verts cell 0.0311 | _lod2 3000 tris 4534 verts cell 0.0665
+Castle_S4: source 21998 tris 23819 verts | _lod1 8000 tris 10381 verts cell 0.0331 | _lod2 3001 tris 4562 verts cell 0.0749
+Barracks_T1: source 24998 tris 26895 verts | _lod1 8001 tris 11114 verts cell 0.0329 | _lod2 2998 tris 4593 verts cell 0.0732
+Barracks_T2: source 24998 tris 24943 verts | _lod1 8001 tris 9838 verts cell 0.0350 | _lod2 3000 tris 4333 verts cell 0.0783
+Barracks_T3: source 24998 tris 25016 verts | _lod1 8004 tris 10149 verts cell 0.0370 | _lod2 3002 tris 4548 verts cell 0.0882
+Gate_T1: source 25000 tris 24121 verts | _lod1 8000 tris 9371 verts cell 0.0284 | _lod2 2998 tris 4080 verts cell 0.0635
+Gate_T2: source 24998 tris 23327 verts | _lod1 7999 tris 9211 verts cell 0.0306 | _lod2 3000 tris 4207 verts cell 0.0719
+Academy_T1: source 25000 tris 19844 verts | _lod1 7998 tris 9132 verts cell 0.0282 | _lod2 2999 tris 4370 verts cell 0.0714
+Embassy_T1: source 25000 tris 18653 verts | _lod1 8000 tris 8493 verts cell 0.0190 | _lod2 2999 tris 4260 verts cell 0.0537
+GuildHall_T1: source 25000 tris 20593 verts | _lod1 8000 tris 9034 verts cell 0.0229 | _lod2 3000 tris 4104 verts cell 0.0581
+Prison_T1: source 24998 tris 28115 verts | _lod1 8002 tris 11447 verts cell 0.0305 | _lod2 3000 tris 5049 verts cell 0.0610
+Quarry_T1: source 24998 tris 27585 verts | _lod1 7997 tris 10291 verts cell 0.0296 | _lod2 2999 tris 4257 verts cell 0.0657
+Storage_T1: source 25000 tris 23602 verts | _lod1 7999 tris 9426 verts cell 0.0309 | _lod2 3000 tris 4182 verts cell 0.0702
+TrainingGrounds_T1: source 25000 tris 26926 verts | _lod1 7998 tris 10409 verts cell 0.0308 | _lod2 3001 tris 4259 verts cell 0.0677
+TreeOfKnowledge_T1: source 24998 tris 20019 verts | _lod1 8001 tris 8422 verts cell 0.0246 | _lod2 2999 tris 3900 verts cell 0.0604
+baked 17 of 17

@@ -1,0 +1,17 @@
+key,english,placeholders
+battle.ui.replay,Replay,
+battle.ui.retry,Retry,
+battle.ui.home,Home,
+battle.ui.return_to_stage,RETURN TO STAGE,
+battle.ui.retry_blocked_stamina,Not enough Stamina to retry this stage.,
+battle.ui.mode_normal,Normal Battle,
+battle.ui.mode_campaign,Campaign,
+battle.ui.mode_campaign_stage,Campaign · Stage {stage},{stage}
+tutorial.opening_copy,"Your first formation is a test of command. Place each card, learn the lanes, and survive the opening clash.",
+battleresultrewards.gold,GOLD,
+battleresultrewards.materials,MATERIALS,
+guidedtutorial.success_feedback,Nice!,
+guidedtutorial.failure_feedback,That didn't work yet - try again.,
+guidedtutorial.wrong_action_feedback,Tap the highlighted control.,
+tutorial.final_success,Tutorial complete! Your first victory is recorded.,
+guidedtutorial.completion_fallback,Tutorial complete!,

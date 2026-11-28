@@ -1,0 +1,40 @@
+ST BATCH 2026-10-25 (MT-153): new UI strings, English source, all 16 languages
+Languages: ms id th vi zh-Hans ja ko de fr es-419 it pt-BR ru tr pl nl
+Rules: keep {0} {1} {2} exactly; keep line short enough for a phone button/label (the English length is the limit; say if a language needs more); game terms (Gold, Materials, Stamina, XP, Battle Pass) follow each table's existing wording for the same term; no new meaning, no rewards promised.
+Do NOT translate the key. Return one JSON per language: { "key": "translation", ... } like docs/translation_batches/out/batch_01.<lang>.json.
+Source for the JSON block: docs/NEW_STRINGS_FOR_ST_2026-10-25.md (A, B, C).
+
+=== LINES (key | English | context)
+
+settings.version | Version {0} | Settings > Audio, small grey line under the toggles. {0} = app version, e.g. 0.1.0
+dailyloginquestspresenter_kit.daily_login | DAILY LOGIN | header of the Daily Login kit screen (capitals). Same words as existing key dailyloginquestspresenter.daily_login: ST may copy that table value; WH may reuse the old key instead.
+dailyloginquestspresenter_kit.daily_quests | DAILY QUESTS | header of the Daily Quests kit panel (capitals). Same as existing key dailyloginquestspresenter.daily_quests.
+battlepasspresenter_kit3d.tier_n | TIER {0} | Battle Pass column header, {0} = 1, 2, 3 ... (capitals)
+dailyloginquestspresenter_kit.quest_n | Quest {0} | fallback row title for a daily quest, {0} = 1, 2, 3
+dailyloginquestspresenter_kit.quest_reward_line | {0} Gold · {1} Materials · {2} Stamina | one-line reward summary under a quest title, {0} {1} {2} = amounts; keep the " · " separators
+dailyloginquestspresenter.reward_gold | {0} Gold | login-day chip, {0} = amount (e.g. 150 Gold); chip is about 150 px wide, two lines allowed
+dailyloginquestspresenter.reward_materials | {0} Materials | login-day chip, {0} = amount (e.g. 200 Materials)
+dailyloginquestspresenter.reward_stamina | {0} Stamina | login-day chip, {0} = amount (e.g. 15 Stamina)
+dailyloginquestspresenter.reward_xp | {0} XP | login-day chip, {0} = Battle Pass season XP (e.g. 60 XP)
+dailyloginquestspresenter.quest_xp | XP {0} | quest reward chip, {0} = amount (e.g. XP 10)
+
+=== CONFIRM ONLY (these tables already hold the English text; reply KEEP or give a translation)
+battlepasspresenter_kit3d.battle_pass | BATTLE PASS | ms and nl currently read BATTLE PASS
+homepagepresenter.guild | GUILD | ms and id currently read GUILD
+
+=== JSON (merge-ready English source, same shape as docs/translation_batches/batch_01.json)
+{
+"battlepasspresenter_kit3d.tier_n": "TIER {0}",
+"dailyloginquestspresenter.quest_xp": "XP {0}",
+"dailyloginquestspresenter.reward_gold": "{0} Gold",
+"dailyloginquestspresenter.reward_materials": "{0} Materials",
+"dailyloginquestspresenter.reward_stamina": "{0} Stamina",
+"dailyloginquestspresenter.reward_xp": "{0} XP",
+"dailyloginquestspresenter_kit.daily_login": "DAILY LOGIN",
+"dailyloginquestspresenter_kit.daily_quests": "DAILY QUESTS",
+"dailyloginquestspresenter_kit.quest_n": "Quest {0}",
+"dailyloginquestspresenter_kit.quest_reward_line": "{0} Gold · {1} Materials · {2} Stamina",
+"settings.version": "Version {0}"
+}
+
+Note for the rooms: the new keys in section B (tier_n, quest_n, quest_reward_line, reward_*, quest_xp) do not exist in code yet; WH wires `StringTable.F(key, english, args)` at the lines named in the report once ST returns the text. Until then these lines read in English.

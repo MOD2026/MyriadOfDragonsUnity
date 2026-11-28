@@ -1,0 +1,8 @@
+Utama: Bina Empire anda.
+Bab: Pilih pertempuran anda.
+Pertempuran: Arahkan kad anda.
+Kad: Bentuk koleksi anda.
+Pembina Deck: Susun barisan anda.
+Kedai: Terokai tawaran yang ada.
+Jampi: Bentuk sihir anda.
+Cerita: Pimpin Avatar anda.

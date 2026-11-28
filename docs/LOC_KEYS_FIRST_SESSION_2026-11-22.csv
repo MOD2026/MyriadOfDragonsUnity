@@ -1,0 +1,33 @@
+key,english
+tutorial.cards_cost_energy,Cards cost Energy to play. Tap {card} to select it.
+tutorial.front_lane,Front grants +1 ATK. Tap the Front lane to place {card} there.
+tutorial.middle_lane,"Middle grants +1 HP. Tap {card}, then the Middle lane."
+tutorial.back_lane,"Back: +2 Energy per living card each clash. Tap {card}, then the Back lane."
+tutorial.begin_battle,Your formation is ready. Tap Start Battle.
+tutorial.spell_lesson,"Spells spend Energy. Tap Firestorm, then the highlighted enemy lane."
+tutorial.finish_battle,Tap Continue to finish the battle.
+tutorial.first_clash_result,"Clash {tick} resolved - your Health {health}/{maxHealth}. Watch the impact, then tap Continue."
+tutorial.formation_caption,"Front +1 Attack, Middle +1 Health, Back is safest. Tap Start Battle."
+tutorial.formation_hint,"Tap a card, then a lane."
+tutorial.pick_warrior,Pick the Warrior
+tutorial.drag_warrior_front,"Tap the Warrior, then tap the Front row"
+tutorial.drag_middle,Now tap the Middle row
+tutorial.pick_novice_knight,Pick the Novice Knight
+tutorial.drag_back,Now tap the Back row
+tutorial.pick_goblin_caster,Pick the Goblin Caster
+tutorial.start_battle,Press START BATTLE
+tutorial.spell_cast_summary,{spell} cast! Energy {before} -> {after}. {outcome}
+tutorial.no_opposing_occupancy,No opposing occupancy was there to strike.
+tutorial.occupancy_remains,The opposing lane took impact and remains occupied.
+tutorial.occupancy_cleared,The opposing lane occupancy was cleared.
+battle.hud.reinforce,REINFORCE! {tick}/{maxTicks}
+battle.hud.clash,Clash {tick}/{maxTicks}
+battle.start_banner,BATTLE START
+battle.auto_locked,Unlocks at Avatar Level 12
+result.draw,DRAW - both Avatars fell together.
+result.victory,VICTORY - the enemy Avatar has fallen.
+result.defeat,DEFEAT - your Avatar has fallen.
+result.next_campaign_action,Open the Campaign Map to continue to the next unlocked stage.
+result.retry_campaign_action,"Retry costs 1 Stamina, or open the Campaign Map."
+result.enemy_fallen,The enemy Avatar has fallen.
+result.player_fallen,Your Avatar has fallen.

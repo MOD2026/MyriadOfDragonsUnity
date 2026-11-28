@@ -76,12 +76,18 @@ namespace MyriadOfDragons.Cards
         /// </summary>
         public static SkillTag TagFor(Card card)
         {
-            return card.Class switch
+            return TagFor(card.Class, card.Element);
+        }
+
+        /// <summary>Pure tag mapping shared by battle formation and metagame previews.</summary>
+        public static SkillTag TagFor(CardClass cardClass, CardElement element)
+        {
+            return cardClass switch
             {
                 CardClass.Knight => SkillTag.AegisGuard,        // the defensive/Taunt identity
                 CardClass.Strategist => SkillTag.TacticalCommand, // the draw/tempo identity
                 CardClass.Perfect => SkillTag.TitanSlayer,      // the flexible high-end identity
-                _ => card.Element switch                        // Warriors split by element
+                _ => element switch                              // Warriors split by element
                 {
                     CardElement.Andras => SkillTag.DivineHeal,
                     CardElement.Ktini => SkillTag.VenomStrike,
@@ -127,13 +133,16 @@ namespace MyriadOfDragons.Cards
             return new SynergyBonus(attack, health, active);
         }
 
+        /// <summary>MT-121: a synergy tag's name for display (skilltag.&lt;name&gt;); the English default is the enum name, unchanged.</summary>
+        public static string TagLabel(SkillTag tag) => MyriadOfDragons.UI.StringTable.T("skilltag." + tag.ToString().ToLowerInvariant(), tag.ToString());
+
         /// <summary>Short human-readable summary for the HUD, e.g. "AegisGuard, VenomStrike:
         /// +2 ATK / +1 HP". Empty when no synergy is active.</summary>
         public static string Describe(SynergyBonus bonus)
         {
             if (!bonus.HasAny) return string.Empty;
 
-            string tags = string.Join(", ", bonus.ActiveTags);
+            string tags = string.Join(", ", bonus.ActiveTags.Select(TagLabel));
             var parts = new List<string>();
             if (bonus.AttackBonus > 0) parts.Add($"+{bonus.AttackBonus} ATK");
             if (bonus.HealthBonus > 0) parts.Add($"+{bonus.HealthBonus} HP");

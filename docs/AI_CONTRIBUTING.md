@@ -67,6 +67,8 @@ Two seats today. Add rows, don't reassign existing ones, if more are added.
 | Save system | `Assets/Scripts/Save/`, `Assets/Scripts/Data/` | **FROZEN — §2** | read; propose changes |
 | Save tests | `Assets/Tests/Editor/SaveSystemTests.cs` | **FROZEN — §2** | read |
 | Docs | `docs/` | shared | anyone may add; don't rewrite another seat's doc |
+| Social contracts | `Assets/Scripts/Social/`, `Assets/Tests/Editor/SocialFoundationTests.cs` | **Shared contract — MOS v1.2** | read; changes require explicit file scope and full tests |
+| Trusted guild/identity service | New server/backend surface | **Owner not yet assigned** | design/review only until ownership and service approach are approved |
 
 ### Dead code — do not use, do not extend
 
@@ -96,18 +98,44 @@ Before building anything, check whether it exists:
 A change is not done until **all** of these pass:
 
 ```
-"C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Unity.exe" -batchmode -projectPath "C:\Users\zihan\Downloads\MyriadOfDragonsUnity" -runTests -testPlatform EditMode -testResults "results.xml" -logFile "run.log"
+powershell -File tools/run_editmode_tests.ps1
 ```
 
+This wraps the same batch invocation with a timeout guard (default 25 min hard cap, and an earlier
+kill if the log stops growing for 2+ minutes). **Use this, not the bare `Unity.exe` command** — on
+2026-08-23 a bare run stalled inside `SaveSystem.Save` (suspected Windows file lock / AV scan on the
+write) and sat unnoticed with a live process and a dead log for 50+ minutes before anyone caught it.
+Exit code 124 means it was killed for stalling/timing out — report that as a **failed** run, not
+"should pass," and include the log's last lines (the stall point) in your report. Pass
+`-ResultsPath`/`-LogPath`/`-TimeoutMinutes` to override the defaults; see the script header.
+
+If you must run the bare command directly (e.g. the wrapper itself needs debugging):
+```
+"C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Unity.exe" -batchmode -projectPath "C:\Users\zihan\Downloads\MyriadOfDragonsUnity" -runTests -testPlatform EditMode -testResults "results.xml" -logFile "run.log"
+```
+watch it yourself — don't walk away from an unguarded run.
+
 - Unity must be **fully closed** first — it holds an exclusive lock (check for `Unity.exe` /
-  `UnityPackageManager.exe` processes).
+  `UnityPackageManager.exe` processes). The wrapper checks this and refuses to start otherwise.
 - **Never add `-quit`** — the run silently does nothing.
 - Check `run.log` for `error CS` and `Aborting batchmode` **before** trusting `results.xml` — a
   compile failure means no tests ran at all.
 - Every behavioural change gets an EditMode test.
 - Report the actual pass/fail numbers. Never say "should work" or "tests should pass."
 
-Current baseline: **78/78 passing.**
+Protected Git baseline: **81/81 passing.** Latest verified social-contract working-tree result:
+**100/100 passing**. Do not call 100/100 a clean baseline until unrelated worktree changes are
+isolated and reviewed. Fresh result artifacts and logs must be checked on every run.
+
+### Guild and competition authority
+
+- Follow `docs/MOS_v1.2.md` and `docs/Guild_Competition_Rewards_v1.md`.
+- Never trust client-supplied rank, score, Power, contribution, office, timestamp, reward claim,
+  timer reduction or guild-resource relationship.
+- R4/R5 command actions, leaderboard scoring, rewards and temporary offices require trusted-service
+  enforcement and audit records.
+- Do not add direct combat bonuses to guild rank, leaderboard placement or appointed offices.
+- Do not award leaderboard points for purchases, chat volume or passive online time.
 
 ---
 
@@ -137,3 +165,6 @@ Say so and stop, rather than proceeding, when:
 - You were handed a claim about the code (from a human relaying another AI, or an old zip) that
   doesn't match what's actually in the files. **Verify against the live files first.** Several
   reported "bugs" this project have referenced files that do not exist.
+## Unity .meta files
+
+Never commit a `.meta` diff unless the import settings were changed intentionally. Restore an unintended Unity rewrite with `git checkout -- <path>`. Always commit a new asset together with its new `.meta` file.

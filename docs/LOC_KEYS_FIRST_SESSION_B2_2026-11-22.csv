@@ -1,0 +1,9 @@
+key,english
+tutorial.result_victory,Victory. The first threat has been driven back.
+tutorial.result_defeat,Defeat. Adjust your formation and try again.
+tutorial.retry_battle,Retry Battle
+battleresult.draw,DRAW
+battleresult.defeat,DEFEAT
+tutorial.formation_hint_drag,"Tap a card, then tap a row"
+battle.next_window,Next window: Clash {n}
+battle.all_windows_used,All windows used

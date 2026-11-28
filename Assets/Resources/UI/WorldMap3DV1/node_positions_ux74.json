@@ -1,0 +1,28 @@
+{
+  "source": "APPROVED_ART/SCREENS_PAINTED/Approved_2026-10-12b/UX74_WorldMap_1920x1080.png",
+  "coordinate_space": "fractions of full 1920x1080 image, origin top-left",
+  "measurement_note": "Approximate center-pixel measurements from the composite mock; labels hidden by the right panel are retained as unnamed nodes.",
+  "catalogVersion": "world-map-2026-10-18-v1",
+  "nodes": [
+    {"name":"Blacktide Isle","nodeId":"blacktide_isle","regionId":"shattered_sea","mapX":0.038,"mapY":0.299,"icon_type":"locked","adjacentNodeIds":["stormwatch","unnamed_node_16"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Stormwatch","nodeId":"stormwatch","regionId":"stormcoast","mapX":0.139,"mapY":0.303,"icon_type":"owned_castle","adjacentNodeIds":["blacktide_isle","glenhollow"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Glenhollow","nodeId":"glenhollow","regionId":"emberwood","mapX":0.274,"mapY":0.368,"icon_type":"cleared","adjacentNodeIds":["stormwatch","ruined_shrine","dune_bastion"],"nodeLevel":2,"startEligible":false,"requirements":[]},
+    {"name":"Ruined Shrine","nodeId":"ruined_shrine","regionId":"emberwood","mapX":0.355,"mapY":0.305,"icon_type":"alert","adjacentNodeIds":["glenhollow","iceholm_pass","northroad"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Iceholm Pass","nodeId":"iceholm_pass","regionId":"frostpeak_range","mapX":0.515,"mapY":0.183,"icon_type":"locked","adjacentNodeIds":["ruined_shrine","glacier_watch"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Glacier Watch","nodeId":"glacier_watch","regionId":"frostpeak_range","mapX":0.610,"mapY":0.180,"icon_type":"locked","adjacentNodeIds":["iceholm_pass","northroad"],"nodeLevel":2,"startEligible":false,"requirements":[]},
+    {"name":"Northroad","nodeId":"northroad","regionId":"stonefields","mapX":0.578,"mapY":0.352,"icon_type":"battle","adjacentNodeIds":["ruined_shrine","glacier_watch","ravenford"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Ravenford","nodeId":"ravenford","regionId":"stonefields","mapX":0.506,"mapY":0.456,"icon_type":"owned_castle","adjacentNodeIds":["northroad","unnamed_node_18","caravan_rest"],"nodeLevel":3,"startEligible":false,"requirements":[]},
+    {"name":"Caravan Rest","nodeId":"caravan_rest","regionId":"ashen_wastes","mapX":0.668,"mapY":0.408,"icon_type":"alert","adjacentNodeIds":["ravenford","unnamed_node_19","ashfang_outpost"],"nodeLevel":3,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"name":"Ashfang Outpost","nodeId":"ashfang_outpost","regionId":"ashen_wastes","mapX":0.634,"mapY":0.627,"icon_type":"battle","adjacentNodeIds":["caravan_rest","obsidian_spire","mistroot"],"nodeLevel":2,"startEligible":true,"requirements":[]},
+    {"name":"Obsidian Spire","nodeId":"obsidian_spire","regionId":"ashen_wastes","mapX":0.749,"mapY":0.622,"icon_type":"locked","adjacentNodeIds":["ashfang_outpost","unnamed_node_19"],"nodeLevel":5,"startEligible":false,"requirements":["Reach Commander Rank 5"]},
+    {"name":"Mistroot","nodeId":"mistroot","regionId":"verdant_reach","mapX":0.610,"mapY":0.764,"icon_type":"cleared","adjacentNodeIds":["ashfang_outpost","lakeside_camp","dune_bastion"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Lakeside Camp","nodeId":"lakeside_camp","regionId":"verdant_reach","mapX":0.640,"mapY":0.874,"icon_type":"alert","adjacentNodeIds":["mistroot","unnamed_node_16","dune_bastion"],"nodeLevel":3,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"name":"Dune Bastion","nodeId":"dune_bastion","regionId":"sunscar_desert","mapX":0.306,"mapY":0.679,"icon_type":"locked","adjacentNodeIds":["glenhollow","lakeside_camp","tomb_of_kings"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"name":"Tomb of Kings","nodeId":"tomb_of_kings","regionId":"sunscar_desert","mapX":0.385,"mapY":0.708,"icon_type":"reward_locked","adjacentNodeIds":["dune_bastion","unnamed_node_20"],"nodeLevel":4,"startEligible":false,"requirements":["Reach Commander Rank 4"]},
+    {"name":"Unnamed Node 16","nodeId":"unnamed_node_16","regionId":"shattered_sea","mapX":0.710,"mapY":0.713,"icon_type":"reward","adjacentNodeIds":["blacktide_isle","unnamed_node_17","lakeside_camp"],"nodeLevel":5,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"name":"Unnamed Node 17","nodeId":"unnamed_node_17","regionId":"shattered_sea","mapX":0.749,"mapY":0.713,"icon_type":"locked","adjacentNodeIds":["unnamed_node_16","unnamed_node_19"],"nodeLevel":6,"startEligible":false,"requirements":["Reach Commander Rank 6"]},
+    {"name":"Unnamed Node 18","nodeId":"unnamed_node_18","regionId":"stonefields","mapX":0.548,"mapY":0.527,"icon_type":"ruin","adjacentNodeIds":["ravenford","unnamed_node_20","unnamed_node_19"],"nodeLevel":4,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"name":"Unnamed Node 19","nodeId":"unnamed_node_19","regionId":"ashen_wastes","mapX":0.704,"mapY":0.535,"icon_type":"ruin","adjacentNodeIds":["unnamed_node_18","unnamed_node_17","obsidian_spire"],"nodeLevel":6,"startEligible":false,"requirements":["Reach Commander Rank 6"]},
+    {"name":"Unnamed Node 20","nodeId":"unnamed_node_20","regionId":"stonefields","mapX":0.454,"mapY":0.575,"icon_type":"ruin","adjacentNodeIds":["unnamed_node_18","tomb_of_kings","northroad"],"nodeLevel":3,"startEligible":false,"requirements":["Clear nearby patrols"]}
+  ]
+}

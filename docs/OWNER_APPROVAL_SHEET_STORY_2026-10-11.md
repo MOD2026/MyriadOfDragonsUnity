@@ -1,0 +1,16 @@
+# Story Owner Approval Sheet — Chapters 1–3 / ST-05 revision
+
+Status: owner approval required. OLD lines are the previously approved/source lines. NEW lines apply the ST-05 copy rules: the Sovereign speaks in first person, sentence shapes vary, and stock exclamations are removed. Canon names and mechanics are unchanged. `NEW — needs owner approval` marks text not present in the existing authored documents.
+
+| Slot / order | OLD LINE | NEW LINE | Change status |
+|---|---|---|---|
+| Ch1 opening / 1-1 | **Orc Scout Patrol:** “You dare trespass on Orc territory? Prepare yourself, human!”<br>**Sovereign:** “Clear the mountain path, vanguard! For the Sovereign!” | **Orc Scout Patrol:** “You dare trespass on Orc territory? Prepare yourself, human!”<br>**Sovereign:** “I will clear the mountain path with the vanguard.” | Sovereign line changed; NEW — needs owner approval. Orc line left as is. |
+| Ch1 closing / 1-12 | **Sovereign:** “The banner falls. The voice remains.”<br>**Thaleia:** “You have wounded Olympus's enemy—and now it knows your name. Chapter Two will not be a rescue. It will be an invasion.” | **Sovereign:** “I brought down the banner, but the voice remains.”<br>**Thaleia:** “You have wounded Olympus's enemy—and now it knows your name. Chapter Two will not be a rescue. It will be an invasion.” | Sovereign line changed; NEW — needs owner approval. Thaleia line left as is. |
+| Ch2 opening / 2-4 | **Rusk:** “The invasion crossed the eastern ridge before dawn.”<br>**Thaleia:** “That army bears Olympus colours, but not Olympus orders.” | **Rusk:** “The invasion crossed the eastern ridge before dawn.”<br>**Thaleia:** “That army bears Olympus colours, but not Olympus orders.” | Left as is; no Sovereign line exists in this slot. |
+| Ch2 closing / 2-21 | **Sovereign:** “Let it answer.”<br>**Thaleia:** “Chapter Three begins where the smoke rises: at the gates of Olympus.” | **Sovereign:** “I will let it answer.”<br>**Thaleia:** “Chapter Three begins where the smoke rises: at the gates of Olympus.” | Sovereign line changed; NEW — needs owner approval. Thaleia line left as is. |
+| Ch3 opening / 3-1 | **Thaleia:** “The gates of Olympus are burning, but the city behind them is silent.”<br>**Rusk:** “Then we do not wait for permission.” | **Thaleia:** “The gates of Olympus are burning, but the city behind them is silent.”<br>**Rusk:** “Then we do not wait for permission.” | Left as is; no Sovereign line exists in this slot. |
+| Ch3 closing / 3-30 | **Ione:** “The road beyond the gate leads to a sea of dead stars.”<br>**Thaleia:** “Chapter Four begins there. Olympus has survived—but something beyond it has learned how to return.” | **Ione:** “The road beyond the gate leads to a sea of dead stars.”<br>**Thaleia:** “Chapter Four begins there. Olympus has survived—but something beyond it has learned how to return.” | Left as is; no Sovereign line exists in this slot. |
+
+## Change summary
+
+Changed only the four existing Sovereign lines in Ch1 opening, Ch1 closing, and Ch2 closing. Ch2 opening, Ch3 opening, and Ch3 closing remain unchanged because their source lines contain no Sovereign speech. No new mechanics, outcomes, factions, rewards, or canon names were added.

@@ -1,0 +1,2 @@
+Myriad of Dragons is a mobile fantasy card battler by Bridged for Android. Build your Empire, prepare your deck, and lead your Avatar through a dark fantasy campaign. Play battles, manage your cards, and participate in Guild features including chat and mail. Guest play is always available. Optional Google Sign-In and Facebook Login are available. Cloud save and account features use Unity Gaming Services and Bridged’s game services. Gems are virtual currency purchased through Google Play Billing.
+

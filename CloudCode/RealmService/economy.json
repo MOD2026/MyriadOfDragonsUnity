@@ -1,0 +1,27 @@
+{
+  "hotspotRewards": [
+    { "tier": 1, "gold": 135, "materials": 8, "durationMinutes": 5, "weeklyEventMedalLimit": 0 },
+    { "tier": 2, "gold": 225, "materials": 15, "durationMinutes": 15, "weeklyEventMedalLimit": 0 },
+    { "tier": 3, "gold": 360, "materials": 25, "durationMinutes": 30, "weeklyEventMedalLimit": 3 },
+    { "tier": 4, "gold": 540, "materials": 40, "durationMinutes": 45, "weeklyEventMedalLimit": 3 }
+  ],
+  "guildDonations": [
+    { "gold": 450, "contribution": 10 },
+    { "gold": 1300, "contribution": 25 },
+    { "gold": 2500, "contribution": 50 }
+  ],
+  "guildStore": [
+    { "itemId": "gold_bundle", "contributionCost": 160, "limit": "1/week" },
+    { "itemId": "materials_bundle", "contributionCost": 160, "limit": "1/week" },
+    { "itemId": "relocation_writ", "contributionCost": 600, "limit": "1/week" },
+    { "itemId": "badge", "contributionCost": 400, "limit": "1/season" },
+    { "itemId": "frame_or_title", "contributionCost": 1000, "limit": "1/season" }
+  ],
+  "researchTierCosts": [4000, 8000, 12000, 18000, 24000, 32000, 42000, 54000, 70000],
+  "hotspotSpawns": [
+    { "tier": 1, "zone": "Outer", "minRadius": 150, "maxRadius": 199, "baseCount": 160, "clearanceCells": 2 },
+    { "tier": 2, "zone": "Mid", "minRadius": 100, "maxRadius": 149, "baseCount": 120, "clearanceCells": 2 },
+    { "tier": 3, "zone": "Inner", "minRadius": 50, "maxRadius": 99, "baseCount": 80, "clearanceCells": 2 },
+    { "tier": 4, "zone": "Central", "minRadius": 0, "maxRadius": 49, "baseCount": 40, "clearanceCells": 2 }
+  ]
+}

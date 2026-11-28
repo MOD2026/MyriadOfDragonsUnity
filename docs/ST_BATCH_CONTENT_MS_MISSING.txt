@@ -1,0 +1,53 @@
+ST BATCH 2026-10-25 (MT-162): the 14 game-content strings still missing from the ms table, English source
+Languages: ms (zh-Hans lacks the same 14 keys; the same file serves it, translate for each language you are asked)
+Rules: translate values only; keep keys, placeholders, numbers and symbols exactly; use the glossary terms below; no invented meaning. Return JSON per language in the requested order.
+=== GLOSSARY (copied from each language table)
+ms: Gold=Emas; Stamina=Stamina; Materials=Bahan; XP=XP; Gems=Permata; Battle Pass=BATTLE PASS; Guild=GUILD
+id: Gold=Emas; Stamina=Stamina; Materials=Material; XP=XP; Gems=Permata; Battle Pass=PAS TEMPUR; Guild=GUILD
+th: Gold=ทอง; Stamina=พลังกาย; Materials=วัสดุ; XP=XP; Gems=อัญมณี; Battle Pass=บัตรศึก; Guild=กิลด์
+vi: Gold=Vàng; Stamina=Thể lực; Materials=Vật liệu; XP=XP; Gems=Gem; Battle Pass=THẺ CHIẾN; Guild=BANG HỘI
+zh-Hans: Gold=金币; Stamina=体力; Materials=材料; XP=经验; Gems=宝石; Battle Pass=战令; Guild=公会
+ja: Gold=ゴールド; Stamina=スタミナ; Materials=素材; XP=XP; Gems=ジェム; Battle Pass=バトルパス; Guild=ギルド
+ko: Gold=골드; Stamina=스태미나; Materials=재료; XP=XP; Gems=젬; Battle Pass=배틀 패스; Guild=길드
+de: Gold=Gold; Stamina=Ausdauer; Materials=Materialien; XP=EP; Gems=Edelsteine; Battle Pass=KAMPFPASS; Guild=GILDE
+fr: Gold=Or; Stamina=Endurance; Materials=Matériaux; XP=XP; Gems=Gemmes; Battle Pass=PASSE DE COMBAT; Guild=GUILDE
+es-419: Gold=Oro; Stamina=Energía; Materials=Materiales; XP=XP; Gems=Gemas; Battle Pass=PASE DE BATALLA; Guild=GREMIO
+it: Gold=Oro; Stamina=Stamina; Materials=Materiali; XP=XP; Gems=Gemme; Battle Pass=PASS BATTAGLIA; Guild=GILDA
+pt-BR: Gold=Ouro; Stamina=Energia; Materials=Materiais; XP=XP; Gems=Gemas; Battle Pass=PASSE DE BATALHA; Guild=GUILDA
+ru: Gold=Золото; Stamina=Выносливость; Materials=Материалы; XP=XP; Gems=Самоцветы; Battle Pass=БОЕВОЙ ПРОПУСК; Guild=ГИЛЬДИЯ
+tr: Gold=Altın; Stamina=Dayanıklılık; Materials=Malzeme; XP=XP; Gems=Mücevher; Battle Pass=SAVAŞ BİLETİ; Guild=LONCA
+pl: Gold=Złoto; Stamina=Wytrzymałość; Materials=Materiały; XP=XP; Gems=Gems; Battle Pass=PRZEPUSTKA BOJOWA; Guild=GILDIA
+nl: Gold=Goud; Stamina=Stamina; Materials=Materialen; XP=XP; Gems=Gems; Battle Pass=BATTLE PASS; Guild=GILDE
+=== LINES (key | English | context)
+building.castle.effect | Progression and capacity milestones | building effect line shown in the building detail (short sentence)
+building.barracks.effect | Recruits soldiers and supports deck and resource capacity | building effect line shown in the building detail (short sentence)
+building.storage.effect | Stores Gold and Materials; production pauses at capacity | building effect line shown in the building detail (short sentence)
+building.traininggrounds.effect | Supports soldier and card upgrades through Collection and Evolution | building effect line shown in the building detail (short sentence)
+building.quarry.effect | Produces Materials passively | building effect line shown in the building detail (short sentence)
+building.gate.effect | Supports world-map defence and protected loot | building effect line shown in the building detail (short sentence)
+building.academy.effect | Supports research, codex, and recipes | building effect line shown in the building detail (short sentence)
+building.embassy.effect | Supports construction help for projects | building effect line shown in the building detail (short sentence)
+building.treeofknowledge.effect | Supports card Evolution and progression | building effect line shown in the building detail (short sentence)
+building.prison.effect | Supports captive and sacrifice records | building effect line shown in the building detail (short sentence)
+building.guildhall.effect | Guild entry point | building effect line shown in the building detail (short sentence)
+expedition.exp-1.desc | Repeatable Empire Expedition — rewards are shown in expedition details. | expedition description (the dash is an em dash)
+expedition.exp-2.desc | Repeatable Empire Expedition — rewards are shown in expedition details. | expedition description (the dash is an em dash)
+expedition.exp-3.desc | Repeatable Empire Expedition — rewards are shown in expedition details. | expedition description (the dash is an em dash)
+
+=== JSON (merge-ready English source; return the same keys with ms text)
+{
+"building.academy.effect": "Supports research, codex, and recipes",
+"building.barracks.effect": "Recruits soldiers and supports deck and resource capacity",
+"building.castle.effect": "Progression and capacity milestones",
+"building.embassy.effect": "Supports construction help for projects",
+"building.gate.effect": "Supports world-map defence and protected loot",
+"building.guildhall.effect": "Guild entry point",
+"building.prison.effect": "Supports captive and sacrifice records",
+"building.quarry.effect": "Produces Materials passively",
+"building.storage.effect": "Stores Gold and Materials; production pauses at capacity",
+"building.traininggrounds.effect": "Supports soldier and card upgrades through Collection and Evolution",
+"building.treeofknowledge.effect": "Supports card Evolution and progression",
+"expedition.exp-1.desc": "Repeatable Empire Expedition — rewards are shown in expedition details.",
+"expedition.exp-2.desc": "Repeatable Empire Expedition — rewards are shown in expedition details.",
+"expedition.exp-3.desc": "Repeatable Empire Expedition — rewards are shown in expedition details."
+}

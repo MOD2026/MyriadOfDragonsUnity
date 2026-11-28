@@ -1,0 +1,86 @@
+{
+  "Guild_Tile_Members_PedestalPlate_Empty": {
+    "name": [
+      0.0558,
+      0.2545,
+      0.9442,
+      0.6177
+    ],
+    "subline": [
+      0.0558,
+      0.5849,
+      0.9442,
+      0.9084
+    ]
+  },
+  "Guild_Tile_Research_PedestalPlate_Empty": {
+    "name": [
+      0.0553,
+      0.2545,
+      0.9447,
+      0.6177
+    ],
+    "subline": [
+      0.0553,
+      0.5849,
+      0.9447,
+      0.9084
+    ]
+  },
+  "Guild_Tile_Donations_PedestalPlate_Empty": {
+    "name": [
+      0.053,
+      0.3824,
+      0.947,
+      0.6753
+    ],
+    "subline": [
+      0.053,
+      0.6698,
+      0.947,
+      0.9513
+    ]
+  },
+  "Guild_Tile_GuildStore_PedestalPlate_Empty": {
+    "name": [
+      0.0567,
+      0.3824,
+      0.9433,
+      0.6753
+    ],
+    "subline": [
+      0.0567,
+      0.6698,
+      0.9433,
+      0.9513
+    ]
+  },
+  "Guild_Tile_EmbassyHelp_PedestalPlate_Empty": {
+    "name": [
+      0.0515,
+      0.4223,
+      0.9485,
+      0.7514
+    ],
+    "subline": [
+      0.0515,
+      0.7337,
+      0.9485,
+      1.0
+    ]
+  },
+  "Guild_Tile_Rankings_PedestalPlate_Empty": {
+    "name": [
+      0.053,
+      0.4223,
+      0.947,
+      0.7514
+    ],
+    "subline": [
+      0.053,
+      0.7337,
+      0.947,
+      1.0
+    ]
+  }
+}

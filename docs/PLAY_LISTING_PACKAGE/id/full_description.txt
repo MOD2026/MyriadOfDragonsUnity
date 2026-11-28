@@ -1,0 +1,3 @@
+Myriad of Dragons adalah permainan kartu fantasi seluler untuk Android dari Bridged.
+
+Bangun Kerajaan Anda, siapkan Dek, dan pimpin Avatar melalui Campaign fantasi gelap. Bertempur, kelola kartu, dan gunakan fitur Guild termasuk obrolan dan surat. Permainan sebagai tamu tersedia. Penyimpanan cloud dan fitur akun menggunakan Unity Gaming Services serta layanan game Bridged. Permata adalah mata uang virtual yang dibeli melalui Google Play Billing.

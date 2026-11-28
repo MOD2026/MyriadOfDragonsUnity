@@ -1,0 +1,326 @@
+{
+  "Rail_Row_Normal": {
+    "label": [
+      0.1768,
+      0.2396,
+      0.9472,
+      0.9375
+    ]
+  },
+  "Profile_Card": {
+    "portrait": [
+      0.1263,
+      0.2426,
+      0.37,
+      0.674
+    ],
+    "name": [
+      0.4443,
+      0.3407,
+      0.9049,
+      0.5025
+    ],
+    "detail": [
+      0.4413,
+      0.5711,
+      0.9079,
+      0.6691
+    ]
+  },
+  "Rail_Row_Selected": {
+    "label": [
+      0.1715,
+      0.2526,
+      0.9393,
+      0.9474
+    ]
+  },
+  "Row_Language": {
+    "label": [
+      0.2111,
+      0.2367,
+      0.8556,
+      0.7988
+    ]
+  },
+  "Header_Primary": {
+    "title": [
+      0.0772,
+      0.224,
+      0.9245,
+      0.8698
+    ]
+  },
+  "Header_Secondary_Grey": {
+    "title": [
+      0.0809,
+      0.2251,
+      0.9277,
+      0.8743
+    ]
+  },
+  "Icon_Section_Music_128": {
+    "icon_window": [
+      0.181,
+      0.1963,
+      0.7875,
+      0.8083
+    ]
+  },
+  "Icon_Section_Display_128": {
+    "icon_window": [
+      0.2104,
+      0.225,
+      0.7715,
+      0.7887
+    ]
+  },
+  "Icon_Section_Notifications_128": {
+    "icon_window": [
+      0.2199,
+      0.2002,
+      0.7801,
+      0.768
+    ]
+  },
+  "Icon_Section_Language_128": {
+    "icon_window": [
+      0.1812,
+      0.1882,
+      0.8188,
+      0.8345
+    ]
+  },
+  "Icon_Section_Account_128": {
+    "icon_window": [
+      0.2311,
+      0.2196,
+      0.7914,
+      0.785
+    ]
+  },
+  "Icon_Section_Terms_128": {
+    "icon_window": [
+      0.2104,
+      0.225,
+      0.7715,
+      0.7887
+    ]
+  },
+  "Icon_Section_Info_128": {
+    "icon_window": [
+      0.2241,
+      0.1887,
+      0.8121,
+      0.7795
+    ]
+  },
+  "Icon_Section_Language_64": {
+    "icon_window": [
+      0.1688,
+      0.177,
+      0.8032,
+      0.8159
+    ]
+  },
+  "Icon_Section_Account_64": {
+    "icon_window": [
+      0.2032,
+      0.1921,
+      0.783,
+      0.7799
+    ]
+  },
+  "Icon_Section_Terms_64": {
+    "icon_window": [
+      0.2262,
+      0.2154,
+      0.76,
+      0.7566
+    ]
+  },
+  "Icon_Section_Info_64": {
+    "icon_window": [
+      0.1745,
+      0.2131,
+      0.7638,
+      0.8148
+    ]
+  },
+  "Icon_Section_Music_64": {
+    "icon_window": [
+      0.2018,
+      0.1904,
+      0.784,
+      0.7809
+    ]
+  },
+  "Icon_Section_Display_64": {
+    "icon_window": [
+      0.2181,
+      0.1801,
+      0.8306,
+      0.8057
+    ]
+  },
+  "Icon_Section_Notifications_64": {
+    "icon_window": [
+      0.1625,
+      0.1801,
+      0.775,
+      0.8057
+    ]
+  },
+  "Icon_Help_Question": {
+    "icon_window": [
+      0.2264,
+      0.2238,
+      0.797,
+      0.7877
+    ]
+  },
+  "Icon_Help_Document": {
+    "icon_window": [
+      0.2253,
+      0.2227,
+      0.7864,
+      0.7773
+    ]
+  },
+  "Icon_Help_Shield": {
+    "icon_window": [
+      0.2272,
+      0.2169,
+      0.7786,
+      0.7715
+    ]
+  },
+  "Button_DeleteAccount_Normal": {
+    "icon_window": [
+      0.38,
+      0.2109,
+      0.623,
+      0.7686
+    ]
+  },
+  "Button_DeleteAccount_Pressed": {
+    "icon_window": [
+      0.3847,
+      0.2178,
+      0.6182,
+      0.7616
+    ]
+  },
+  "Button_DeleteAccount_Disabled": {
+    "icon_window": [
+      0.3511,
+      0.1669,
+      0.6401,
+      0.8399
+    ]
+  },
+  "Panel_Section_Blue": {
+    "content": [
+      0.0579,
+      0.2237,
+      0.9402,
+      0.7632
+    ]
+  },
+  "Panel_Section_Grey": {
+    "content": [
+      0.0561,
+      0.2237,
+      0.94,
+      0.7632
+    ]
+  },
+  "Block_NeedHelp": {
+    "content": [
+      0.0487,
+      0.1659,
+      0.9478,
+      0.8057
+    ],
+    "button_support": [
+      0.78,
+      0.3,
+      0.97,
+      0.7
+    ]
+  },
+  "Pill_Linked": {
+    "label": [
+      0.2655,
+      0.2917,
+      0.9004,
+      0.7083
+    ]
+  },
+  "Card_Consent_Frame": {
+    "title_window": [
+      0.2488,
+      0.1527,
+      0.9313,
+      0.3744
+    ],
+    "text_window": [
+      0.2488,
+      0.4089,
+      0.9313,
+      0.8177
+    ]
+  },
+  "Switch_On": {
+    "knob_window": [
+      0.5763,
+      0.1647,
+      0.9153,
+      0.8706
+    ]
+  },
+  "Switch_Off": {
+    "knob_window": [
+      0.5367,
+      0.1647,
+      0.8757,
+      0.8706
+    ]
+  },
+  "Steps_Dots_4": {
+    "dot_1": [
+      0.0132,
+      0.0854,
+      0.1626,
+      0.9146
+    ],
+    "dot_2": [
+      0.2879,
+      0.0854,
+      0.4374,
+      0.9146
+    ],
+    "dot_3": [
+      0.5429,
+      0.0854,
+      0.6923,
+      0.9146
+    ],
+    "dot_4": [
+      0.833,
+      0.0854,
+      0.9824,
+      0.9146
+    ]
+  },
+  "Step_Dot_Active": {},
+  "Step_Dot_Idle": {},
+  "Switch_Off_Left": {
+    "knob_window": [
+      0.0904,
+      0.1882,
+      0.3955,
+      0.8235
+    ]
+  }
+}

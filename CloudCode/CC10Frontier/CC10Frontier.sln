@@ -1,0 +1,23 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CC10Frontier", "CC10Frontier.csproj", "{682D160A-C7A6-4257-B382-0832E762E0BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CC10Frontier.ServerTests", "CC10Frontier.ServerTests\CC10Frontier.ServerTests.csproj", "{1E9D6169-F111-4971-8986-DAE0346C31E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{682D160A-C7A6-4257-B382-0832E762E0BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{682D160A-C7A6-4257-B382-0832E762E0BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{682D160A-C7A6-4257-B382-0832E762E0BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{682D160A-C7A6-4257-B382-0832E762E0BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E9D6169-F111-4971-8986-DAE0346C31E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E9D6169-F111-4971-8986-DAE0346C31E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E9D6169-F111-4971-8986-DAE0346C31E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

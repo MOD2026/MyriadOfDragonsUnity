@@ -1,0 +1,70 @@
+{
+ "kit": "AndroidLaunch",
+ "note": "NOT shipped in Resources; Android adaptive-icon and notification layers",
+ "pieces": [
+  {
+   "piece": "Icon_Foreground_432",
+   "file": "pieces/Icon_Foreground_432.png",
+   "size": [
+    432,
+    432
+   ],
+   "source": "UX237_A_AndroidLaunchAssets_Magenta_1920x1080.png",
+   "source_rect_px": [
+    48,
+    16,
+    448,
+    420
+   ],
+   "note": "432x432 exact; crest scaled to 66 percent (285 px) and centred = inside the adaptive-icon safe zone"
+  },
+  {
+   "piece": "Icon_Background_432",
+   "file": "pieces/Icon_Background_432.png",
+   "size": [
+    432,
+    432
+   ],
+   "source": "UX237_A_AndroidLaunchAssets_Magenta_1920x1080.png",
+   "source_rect_px": [
+    552,
+    93,
+    814,
+    355
+   ],
+   "note": "432x432 exact, opaque full bleed: the square inscribed in the blue disc (262 px) upscaled to 432"
+  },
+  {
+   "piece": "Icon_Monochrome_432",
+   "file": "pieces/Icon_Monochrome_432.png",
+   "size": [
+    432,
+    432
+   ],
+   "source": "UX237_A_AndroidLaunchAssets_Magenta_1920x1080.png",
+   "source_rect_px": [
+    933,
+    18,
+    1331,
+    419
+   ],
+   "note": "432x432 exact; all opaque pixels forced to white; scaled to 66 percent and centred (safe zone)"
+  },
+  {
+   "piece": "Notification_Small_96",
+   "file": "pieces/Notification_Small_96.png",
+   "size": [
+    96,
+    96
+   ],
+   "source": "UX237_A_AndroidLaunchAssets_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1408,
+    131,
+    1635,
+    356
+   ],
+   "note": "96x96 exact transparent; white silhouette forced to pure white"
+  }
+ ]
+}

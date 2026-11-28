@@ -1,0 +1,3 @@
+Myriad of Dragons, Bridged tarafından Android için sunulan mobil bir fantezi kart oyunudur.
+
+Krallığını kur, desteni hazırla ve Avatar’ını karanlık bir fantezi seferinde yönet. Savaşlara katıl, kartlarını yönet ve sohbet ile posta dahil Lonca özelliklerini kullan. Misafir olarak oynayabilirsin. Bulut kaydı ve hesap özellikleri Unity Gaming Services ile Bridged oyun hizmetlerini kullanır. Mücevherler, Google Play Billing üzerinden satın alınan sanal para birimidir.

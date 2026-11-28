@@ -1,0 +1,82 @@
+{
+  "Tier_Free_Locked": {
+    "reward": [
+      0.2,
+      0.1599,
+      0.9294,
+      0.6905
+    ]
+  },
+  "Tier_Free_Available": {
+    "reward": [
+      0.1946,
+      0.1638,
+      0.9461,
+      0.6928
+    ]
+  },
+  "Tier_Free_Claimed": {
+    "reward": [
+      0.2023,
+      0.1577,
+      0.9472,
+      0.6779
+    ]
+  },
+  "Banner_Premium": {
+    "label": [
+      0.2312,
+      0.6755,
+      0.7688,
+      0.8849
+    ]
+  },
+  "Tier_Premium_Locked": {
+    "reward": [
+      0.2176,
+      0.1672,
+      0.9471,
+      0.686
+    ]
+  },
+  "Tier_Premium_Available": {
+    "reward": [
+      0.2096,
+      0.1747,
+      0.9072,
+      0.6815
+    ]
+  },
+  "Tier_Premium_Claimed": {
+    "reward": [
+      0.2815,
+      0.1987,
+      0.9032,
+      0.6364
+    ]
+  },
+  "Button_Claim_Normal": {
+    "label": [
+      0.1698,
+      0.35,
+      0.853,
+      0.7944
+    ]
+  },
+  "Button_Claim_Hover": {
+    "label": [
+      0.1482,
+      0.4056,
+      0.8372,
+      0.7944
+    ]
+  },
+  "Button_Claim_Disabled": {
+    "label": [
+      0.1935,
+      0.3539,
+      0.9109,
+      0.8034
+    ]
+  }
+}

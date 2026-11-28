@@ -1,0 +1,50 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: realm-service
+spec:
+  template:
+    metadata:
+      annotations:
+        run.googleapis.com/cloudsql-instances: ${CLOUD_SQL_INSTANCE}
+        autoscaling.knative.dev/minScale: "0"
+        autoscaling.knative.dev/maxScale: "5"
+    spec:
+      containerConcurrency: 40
+      serviceAccountName: ${REALM_RUNTIME_SERVICE_ACCOUNT}
+      containers:
+        - image: ${REALM_IMAGE}
+          ports:
+            - containerPort: 8080
+          resources:
+            limits:
+              cpu: "1"
+              memory: 512Mi
+          env:
+            - name: REALM_PG_CONN
+              valueFrom:
+                secretKeyRef:
+                  name: ${REALM_DB_SECRET}
+                  key: latest
+            - name: REALM_SCHEMA_VERSION
+              value: "${REALM_SCHEMA_VERSION}"
+            - name: REALM_SERVICE_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ${REALM_SERVICE_KEY_SECRET}
+                  key: latest
+          startupProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+            failureThreshold: 30
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            failureThreshold: 3
+            periodSeconds: 30
+  traffic:
+    - percent: 100
+      latestRevision: true

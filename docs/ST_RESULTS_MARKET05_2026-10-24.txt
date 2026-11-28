@@ -1,0 +1,255 @@
+ja | avatarappearance.selected_avatar_unavailable_default | そのアバターを表示できません。デフォルトのアバターに戻しました。
+ja | avatarpresenter.story_unavailable | ストーリーを読み込めませんでした。タップして再試行。
+ja | bazaarpresenter.card_identity_unavailable | 再接続するとカード詳細を読み込みます
+ja | bazaarpresenter.listing_age_unavailable | 再接続すると掲載時間を読み込みます
+ja | campaignmappresenter_twolevel.enemy_unavailable | 到着時に敵が表示されます。
+ja | campaignmappresenter_twolevel.rewards_unavailable | ステージ開始時に報酬が表示されます。
+ja | chatsocialpresenter.chat_unavailable | 再接続するとチャットを表示できます
+ja | chatsocialpresenter.direct_messages_aren_t_available_yet | ダイレクトメッセージは後で開きます。
+ja | collectionplayercopy.burn_is_unavailable_for_this_card_ri | このカードはまだ焼却できません。
+ja | collectionplayercopy.evolution_is_unavailable_for_this_ca | このカードはまだ進化できません。
+ja | guildhallmanagementpresenter.rank_unavailable | 再接続するとランクを読み込みます
+ja | homepagepresenter.private_messages_are_unavailable | プライベートメッセージは後で開きます。
+ja | shopgemspresenter.purchases_are_not_available_for_this | このアカウントでは購入が無効です。
+ja | shoppresenter.claim_unavailable_right_now | 受け取りに失敗しました。タップして再試行。
+ja | shoppresenter.product_art_unavailable_purchase_dis | 商品画像を読み込み中です。準備ができると購入できます。
+ja | shoppresenter.stamina_refill_not_available | スタミナ回復の準備中です。少し待って再試行してください。
+ja | shoppresenter.weekly_claim_status_unavailable | 再接続すると週間受け取り状況を読み込みます
+ko | avatarappearance.selected_avatar_unavailable_default | 해당 아바타를 표시할 수 없습니다. 기본 아바타로 돌아갑니다.
+ko | avatarpresenter.story_unavailable | 스토리를 불러오지 못했습니다. 탭하여 다시 시도하세요.
+ko | bazaarpresenter.card_identity_unavailable | 다시 연결하면 카드 상세 정보를 불러옵니다
+ko | bazaarpresenter.listing_age_unavailable | 다시 연결하면 등록 시간을 불러옵니다
+ko | campaignmappresenter_twolevel.enemy_unavailable | 도착하면 적이 표시됩니다.
+ko | campaignmappresenter_twolevel.rewards_unavailable | 스테이지가 열리면 보상이 표시됩니다.
+ko | chatsocialpresenter.chat_unavailable | 다시 연결하면 채팅을 볼 수 있습니다
+ko | chatsocialpresenter.direct_messages_aren_t_available_yet | 쪽지는 나중에 열립니다.
+ko | collectionplayercopy.burn_is_unavailable_for_this_card_ri | 이 카드는 아직 소각할 수 없습니다.
+ko | collectionplayercopy.evolution_is_unavailable_for_this_ca | 이 카드는 아직 진화할 수 없습니다.
+ko | guildhallmanagementpresenter.rank_unavailable | 다시 연결하면 랭크를 불러옵니다
+ko | homepagepresenter.private_messages_are_unavailable | 비공개 메시지는 나중에 열립니다.
+ko | shopgemspresenter.purchases_are_not_available_for_this | 이 계정에서는 구매가 꺼져 있습니다.
+ko | shoppresenter.claim_unavailable_right_now | 수령하지 못했습니다. 탭하여 다시 시도하세요.
+ko | shoppresenter.product_art_unavailable_purchase_dis | 상품 이미지를 불러오는 중입니다. 준비되면 구매가 열립니다.
+ko | shoppresenter.stamina_refill_not_available | 스태미나 충전 준비 중입니다. 잠시 후 다시 시도하세요.
+ko | shoppresenter.weekly_claim_status_unavailable | 다시 연결하면 주간 수령 상태를 불러옵니다
+pt-BR | avatarappearance.selected_avatar_unavailable_default | Este Avatar não pode ser exibido. Seu Avatar padrão voltou.
+pt-BR | avatarpresenter.story_unavailable | A história não carregou. Toque para tentar novamente.
+pt-BR | bazaarpresenter.card_identity_unavailable | Os detalhes da carta carregam ao reconectar
+pt-BR | bazaarpresenter.listing_age_unavailable | O tempo da oferta carrega ao reconectar
+pt-BR | campaignmappresenter_twolevel.enemy_unavailable | O inimigo aparece ao chegar.
+pt-BR | campaignmappresenter_twolevel.rewards_unavailable | As recompensas aparecem quando o estágio abrir.
+pt-BR | chatsocialpresenter.chat_unavailable | Reconecte para ver o chat
+pt-BR | chatsocialpresenter.direct_messages_aren_t_available_yet | As mensagens diretas abrem depois.
+pt-BR | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Esta carta ainda não pode ser queimada.
+pt-BR | collectionplayercopy.evolution_is_unavailable_for_this_ca | Esta carta ainda não pode evoluir.
+pt-BR | guildhallmanagementpresenter.rank_unavailable | A patente carrega ao reconectar
+pt-BR | homepagepresenter.private_messages_are_unavailable | As mensagens privadas abrem depois.
+pt-BR | shopgemspresenter.purchases_are_not_available_for_this | As compras estão desativadas nesta conta.
+pt-BR | shoppresenter.claim_unavailable_right_now | Não foi possível resgatar. Toque para tentar novamente.
+pt-BR | shoppresenter.product_art_unavailable_purchase_dis | A arte do produto está carregando. A compra abre quando estiver pronta.
+pt-BR | shoppresenter.stamina_refill_not_available | A recarga de Stamina ainda não está pronta. Tente novamente em instantes.
+pt-BR | shoppresenter.weekly_claim_status_unavailable | O status do resgate semanal carrega ao reconectar
+es-419 | avatarappearance.selected_avatar_unavailable_default | No se puede mostrar ese Avatar. Tu Avatar predeterminado volvió.
+es-419 | avatarpresenter.story_unavailable | La historia no cargó. Toca para intentar de nuevo.
+es-419 | bazaarpresenter.card_identity_unavailable | Los detalles de la carta cargan al reconectar
+es-419 | bazaarpresenter.listing_age_unavailable | La duración de la oferta carga al reconectar
+es-419 | campaignmappresenter_twolevel.enemy_unavailable | El enemigo aparece al llegar.
+es-419 | campaignmappresenter_twolevel.rewards_unavailable | Las recompensas aparecen al abrirse la etapa.
+es-419 | chatsocialpresenter.chat_unavailable | Reconecta para ver el chat
+es-419 | chatsocialpresenter.direct_messages_aren_t_available_yet | Los mensajes directos se abrirán después.
+es-419 | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Esta carta todavía no se puede quemar.
+es-419 | collectionplayercopy.evolution_is_unavailable_for_this_ca | Esta carta todavía no puede evolucionar.
+es-419 | guildhallmanagementpresenter.rank_unavailable | El rango carga al reconectar
+es-419 | homepagepresenter.private_messages_are_unavailable | Los mensajes privados se abrirán después.
+es-419 | shopgemspresenter.purchases_are_not_available_for_this | Las compras están desactivadas para esta cuenta.
+es-419 | shoppresenter.claim_unavailable_right_now | No se pudo reclamar. Toca para intentar de nuevo.
+es-419 | shoppresenter.product_art_unavailable_purchase_dis | La imagen del producto está cargando. La compra abrirá cuando esté lista.
+es-419 | shoppresenter.stamina_refill_not_available | La recarga de Stamina aún no está lista. Intenta de nuevo pronto.
+es-419 | shoppresenter.weekly_claim_status_unavailable | El estado del reclamo semanal carga al reconectar
+de | avatarappearance.selected_avatar_unavailable_default | Dieser Avatar kann nicht angezeigt werden. Dein Standard-Avatar ist zurück.
+de | avatarpresenter.story_unavailable | Die Geschichte wurde nicht geladen. Tippe für einen neuen Versuch.
+de | bazaarpresenter.card_identity_unavailable | Kartendetails werden nach der Verbindung geladen
+de | bazaarpresenter.listing_age_unavailable | Angebotsdauer wird nach der Verbindung geladen
+de | campaignmappresenter_twolevel.enemy_unavailable | Der Gegner wird bei Ankunft angezeigt.
+de | campaignmappresenter_twolevel.rewards_unavailable | Belohnungen erscheinen, sobald die Stufe öffnet.
+de | chatsocialpresenter.chat_unavailable | Verbinde dich erneut, um den Chat zu sehen
+de | chatsocialpresenter.direct_messages_aren_t_available_yet | Direktnachrichten öffnen später.
+de | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Diese Karte kann noch nicht verbrannt werden.
+de | collectionplayercopy.evolution_is_unavailable_for_this_ca | Diese Karte kann noch nicht entwickelt werden.
+de | guildhallmanagementpresenter.rank_unavailable | Rang wird nach der Verbindung geladen
+de | homepagepresenter.private_messages_are_unavailable | Private Nachrichten öffnen später.
+de | shopgemspresenter.purchases_are_not_available_for_this | Käufe sind für dieses Konto deaktiviert.
+de | shoppresenter.claim_unavailable_right_now | Abholung fehlgeschlagen. Tippe für einen neuen Versuch.
+de | shoppresenter.product_art_unavailable_purchase_dis | Produktbild wird geladen. Der Kauf öffnet, sobald es bereit ist.
+de | shoppresenter.stamina_refill_not_available | Die Stamina-Auffüllung ist noch nicht bereit. Versuche es gleich erneut.
+de | shoppresenter.weekly_claim_status_unavailable | Wochenstatus wird nach der Verbindung geladen
+nl | avatarappearance.selected_avatar_unavailable_default | Deze Avatar kan niet worden getoond. Je standaard-Avatar is terug.
+nl | avatarpresenter.story_unavailable | Het verhaal is niet geladen. Tik om opnieuw te proberen.
+nl | bazaarpresenter.card_identity_unavailable | Kaartdetails laden na opnieuw verbinden
+nl | bazaarpresenter.listing_age_unavailable | Aanbiedingstijd laadt na opnieuw verbinden
+nl | campaignmappresenter_twolevel.enemy_unavailable | Vijand verschijnt bij aankomst.
+nl | campaignmappresenter_twolevel.rewards_unavailable | Beloningen verschijnen zodra het level opent.
+nl | chatsocialpresenter.chat_unavailable | Maak opnieuw verbinding om chat te zien
+nl | chatsocialpresenter.direct_messages_aren_t_available_yet | Privéberichten openen later.
+nl | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Deze kaart kan nog niet worden verbrand.
+nl | collectionplayercopy.evolution_is_unavailable_for_this_ca | Deze kaart kan nog niet evolueren.
+nl | guildhallmanagementpresenter.rank_unavailable | Rang laadt na opnieuw verbinden
+nl | homepagepresenter.private_messages_are_unavailable | Privéberichten openen later.
+nl | shopgemspresenter.purchases_are_not_available_for_this | Aankopen zijn uitgeschakeld voor dit account.
+nl | shoppresenter.claim_unavailable_right_now | Ophalen mislukt. Tik om opnieuw te proberen.
+nl | shoppresenter.product_art_unavailable_purchase_dis | Productafbeelding laadt. Kopen opent zodra deze klaar is.
+nl | shoppresenter.stamina_refill_not_available | Stamina-aanvulling is nog niet klaar. Probeer het zo opnieuw.
+nl | shoppresenter.weekly_claim_status_unavailable | Weekstatus laadt na opnieuw verbinden
+pl | avatarappearance.selected_avatar_unavailable_default | Tego Awatara nie można wyświetlić. Wrócił domyślny Awatar.
+pl | avatarpresenter.story_unavailable | Historia się nie wczytała. Dotknij, aby spróbować ponownie.
+pl | bazaarpresenter.card_identity_unavailable | Szczegóły karty wczytają się po ponownym połączeniu
+pl | bazaarpresenter.listing_age_unavailable | Czas oferty wczyta się po ponownym połączeniu
+pl | campaignmappresenter_twolevel.enemy_unavailable | Wróg pojawi się po przybyciu.
+pl | campaignmappresenter_twolevel.rewards_unavailable | Nagrody pojawią się po otwarciu etapu.
+pl | chatsocialpresenter.chat_unavailable | Połącz się ponownie, aby zobaczyć czat
+pl | chatsocialpresenter.direct_messages_aren_t_available_yet | Wiadomości prywatne otworzą się później.
+pl | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Tej karty nie można jeszcze spalić.
+pl | collectionplayercopy.evolution_is_unavailable_for_this_ca | Tej karty nie można jeszcze rozwijać.
+pl | guildhallmanagementpresenter.rank_unavailable | Ranga wczyta się po ponownym połączeniu
+pl | homepagepresenter.private_messages_are_unavailable | Wiadomości prywatne otworzą się później.
+pl | shopgemspresenter.purchases_are_not_available_for_this | Zakupy są wyłączone dla tego konta.
+pl | shoppresenter.claim_unavailable_right_now | Nie udało się odebrać. Dotknij, aby spróbować ponownie.
+pl | shoppresenter.product_art_unavailable_purchase_dis | Grafika produktu się wczytuje. Zakup otworzy się, gdy będzie gotowa.
+pl | shoppresenter.stamina_refill_not_available | Odnowienie Stamina nie jest jeszcze gotowe. Spróbuj ponownie za chwilę.
+pl | shoppresenter.weekly_claim_status_unavailable | Status tygodniowego odbioru wczyta się po połączeniu
+fr | avatarappearance.selected_avatar_unavailable_default | Cet Avatar ne peut pas être affiché. Votre Avatar par défaut est revenu.
+fr | avatarpresenter.story_unavailable | L’histoire n’a pas chargé. Touchez pour réessayer.
+fr | bazaarpresenter.card_identity_unavailable | Les détails de la carte se chargent après reconnexion
+fr | bazaarpresenter.listing_age_unavailable | La durée de l’offre se charge après reconnexion
+fr | campaignmappresenter_twolevel.enemy_unavailable | L’ennemi apparaît à l’arrivée.
+fr | campaignmappresenter_twolevel.rewards_unavailable | Les récompenses apparaissent à l’ouverture du stage.
+fr | chatsocialpresenter.chat_unavailable | Reconnectez-vous pour voir le chat
+fr | chatsocialpresenter.direct_messages_aren_t_available_yet | Les messages privés s’ouvrent plus tard.
+fr | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Cette carte ne peut pas encore être brûlée.
+fr | collectionplayercopy.evolution_is_unavailable_for_this_ca | Cette carte ne peut pas encore évoluer.
+fr | guildhallmanagementpresenter.rank_unavailable | Le rang se charge après reconnexion
+fr | homepagepresenter.private_messages_are_unavailable | Les messages privés s’ouvrent plus tard.
+fr | shopgemspresenter.purchases_are_not_available_for_this | Les achats sont désactivés pour ce compte.
+fr | shoppresenter.claim_unavailable_right_now | La récupération a échoué. Touchez pour réessayer.
+fr | shoppresenter.product_art_unavailable_purchase_dis | L’image du produit se charge. L’achat s’ouvre lorsqu’elle est prête.
+fr | shoppresenter.stamina_refill_not_available | La recharge de Stamina n’est pas prête. Réessayez bientôt.
+fr | shoppresenter.weekly_claim_status_unavailable | Le statut hebdomadaire se charge après reconnexion
+it | avatarappearance.selected_avatar_unavailable_default | Questo Avatar non può essere mostrato. È tornato il tuo Avatar predefinito.
+it | avatarpresenter.story_unavailable | La storia non si è caricata. Tocca per riprovare.
+it | bazaarpresenter.card_identity_unavailable | I dettagli della carta si caricano dopo la riconnessione
+it | bazaarpresenter.listing_age_unavailable | La durata dell’offerta si carica dopo la riconnessione
+it | campaignmappresenter_twolevel.enemy_unavailable | Il nemico appare all’arrivo.
+it | campaignmappresenter_twolevel.rewards_unavailable | Le ricompense appaiono quando si apre lo stage.
+it | chatsocialpresenter.chat_unavailable | Riconnettiti per vedere la chat
+it | chatsocialpresenter.direct_messages_aren_t_available_yet | I messaggi diretti si aprono più tardi.
+it | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Questa carta non può ancora essere bruciata.
+it | collectionplayercopy.evolution_is_unavailable_for_this_ca | Questa carta non può ancora evolversi.
+it | guildhallmanagementpresenter.rank_unavailable | Il grado si carica dopo la riconnessione
+it | homepagepresenter.private_messages_are_unavailable | I messaggi privati si aprono più tardi.
+it | shopgemspresenter.purchases_are_not_available_for_this | Gli acquisti sono disattivati per questo account.
+it | shoppresenter.claim_unavailable_right_now | Riscatto non riuscito. Tocca per riprovare.
+it | shoppresenter.product_art_unavailable_purchase_dis | L’immagine del prodotto si sta caricando. L’acquisto si apre quando è pronta.
+it | shoppresenter.stamina_refill_not_available | Il recupero di Stamina non è pronto. Riprova tra poco.
+it | shoppresenter.weekly_claim_status_unavailable | Lo stato del riscatto settimanale si carica dopo la riconnessione
+id | avatarappearance.selected_avatar_unavailable_default | Avatar ini tidak dapat ditampilkan. Avatar default Anda kembali.
+id | avatarpresenter.story_unavailable | Cerita gagal dimuat. Ketuk untuk mencoba lagi.
+id | bazaarpresenter.card_identity_unavailable | Detail kartu dimuat setelah tersambung kembali
+id | bazaarpresenter.listing_age_unavailable | Waktu listing dimuat setelah tersambung kembali
+id | campaignmappresenter_twolevel.enemy_unavailable | Musuh muncul saat tiba.
+id | campaignmappresenter_twolevel.rewards_unavailable | Hadiah muncul saat tahap dibuka.
+id | chatsocialpresenter.chat_unavailable | Sambungkan kembali untuk melihat chat
+id | chatsocialpresenter.direct_messages_aren_t_available_yet | Pesan langsung akan terbuka nanti.
+id | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Kartu ini belum dapat dibakar.
+id | collectionplayercopy.evolution_is_unavailable_for_this_ca | Kartu ini belum dapat dievolusikan.
+id | guildhallmanagementpresenter.rank_unavailable | Peringkat dimuat setelah tersambung kembali
+id | homepagepresenter.private_messages_are_unavailable | Pesan pribadi akan terbuka nanti.
+id | shopgemspresenter.purchases_are_not_available_for_this | Pembelian dimatikan untuk akun ini.
+id | shoppresenter.claim_unavailable_right_now | Klaim gagal. Ketuk untuk mencoba lagi.
+id | shoppresenter.product_art_unavailable_purchase_dis | Gambar produk sedang dimuat. Pembelian terbuka saat siap.
+id | shoppresenter.stamina_refill_not_available | Isi ulang Stamina belum siap. Coba lagi sebentar.
+id | shoppresenter.weekly_claim_status_unavailable | Status klaim mingguan dimuat setelah tersambung kembali
+th | avatarappearance.selected_avatar_unavailable_default | แสดงอวาตาร์นี้ไม่ได้ อวาตาร์เริ่มต้นของคุณกลับมาแล้ว
+th | avatarpresenter.story_unavailable | โหลดเรื่องราวไม่สำเร็จ แตะเพื่อลองอีกครั้ง
+th | bazaarpresenter.card_identity_unavailable | รายละเอียดการ์ดจะโหลดเมื่อเชื่อมต่ออีกครั้ง
+th | bazaarpresenter.listing_age_unavailable | เวลาประกาศจะโหลดเมื่อเชื่อมต่ออีกครั้ง
+th | campaignmappresenter_twolevel.enemy_unavailable | ศัตรูจะแสดงเมื่อเดินทางถึง
+th | campaignmappresenter_twolevel.rewards_unavailable | รางวัลจะแสดงเมื่อเปิดด่าน
+th | chatsocialpresenter.chat_unavailable | เชื่อมต่ออีกครั้งเพื่อดูแชต
+th | chatsocialpresenter.direct_messages_aren_t_available_yet | ข้อความส่วนตัวจะเปิดให้ใช้ภายหลัง
+th | collectionplayercopy.burn_is_unavailable_for_this_card_ri | การ์ดนี้ยังเผาไม่ได้
+th | collectionplayercopy.evolution_is_unavailable_for_this_ca | การ์ดนี้ยังวิวัฒน์ไม่ได้
+th | guildhallmanagementpresenter.rank_unavailable | อันดับจะโหลดเมื่อเชื่อมต่ออีกครั้ง
+th | homepagepresenter.private_messages_are_unavailable | ข้อความส่วนตัวจะเปิดให้ใช้ภายหลัง
+th | shopgemspresenter.purchases_are_not_available_for_this | บัญชีนี้ปิดการซื้อไว้
+th | shoppresenter.claim_unavailable_right_now | รับไม่สำเร็จ แตะเพื่อลองอีกครั้ง
+th | shoppresenter.product_art_unavailable_purchase_dis | กำลังโหลดภาพสินค้า จะซื้อได้เมื่อพร้อม
+th | shoppresenter.stamina_refill_not_available | การเติม Stamina ยังไม่พร้อม ลองอีกครั้งในอีกสักครู่
+th | shoppresenter.weekly_claim_status_unavailable | สถานะการรับรายสัปดาห์จะโหลดเมื่อเชื่อมต่ออีกครั้ง
+zh-Hans | avatarappearance.selected_avatar_unavailable_default | 无法显示该化身。已恢复你的默认化身。
+zh-Hans | avatarpresenter.story_unavailable | 故事加载失败。点击重试。
+zh-Hans | bazaarpresenter.card_identity_unavailable | 重新连接后加载卡牌详情
+zh-Hans | bazaarpresenter.listing_age_unavailable | 重新连接后加载上架时间
+zh-Hans | campaignmappresenter_twolevel.enemy_unavailable | 抵达时显示敌人。
+zh-Hans | campaignmappresenter_twolevel.rewards_unavailable | 阶段开启时显示奖励。
+zh-Hans | chatsocialpresenter.chat_unavailable | 重新连接后查看聊天
+zh-Hans | chatsocialpresenter.direct_messages_aren_t_available_yet | 私信稍后开放。
+zh-Hans | collectionplayercopy.burn_is_unavailable_for_this_card_ri | 这张卡暂时无法焚烧。
+zh-Hans | collectionplayercopy.evolution_is_unavailable_for_this_ca | 这张卡暂时无法进化。
+zh-Hans | guildhallmanagementpresenter.rank_unavailable | 重新连接后加载排名
+zh-Hans | homepagepresenter.private_messages_are_unavailable | 私信稍后开放。
+zh-Hans | shopgemspresenter.purchases_are_not_available_for_this | 此账号已关闭购买功能。
+zh-Hans | shoppresenter.claim_unavailable_right_now | 领取失败。点击重试。
+zh-Hans | shoppresenter.product_art_unavailable_purchase_dis | 商品图片加载中，准备好后即可购买。
+zh-Hans | shoppresenter.stamina_refill_not_available | 体力补充尚未准备好，请稍后再试。
+zh-Hans | shoppresenter.weekly_claim_status_unavailable | 重新连接后加载每周领取状态
+vi | avatarappearance.selected_avatar_unavailable_default | Không thể hiển thị Hóa thân này. Hóa thân mặc định đã trở lại.
+vi | avatarpresenter.story_unavailable | Không tải được cốt truyện. Chạm để thử lại.
+vi | bazaarpresenter.card_identity_unavailable | Chi tiết lá bài sẽ tải khi kết nối lại
+vi | bazaarpresenter.listing_age_unavailable | Thời gian đăng sẽ tải khi kết nối lại
+vi | campaignmappresenter_twolevel.enemy_unavailable | Kẻ địch sẽ hiện khi đến nơi.
+vi | campaignmappresenter_twolevel.rewards_unavailable | Phần thưởng sẽ hiện khi mở màn.
+vi | chatsocialpresenter.chat_unavailable | Kết nối lại để xem trò chuyện
+vi | chatsocialpresenter.direct_messages_aren_t_available_yet | Tin nhắn riêng sẽ mở sau.
+vi | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Lá bài này chưa thể thiêu hủy.
+vi | collectionplayercopy.evolution_is_unavailable_for_this_ca | Lá bài này chưa thể tiến hóa.
+vi | guildhallmanagementpresenter.rank_unavailable | Cấp bậc sẽ tải khi kết nối lại
+vi | homepagepresenter.private_messages_are_unavailable | Tin nhắn riêng sẽ mở sau.
+vi | shopgemspresenter.purchases_are_not_available_for_this | Tài khoản này đã tắt mua hàng.
+vi | shoppresenter.claim_unavailable_right_now | Nhận chưa thành công. Chạm để thử lại.
+vi | shoppresenter.product_art_unavailable_purchase_dis | Hình sản phẩm đang tải. Mua sẽ mở khi sẵn sàng.
+vi | shoppresenter.stamina_refill_not_available | Nạp Stamina chưa sẵn sàng. Hãy thử lại sau.
+vi | shoppresenter.weekly_claim_status_unavailable | Trạng thái nhận hằng tuần sẽ tải khi kết nối lại
+tr | avatarappearance.selected_avatar_unavailable_default | Bu Avatar gösterilemiyor. Varsayılan Avatar’ın geri geldi.
+tr | avatarpresenter.story_unavailable | Hikâye yüklenmedi. Yeniden denemek için dokun.
+tr | bazaarpresenter.card_identity_unavailable | Kart ayrıntıları yeniden bağlandığında yüklenir
+tr | bazaarpresenter.listing_age_unavailable | İlan süresi yeniden bağlandığında yüklenir
+tr | campaignmappresenter_twolevel.enemy_unavailable | Düşman varınca gösterilir.
+tr | campaignmappresenter_twolevel.rewards_unavailable | Ödüller bölüm açılınca gösterilir.
+tr | chatsocialpresenter.chat_unavailable | Sohbeti görmek için yeniden bağlan
+tr | chatsocialpresenter.direct_messages_aren_t_available_yet | Özel mesajlar daha sonra açılır.
+tr | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Bu kart henüz yakılamaz.
+tr | collectionplayercopy.evolution_is_unavailable_for_this_ca | Bu kart henüz evrimleşemez.
+tr | guildhallmanagementpresenter.rank_unavailable | Rütbe yeniden bağlandığında yüklenir
+tr | homepagepresenter.private_messages_are_unavailable | Özel mesajlar daha sonra açılır.
+tr | shopgemspresenter.purchases_are_not_available_for_this | Bu hesapta satın alımlar kapalı.
+tr | shoppresenter.claim_unavailable_right_now | Alma işlemi başarısız. Yeniden denemek için dokun.
+tr | shoppresenter.product_art_unavailable_purchase_dis | Ürün görseli yükleniyor. Hazır olduğunda satın alma açılır.
+tr | shoppresenter.stamina_refill_not_available | Stamina yenilemesi henüz hazır değil. Kısa süre sonra tekrar dene.
+tr | shoppresenter.weekly_claim_status_unavailable | Haftalık alma durumu yeniden bağlanınca yüklenir
+ru | avatarappearance.selected_avatar_unavailable_default | Этот Аватар нельзя показать. Вернулся ваш Аватар по умолчанию.
+ru | avatarpresenter.story_unavailable | История не загрузилась. Нажмите, чтобы повторить.
+ru | bazaarpresenter.card_identity_unavailable | Подробности карты загрузятся после подключения
+ru | bazaarpresenter.listing_age_unavailable | Срок предложения загрузится после подключения
+ru | campaignmappresenter_twolevel.enemy_unavailable | Враг появится по прибытии.
+ru | campaignmappresenter_twolevel.rewards_unavailable | Награды появятся при открытии этапа.
+ru | chatsocialpresenter.chat_unavailable | Подключитесь снова, чтобы увидеть чат
+ru | chatsocialpresenter.direct_messages_aren_t_available_yet | Личные сообщения откроются позже.
+ru | collectionplayercopy.burn_is_unavailable_for_this_card_ri | Эту карту пока нельзя сжечь.
+ru | collectionplayercopy.evolution_is_unavailable_for_this_ca | Эту карту пока нельзя развить.
+ru | guildhallmanagementpresenter.rank_unavailable | Ранг загрузится после подключения
+ru | homepagepresenter.private_messages_are_unavailable | Личные сообщения откроются позже.
+ru | shopgemspresenter.purchases_are_not_available_for_this | Покупки отключены для этого аккаунта.
+ru | shoppresenter.claim_unavailable_right_now | Получить не удалось. Нажмите, чтобы повторить.
+ru | shoppresenter.product_art_unavailable_purchase_dis | Изображение товара загружается. Покупка откроется, когда всё будет готово.
+ru | shoppresenter.stamina_refill_not_available | Восполнение Stamina ещё не готово. Повторите попытку позже.
+ru | shoppresenter.weekly_claim_status_unavailable | Статус еженедельного получения загрузится после подключения

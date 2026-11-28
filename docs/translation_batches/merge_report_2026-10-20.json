@@ -1,0 +1,33 @@
+{
+ "changed": [
+  "cloudsaveui.cloud_save_is_not_available_right_no",
+  "mailinboxpresenter.mail_is_unavailable_right_now",
+  "servicestatuscopy.unavailable_right_now_try_again_late"
+ ],
+ "missing": [
+  "offlineretry.body",
+  "offlineretry.line",
+  "offlineretry.retry",
+  "offlineretry.title"
+ ],
+ "ja": {
+  "hand": 0,
+  "entries": 2672
+ },
+ "ko": {
+  "hand": 0,
+  "entries": 2672
+ },
+ "pt-BR": {
+  "hand": 0,
+  "entries": 2672
+ },
+ "es-419": {
+  "hand": 0,
+  "entries": 2672
+ },
+ "de": {
+  "hand": 0,
+  "entries": 2672
+ }
+}

@@ -1,0 +1,399 @@
+{
+  "Modal_Frame": {
+    "content": [
+      0.13,
+      0.27,
+      0.87,
+      0.91
+    ]
+  },
+  "Button_Red_Normal": {
+    "label": [
+      0.15,
+      0.2,
+      0.85,
+      0.8
+    ]
+  },
+  "Button_Red_Pressed": {
+    "label": [
+      0.15,
+      0.2,
+      0.85,
+      0.8
+    ]
+  },
+  "Button_Red_Disabled": {
+    "label": [
+      0.15,
+      0.2,
+      0.85,
+      0.8
+    ]
+  },
+  "Button_Blue_Normal": {
+    "label": [
+      0.15,
+      0.2,
+      0.85,
+      0.8
+    ]
+  },
+  "Button_Blue_Pressed": {
+    "label": [
+      0.15,
+      0.2,
+      0.85,
+      0.8
+    ]
+  },
+  "Button_Blue_Disabled": {
+    "label": [
+      0.15,
+      0.2,
+      0.85,
+      0.8
+    ]
+  },
+  "Bar_Timer": {
+    "time_text": [
+      0.3,
+      0.2,
+      0.92,
+      0.8
+    ]
+  },
+  "Row_Target": {
+    "label": [
+      0.17,
+      0.2,
+      0.6,
+      0.8
+    ],
+    "value": [
+      0.623,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Charge": {
+    "label": [
+      0.17,
+      0.2,
+      0.6,
+      0.8
+    ],
+    "value": [
+      0.623,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Help_Empty": {
+    "name": [
+      0.15,
+      0.2,
+      0.68,
+      0.8
+    ],
+    "action": [
+      0.75,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Contribution": {
+    "label": [
+      0.17,
+      0.2,
+      0.6,
+      0.8
+    ],
+    "value": [
+      0.623,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Help_Available": {
+    "name": [
+      0.15,
+      0.2,
+      0.68,
+      0.8
+    ],
+    "action": [
+      0.75,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Help_Done_Disabled": {
+    "name": [
+      0.15,
+      0.2,
+      0.68,
+      0.8
+    ],
+    "action": [
+      0.75,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Player_Self": {
+    "name": [
+      0.15,
+      0.2,
+      0.62,
+      0.8
+    ],
+    "value": [
+      0.64,
+      0.2,
+      0.93,
+      0.8
+    ]
+  },
+  "Row_Help_Blue": {
+    "icon_window": [
+      0.0565,
+      0.1387,
+      0.1319,
+      0.8324
+    ],
+    "title_window": [
+      0.2167,
+      0.2254,
+      0.5747,
+      0.4855
+    ],
+    "subtitle_window": [
+      0.2167,
+      0.6127,
+      0.5088,
+      0.7861
+    ],
+    "chevron_window": [
+      0.9045,
+      0.2081,
+      0.9516,
+      0.7746
+    ]
+  },
+  "Row_Help_Blue_Expanded": {
+    "icon_window": [
+      0.0519,
+      0.1905,
+      0.1484,
+      0.7619
+    ],
+    "title_window": [
+      0.2208,
+      0.1282,
+      0.5733,
+      0.3114
+    ],
+    "subtitle_window": [
+      0.2208,
+      0.3846,
+      0.5083,
+      0.4945
+    ],
+    "body_window": [
+      0.2084,
+      0.5678,
+      0.9351,
+      0.8791
+    ],
+    "chevron_window": [
+      0.898,
+      0.1282,
+      0.9443,
+      0.4945
+    ]
+  },
+  "Row_Help_Grey": {
+    "icon_window": [
+      0.0565,
+      0.1543,
+      0.1319,
+      0.84
+    ],
+    "title_window": [
+      0.2167,
+      0.2,
+      0.5747,
+      0.4857
+    ],
+    "subtitle_window": [
+      0.2167,
+      0.6,
+      0.5088,
+      0.7714
+    ],
+    "chevron_window": [
+      0.9045,
+      0.2,
+      0.9516,
+      0.7714
+    ]
+  },
+  "Medallion_Help_Blue": {
+    "icon_window": [
+      0.2862,
+      0.2661,
+      0.7175,
+      0.7339
+    ]
+  },
+  "Bar_Help_Title_Blue": {
+    "text_window": [
+      0.051,
+      0.1979,
+      0.9442,
+      0.8021
+    ]
+  },
+  "Bar_Help_Sub_Blue": {
+    "text_window": [
+      0.0537,
+      0.1884,
+      0.9682,
+      0.8116
+    ]
+  },
+  "Button_Help_Chevron": {},
+  "Button_Help_Chevron_Up": {},
+  "Button_Help_Chevron_Grey": {},
+  "Modal_Frame_Blue": {
+    "content_window": [
+      0.0855,
+      0.1683,
+      0.9145,
+      0.9108
+    ]
+  },
+  "Row_Help_Wide_Available": {
+    "medallion_window": [
+      0.0233,
+      0.2029,
+      0.0995,
+      0.8696
+    ],
+    "text_window": [
+      0.1237,
+      0.2029,
+      0.6056,
+      0.8696
+    ],
+    "left_button_slot": [
+      0.6353,
+      0.2971,
+      0.8056,
+      0.7754
+    ],
+    "right_button_slot": [
+      0.8326,
+      0.2971,
+      0.9758,
+      0.7754
+    ]
+  },
+  "Row_Help_Wide_Grey": {
+    "medallion_window": [
+      0.0223,
+      0.2044,
+      0.0987,
+      0.8759
+    ],
+    "text_window": [
+      0.1229,
+      0.2044,
+      0.6052,
+      0.8759
+    ],
+    "left_button_slot": [
+      0.635,
+      0.2993,
+      0.8054,
+      0.781
+    ],
+    "right_button_slot": [
+      0.8324,
+      0.2993,
+      0.9758,
+      0.781
+    ]
+  },
+  "Button_Pill_Green": {
+    "label_window": [
+      0.12,
+      0.18,
+      0.88,
+      0.82
+    ]
+  },
+  "Button_Pill_Blue": {
+    "label_window": [
+      0.12,
+      0.18,
+      0.88,
+      0.82
+    ]
+  },
+  "Button_Pill_Grey": {
+    "label_window": [
+      0.12,
+      0.18,
+      0.88,
+      0.82
+    ]
+  },
+  "Button_Pill_Grey_Right": {
+    "label_window": [
+      0.12,
+      0.18,
+      0.88,
+      0.82
+    ]
+  },
+  "Medallion_Empty_Navy": {
+    "icon_window": [
+      0.12,
+      0.12,
+      0.88,
+      0.88
+    ]
+  },
+  "Title_Scroll_Cream": {
+    "text_window": [
+      0.0785,
+      0.2269,
+      0.9241,
+      0.794
+    ]
+  },
+  "Drape_Blue_Left": {},
+  "Drape_Blue_Right": {},
+  "Strip_Contributions_Cream": {
+    "icon_window": [
+      0.0779,
+      0.135,
+      0.1941,
+      0.8776
+    ],
+    "value_window": [
+      0.6515,
+      0.2658,
+      0.9036,
+      0.73
+    ]
+  }
+}

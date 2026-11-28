@@ -1,0 +1,106 @@
+{
+  "Header_BuildingName": {
+    "title": [
+      0.112,
+      0.4128,
+      0.888,
+      0.8165
+    ]
+  },
+  "Frame_SideSheet": {
+    "content": [
+      0.2454,
+      0.1541,
+      0.8674,
+      0.8542
+    ]
+  },
+  "Stack_Rows5": {
+    "level_label": [
+      0.3105,
+      0.0623,
+      0.9368,
+      0.1601
+    ],
+    "level_icon_window": [
+      0.0,
+      0.0423,
+      0.2965,
+      0.1801
+    ],
+    "upgrade_cost_label": [
+      0.3105,
+      0.2578,
+      0.9298,
+      0.3555
+    ],
+    "upgrade_cost_icon_window": [
+      0.0,
+      0.2081,
+      0.2965,
+      0.4051
+    ],
+    "effect_label": [
+      0.3105,
+      0.4504,
+      0.914,
+      0.5453
+    ],
+    "effect_icon_window": [
+      0.0,
+      0.3994,
+      0.2965,
+      0.5964
+    ],
+    "upgrade_time_label": [
+      0.3105,
+      0.6444,
+      0.87,
+      0.737
+    ],
+    "upgrade_time_icon_window": [
+      0.0,
+      0.5922,
+      0.2965,
+      0.7892
+    ],
+    "requirement_label": [
+      0.3105,
+      0.836,
+      0.87,
+      0.928
+    ],
+    "requirement_icon_window": [
+      0.0,
+      0.7835,
+      0.2965,
+      0.9805
+    ]
+  },
+  "Button_Upgrade_Clear_Normal": {
+    "label": [
+      0.1602,
+      0.2544,
+      0.8391,
+      0.7279
+    ]
+  },
+  "Button_Upgrade_Clear_Pressed": {
+    "label": [
+      0.1741,
+      0.2686,
+      0.8266,
+      0.7244
+    ]
+  },
+  "Button_Upgrade_Clear_Disabled": {
+    "label": [
+      0.1602,
+      0.2544,
+      0.8384,
+      0.7279
+    ]
+  },
+  "_note_CR167": "Stack_Rows5 label rects for rows 2-5 corrected by overlay on the piece (the earlier values were one row off and the cost/requirement boxes sat on the icon circles); level_label and all icon windows for row 1 unchanged.",
+  "Backdrop_Palace_Clean": {}
+}

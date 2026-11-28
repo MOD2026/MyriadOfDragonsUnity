@@ -1,0 +1,25 @@
+# Repo audit packet for BS and AD (CC13, 2026-10-16). Copy this whole file into the BS and AD chats: they cannot read the repo.
+
+## 1. Situation
+Unity 6000.5.6f1 mobile card battler (landscape 1920x1080, legacy uGUI, procedural, no scenes/prefabs). ONE canonical line: branch ms/beta-metagame-surfaces-2026-09-29 in C:\Users\zihan\.codex\worktrees\fr-integration\MyriadOfDragonsUnity (3,457 commits, pack 4.1 GB). Two AI code rooms commit into that SAME checkout: CR (Claude) and WH (Codex). Other rooms never edit C#: UX (art boards), GUI (cuts art into asset folders), AN/AE (animation), ST (copy, docs), BE (CloudCode), FR (builds), CU (cleanup), CC13 (overseer). Owner decided: NO third code room, keep branches clean, keep a release in view.
+Other worktrees (stale, do not use): main checkout C:\Users\zihan\Downloads\MyriadOfDragonsUnity (branch cr/battle-result-art-binding, mixed-owner, dirty), ...\5037 (ms/codex-5037, MS room out: its sandbox cannot write the repo), ...\f206 and ...\7a00 (detached HEAD 432e539d, art reading only). 76 local/remote branches (22 lk/, 15 gui/, 11 wh/, 5 cr/, 5 backup/, 3 cursor/); old release branches lk/rc* and cr/rc* are 140-165 commits ahead and 2,182 behind integration. 6 git bundles in MoD_Studio\5_CODING\archive hold commits that are on no branch.
+
+## 2. The recurring problem (evidence from the last 36 hours)
+Compile contention: because CR and WH share one tree and one Unity, a half-edited .cs from one room breaks the other's capture/compile. Incidents: WH half-edit of Wh65GuildMockProofTests.cs; Cc10FrontierPresenter.cs half-edit; WH half-edit of DemoChatSocialGateway.cs (CR reported 'IDemoDataSource missing' though the type exists); CR retry loops of up to 30 compiles waiting; stale zero-byte .git index.lock earlier; compile_check.ps1 defaults to the main checkout, giving false 'tree does not compile'; Unity runs rewrite ~500 .meta files (texture import settings) that must never be committed; the ST room and the MS room cannot commit (sandbox: 'must be run in a work tree' / 'Permission denied'), so the overseer lands their files by hand.
+Churn (commits touching a file in the last 14 days): HomePagePresenter 86, GameBootstrap 79, EmpirePresenter 56, Cc10FrontierPresenter 51, DeckBuilderPresenter 42, GuildHallEntryPresenter 41, ShopPresenter 37, SettingsPresenter 32, CollectionPresenter 31, HomeArtBoundLayout 29. Commit authorship by room prefix in 14 days: CR 134, WH 68, MS 50, UX/GUI kit commits 31+, docs/decisions 259+211 (overseer log files).
+
+## 3. Rules already in force (owner)
+No test runs (owner order 2026-10-06); only the capture harness (MockProofCapture) may run; rooms commit with git commit --only; never reset/clean/stash/amend; no branch deleted without an inventory; every change visually checked from a real capture before acceptance; one UI kit per screen; Unity-rewritten .meta never committed; frozen files: PlayerProfile.cs, SaveSystem.cs, SaveMigration.cs, SaveManager.cs and the MatchResult contract.
+
+## 4. Proposed way to keep ONE tree with TWO rooms safe (CC13 proposal: audit it)
+a) File ownership by room (no overlap): CR = Cards/Collection, Deck, Lineup, Battle Result, War Room, Memory, Tavern, Empire, WorldMap, EmpireBuildingDetail, StartupSoftLanding, SettingsPresenter, SpellLoadoutPicker*, DailyLoginQuests* (taken over from WH), Command Circuit/Vein Relay; WH = Guild*, Campaign*, Story*, ChatSocial*, MailInbox*, Activities/Frontier hub, Academy research. SHARED (one room at a time, announced first): GameBootstrap.cs, HomePagePresenter.cs, HomeV3UiLibrary.cs, UiBackButton.cs, CinzelScreenSkin.cs, PlateTextField.cs, EmpireHomeRoutes.cs.
+b) Edit protocol: new files first; wire into existing files in one small edit; compile before and after; commit each green step the same minute; never sit on uncommitted .cs across a capture run.
+c) Capture lock: one capture/compile at a time (a lock file or the owner's go-ahead), builds (FR) get Unity exclusively.
+d) One branch policy: integration is the only line; no new branches/worktrees; release merge plan written by CC13 after the beta.
+
+## 5. Questions (answer each in 2-3 lines; no invented numbers; 'no verifiable source' is fine)
+1. Is 'one tree, two writers, strict file ownership + commit-each-green-step + capture lock' a sound way to ship a beta in about a week, or does it need a structural change? If a change: the smallest one, and its failure mode.
+2. Ownership: any file or screen that will still be edited by both rooms (named from the churn table), and who should own it?
+3. What is the minimum a code room must run before every commit to be sure the tree compiles, given that no tests may be run (compile_check.ps1 with the explicit project path, capture harness only)?
+4. Release hygiene: before a release candidate, what branch/tree cleanup is the minimum safe set (stale branches, bundles, .meta noise, the stale main checkout), and in what order, given nothing may be deleted without an inventory?
+5. What should the overseer verify on every landing commit (a checklist of at most 8 items)?

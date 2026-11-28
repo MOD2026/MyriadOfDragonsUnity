@@ -12,6 +12,14 @@ namespace MyriadOfDragons.Battle
         public bool SideBCleared;
         public int OverflowToA;
         public int OverflowToB;
+
+        /// <summary>Combat Tick Feed data (2026-08-22): display names of cards that died IN THIS
+        /// clash specifically, captured before ResolveLaneClash prunes them - a lane always starts
+        /// a clash with only-alive cards (dead ones were pruned at the end of the previous clash),
+        /// so "dead after this clash's damage" and "died this clash" are the same set. Purely
+        /// additive read of already-resolved state; changes no damage/death rule.</summary>
+        public IReadOnlyList<string> DefeatedCardNamesA;
+        public IReadOnlyList<string> DefeatedCardNamesB;
     }
 
     public struct TurnResolutionResult
@@ -21,6 +29,13 @@ namespace MyriadOfDragons.Battle
         public int DamageDealtToSideB;
         public bool SideADefeated;
         public bool SideBDefeated;
+
+        /// <summary>Combat Tick Feed data (2026-08-22): the siege portion of DamageDealtToSideA/B,
+        /// broken out separately so the feed can say "siege" rather than folding it silently into
+        /// overflow. Already computed inside ResolveTurn either way - this just reports it instead
+        /// of discarding it after the sum.</summary>
+        public int SiegeDamageToSideA;
+        public int SiegeDamageToSideB;
     }
 
     /// <summary>
@@ -40,8 +55,12 @@ namespace MyriadOfDragons.Battle
         /// damage), so which lane happens to be processed "first" in code never affects the
         /// result - the clash is genuinely simultaneous, not order-dependent.
         /// </summary>
+        /// <summary>P2496: the frozen Battle V2 enemy-only unit damage multiplier (the enemy is always side B) and the Avatar overflow multiplier (both Avatars, as measured); 1 = none. Both apply only under the V2 geometry (BattleV2Config.ApplyForMatch sets them).</summary>
+        public static float EnemyUnitDamageMultiplier = 1f, AvatarOverflowScale = 1f;
         public static LaneClashResult ResolveLaneClash(LaneState laneA, LaneState laneB)
         {
+            foreach (BattleCardInstance u in laneA.Cards) u.TryAshHeal();      // CR-1988 (P1991 S5): the recurring Ash heal happens at clash start
+            foreach (BattleCardInstance u in laneB.Cards) u.TryAshHeal();
             int attackFromA = laneA.AliveCards.Sum(c => c.Attack);
             int attackFromB = laneB.AliveCards.Sum(c => c.Attack);
 
@@ -53,15 +72,69 @@ namespace MyriadOfDragons.Battle
             // player to think at, so composition decisions and their payoff sit in the same place.
             attackFromA = ApplyElementalAdvantage(attackFromA, laneA, laneB);
             attackFromB = ApplyElementalAdvantage(attackFromB, laneB, laneA);
+            if (BattleRules.V2 && EnemyUnitDamageMultiplier != 1f) attackFromB = (int)System.Math.Round(attackFromB * EnemyUnitDamageMultiplier, System.MidpointRounding.AwayFromZero);      // P2496: the enemy is always side B
+
+            // Suppressible triggered-ability package (LOCKED 2026-08-25, GPT, register commit
+            // 2b54084): Battle Mend needs "was a friendly unit in this lane damaged THIS clash",
+            // which Health alone can't answer (it can't distinguish damage taken now from damage
+            // already sitting there from an earlier clash) - snapshot before combat damage lands.
+            Dictionary<BattleCardInstance, int> healthBeforeA = laneA.Cards.Where(c => c.IsAlive).ToDictionary(c => c, c => c.CurrentHealth);
+            Dictionary<BattleCardInstance, int> healthBeforeB = laneB.Cards.Where(c => c.IsAlive).ToDictionary(c => c, c => c.CurrentHealth);
 
             int overflowToB = ApplyDamageToLane(laneB, attackFromA);
             int overflowToA = ApplyDamageToLane(laneA, attackFromB);
+
+            // Trigger resolution: "after lane targeting, before defeat cleanup" (the locked
+            // contract's own words) - exactly here, after combat damage has landed but before the
+            // dead-card prune below. Simultaneous triggers resolve Front->Middle->Back (the
+            // caller's own ResolutionOrder loop already gives that) then slot order (Cards' own
+            // list order, preserved by iterating it directly) - no separate ordering needed here.
+            // SIMULTANEOUS. Both sides' triggers are PLANNED against the same post-damage state,
+            // then applied together.
+            //
+            // This used to be two sequential ResolveTriggers calls, and because BattleController
+            // always passes the player as sideA, player triggers resolved first in every lane, of
+            // every tick, of every match. A player trigger that killed an enemy unit stopped that
+            // unit's own trigger from ever firing - a hidden first-mover advantage, and a direct
+            // violation of MOS_v1.1 section 20's "no initiative in simultaneous combat".
+            //
+            // Reversing or alternating the order would only move the bias to the other side. The
+            // only order-independent answer is to decide every effect from one shared snapshot
+            // before any of them lands.
+            var plannedEffects = new List<TriggerEffect>();
+            PlanTriggers(laneA, laneB, healthBeforeA, plannedEffects);
+            PlanTriggers(laneB, laneA, healthBeforeB, plannedEffects);
+            ApplyTriggerEffects(plannedEffects);
+
+            // Wave 3 lock (Vulnerability): "consumed on trigger, expires next clash if unused".
+            // A mark that triggered this clash was already cleared inside ApplyDamage, so this
+            // sweep is a no-op for it; a mark that never triggered (its unit wasn't hit, or its
+            // lane wasn't the one under attack) gets cleared here - it had its one window.
+            // Silence ticks down the same sweep, same "once per clash" cadence.
+            foreach (BattleCardInstance unit in laneA.Cards.Where(c => c.IsAlive))
+            {
+                unit.ExpireVulnerabilityMarkAtClashEnd();
+                unit.ExpireSilenceAtClashEnd();
+                unit.EndClash();      // CR-1988 (P1991): the unit has now lived one more clash
+            }
+            foreach (BattleCardInstance unit in laneB.Cards.Where(c => c.IsAlive))
+            {
+                unit.ExpireVulnerabilityMarkAtClashEnd();
+                unit.ExpireSilenceAtClashEnd();
+                unit.EndClash();
+            }
 
             // Capture cleared-state before pruning dead cards below - once pruned, an all-dead
             // lane becomes genuinely empty (Cards.Count == 0), which would otherwise make
             // IsFullyCleared read false and misreport what actually just happened this turn.
             bool sideACleared = laneA.IsFullyCleared;
             bool sideBCleared = laneB.IsFullyCleared;
+
+            // Combat Tick Feed (2026-08-22): captured here, before the prune below removes them -
+            // every card still in Cards at this point was alive at the start of this clash (see
+            // the struct's own comment), so filtering to !IsAlive is exactly "died this clash".
+            List<string> defeatedA = laneA.Cards.Where(c => !c.IsAlive).Select(c => c.Definition.DisplayName).ToList();
+            List<string> defeatedB = laneB.Cards.Where(c => !c.IsAlive).Select(c => c.Definition.DisplayName).ToList();
 
             // Real bug fixed 2026-08-05: dead cards used to stay in Cards forever. That meant
             // (a) a "cleared" lane still counted as full for HasOpenSlot, permanently blocking
@@ -83,6 +156,8 @@ namespace MyriadOfDragons.Battle
                 SideBCleared = sideBCleared,
                 OverflowToA = overflowToA,
                 OverflowToB = overflowToB,
+                DefeatedCardNamesA = defeatedA,
+                DefeatedCardNamesB = defeatedB,
             };
         }
 
@@ -161,6 +236,131 @@ namespace MyriadOfDragons.Battle
             return laneIsUndefended ? remaining : 0;
         }
 
+        /// <summary>Suppressible triggered-ability package (LOCKED 2026-08-25, GPT, register
+        /// commit 2b54084): resolves `selfLane`'s living units' one-time passives against
+        /// `opposingLane` and each other. A unit already used, or currently Silenced, is skipped
+        /// entirely - Silence's own "unresolved triggers can't enter the queue" contract, since
+        /// this pass IS the queue.</summary>
+        /// <summary>One decided-but-not-yet-applied trigger effect. Deliberately a plain value:
+        /// the whole point is that nothing mutates a unit until every side has been consulted.</summary>
+        private readonly struct TriggerEffect
+        {
+            public readonly BattleCardInstance Target;
+            public readonly int Damage;
+            public readonly int Heal;
+
+            private TriggerEffect(BattleCardInstance target, int damage, int heal)
+            {
+                Target = target;
+                Damage = damage;
+                Heal = heal;
+            }
+
+            public static TriggerEffect Hit(BattleCardInstance target, int amount) => new TriggerEffect(target, amount, 0);
+            public static TriggerEffect Mend(BattleCardInstance target, int amount) => new TriggerEffect(target, 0, amount);
+        }
+
+        /// <summary>Applies every planned effect. Deaths land only here, so a unit killed by this
+        /// batch still had its own trigger planned - which is exactly what makes the resolution
+        /// simultaneous rather than merely reordered.</summary>
+        private static void ApplyTriggerEffects(List<TriggerEffect> effects)
+        {
+            foreach (TriggerEffect effect in effects)
+            {
+                if (effect.Target == null) continue;
+                if (effect.Damage > 0) effect.Target.ApplyDamage(effect.Damage);
+                if (effect.Heal > 0) effect.Target.Heal(effect.Heal);
+            }
+        }
+
+        /// <summary>
+        /// Decides this lane's trigger effects WITHOUT applying them.
+        ///
+        /// Every target is chosen from the state as it stands after combat damage and before ANY
+        /// trigger has landed, so both sides read the same board. Trigger consumption
+        /// (MarkTriggerUsed) still happens here: the trigger fires either way, and whether its
+        /// victim survives long enough to feel it is not the firing unit's business.
+        /// </summary>
+        private static void PlanTriggers(
+            LaneState selfLane, LaneState opposingLane,
+            Dictionary<BattleCardInstance, int> healthBeforeThisClash, List<TriggerEffect> into)
+        {
+            foreach (BattleCardInstance unit in selfLane.Cards)
+            {
+                if (!unit.IsAlive || unit.HasUsedTrigger || unit.IsSilenced) continue;
+
+                switch (unit.Ability)
+                {
+                    case CardTriggerAbility.HexSpark when unit.SkillsV2:
+                    {
+                        // CR-1988 (P1991 S2): up to 3 activations on later clashes (never the unit's first), at most once per clash. STRICTER eligibility (BS P2050 pending): a clash with no living enemy unit in the lane spends nothing
+                        // (CardSkillsV2.HexNoOpposingUnitSpendsActivation flips it).
+                        if (unit.ClashIndex > 1 && unit.SkillV2Budget.CanActivate(unit.ClashIndex))
+                        {
+                            BattleCardInstance v2Target = opposingLane.Cards.FirstOrDefault(c => c.IsAlive);
+                            if (v2Target != null) { into.Add(TriggerEffect.Hit(v2Target, unit.SkillV2PerActivation)); unit.SkillV2Budget.TrySpend(unit.ClashIndex); }
+                            else if (MyriadOfDragons.Cards.CardSkillsV2.HexNoOpposingUnitSpendsActivation) unit.SkillV2Budget.TrySpend(unit.ClashIndex);
+                        }
+                        break;
+                    }
+
+                    case CardTriggerAbility.HexSpark:
+                        // "1 dmg to opposing unit in lane" - the spec names no targeting priority
+                        // beyond "a living opposing unit in the lane", so this picks the first one
+                        // in slot order, the same fallback order everything else in this file uses.
+                        BattleCardInstance hexTarget = opposingLane.Cards.FirstOrDefault(c => c.IsAlive);
+                        if (hexTarget != null) into.Add(TriggerEffect.Hit(hexTarget, unit.AbilityMagnitude));      // CR-1700
+                        unit.MarkTriggerUsed();
+                        break;
+
+                    case CardTriggerAbility.BattleMend when unit.SkillsV2:
+                    {
+                        // CR-1988 (P1991 S3): up to 3 activations: after a clash in which a friendly unit of the lane was damaged, heal the most wounded of them by the per-activation amount; nothing is spent when nobody was hurt.
+                        if (unit.SkillV2Budget.CanActivate(unit.ClashIndex))
+                        {
+                            BattleCardInstance v2Hurt = null; int v2Missing = 0;
+                            foreach (BattleCardInstance friendly in selfLane.Cards.Where(c => c.IsAlive))
+                            {
+                                if (!healthBeforeThisClash.TryGetValue(friendly, out int before) || before <= friendly.CurrentHealth) continue;
+                                int missing = friendly.MaxHealth - friendly.CurrentHealth;
+                                if (missing > v2Missing) { v2Missing = missing; v2Hurt = friendly; }
+                            }
+                            if (v2Hurt != null) { into.Add(TriggerEffect.Mend(v2Hurt, unit.SkillV2PerActivation)); unit.SkillV2Budget.TrySpend(unit.ClashIndex); }
+                        }
+                        break;
+                    }
+
+                    case CardTriggerAbility.BattleMend:
+                        // Consumed on the first clash regardless of outcome - "first clash" is the
+                        // trigger's window, not "the first clash where a friendly happens to be
+                        // damaged" (this implementation's own reading of the locked wording, same
+                        // "the qualifier is the window, not a retry condition" pattern already
+                        // applied to Hex Spark).
+                        unit.MarkTriggerUsed();
+                        BattleCardInstance mostDamaged = null;
+                        int mostMissing = 0;
+                        foreach (BattleCardInstance friendly in selfLane.Cards.Where(c => c.IsAlive))
+                        {
+                            if (!healthBeforeThisClash.TryGetValue(friendly, out int before)) continue;
+                            if (before <= friendly.CurrentHealth) continue; // not damaged this clash
+                            int missing = friendly.MaxHealth - friendly.CurrentHealth;
+                            if (missing > mostMissing)
+                            {
+                                mostMissing = missing;
+                                mostDamaged = friendly;
+                            }
+                        }
+                        if (mostDamaged != null) into.Add(TriggerEffect.Mend(mostDamaged, unit.AbilityMagnitude));      // CR-1700
+                        break;
+
+                    // ShieldDiscipline/AshRebirth are reactive (BattleCardInstance.ApplyDamage
+                    // itself), not resolved from this pass - nothing to do for them here.
+                    default:
+                        break;
+                }
+            }
+        }
+
         // Card combat (Attack vs Health, computed above) is deliberately still small integers -
         // the "Integer Model" from Part II §3 stays mentally computable mid-match. Avatar HP
         // pools were rescaled 2026-08-05 to the hundreds/thousands (see PlayerEmpireData), which
@@ -171,31 +371,21 @@ namespace MyriadOfDragons.Battle
         // track how much bigger Avatar HP got overall (base 20->100 is 5x, but the mid-test
         // profile's total went ~36->1300, ~36x) - 25 keeps match length in the same ballpark as
         // before the HP rescale rather than 5x or 36x longer.
-        // Cut 25 -> 6 on 2026-08-06 because two other changes compounded underneath it and made
-        // matches end in about two ticks ("the battle happens too fast, the player can't even
-        // click on the energy"). 25 was tuned when (a) an undefended lane absorbed everything
-        // and dealt no damage at all, and (b) the turn-based model refilled the board every
-        // turn. Now undefended lanes deal full damage AND the formation model never replenishes
-        // a dead unit, so once a side's lanes empty they stay empty and take the full attack
-        // every single tick: 3 lanes x ~12 Attack x 25 was ~900 damage a tick into a 1300 HP
-        // pool. At 6 a match runs roughly 10-14 ticks, which is long enough to bank Energy and
-        // actually cast something - the active-spell layer is unusable if the fight is over
-        // before the first spell comes off cooldown.
-        // Public so the test suite can assert the *relationship* (avatar damage == raw overflow x
-        // this) instead of hardcoding the number. The test previously duplicated "25" as a
-        // literal and broke the moment this was retuned, which makes a balance change look like
-        // a regression.
-        public const int AvatarDamageMultiplier = 6;
+        // Cut 25 -> 6 on 2026-08-06 for pacing; cut 6 -> 4 on 2026-08-21 (MVP constitution) so
+        // Chapter 1 / early matches reliably last long enough to bank Energy for a spell while
+        // keeping the Integer Model card stats untouched. Overtime stays ~1.5x / 2x of this base.
+        public const int AvatarDamageMultiplier = 4;
 
         // Overtime. The multiplier escalates in the back half of a match so the tick cap acts as
         // a *deadline* rather than a result: previously a fight that hadn't resolved by tick 12
         // was simply decided on Health percentage, which rewards turtling - hold a lead, refuse
         // to trade, and collect the win. Escalating damage makes the late game increasingly
         // lethal, so a match reaches a real conclusion instead of running out the clock.
-        public const int OvertimeStartTick = 7;
-        public const int LateOvertimeStartTick = 10;
-        private const int OvertimeMultiplier = 9;      // 1.5x
-        private const int LateOvertimeMultiplier = 12; // 2.0x
+        // CR-1650: real, separate start ticks from BattleRules (classic 7 / 10 / siege 7; adaptive-length profile 18 / 24 / siege 18). Read-only properties, same names as the old constants.
+        public static int OvertimeStartTick => BattleRules.OvertimeStart;
+        public static int LateOvertimeStartTick => BattleRules.LateOvertimeStart;
+        private const int OvertimeMultiplier = 6;      // 1.5x of base 4
+        private const int LateOvertimeMultiplier = 8; // 2.0x of base 4
 
         /// <summary>The Avatar damage multiplier in force on a given combat tick.</summary>
         public static int AvatarDamageMultiplierForTick(int tickNumber)
@@ -265,7 +455,7 @@ namespace MyriadOfDragons.Battle
         /// the same tick the damage multiplier already escalates on, so a match has exactly one
         /// "the gloves come off" moment rather than two.
         /// </summary>
-        public const int SiegeStartTick = OvertimeStartTick;
+        public static int SiegeStartTick => BattleRules.SiegeStart;      // CR-1650: its own constant now (it was an alias of the overtime start)
 
         /// <summary>
         /// Whether the siege rule is in force. ADOPTED 2026-08-07 at the measured 6% fraction -
@@ -336,7 +526,7 @@ namespace MyriadOfDragons.Battle
             // At least 1, so a rounding-down at a very small pool can never leave siege doing
             // literally nothing - which would silently restore the stalemate this exists to break.
             return Math.Max(1,
-                (int)Math.Ceiling(side.MaxAvatarHealth * ExposedAvatarSiegeFraction * overtimeScale));
+                (int)Math.Ceiling(side.MaxAvatarHealth * ExposedAvatarSiegeFraction * overtimeScale * BattleRules.SiegeRamp(tickNumber)));      // P2410: 1.0 outside the V2 profile; in V2 it ramps from 25% at the siege start to 100% at the cap
         }
 
         /// <summary>
@@ -368,8 +558,11 @@ namespace MyriadOfDragons.Battle
             // before it, or a board wiped on tick 7 would not come under siege until tick 8.
             // Added after the multiplier, not before: it is already a fraction of the Health pool
             // and carries its own overtime scaling.
-            int avatarDamageToA = (totalOverflowToA * multiplier) + SiegeDamageFor(sideA, tickNumber);
-            int avatarDamageToB = (totalOverflowToB * multiplier) + SiegeDamageFor(sideB, tickNumber);
+            int siegeToA = SiegeDamageFor(sideA, tickNumber);
+            int siegeToB = SiegeDamageFor(sideB, tickNumber);
+            bool scaleOverflow = BattleRules.V2 && AvatarOverflowScale != 1f;      // P2496: the frozen overflow multiplier scales both Avatars
+            int avatarDamageToA = (scaleOverflow ? (int)Math.Round(totalOverflowToA * multiplier * AvatarOverflowScale, MidpointRounding.AwayFromZero) : totalOverflowToA * multiplier) + siegeToA;
+            int avatarDamageToB = (scaleOverflow ? (int)Math.Round(totalOverflowToB * multiplier * AvatarOverflowScale, MidpointRounding.AwayFromZero) : totalOverflowToB * multiplier) + siegeToB;
             sideA.AvatarHealth = Math.Max(0, sideA.AvatarHealth - avatarDamageToA);
             sideB.AvatarHealth = Math.Max(0, sideB.AvatarHealth - avatarDamageToB);
 
@@ -380,6 +573,8 @@ namespace MyriadOfDragons.Battle
                 DamageDealtToSideB = avatarDamageToB,
                 SideADefeated = sideA.IsDefeated,
                 SideBDefeated = sideB.IsDefeated,
+                SiegeDamageToSideA = siegeToA,
+                SiegeDamageToSideB = siegeToB,
             };
         }
     }

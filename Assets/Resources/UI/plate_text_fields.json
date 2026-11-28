@@ -1,0 +1,268 @@
+{
+  "Events_BP_TitlePlate_HeroName": {
+    "event_name": [
+      0.2043,
+      0.3875,
+      0.7957,
+      0.7398
+    ]
+  },
+  "Events_EV_EndsIn_Plate_Timer": {
+    "timer": [
+      0.0529,
+      0.1731,
+      0.9118,
+      0.8269
+    ]
+  },
+  "Events_BP_UnlockPremium_WingPlate_Season": {
+    "season_label": [
+      0.1573,
+      0.2864,
+      0.8408,
+      0.7839
+    ]
+  },
+  "Events_BP_TrackBanner_Free_Season": {
+    "season_track_label": [
+      0.0988,
+      0.1986,
+      0.456,
+      0.7329
+    ]
+  },
+  "Events_BP_TrackBanner_Premium_Season": {
+    "season_track_label_left_mirrored": [
+      0.0994,
+      0.2222,
+      0.4809,
+      0.6491
+    ],
+    "season_track_label_right": [
+      0.5191,
+      0.2222,
+      0.9006,
+      0.6491
+    ]
+  },
+  "Avatar_NamePlate_Empty": {
+    "name": [
+      0.0998,
+      0.1159,
+      0.8802,
+      0.4589
+    ],
+    "identity_line": [
+      0.0958,
+      0.4831,
+      0.8902,
+      0.913
+    ]
+  },
+  "Avatar_Chip_Origin_Empty": {
+    "label_right_of_icon": [
+      0.3333,
+      0.1818,
+      0.9487,
+      0.8182
+    ]
+  },
+  "Avatar_Chip_Rarity_Empty": {
+    "label": [
+      0.0897,
+      0.1818,
+      0.9103,
+      0.8182
+    ]
+  },
+  "Avatar_OverviewPanel_FrameRing_SynergyLaneBoost": {
+    "panel_interior": [
+      0.0194,
+      0.0144,
+      0.9806,
+      0.9856
+    ]
+  },
+  "Campaign_StageDetail_Modal_Chrome": {
+    "title": [
+      0.2941,
+      0.0927,
+      0.6952,
+      0.1598
+    ],
+    "large_panel": [
+      0.098,
+      0.2282,
+      0.918,
+      0.4494
+    ],
+    "medium_slot_1": [
+      0.1123,
+      0.4879,
+      0.3387,
+      0.6177
+    ],
+    "medium_slot_2": [
+      0.385,
+      0.4879,
+      0.6132,
+      0.6177
+    ],
+    "medium_slot_3": [
+      0.6595,
+      0.4879,
+      0.8859,
+      0.6177
+    ],
+    "small_slot_1": [
+      0.1105,
+      0.6591,
+      0.2674,
+      0.7746
+    ],
+    "small_slot_2": [
+      0.3155,
+      0.6591,
+      0.4724,
+      0.7746
+    ],
+    "small_slot_3": [
+      0.5258,
+      0.6591,
+      0.6827,
+      0.7746
+    ],
+    "small_slot_4": [
+      0.7344,
+      0.6591,
+      0.8913,
+      0.7746
+    ],
+    "button": [
+      0.1872,
+      0.8274,
+      0.8289,
+      0.913
+    ]
+  },
+  "Campaign_StageInfo_FrameRing": {
+    "interior": [
+      0.016,
+      0.0283,
+      0.984,
+      0.9717
+    ]
+  },
+  "Campaign_PlayButton_Empty": {
+    "button_label": [
+      0.0452,
+      0.1881,
+      0.9593,
+      0.8416
+    ]
+  },
+  "Shop_Stamina_ResetFooter_BottomInfoBar": {
+    "info_text": [
+      0.0228,
+      0.1522,
+      0.9787,
+      0.7935
+    ]
+  },
+  "Shop_PackCard_SingleSigil_PricePlate": {
+    "price_text_right_of_baked_gem": [
+      0.4082,
+      0.0909,
+      0.9714,
+      0.8636
+    ],
+    "baked_gem_icon_(runtime draws its own icon, so this plate must be re-cut gem-free: see KIT_SHOP_PACKPLATES_V2)": [
+      0.1633,
+      0.1727,
+      0.3837,
+      0.6273
+    ]
+  },
+  "Shop_PackCard_ScoutCache_PricePlate": {
+    "price_text_right_of_baked_gem": [
+      0.4106,
+      0.0909,
+      0.9553,
+      0.8636
+    ],
+    "baked_gem_icon_(runtime draws its own icon, so this plate must be re-cut gem-free: see KIT_SHOP_PACKPLATES_V2)": [
+      0.1789,
+      0.1727,
+      0.3862,
+      0.6273
+    ]
+  },
+  "Shop_PackCard_WarbandCache_PricePlate": {
+    "price_text_right_of_baked_gem": [
+      0.3644,
+      0.0909,
+      0.9636,
+      0.8636
+    ],
+    "baked_gem_icon_(runtime draws its own icon, so this plate must be re-cut gem-free: see KIT_SHOP_PACKPLATES_V2)": [
+      0.1255,
+      0.1727,
+      0.3401,
+      0.6273
+    ]
+  },
+  "Shop_PackCard_LegionCache_PricePlate": {
+    "price_text_right_of_baked_gem": [
+      0.3584,
+      0.0818,
+      0.9513,
+      0.8727
+    ],
+    "baked_gem_icon_(runtime draws its own icon, so this plate must be re-cut gem-free: see KIT_SHOP_PACKPLATES_V2)": [
+      0.0929,
+      0.1727,
+      0.3319,
+      0.6273
+    ]
+  },
+  "Shop_Stamina_NextButton_BUY": {
+    "buy_label": [
+      0.0882,
+      0.1765,
+      0.9,
+      0.8118
+    ]
+  },
+  "GuildOffices_OfficeStatus_Bar": {
+    "status_text": [
+      0.0053,
+      0.066,
+      0.9947,
+      0.934
+    ]
+  },
+  "GuildOffices_OfficeBanner_Role": {
+    "role_name_below_baked_caption": [
+      0.0859,
+      0.3286,
+      0.9141,
+      0.8714
+    ]
+  },
+  "GuildOffices_OfficeName_Holder": {
+    "holder_name": [
+      0.0588,
+      0.1579,
+      0.9412,
+      0.8421
+    ]
+  },
+  "GuildOffices_OfficeTimer_Status": {
+    "status_chip": [
+      0.0684,
+      0.2143,
+      0.9402,
+      0.7619
+    ]
+  }
+}

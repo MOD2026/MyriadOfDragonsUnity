@@ -1,0 +1,61 @@
+struct-null:BattleResultRewards:r|if (r == null || _handDockRightRect == null) return;
+struct-null:BattleResultRewards:r|if (r == null) return;
+struct-null:BattleResultRewards:r|if (r == null) return;
+struct-null:BattleResultRewards:r|if (r == null) return;
+struct-null:CalloutPlacement:placement|if (placement == null || string.IsNullOrEmpty(placement.cardId) || !seenIds.Add(placement.cardId)) return false;
+struct-null:EmpireBaseSceneStatus:s|if (s == null)
+struct-null:EmpireBaseSceneStatus:s|var s = EmpireJson.Obj(kv.Value); if (s == null) continue;
+struct-null:Entry:entry|PurchaseOutcome o = tx == null || entry == null ? PurchaseOutcome.Failed : await ProcessAsync(tx, entry.PriceUsdCents);
+struct-null:Entry:entry|if (entry == null) continue;
+struct-null:Entry:entry|if (entry == null) return PurchaseOutcome.Failed;
+struct-null:Entry:e|if (e == null || e.GemGrant <= 0) return;
+struct-null:Entry:e|if (e == null || root == null) return;
+struct-null:NarrativeBeat:beat|if (beat == null) continue;
+struct-null:ProviderAvailability:c|if (c == null) return default(ProviderAvailability);
+struct-null:ProviderAvailability:c|if (c == null) return null;
+untracked-StartCoroutine|StartCoroutine(FlashSegment(_enemyHealthSegments[i]));
+untracked-StartCoroutine|StartCoroutine(ShimmerCard(card, phaseOffset: handIndex * 0.35f));
+untracked-StartCoroutine|_arrowBounce = StartCoroutine(BounceArrow((RectTransform)_tutorialArrow.transform));
+untracked-StartCoroutine|_backgroundFade = StartCoroutine(FadeInBackground(_narrativeBackground));
+untracked-StartCoroutine|_cinematicCoroutine = StartCoroutine(RunCinematic());
+untracked-StartCoroutine|_cinematicCoroutine = StartCoroutine(RunCinematic());
+untracked-StartCoroutine|_cinematicCoroutine = StartCoroutine(RunCinematic());
+untracked-StartCoroutine|_cinematicCoroutine = StartCoroutine(RunTitanVeinStaticFrame());
+untracked-StartCoroutine|_combatLoop = StartCoroutine(CombatLoop());
+untracked-StartCoroutine|_formationEnterCoroutine = StartCoroutine(ScreenTransitionPresentation.FadeIn(group, timing.AnimatedMs, false));
+untracked-StartCoroutine|_openingLogoEndCardCoroutine = StartCoroutine(RunOpeningLogoEndCard());
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(CombatFx.EffectPop(go, image,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(CombatFx.NumberPop(go, label,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(CombatFx.PlayStrip(go, image, frames, fps)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(CombatFx.PlayStrip(go, image, frames, frames.Length / 0.5f)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(CombatFx.PlayStrip(go, image, frames, frames.Length / seconds)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(DelayedKillBurst(host, offset, burstStatic, seconds, holdMs)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(DestroyAfterDelay(go, reducedHoldMs / 1000f)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(DestroyAfterDelay(tint.gameObject, BattleMotionPlan.StaticHitHoldSeconds)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(DrawGlow((RectTransform)_handButtons[i].transform, delaySeconds, duration * 2f)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(FadeAndDestroy(flash,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(FadeAndDestroy(flash, duration)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(FadeAndDestroy(tint,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(FadeInPlace(go, label, duration))); // CR-304: damage numbers fade in place, no drift
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(PopScale((RectTransform)_handButtons[index].transform,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(PopScale((RectTransform)_resultPanelImage.transform,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(PopScale((RectTransform)_spellButtons[spellIndex].transform, 1.25f, MotionPolicy.ReduceMotion ? 0f : 0.2f)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(PopScale((RectTransform)_spellButtons[spellIndex].transform, 1.3f, MotionPolicy.ReduceMotion ? 0f : 0.25f)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(RarityRingRoutine(go, im, MotionPolicy.ReduceMotion)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(RunDelayedMotion(target, step, delayMs / 1000f)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(RunInvalidFeedback(target, img, MotionPolicy.ReduceMotion)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(RunMotion(target, step)));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(SlideIn((RectTransform)newest,
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(glowRoutine));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(routine));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(routine));
+untracked-StartCoroutine|_presentationCoroutines.Add(StartCoroutine(routine));
+untracked-StartCoroutine|_presentationObjects.Add(gg); _presentationCoroutines.Add(StartCoroutine(DestroyAfterDelay(gg, Mathf.Max(0.3f, duration * 0.6f))));
+untracked-StartCoroutine|_resultRevealCoroutine = StartCoroutine(ScreenTransitionPresentation.FadeIn(group, timing.AnimatedMs, false));
+untracked-StartCoroutine|_typewriter = StartCoroutine(TypeText(_narrativeText, beat.Text ?? string.Empty));
+untracked-StartCoroutine|if (visible && Application.isPlaying) StartCoroutine(VerifyBattleFirstFrame());
+untracked-StartCoroutine|private Coroutine StartTracked(IEnumerator routine, string label = "routine", System.Action onFault = null) { if (routine == null) return null; Coroutine handle = StartCoroutine(PresentationGuard.Run(routine, label, onFault)); _presentationCoroutines.Add(handle); return handle; } // CR-454: any exception completes the routine through onFault instead of leaving it dangling
+struct-null:AvatarSpell:cast|if (cast == null || mode == SkillShotMode.Reduced || mode == SkillShotMode.Skip || DeviceTiers.Current == DeviceTier.Low) return false;
+struct-null:SpellCastRecord:cast|if (cast == null || mode == SkillShotMode.Reduced || mode == SkillShotMode.Skip || DeviceTiers.Current == DeviceTier.Low) return false;
+struct-null:Fx:fx|if (p == null || p.fx == null || cap <= 0) return null;

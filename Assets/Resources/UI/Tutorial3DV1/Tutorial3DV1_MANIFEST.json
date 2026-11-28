@@ -1,0 +1,221 @@
+{
+ "kit": "Tutorial3DV1",
+ "pieces": [
+  {
+   "piece": "Callout_Frame",
+   "role": "Callout_Frame",
+   "file": "pieces/Callout_Frame.png",
+   "source_rect_px": [
+    55,
+    139,
+    1223,
+    506
+   ],
+   "size": [
+    1168,
+    367
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "body_window = the dark body; tail_anchor = a 12x12 px rect whose bottom-centre is the tail tip. Tail sits under the left border by design.",
+   "sprite_border_px": {
+    "left": 159,
+    "bottom": 145,
+    "right": 88,
+    "top": 64
+   },
+   "slice_mode": "9-slice; left border 159 px covers the whole speech tail (kept in the bottom-left corner cell, so it never stretches); bottom border 145 px includes the tail depth"
+  },
+  {
+   "piece": "Frame_Advisor_Portrait",
+   "role": "Frame_Advisor_Portrait",
+   "file": "pieces/Frame_Advisor_Portrait.png",
+   "source_rect_px": [
+    1263,
+    85,
+    1620,
+    496
+   ],
+   "size": [
+    357,
+    411
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "portrait_window = the dark well, as a true square (shorter side) centred on it"
+  },
+  {
+   "piece": "Button_Next_Normal",
+   "role": "Button_Next_Normal",
+   "file": "pieces/Button_Next_Normal.png",
+   "source_rect_px": [
+    56,
+    570,
+    503,
+    692
+   ],
+   "size": [
+    447,
+    122
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "GUESS: Normal = the upper plate of each pair, Pressed = the lower (flatter, darker) one; the board has no labels"
+  },
+  {
+   "piece": "Button_Next_Pressed",
+   "role": "Button_Next_Pressed",
+   "file": "pieces/Button_Next_Pressed.png",
+   "source_rect_px": [
+    56,
+    698,
+    503,
+    820
+   ],
+   "size": [
+    447,
+    122
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "GUESS: Normal = the upper plate of each pair, Pressed = the lower (flatter, darker) one; the board has no labels"
+  },
+  {
+   "piece": "Button_Skip_Normal",
+   "role": "Button_Skip_Normal",
+   "file": "pieces/Button_Skip_Normal.png",
+   "source_rect_px": [
+    521,
+    570,
+    965,
+    692
+   ],
+   "size": [
+    444,
+    122
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "GUESS: Normal = the upper plate of each pair, Pressed = the lower (flatter, darker) one; the board has no labels"
+  },
+  {
+   "piece": "Button_Skip_Pressed",
+   "role": "Button_Skip_Pressed",
+   "file": "pieces/Button_Skip_Pressed.png",
+   "source_rect_px": [
+    521,
+    698,
+    965,
+    820
+   ],
+   "size": [
+    444,
+    122
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "GUESS: Normal = the upper plate of each pair, Pressed = the lower (flatter, darker) one; the board has no labels"
+  },
+  {
+   "piece": "Pointer_Arrow",
+   "role": "Pointer_Arrow",
+   "file": "pieces/Pointer_Arrow.png",
+   "source_rect_px": [
+    976,
+    546,
+    1191,
+    833
+   ],
+   "size": [
+    215,
+    287
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "diagonal pointer arrow (tip at the lower-left); no windows"
+  },
+  {
+   "piece": "Ring_Highlight",
+   "role": "Ring_Highlight",
+   "file": "pieces/Ring_Highlight.png",
+   "source_rect_px": [
+    1183,
+    547,
+    1484,
+    844
+   ],
+   "size": [
+    301,
+    297
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "ring_window = the transparent hole at 0.9 of its radius; the orange glow halo is semi-transparent and extends outside the ring"
+  },
+  {
+   "piece": "Badge_Hint",
+   "role": "Badge_Hint",
+   "file": "pieces/Badge_Hint.png",
+   "source_rect_px": [
+    1486,
+    634,
+    1628,
+    776
+   ],
+   "size": [
+    142,
+    142
+   ],
+   "source": "UX200_WaveA_TutorialPieces_Magenta_3D.png",
+   "note": "lightbulb baked; icon_window = the centre disc"
+  },
+  {
+   "piece": "Tutorial_Hand_Pointer",
+   "role": "Tutorial_Hand_Pointer",
+   "file": "pieces/Tutorial_Hand_Pointer.png",
+   "source_rect_px": [
+    970,
+    686,
+    1135,
+    889
+   ],
+   "size": [
+    165,
+    203
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Tutorial_Pulse_Ring",
+   "role": "Tutorial_Pulse_Ring",
+   "file": "pieces/Tutorial_Pulse_Ring.png",
+   "source_rect_px": [
+    1140,
+    679,
+    1331,
+    872
+   ],
+   "size": [
+    191,
+    193
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Tutorial_Bubble_Frame",
+   "role": "Tutorial_Bubble_Frame",
+   "file": "pieces/Tutorial_Bubble_Frame.png",
+   "source_rect_px": [
+    1355,
+    692,
+    1653,
+    888
+   ],
+   "size": [
+    298,
+    196
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png",
+   "note": "9-slice L=T=R=40,B=60 (the speech tail sits in the bottom border); text_window = the dark interior above the tail (estimated)",
+   "slice_border": [
+    40,
+    40,
+    40,
+    60
+   ],
+   "slice_border_order": "L,T,R,B"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Chapter 1 — First Titan-Vein Awakening",
+  "file": "Assets/Resources/Cinematics/Chapter1/Opening/Chapter1FirstTitanVeinAwakening.mp4",
+  "runtimeResourcePath": "Cinematics/Chapter1/Opening/Chapter1FirstTitanVeinAwakening",
+  "sha256": "B3EEA26EACE78CB76730B06C32AE22973B77D1114BF8CA671FD682D16C07300C",
+  "durationSeconds": 8.0,
+  "resolution": "1920x1080",
+  "frameRate": 24,
+  "audioTracks": 1,
+  "source": {
+    "continuityFile": "OPTIONAL-EXTENSION_Chapter1_Tutorial_Higgsfield_ed4edcb9.mp4",
+    "continuitySha256": "82A4D13B79C83B000B046BEC8680276D482F981C22FB75C66B50B8F34B7AF16A",
+    "continuityRole": "Existing battlefield-arrival extension; this clip begins after the formation is already standing."
+  },
+  "generation": {
+    "provider": "Higgsfield",
+    "model": "seedance_2_5",
+    "mode": "video_extension",
+    "extensionMode": "forward",
+    "jobId": "0d7705e7-00c1-4e8c-8093-682a35601231",
+    "credits": 96,
+    "outputsSubmitted": 1,
+    "outputsDelivered": 1,
+    "artworkRole": "Reference-only Arcane Chapter 1 artwork; no PNG layer was placed or composited."
+  },
+  "runtimeHandoff": {
+    "reducedMotion": "Bypass travel and reveal immediately; reach the same next dialogue/gameplay state with no animation drift, flash, pulse or camera motion.",
+    "skip": "Cancel the active video and hand off to the same next dialogue/gameplay state exactly once; release the cinematic surface and blocker.",
+    "route": "Additive package for the existing Chapter 1 cinematic/dialogue flow; it does not replace gameplay opening, optional bridge or logo end-card assets."
+  },
+  "licenseStatus": "Higgsfield account/license terms were not exposed by the generation response; confirm commercial-use terms before marketing distribution."
+}

@@ -1,0 +1,663 @@
+{
+ "kit": "VeinRelay3DV1",
+ "source": "UX166_VeinRelay_PieceBoard_Magenta_3D.png",
+ "naming": "role class + row-major index; wells are the largest flat dark areas, ordered by size",
+ "pieces": [
+  {
+   "piece": "Frame_Modal",
+   "file": "pieces/Frame_Modal.png",
+   "source_rect_px": [
+    14,
+    10,
+    744,
+    383
+   ],
+   "size": [
+    730,
+    373
+   ],
+   "centre_alpha": 255,
+   "oldName": "Frame_Large_01"
+  },
+  {
+   "piece": "Header_Primary",
+   "file": "pieces/Header_Primary.png",
+   "source_rect_px": [
+    744,
+    18,
+    1395,
+    199
+   ],
+   "size": [
+    651,
+    181
+   ],
+   "oldName": "Row_01"
+  },
+  {
+   "piece": "Badge_Star_Compass",
+   "file": "pieces/Badge_Star_Compass.png",
+   "source_rect_px": [
+    1385,
+    20,
+    1528,
+    195
+   ],
+   "size": [
+    143,
+    175
+   ],
+   "oldName": "Badge_01"
+  },
+  {
+   "piece": "Strip_Tabs3",
+   "file": "pieces/Strip_Tabs3.png",
+   "source_rect_px": [
+    741,
+    203,
+    1328,
+    293
+   ],
+   "size": [
+    587,
+    90
+   ],
+   "oldName": "Bar_01",
+   "slots": [
+    [
+     0.092,
+     0.1556,
+     0.3867,
+     0.8444
+    ],
+    [
+     0.3935,
+     0.1556,
+     0.6491,
+     0.8444
+    ],
+    [
+     0.6627,
+     0.1556,
+     0.9319,
+     0.8444
+    ]
+   ]
+  },
+  {
+   "piece": "Button_Primary_Normal",
+   "file": "pieces/Button_Primary_Normal.png",
+   "source_rect_px": [
+    1328,
+    201,
+    1523,
+    283
+   ],
+   "size": [
+    195,
+    82
+   ],
+   "oldName": "Plate_01"
+  },
+  {
+   "piece": "Button_Primary_Pressed",
+   "file": "pieces/Button_Primary_Pressed.png",
+   "source_rect_px": [
+    1327,
+    281,
+    1525,
+    366
+   ],
+   "size": [
+    198,
+    85
+   ],
+   "oldName": "Plate_02"
+  },
+  {
+   "piece": "Card_Active",
+   "file": "pieces/Card_Active.png",
+   "source_rect_px": [
+    721,
+    310,
+    920,
+    662
+   ],
+   "size": [
+    199,
+    352
+   ],
+   "oldName": "Card_Tall_01"
+  },
+  {
+   "piece": "Card_Available",
+   "file": "pieces/Card_Available.png",
+   "source_rect_px": [
+    921,
+    310,
+    1120,
+    661
+   ],
+   "size": [
+    199,
+    351
+   ],
+   "oldName": "Card_Tall_02"
+  },
+  {
+   "piece": "Card_Locked",
+   "file": "pieces/Card_Locked.png",
+   "source_rect_px": [
+    1121,
+    310,
+    1318,
+    661
+   ],
+   "size": [
+    197,
+    351
+   ],
+   "oldName": "Card_Tall_03"
+  },
+  {
+   "piece": "Stack_Rows3",
+   "file": "pieces/Stack_Rows3.png",
+   "source_rect_px": [
+    21,
+    392,
+    709,
+    700
+   ],
+   "size": [
+    688,
+    308
+   ],
+   "centre_alpha": 255,
+   "oldName": "Frame_Large_02",
+   "slots": [
+    [
+     0.1468,
+     0.0682,
+     0.9273,
+     0.2955
+    ],
+    [
+     0.0538,
+     0.0909,
+     0.1352,
+     0.2727
+    ],
+    [
+     0.1395,
+     0.3864,
+     0.9259,
+     0.6136
+    ]
+   ]
+  },
+  {
+   "piece": "Button_Primary_Disabled",
+   "file": "pieces/Button_Primary_Disabled.png",
+   "source_rect_px": [
+    1327,
+    363,
+    1525,
+    449
+   ],
+   "size": [
+    198,
+    86
+   ],
+   "oldName": "Plate_03"
+  },
+  {
+   "piece": "Icon_Sun",
+   "file": "pieces/Icon_Sun.png",
+   "source_rect_px": [
+    1216,
+    668,
+    1292,
+    744
+   ],
+   "size": [
+    76,
+    76
+   ],
+   "oldName": "Icon_01"
+  },
+  {
+   "piece": "Icon_Trident",
+   "file": "pieces/Icon_Trident.png",
+   "source_rect_px": [
+    1313,
+    667,
+    1387,
+    743
+   ],
+   "size": [
+    74,
+    76
+   ],
+   "oldName": "Icon_02"
+  },
+  {
+   "piece": "Bar_Progress_Dots5",
+   "file": "pieces/Bar_Progress_Dots5.png",
+   "source_rect_px": [
+    11,
+    709,
+    468,
+    829
+   ],
+   "size": [
+    457,
+    120
+   ],
+   "oldName": "Row_02"
+  },
+  {
+   "piece": "Row_Timer_Hourglass",
+   "file": "pieces/Row_Timer_Hourglass.png",
+   "source_rect_px": [
+    477,
+    709,
+    816,
+    828
+   ],
+   "size": [
+    339,
+    119
+   ],
+   "oldName": "Plate_04"
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    837,
+    692,
+    1183,
+    740
+   ],
+   "size": [
+    346,
+    48
+   ],
+   "oldName": "Bar_02"
+  },
+  {
+   "piece": "Icon_Moon",
+   "file": "pieces/Icon_Moon.png",
+   "source_rect_px": [
+    1413,
+    670,
+    1489,
+    742
+   ],
+   "size": [
+    76,
+    72
+   ],
+   "oldName": "Icon_03"
+  },
+  {
+   "piece": "Bar_Progress_Gold",
+   "file": "pieces/Bar_Progress_Gold.png",
+   "source_rect_px": [
+    836,
+    744,
+    1180,
+    792
+   ],
+   "size": [
+    344,
+    48
+   ],
+   "oldName": "Bar_03"
+  },
+  {
+   "piece": "Badge_Orb_Blue",
+   "file": "pieces/Badge_Orb_Blue.png",
+   "source_rect_px": [
+    1199,
+    749,
+    1300,
+    872
+   ],
+   "size": [
+    101,
+    123
+   ],
+   "oldName": "Icon_04"
+  },
+  {
+   "piece": "Badge_Orb_Gold",
+   "file": "pieces/Badge_Orb_Gold.png",
+   "source_rect_px": [
+    1306,
+    749,
+    1407,
+    872
+   ],
+   "size": [
+    101,
+    123
+   ],
+   "oldName": "Icon_05"
+  },
+  {
+   "piece": "Badge_Orb_Purple",
+   "file": "pieces/Badge_Orb_Purple.png",
+   "source_rect_px": [
+    1409,
+    749,
+    1511,
+    872
+   ],
+   "size": [
+    102,
+    123
+   ],
+   "oldName": "Icon_06"
+  },
+  {
+   "piece": "Bar_Progress_Purple",
+   "file": "pieces/Bar_Progress_Purple.png",
+   "source_rect_px": [
+    836,
+    796,
+    1179,
+    845
+   ],
+   "size": [
+    343,
+    49
+   ],
+   "oldName": "Bar_04"
+  },
+  {
+   "piece": "Button_Secondary_Normal",
+   "file": "pieces/Button_Secondary_Normal.png",
+   "source_rect_px": [
+    14,
+    880,
+    291,
+    981
+   ],
+   "size": [
+    277,
+    101
+   ],
+   "oldName": "Plate_05"
+  },
+  {
+   "piece": "Strip_Buttons2_Gold_Grey",
+   "file": "pieces/Strip_Buttons2_Gold_Grey.png",
+   "source_rect_px": [
+    281,
+    880,
+    820,
+    982
+   ],
+   "size": [
+    539,
+    102
+   ],
+   "oldName": "Bar_05",
+   "slots": [
+    [
+     0.0705,
+     0.3235,
+     0.1855,
+     0.7843
+    ],
+    [
+     0.3191,
+     0.2941,
+     0.4341,
+     0.7843
+    ]
+   ]
+  },
+  {
+   "piece": "Icon_Plus",
+   "file": "pieces/Icon_Plus.png",
+   "source_rect_px": [
+    826,
+    884,
+    916,
+    975
+   ],
+   "size": [
+    90,
+    91
+   ],
+   "oldName": "Icon_07"
+  },
+  {
+   "piece": "Icon_Minus",
+   "file": "pieces/Icon_Minus.png",
+   "source_rect_px": [
+    917,
+    884,
+    1006,
+    975
+   ],
+   "size": [
+    89,
+    91
+   ],
+   "oldName": "Icon_08"
+  },
+  {
+   "piece": "Icon_Arrow_Right",
+   "file": "pieces/Icon_Arrow_Right.png",
+   "source_rect_px": [
+    1018,
+    884,
+    1108,
+    975
+   ],
+   "size": [
+    90,
+    91
+   ],
+   "oldName": "Icon_09"
+  },
+  {
+   "piece": "Icon_Arrow_Left",
+   "file": "pieces/Icon_Arrow_Left.png",
+   "source_rect_px": [
+    1112,
+    884,
+    1203,
+    975
+   ],
+   "size": [
+    91,
+    91
+   ],
+   "oldName": "Icon_10"
+  },
+  {
+   "piece": "Icon_Gem_Blue",
+   "file": "pieces/Icon_Gem_Blue.png",
+   "source_rect_px": [
+    1215,
+    874,
+    1322,
+    987
+   ],
+   "size": [
+    107,
+    113
+   ],
+   "oldName": "Icon_11"
+  },
+  {
+   "piece": "Icon_Gem_Gold",
+   "file": "pieces/Icon_Gem_Gold.png",
+   "source_rect_px": [
+    1322,
+    874,
+    1420,
+    987
+   ],
+   "size": [
+    98,
+    113
+   ],
+   "oldName": "Icon_12"
+  },
+  {
+   "piece": "Icon_Gem_Purple",
+   "file": "pieces/Icon_Gem_Purple.png",
+   "source_rect_px": [
+    1423,
+    881,
+    1515,
+    981
+   ],
+   "size": [
+    92,
+    100
+   ],
+   "oldName": "Icon_13"
+  },
+  {
+   "piece": "Backdrop_Hall_With_Pedestals",
+   "role": "Backdrop_Hall_With_Pedestals",
+   "file": "pieces/Backdrop_Hall_With_Pedestals.png",
+   "source_rect_px": [
+    6,
+    633,
+    971,
+    933
+   ],
+   "size": [
+    965,
+    300
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "FUSED: the three pedestals (blue, gold, purple) sit on top of the hall painting and cannot be separated cleanly (their edges are painted against the hall, not on magenta). Hall and pedestals are one opaque rectangle; no pedestal pieces were cut (43 violet pixels on the purple pedestal pass the strict magenta test; they are art, not key spill)",
+   "status": "SUPERSEDED by Backdrop_Hall_Clean + the six Pedestal_* pieces (file kept)"
+  },
+  {
+   "piece": "Pedestal_Blue_Idle",
+   "role": "Pedestal_Blue_Idle",
+   "file": "pieces/Pedestal_Blue_Idle.png",
+   "source_rect_px": [
+    9,
+    254,
+    278,
+    688
+   ],
+   "size": [
+    269,
+    434
+   ],
+   "source": "UX199_Wave3b_VeinRelayPedestals_Magenta_3D.png",
+   "note": "core_window = the round gem, true square at 0.9 of the fitted gem radius (inset 10%)"
+  },
+  {
+   "piece": "Pedestal_Blue_Charged",
+   "role": "Pedestal_Blue_Charged",
+   "file": "pieces/Pedestal_Blue_Charged.png",
+   "source_rect_px": [
+    287,
+    254,
+    555,
+    688
+   ],
+   "size": [
+    268,
+    434
+   ],
+   "source": "UX199_Wave3b_VeinRelayPedestals_Magenta_3D.png",
+   "note": "core_window = the round gem, true square at 0.9 of the fitted gem radius (inset 10%); charged: flame/arc glow keeps its soft alpha",
+   "pink_note": "26 pixels pass the strict magenta test but have blue above red by about 58 (violet arc glints in the lightning): art, kept"
+  },
+  {
+   "piece": "Pedestal_Gold_Idle",
+   "role": "Pedestal_Gold_Idle",
+   "file": "pieces/Pedestal_Gold_Idle.png",
+   "source_rect_px": [
+    565,
+    254,
+    831,
+    688
+   ],
+   "size": [
+    266,
+    434
+   ],
+   "source": "UX199_Wave3b_VeinRelayPedestals_Magenta_3D.png",
+   "note": "core_window = the round gem, true square at 0.9 of the fitted gem radius (inset 10%)"
+  },
+  {
+   "piece": "Pedestal_Gold_Charged",
+   "role": "Pedestal_Gold_Charged",
+   "file": "pieces/Pedestal_Gold_Charged.png",
+   "source_rect_px": [
+    841,
+    255,
+    1108,
+    688
+   ],
+   "size": [
+    267,
+    433
+   ],
+   "source": "UX199_Wave3b_VeinRelayPedestals_Magenta_3D.png",
+   "note": "core_window = the round gem, true square at 0.9 of the fitted gem radius (inset 10%); charged: flame/arc glow keeps its soft alpha"
+  },
+  {
+   "piece": "Pedestal_Violet_Idle",
+   "role": "Pedestal_Violet_Idle",
+   "file": "pieces/Pedestal_Violet_Idle.png",
+   "source_rect_px": [
+    1119,
+    254,
+    1385,
+    688
+   ],
+   "size": [
+    266,
+    434
+   ],
+   "source": "UX199_Wave3b_VeinRelayPedestals_Magenta_3D.png",
+   "note": "core_window = the round gem, true square at 0.9 of the fitted gem radius (inset 10%)",
+   "pink_note": "the violet gem and glow (blue above red by about 55) pass the strict magenta test by design; keyed with pockets disabled so the violet art stays opaque. Not key spill."
+  },
+  {
+   "piece": "Pedestal_Violet_Charged",
+   "role": "Pedestal_Violet_Charged",
+   "file": "pieces/Pedestal_Violet_Charged.png",
+   "source_rect_px": [
+    1395,
+    254,
+    1662,
+    688
+   ],
+   "size": [
+    267,
+    434
+   ],
+   "source": "UX199_Wave3b_VeinRelayPedestals_Magenta_3D.png",
+   "note": "core_window = the round gem, true square at 0.9 of the fitted gem radius (inset 10%); charged: flame/arc glow keeps its soft alpha",
+   "pink_note": "the violet gem and glow (blue above red by about 55) pass the strict magenta test by design; keyed with pockets disabled so the violet art stays opaque. Not key spill."
+  },
+  {
+   "piece": "Backdrop_Hall_Clean",
+   "role": "Backdrop_Hall_Clean",
+   "file": "pieces/Backdrop_Hall_Clean.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "UX199_Wave3b_VeinRelay_Hall_Clean_NoPedestals_1920x1080.png",
+   "note": "opaque, copied unmodified; the file is 1672x941 despite its name (scale x1.148 to 1920x1080)",
+   "supersedes": "Backdrop_Hall_With_Pedestals"
+  }
+ ]
+}

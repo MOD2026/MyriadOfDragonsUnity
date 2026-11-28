@@ -1,0 +1,9 @@
+Home: Build your Empire.
+Campaign: Lead your Avatar.
+Battle: Command your cards.
+Cards: Shape your collection.
+Guild: Fight together.
+Shop: Explore available offers.
+Empire: Grow your realm.
+World Map: Choose your next move.
+

@@ -1,0 +1,26 @@
+{
+  "catalogVersion": "world-map-2026-10-18-v1",
+  "coordinateSpace": "ux74-fractions-of-1920x1080-top-left",
+  "nodes": [
+    {"nodeId":"blacktide_isle","regionId":"shattered_sea","mapX":0.038,"mapY":0.299,"adjacentNodeIds":["stormwatch","unnamed_node_16"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"stormwatch","regionId":"stormcoast","mapX":0.139,"mapY":0.303,"adjacentNodeIds":["blacktide_isle","glenhollow"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"glenhollow","regionId":"emberwood","mapX":0.274,"mapY":0.368,"adjacentNodeIds":["stormwatch","ruined_shrine","dune_bastion"],"nodeLevel":2,"startEligible":false,"requirements":[]},
+    {"nodeId":"ruined_shrine","regionId":"emberwood","mapX":0.355,"mapY":0.305,"adjacentNodeIds":["glenhollow","iceholm_pass","northroad"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"iceholm_pass","regionId":"frostpeak_range","mapX":0.515,"mapY":0.183,"adjacentNodeIds":["ruined_shrine","glacier_watch"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"glacier_watch","regionId":"frostpeak_range","mapX":0.610,"mapY":0.180,"adjacentNodeIds":["iceholm_pass","northroad"],"nodeLevel":2,"startEligible":false,"requirements":[]},
+    {"nodeId":"northroad","regionId":"stonefields","mapX":0.578,"mapY":0.352,"adjacentNodeIds":["ruined_shrine","glacier_watch","ravenford"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"ravenford","regionId":"stonefields","mapX":0.506,"mapY":0.456,"adjacentNodeIds":["northroad","unnamed_node_18","caravan_rest"],"nodeLevel":3,"startEligible":false,"requirements":[]},
+    {"nodeId":"caravan_rest","regionId":"ashen_wastes","mapX":0.668,"mapY":0.408,"adjacentNodeIds":["ravenford","unnamed_node_19","ashfang_outpost"],"nodeLevel":3,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"nodeId":"ashfang_outpost","regionId":"ashen_wastes","mapX":0.634,"mapY":0.627,"adjacentNodeIds":["caravan_rest","obsidian_spire","mistroot"],"nodeLevel":2,"startEligible":true,"requirements":[]},
+    {"nodeId":"obsidian_spire","regionId":"ashen_wastes","mapX":0.749,"mapY":0.622,"adjacentNodeIds":["ashfang_outpost","unnamed_node_19"],"nodeLevel":5,"startEligible":false,"requirements":["Reach Commander Rank 5"]},
+    {"nodeId":"mistroot","regionId":"verdant_reach","mapX":0.610,"mapY":0.764,"adjacentNodeIds":["ashfang_outpost","lakeside_camp","dune_bastion"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"lakeside_camp","regionId":"verdant_reach","mapX":0.640,"mapY":0.874,"adjacentNodeIds":["mistroot","unnamed_node_16","dune_bastion"],"nodeLevel":3,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"nodeId":"dune_bastion","regionId":"sunscar_desert","mapX":0.306,"mapY":0.679,"adjacentNodeIds":["glenhollow","lakeside_camp","tomb_of_kings"],"nodeLevel":1,"startEligible":true,"requirements":[]},
+    {"nodeId":"tomb_of_kings","regionId":"sunscar_desert","mapX":0.385,"mapY":0.708,"adjacentNodeIds":["dune_bastion","unnamed_node_20"],"nodeLevel":4,"startEligible":false,"requirements":["Reach Commander Rank 4"]},
+    {"nodeId":"unnamed_node_16","regionId":"shattered_sea","mapX":0.710,"mapY":0.713,"adjacentNodeIds":["blacktide_isle","unnamed_node_17","lakeside_camp"],"nodeLevel":5,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"nodeId":"unnamed_node_17","regionId":"shattered_sea","mapX":0.749,"mapY":0.713,"adjacentNodeIds":["unnamed_node_16","unnamed_node_19"],"nodeLevel":6,"startEligible":false,"requirements":["Reach Commander Rank 6"]},
+    {"nodeId":"unnamed_node_18","regionId":"stonefields","mapX":0.548,"mapY":0.527,"adjacentNodeIds":["ravenford","unnamed_node_20","unnamed_node_19"],"nodeLevel":4,"startEligible":false,"requirements":["Clear nearby patrols"]},
+    {"nodeId":"unnamed_node_19","regionId":"ashen_wastes","mapX":0.704,"mapY":0.535,"adjacentNodeIds":["unnamed_node_18","unnamed_node_17","obsidian_spire"],"nodeLevel":6,"startEligible":false,"requirements":["Reach Commander Rank 6"]},
+    {"nodeId":"unnamed_node_20","regionId":"stonefields","mapX":0.454,"mapY":0.575,"adjacentNodeIds":["unnamed_node_18","tomb_of_kings","northroad"],"nodeLevel":3,"startEligible":false,"requirements":["Clear nearby patrols"]}
+  ]
+}

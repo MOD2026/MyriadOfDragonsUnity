@@ -1,0 +1,314 @@
+{
+  "EV_Title_CrescentCrest": {},
+  "EV_EndsIn_Plate_Empty": {
+    "icon_window": [
+      0.0541,
+      0.2,
+      0.1459,
+      0.8
+    ],
+    "label_window": [
+      0.1535,
+      0.2,
+      0.9529,
+      0.8
+    ]
+  },
+  "EV_RewardTile_FrameRing": {
+    "content_window": [
+      0.4545,
+      0.4545,
+      0.5455,
+      0.5455
+    ],
+    "art_window": [
+      0.4545,
+      0.4545,
+      0.5455,
+      0.5455
+    ]
+  },
+  "EV_RewardTile_Label_Claimed_Empty": {
+    "label_window": [
+      0.0758,
+      0.1843,
+      0.9242,
+      0.8157
+    ]
+  },
+  "EV_RewardTile_Label_Available_Empty": {
+    "label_window": [
+      0.0714,
+      0.1833,
+      0.9286,
+      0.8167
+    ]
+  },
+  "EV_RewardTile_Label_Locked_Empty": {
+    "label_window": [
+      0.0722,
+      0.1833,
+      0.9278,
+      0.8167
+    ]
+  },
+  "EV_RewardTile_ClaimButton_Empty": {
+    "label_window": [
+      0.069,
+      0.1833,
+      0.931,
+      0.8167
+    ]
+  },
+  "EV_BattlePass_FrameRing": {
+    "content_window": [
+      0.4694,
+      0.4694,
+      0.5306,
+      0.5306
+    ]
+  },
+  "EV_XpBar_Track_Empty": {
+    "fill_window": [
+      0.0303,
+      0.3333,
+      0.9697,
+      0.6667
+    ]
+  },
+  "EV_XpBar_Fill_Cyan": {},
+  "EV_Open_Button_Empty": {
+    "icon_window": [
+      0.0633,
+      0.2,
+      0.1887,
+      0.8
+    ],
+    "label_window": [
+      0.1992,
+      0.2,
+      0.9571,
+      0.8
+    ]
+  },
+  "EV_NextReward_Chip_FrameRing": {
+    "content_window": [
+      0.4545,
+      0.4545,
+      0.5455,
+      0.5455
+    ],
+    "art_window": [
+      0.4545,
+      0.4545,
+      0.5455,
+      0.5455
+    ]
+  },
+  "EV_Leaderboard_FrameRing": {
+    "content_window": [
+      0.4694,
+      0.4694,
+      0.5306,
+      0.5306
+    ]
+  },
+  "EV_Leaderboard_Heading_Empty": {
+    "title_window": [
+      0.0433,
+      0.1,
+      0.9567,
+      0.5
+    ],
+    "subtitle_window": [
+      0.0433,
+      0.55,
+      0.9567,
+      0.92
+    ]
+  },
+  "EV_Leaderboard_Row_Empty": {
+    "avatar_window": [
+      0.0288,
+      0.14,
+      0.091,
+      0.86
+    ],
+    "name_window": [
+      0.1231,
+      0.2,
+      0.7,
+      0.8
+    ],
+    "points_window": [
+      0.72,
+      0.2,
+      0.9734,
+      0.8
+    ]
+  },
+  "EV_LeaderboardMedal_1_Gold_Empty": {
+    "number_window": [
+      0.24,
+      0.2567,
+      0.76,
+      0.7433
+    ]
+  },
+  "EV_LeaderboardMedal_2_Silver_Empty": {
+    "number_window": [
+      0.24,
+      0.2515,
+      0.76,
+      0.7485
+    ]
+  },
+  "EV_LeaderboardMedal_3_Bronze_Empty": {
+    "number_window": [
+      0.24,
+      0.2551,
+      0.76,
+      0.7449
+    ]
+  },
+  "EV_LevelMedallion_Empty": {
+    "number_window": [
+      0.24,
+      0.26,
+      0.76,
+      0.74
+    ]
+  },
+  "EV_StepDiamond_Empty": {
+    "number_window": [
+      0.24,
+      0.24,
+      0.76,
+      0.76
+    ]
+  },
+  "EV_RewardTile_FrameRing_EmptySlot": {
+    "content_window": [
+      0.4545,
+      0.4545,
+      0.5455,
+      0.5455
+    ],
+    "art_window": [
+      0.4545,
+      0.4545,
+      0.5455,
+      0.5455
+    ]
+  },
+  "EV_RewardTile_ClaimButton_Empty_Disabled": {
+    "label_window": [
+      0.069,
+      0.1833,
+      0.931,
+      0.8167
+    ]
+  },
+  "EV_RewardTile_ClaimButton_Empty_Pressed": {
+    "label_window": [
+      0.069,
+      0.1833,
+      0.931,
+      0.8167
+    ]
+  },
+  "EV_RewardTile_ClaimButton_Empty_Locked": {
+    "label_window": [
+      0.069,
+      0.1833,
+      0.931,
+      0.8167
+    ]
+  },
+  "EV_Open_Button_Empty_Disabled": {
+    "icon_window": [
+      0.0633,
+      0.2,
+      0.1887,
+      0.8
+    ],
+    "label_window": [
+      0.1992,
+      0.2,
+      0.9571,
+      0.8
+    ]
+  },
+  "EV_Open_Button_Empty_Pressed": {
+    "icon_window": [
+      0.0633,
+      0.2,
+      0.1887,
+      0.8
+    ],
+    "label_window": [
+      0.1992,
+      0.2,
+      0.9571,
+      0.8
+    ]
+  },
+  "EV_Open_Button_Empty_Locked": {
+    "icon_window": [
+      0.0633,
+      0.2,
+      0.1887,
+      0.8
+    ],
+    "label_window": [
+      0.1992,
+      0.2,
+      0.9571,
+      0.8
+    ]
+  },
+  "EV_Leaderboard_Row_Empty_Selected": {
+    "avatar_window": [
+      0.0288,
+      0.14,
+      0.091,
+      0.86
+    ],
+    "name_window": [
+      0.1231,
+      0.2,
+      0.7,
+      0.8
+    ],
+    "points_window": [
+      0.72,
+      0.2,
+      0.9734,
+      0.8
+    ]
+  },
+  "Banner_Event_Hero": {
+    "text_window": [
+      0.26,
+      0.2,
+      0.74,
+      0.8
+    ]
+  },
+  "Banner_Season_Pass": {
+    "text_window": [
+      0.38,
+      0.22,
+      0.9,
+      0.78
+    ]
+  },
+  "Banner_Notice_Maintenance": {
+    "text_window": [
+      0.4,
+      0.2,
+      0.92,
+      0.8
+    ]
+  }
+}

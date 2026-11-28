@@ -1,0 +1,33 @@
+{
+  "Tier_0_Ring": {},
+  "Tier_1_Diamonds": {},
+  "Tier_2_Star": {},
+  "Tier_3_Spear": {},
+  "Tier_4_Shield": {},
+  "Tier_5_Winged": {},
+  "Medal_FirstWin": {},
+  "Medal_FirstEvolve": {},
+  "Medal_GuildJoined": {},
+  "Medal_ChapterCleared": {},
+  "Medal_Login7": {},
+  "Frame_TrophyCabinet": {
+    "shelf_window_1": [
+      0.2115,
+      0.2813,
+      0.3501,
+      0.6832
+    ],
+    "shelf_window_2": [
+      0.3758,
+      0.2813,
+      0.6427,
+      0.6832
+    ],
+    "shelf_window_3": [
+      0.6478,
+      0.2813,
+      0.7864,
+      0.6832
+    ]
+  }
+}

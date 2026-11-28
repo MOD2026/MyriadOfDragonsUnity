@@ -1,0 +1,284 @@
+{
+  "Panel_Detail": {
+    "header_art": [
+      0.03,
+      0.05,
+      0.97,
+      0.31
+    ],
+    "title": [
+      0.2544,
+      0.3386,
+      0.9146,
+      0.4173
+    ],
+    "row_1": [
+      0.0979,
+      0.5244,
+      0.9021,
+      0.6
+    ],
+    "row_2": [
+      0.0979,
+      0.6709,
+      0.9021,
+      0.7465
+    ],
+    "row_3": [
+      0.0979,
+      0.8157,
+      0.9039,
+      0.8898
+    ]
+  },
+  "Row_Node_Normal": {
+    "icon_window": [
+      0.0891,
+      0.2269,
+      0.2079,
+      0.7479
+    ],
+    "label": [
+      0.2379,
+      0.2,
+      0.94,
+      0.8
+    ]
+  },
+  "Row_Node_Selected": {
+    "icon_window": [
+      0.0891,
+      0.25,
+      0.2059,
+      0.7419
+    ],
+    "label": [
+      0.2359,
+      0.2,
+      0.94,
+      0.8
+    ]
+  },
+  "Plate_TerritoryFuture": {
+    "label": [
+      0.1,
+      0.15,
+      0.9,
+      0.85
+    ]
+  },
+  "Frame_Minimap": {
+    "content": [
+      0.06,
+      0.15,
+      0.94,
+      0.85
+    ]
+  },
+  "Button_Expand_Pressed": {
+    "label": [
+      0.2604,
+      0.25,
+      0.7378,
+      0.7194
+    ]
+  },
+  "Button_Expand_Normal": {
+    "label": [
+      0.2613,
+      0.2513,
+      0.7481,
+      0.7282
+    ]
+  },
+  "Button_Expand_Disabled": {
+    "label": [
+      0.2509,
+      0.2462,
+      0.7509,
+      0.7333
+    ]
+  },
+  "Plate_NodeName_Long": {
+    "label": [
+      0.1775,
+      0.2933,
+      0.8267,
+      0.7115
+    ]
+  },
+  "Plate_NodeName_Short": {
+    "label": [
+      0.2559,
+      0.2959,
+      0.7508,
+      0.7092
+    ]
+  },
+  "Plate_Wide_Title": {
+    "label": [
+      0.0885,
+      0.2594,
+      0.9132,
+      0.7197
+    ]
+  },
+  "Button_Discover_Normal": {
+    "icon_window": [
+      0.4048,
+      0.2814,
+      0.6054,
+      0.8214
+    ]
+  },
+  "Button_Discover_Pressed": {
+    "icon_window": [
+      0.387,
+      0.28,
+      0.5908,
+      0.82
+    ]
+  },
+  "Button_Discover_Disabled": {
+    "icon_window": [
+      0.3944,
+      0.2827,
+      0.59,
+      0.8196
+    ]
+  },
+  "Row_Rewards_Blank": {
+    "well_1": [
+      0.1412,
+      0.2472,
+      0.2673,
+      0.7585
+    ],
+    "well_2": [
+      0.3381,
+      0.247,
+      0.4636,
+      0.7558
+    ],
+    "well_3": [
+      0.5368,
+      0.2472,
+      0.6629,
+      0.7585
+    ],
+    "well_4": [
+      0.7337,
+      0.2445,
+      0.8605,
+      0.7584
+    ]
+  },
+  "Terrain_Grass": {},
+  "Terrain_Forest": {},
+  "Terrain_Snow": {},
+  "Terrain_Desert": {},
+  "Terrain_Ash": {},
+  "Terrain_Water": {},
+  "Terrain_Coast": {},
+  "Terrain_Fog": {},
+  "Marker_Base_Own": {
+    "well": [
+      0.3886,
+      0.7444,
+      0.6114,
+      0.9023
+    ]
+  },
+  "Marker_Base_Ally": {
+    "well": [
+      0.3684,
+      0.7384,
+      0.6421,
+      0.8987
+    ]
+  },
+  "Marker_Base_Guild": {
+    "well": [
+      0.442,
+      0.7281,
+      0.7246,
+      0.8947
+    ]
+  },
+  "Marker_Enclave_Corner": {},
+  "Marker_Hotspot_Patrol": {},
+  "Marker_Hotspot_Relic": {},
+  "Marker_Hotspot_Convoy": {},
+  "Marker_Cargo_Squad": {},
+  "Marker_Raider": {},
+  "Marker_ScoutCamp": {},
+  "Marker_Placement_Wells": {
+    "well_1": [
+      0.3319,
+      0.0433,
+      0.6511,
+      0.3221
+    ],
+    "well_2": [
+      0.0894,
+      0.3125,
+      0.3957,
+      0.5817
+    ],
+    "well_3": [
+      0.6085,
+      0.3125,
+      0.9149,
+      0.5817
+    ]
+  },
+  "March_Slot_Ring": {
+    "ring_window": [
+      0.0774,
+      0.0382,
+      0.9226,
+      0.9427
+    ],
+    "slot_window": [
+      0.2024,
+      0.1624,
+      0.7976,
+      0.7994
+    ]
+  },
+  "Layer_Toggle_On": {
+    "text_window": [
+      0.3882,
+      0.2066,
+      0.9023,
+      0.7851
+    ]
+  },
+  "Layer_Toggle_Off": {
+    "text_window": [
+      0.3882,
+      0.2066,
+      0.9023,
+      0.7851
+    ]
+  },
+  "Marker_Level_Badge": {
+    "number_window": [
+      0.1734,
+      0.2532,
+      0.8208,
+      0.6169
+    ]
+  },
+  "Token_March_Spear": {},
+  "Token_March_Cavalry": {},
+  "Token_March_Archer": {},
+  "Chip_Coordinates": {
+    "text_window": [
+      0.1488,
+      0.1572,
+      0.8333,
+      0.8491
+    ]
+  }
+}

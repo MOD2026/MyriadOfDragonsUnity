@@ -1,0 +1,174 @@
+{
+  "Banner_Defeat": {
+    "label": [
+      0.2,
+      0.45,
+      0.82,
+      0.72
+    ]
+  },
+  "Banner_Victory": {
+    "label": [
+      0.1859,
+      0.4848,
+      0.8153,
+      0.7303
+    ]
+  },
+  "Button_CampaignMap_Disabled": {
+    "label": [
+      0.1524,
+      0.2381,
+      0.8667,
+      0.7619
+    ]
+  },
+  "Button_CampaignMap_Normal": {
+    "label": [
+      0.1524,
+      0.2677,
+      0.8794,
+      0.7638
+    ]
+  },
+  "Button_CampaignMap_Pressed": {
+    "label": [
+      0.1867,
+      0.2992,
+      0.8165,
+      0.7323
+    ]
+  },
+  "Button_NextStage_Disabled": {
+    "label": [
+      0.1206,
+      0.24,
+      0.8857,
+      0.76
+    ]
+  },
+  "Button_NextStage_Normal": {
+    "label": [
+      0.1497,
+      0.2677,
+      0.8631,
+      0.7638
+    ]
+  },
+  "Button_NextStage_Pressed": {
+    "label": [
+      0.1905,
+      0.2913,
+      0.8286,
+      0.7323
+    ]
+  },
+  "Button_Retry_Disabled": {
+    "label": [
+      0.118,
+      0.24,
+      0.8851,
+      0.768
+    ]
+  },
+  "Button_Retry_Normal": {
+    "label": [
+      0.1548,
+      0.25,
+      0.8762,
+      0.7578
+    ]
+  },
+  "Button_Retry_Pressed": {
+    "label": [
+      0.1832,
+      0.2969,
+      0.8292,
+      0.7422
+    ]
+  },
+  "Emblem_MapPin": {
+    "icon_window": [
+      0.2356,
+      0.2317,
+      0.7696,
+      0.6382
+    ]
+  },
+  "Emblem_Swords": {
+    "icon_window": [
+      0.2723,
+      0.2927,
+      0.7234,
+      0.7276
+    ]
+  },
+  "Reveal_Card_Frame": {
+    "icon_window": [
+      0.2163,
+      0.2392,
+      0.8077,
+      0.6403
+    ],
+    "label": [
+      0.17,
+      0.755,
+      0.84,
+      0.865
+    ]
+  },
+  "Reward_Tile_L": {
+    "icon_window": [
+      0.1382,
+      0.1495,
+      0.8525,
+      0.8271
+    ]
+  },
+  "Reward_Tile_M": {
+    "icon_window": [
+      0.1602,
+      0.1724,
+      0.8398,
+      0.8161
+    ]
+  },
+  "Reward_Tile_S": {
+    "icon_window": [
+      0.1736,
+      0.1957,
+      0.8125,
+      0.7971
+    ]
+  },
+  "Banner_Victory_Green": {
+    "label": [
+      0.1859,
+      0.4848,
+      0.8153,
+      0.7303
+    ]
+  },
+  "Star_Earned": {},
+  "Star_Unearned": {},
+  "Star_Arc_Plate": {
+    "star_1": [
+      0.1435,
+      0.3029,
+      0.3472,
+      0.7374
+    ],
+    "star_2": [
+      0.3981,
+      0.1218,
+      0.6019,
+      0.5564
+    ],
+    "star_3": [
+      0.6559,
+      0.3128,
+      0.8596,
+      0.7473
+    ]
+  }
+}

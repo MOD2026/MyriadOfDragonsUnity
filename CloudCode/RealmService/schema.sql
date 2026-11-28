@@ -1,0 +1,34 @@
+CREATE TABLE IF NOT EXISTS realm_catalog(catalog_version text PRIMARY KEY,published_utc timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS realm_state(realm_id text PRIMARY KEY,map_version bigint NOT NULL DEFAULT 1,occupancy_version bigint NOT NULL DEFAULT 0,disable_generation bigint NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS realm_cell(location_id text PRIMARY KEY,x int NOT NULL,y int NOT NULL,sector int NOT NULL,zone text NOT NULL,legal_placement boolean NOT NULL,start_candidate boolean NOT NULL DEFAULT false,catalog_version text NOT NULL REFERENCES realm_catalog(catalog_version),occupancy_version bigint NOT NULL DEFAULT 0,owner_account_id text NULL,UNIQUE(x,y));
+CREATE INDEX IF NOT EXISTS ix_realm_cell_xy ON realm_cell(x,y);
+CREATE INDEX IF NOT EXISTS ix_realm_cell_sector_legal_owner ON realm_cell(sector,legal_placement,owner_account_id);
+CREATE TABLE IF NOT EXISTS realm_base(account_id text PRIMARY KEY,location_id text NOT NULL REFERENCES realm_cell(location_id),cooldown_until_utc timestamptz NULL,state_version bigint NOT NULL DEFAULT 1);
+CREATE INDEX IF NOT EXISTS ix_realm_base_location ON realm_base(location_id);
+CREATE TABLE IF NOT EXISTS realm_enclave(guild_id text PRIMARY KEY,origin_x int NOT NULL,origin_y int NOT NULL,version bigint NOT NULL DEFAULT 1);
+CREATE TABLE IF NOT EXISTS realm_enclave_plot(plot_id text PRIMARY KEY,origin_x int NOT NULL,origin_y int NOT NULL,zone text NOT NULL,occupied_by_guild_id text NULL,version bigint NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS realm_hotspot(day_key date NOT NULL,hotspot_id text NOT NULL,sector int NOT NULL,zone text NOT NULL,seed text NOT NULL,accepted_by text NULL,PRIMARY KEY(day_key,hotspot_id));
+CREATE TABLE IF NOT EXISTS realm_hotspot_claim(account_id text NOT NULL,day_key date NOT NULL,hotspot_id text NOT NULL,receipt_id text NOT NULL,created_utc timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(account_id,day_key,hotspot_id));
+CREATE TABLE IF NOT EXISTS realm_march_lock(cargo_id text PRIMARY KEY,owner_account_id text NOT NULL,expires_utc timestamptz NOT NULL,version bigint NOT NULL DEFAULT 1);
+CREATE INDEX IF NOT EXISTS ix_realm_march_owner_expiry ON realm_march_lock(owner_account_id,expires_utc);
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS location_id text;
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS march_slot integer;
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS state text NOT NULL DEFAULT 'Accepted';
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS start_utc timestamptz;
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS end_utc timestamptz;
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS raid_day_key date;
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS raid_index integer;
+ALTER TABLE realm_march_lock ADD COLUMN IF NOT EXISTS raid_seed text;
+CREATE TABLE IF NOT EXISTS realm_frontier_action(account_id text PRIMARY KEY,current_action int NOT NULL,version bigint NOT NULL DEFAULT 1);
+ALTER TABLE realm_frontier_action ADD COLUMN IF NOT EXISTS last_accrual_utc timestamptz NOT NULL DEFAULT now();
+CREATE TABLE IF NOT EXISTS realm_fog(account_id text NOT NULL,location_id text NOT NULL,revealed_utc timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(account_id,location_id));
+CREATE TABLE IF NOT EXISTS realm_offer(account_id text PRIMARY KEY,offer_id text NOT NULL,sector int NOT NULL,candidates jsonb NOT NULL,expires_utc timestamptz NOT NULL,used boolean NOT NULL DEFAULT false,created_utc timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS realm_hotspot_acceptance(account_id text NOT NULL,day_key date NOT NULL,mission_type text NOT NULL,count int NOT NULL DEFAULT 0,PRIMARY KEY(account_id,day_key,mission_type));
+CREATE TABLE IF NOT EXISTS realm_receipt(account_id text NOT NULL,request_id text NOT NULL,payload_hash text NOT NULL,receipt_id text NOT NULL,response_json jsonb NOT NULL,created_utc timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(account_id,request_id));
+INSERT INTO realm_catalog VALUES('local-v1',now()) ON CONFLICT DO NOTHING;
+INSERT INTO realm_state VALUES('proof-realm-300',1,0,0) ON CONFLICT DO NOTHING;
+INSERT INTO realm_cell(location_id,x,y,sector,zone,legal_placement,catalog_version) SELECT 'cell-'||x||'-'||y,x,y,((y/141)*4+(x/200))%8,CASE WHEN sqrt((x-199.5)^2+(y-199.5)^2)>=150 THEN 'Outer' WHEN sqrt((x-199.5)^2+(y-199.5)^2)>=100 THEN 'Mid' WHEN sqrt((x-199.5)^2+(y-199.5)^2)>=50 THEN 'Inner' ELSE 'Central' END,((x*400+y)%20)<3,'local-v1' FROM generate_series(0,399)x CROSS JOIN generate_series(0,399)y ON CONFLICT DO NOTHING;
+UPDATE realm_cell SET start_candidate=true WHERE location_id IN('cell-0-200','cell-399-200','cell-200-0');
+INSERT INTO realm_enclave_plot(plot_id,origin_x,origin_y,zone)
+SELECT 'plot-'||x||'-'||y,x,y,CASE WHEN x%2=0 THEN 'Outer' ELSE 'Mid' END
+FROM generate_series(0,19) x CROSS JOIN generate_series(0,9) y ON CONFLICT DO NOTHING;

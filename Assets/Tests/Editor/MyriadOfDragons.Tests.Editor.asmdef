@@ -4,7 +4,11 @@
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
-        "MyriadOfDragons.Runtime"
+        "MyriadOfDragons.Runtime",
+        "MyriadOfDragons.Battle.AttestationCore",
+        "glTFast",
+        "MyriadOfDragons.Showcase",
+        "MyriadOfDragons.BattleFigure.Editor"
     ],
     "includePlatforms": [
         "Editor"

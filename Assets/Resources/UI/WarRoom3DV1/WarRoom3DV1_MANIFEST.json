@@ -1,0 +1,812 @@
+{
+ "kit": "WarRoom3DV1",
+ "pieces": [
+  {
+   "piece": "Frame_Record_Locked",
+   "role": "Frame_Record_Locked",
+   "file": "pieces/Frame_Record_Locked.png",
+   "source_rect_px": [
+    854,
+    8,
+    1015,
+    266
+   ],
+   "size": [
+    161,
+    258
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "GUESS names for the five record frames by colour/crest: locked (snowflake, padlock), cleared (green, stag, check), available (blue, lion), neutral (grey, wolf), hostile (red, dragon); the board has no labels"
+  },
+  {
+   "piece": "Frame_Record_Cleared",
+   "role": "Frame_Record_Cleared",
+   "file": "pieces/Frame_Record_Cleared.png",
+   "source_rect_px": [
+    1006,
+    8,
+    1158,
+    266
+   ],
+   "size": [
+    152,
+    258
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_Record_Available",
+   "role": "Frame_Record_Available",
+   "file": "pieces/Frame_Record_Available.png",
+   "source_rect_px": [
+    1150,
+    12,
+    1305,
+    266
+   ],
+   "size": [
+    155,
+    254
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_Record_Neutral",
+   "role": "Frame_Record_Neutral",
+   "file": "pieces/Frame_Record_Neutral.png",
+   "source_rect_px": [
+    1296,
+    8,
+    1456,
+    266
+   ],
+   "size": [
+    160,
+    258
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_Record_Hostile",
+   "role": "Frame_Record_Hostile",
+   "file": "pieces/Frame_Record_Hostile.png",
+   "source_rect_px": [
+    1451,
+    10,
+    1622,
+    267
+   ],
+   "size": [
+    171,
+    257
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Bar_Nodes5",
+   "role": "Bar_Nodes5",
+   "file": "pieces/Bar_Nodes5.png",
+   "source_rect_px": [
+    1251,
+    285,
+    1662,
+    342
+   ],
+   "size": [
+    411,
+    57
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Board_Terrain_Grass",
+   "role": "Board_Terrain_Grass",
+   "file": "pieces/Board_Terrain_Grass.png",
+   "source_rect_px": [
+    9,
+    329,
+    286,
+    505
+   ],
+   "size": [
+    277,
+    176
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Board_Terrain_Ruins",
+   "role": "Board_Terrain_Ruins",
+   "file": "pieces/Board_Terrain_Ruins.png",
+   "source_rect_px": [
+    288,
+    329,
+    566,
+    505
+   ],
+   "size": [
+    278,
+    176
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Board_Terrain_Lava",
+   "role": "Board_Terrain_Lava",
+   "file": "pieces/Board_Terrain_Lava.png",
+   "source_rect_px": [
+    569,
+    328,
+    853,
+    505
+   ],
+   "size": [
+    284,
+    177
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Objective",
+   "role": "Panel_Objective",
+   "file": "pieces/Panel_Objective.png",
+   "source_rect_px": [
+    860,
+    322,
+    1260,
+    554
+   ],
+   "size": [
+    400,
+    232
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Token_Unit_Shield",
+   "role": "Token_Unit_Shield",
+   "file": "pieces/Token_Unit_Shield.png",
+   "source_rect_px": [
+    1270,
+    343,
+    1397,
+    488
+   ],
+   "size": [
+    127,
+    145
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "GUESS names for the three unit tokens (shield, crossed, violet gem): the board has no labels"
+  },
+  {
+   "piece": "Token_Unit_Crossed",
+   "role": "Token_Unit_Crossed",
+   "file": "pieces/Token_Unit_Crossed.png",
+   "source_rect_px": [
+    1396,
+    343,
+    1523,
+    490
+   ],
+   "size": [
+    127,
+    147
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Token_Unit_Violet",
+   "role": "Token_Unit_Violet",
+   "file": "pieces/Token_Unit_Violet.png",
+   "source_rect_px": [
+    1521,
+    343,
+    1645,
+    489
+   ],
+   "size": [
+    124,
+    146
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Bar_Action_Scroll",
+   "role": "Bar_Action_Scroll",
+   "file": "pieces/Bar_Action_Scroll.png",
+   "source_rect_px": [
+    1263,
+    490,
+    1661,
+    563
+   ],
+   "size": [
+    398,
+    73
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Bar_Action_Reset",
+   "role": "Bar_Action_Reset",
+   "file": "pieces/Bar_Action_Reset.png",
+   "source_rect_px": [
+    1263,
+    557,
+    1661,
+    627
+   ],
+   "size": [
+    398,
+    70
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Arrow_Move_Both",
+   "role": "Arrow_Move_Both",
+   "file": "pieces/Arrow_Move_Both.png",
+   "source_rect_px": [
+    310,
+    538,
+    571,
+    608
+   ],
+   "size": [
+    261,
+    70
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "arrow glow edges are partly pink-orange; keyed with the standard method"
+  },
+  {
+   "piece": "Arrow_Move_Up",
+   "role": "Arrow_Move_Up",
+   "file": "pieces/Arrow_Move_Up.png",
+   "source_rect_px": [
+    599,
+    514,
+    663,
+    626
+   ],
+   "size": [
+    64,
+    112
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Arrow_Move_Curve",
+   "role": "Arrow_Move_Curve",
+   "file": "pieces/Arrow_Move_Curve.png",
+   "source_rect_px": [
+    703,
+    515,
+    815,
+    618
+   ],
+   "size": [
+    112,
+    103
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Bar_Action_Confirm",
+   "role": "Bar_Action_Confirm",
+   "file": "pieces/Bar_Action_Confirm.png",
+   "source_rect_px": [
+    1263,
+    619,
+    1661,
+    695
+   ],
+   "size": [
+    398,
+    76
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "split from the scene arches below (touching on the board)"
+  },
+  {
+   "piece": "Frame_Select_Orange",
+   "role": "Frame_Select_Orange",
+   "file": "pieces/Frame_Select_Orange.png",
+   "source_rect_px": [
+    18,
+    517,
+    148,
+    630
+   ],
+   "size": [
+    130,
+    113
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "dashed neon selection frame; cut from keyed dash fragments with a region mask, soft glow may be partly lost to the key"
+  },
+  {
+   "piece": "Frame_Select_Blue",
+   "role": "Frame_Select_Blue",
+   "file": "pieces/Frame_Select_Blue.png",
+   "source_rect_px": [
+    158,
+    517,
+    301,
+    629
+   ],
+   "size": [
+    143,
+    112
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "dashed neon selection frame; see Frame_Select_Orange note"
+  },
+  {
+   "piece": "Backdrop_Picker_Hall",
+   "role": "Backdrop_Picker_Hall",
+   "file": "pieces/Backdrop_Picker_Hall.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX215_PickerHall_CleanPlate_1920x1080.png",
+   "scale": "x1.0 (real size equals the 1920x1080 canvas)",
+   "note": "copied unmodified; rects are fractions of the 1920x1080 plate, origin top-left. frame_row_zone = the open hall above the table where five frames stand (banners hang here); table_top_zone = the model-map top; track_zone = the carved front face of the table (GUESS: the plate has only ~70 px of floor below the table)",
+   "zones": {
+    "frame_row_zone": [
+     0.1302,
+     0.0185,
+     0.8698,
+     0.5556
+    ],
+    "table_top_zone": [
+     0.1719,
+     0.5648,
+     0.8281,
+     0.7361
+    ],
+    "track_zone": [
+     0.1484,
+     0.7546,
+     0.8542,
+     0.9259
+    ]
+   }
+  },
+  {
+   "piece": "Backdrop_Picker_Hall_ReducedMotion",
+   "role": "Backdrop_Picker_Hall_ReducedMotion",
+   "file": "pieces/Backdrop_Picker_Hall_ReducedMotion.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX215_PickerHall_CleanPlate_ReducedMotion_1920x1080.png",
+   "scale": "x1.0 (real size equals the 1920x1080 canvas)",
+   "note": "copied unmodified; rects are fractions of the 1920x1080 plate, origin top-left. frame_row_zone = the open hall above the table where five frames stand (banners hang here); table_top_zone = the model-map top; track_zone = the carved front face of the table (GUESS: the plate has only ~70 px of floor below the table) (same zones as the Normal plate; the ReducedMotion twin has the same layout)",
+   "zones": {
+    "frame_row_zone": [
+     0.1302,
+     0.0185,
+     0.8698,
+     0.5556
+    ],
+    "table_top_zone": [
+     0.1719,
+     0.5648,
+     0.8281,
+     0.7361
+    ],
+    "track_zone": [
+     0.1484,
+     0.7546,
+     0.8542,
+     0.9259
+    ]
+   }
+  },
+  {
+   "piece": "Backdrop_Puzzle_Table",
+   "role": "Backdrop_Puzzle_Table",
+   "file": "pieces/Backdrop_Puzzle_Table.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX215_PuzzleTable_CleanPlate_1920x1080.png",
+   "scale": "x1.0 (real size equals the 1920x1080 canvas)",
+   "note": "copied unmodified; board_corners = the four corners of the parchment playing surface (TL,TR,BR,BL), fractions of 1920x1080; objective_column_zone = clear room area to the right of the tilted board",
+   "zones": {
+    "board_corners_TL_TR_BR_BL": [
+     [
+      0.1417,
+      0.2315
+     ],
+     [
+      0.5833,
+      0.2056
+     ],
+     [
+      0.8073,
+      0.6528
+     ],
+     [
+      0.2135,
+      0.7852
+     ]
+    ],
+    "objective_column_zone": [
+     0.8542,
+     0.0926,
+     0.9896,
+     0.6481
+    ]
+   }
+  },
+  {
+   "piece": "Plaque_Lane_Middle_Normal",
+   "role": "Plaque_Lane_Middle_Normal",
+   "file": "pieces/Plaque_Lane_Middle_Normal.png",
+   "source_rect_px": [
+    58,
+    36,
+    363,
+    184
+   ],
+   "size": [
+    305,
+    148
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Middle_Selected",
+   "role": "Plaque_Lane_Middle_Selected",
+   "file": "pieces/Plaque_Lane_Middle_Selected.png",
+   "source_rect_px": [
+    367,
+    36,
+    671,
+    184
+   ],
+   "size": [
+    304,
+    148
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Middle_Danger",
+   "role": "Plaque_Lane_Middle_Danger",
+   "file": "pieces/Plaque_Lane_Middle_Danger.png",
+   "source_rect_px": [
+    675,
+    36,
+    980,
+    184
+   ],
+   "size": [
+    305,
+    148
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Front_Normal",
+   "role": "Plaque_Lane_Front_Normal",
+   "file": "pieces/Plaque_Lane_Front_Normal.png",
+   "source_rect_px": [
+    59,
+    185,
+    363,
+    332
+   ],
+   "size": [
+    304,
+    147
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Front_Selected",
+   "role": "Plaque_Lane_Front_Selected",
+   "file": "pieces/Plaque_Lane_Front_Selected.png",
+   "source_rect_px": [
+    367,
+    185,
+    671,
+    332
+   ],
+   "size": [
+    304,
+    147
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Front_Danger",
+   "role": "Plaque_Lane_Front_Danger",
+   "file": "pieces/Plaque_Lane_Front_Danger.png",
+   "source_rect_px": [
+    675,
+    185,
+    980,
+    332
+   ],
+   "size": [
+    305,
+    147
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Back_Normal",
+   "role": "Plaque_Lane_Back_Normal",
+   "file": "pieces/Plaque_Lane_Back_Normal.png",
+   "source_rect_px": [
+    56,
+    334,
+    365,
+    481
+   ],
+   "size": [
+    309,
+    147
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Back_Selected",
+   "role": "Plaque_Lane_Back_Selected",
+   "file": "pieces/Plaque_Lane_Back_Selected.png",
+   "source_rect_px": [
+    366,
+    334,
+    673,
+    481
+   ],
+   "size": [
+    307,
+    147
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Plaque_Lane_Back_Danger",
+   "role": "Plaque_Lane_Back_Danger",
+   "file": "pieces/Plaque_Lane_Back_Danger.png",
+   "source_rect_px": [
+    674,
+    334,
+    982,
+    481
+   ],
+   "size": [
+    308,
+    147
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "centre medallion; not sliced (medallion + corner studs)"
+  },
+  {
+   "piece": "Tray_Cards4",
+   "role": "Tray_Cards4",
+   "file": "pieces/Tray_Cards4.png",
+   "source_rect_px": [
+    1006,
+    81,
+    1883,
+    515
+   ],
+   "size": [
+    877,
+    434
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "4 card wells, hand-set from board; not sliced (fixed 4-well layout with top crest)"
+  },
+  {
+   "piece": "Panel_Objective_Tall",
+   "role": "Panel_Objective_Tall",
+   "file": "pieces/Panel_Objective_Tall.png",
+   "source_rect_px": [
+    99,
+    458,
+    634,
+    1069
+   ],
+   "size": [
+    535,
+    611
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "not sliced: crest, side diamonds and fixed rows; attempt circles are true squares"
+  },
+  {
+   "piece": "Strip_Solved_Preview",
+   "role": "Strip_Solved_Preview",
+   "file": "pieces/Strip_Solved_Preview.png",
+   "source_rect_px": [
+    660,
+    620,
+    1884,
+    937
+   ],
+   "size": [
+    1224,
+    317
+   ],
+   "source": "UX217b_WarRoomPuzzle_ProvenGaps_Magenta_1920x1080.png",
+   "note": "not sliced: tab, diamonds and 3 fixed wells"
+  },
+  {
+   "piece": "Board_Tilted",
+   "role": "Board_Tilted",
+   "file": "pieces/Board_Tilted.png",
+   "size": [
+    1842,
+    1049
+   ],
+   "real_size_px": [
+    1842,
+    1049
+   ],
+   "source": "UX245_WarRoomPuzzlePieces/WarRoomPuzzle_TiltedBoard.png",
+   "source_rect_px": [
+    57,
+    11,
+    1899,
+    1060
+   ],
+   "note": "tilted perspective board, magenta keyed, tight crop + 6 px; NOT sliced. lanes = the three horizontal strips between the gold dividers, each as an axis-aligned rect AND a perspective quad (TL,TR,BR,BL); slots = the six dark card pockets (3 left, 3 right of the lane strips). All values are fractions of the trimmed board, origin top-left; hand-set from the source and checked on the overlay.",
+   "lanes": {
+    "lane_1": {
+     "rect": [
+      0.0803,
+      0.1134,
+      0.8442,
+      0.3899
+     ],
+     "quad_TL_TR_BR_BL": [
+      [
+       0.082,
+       0.2183
+      ],
+      [
+       0.8322,
+       0.1134
+      ],
+      [
+       0.8442,
+       0.2717
+      ],
+      [
+       0.0803,
+       0.3899
+      ]
+     ]
+    },
+    "lane_2": {
+     "rect": [
+      0.082,
+      0.2965,
+      0.88,
+      0.6072
+     ],
+     "quad_TL_TR_BR_BL": [
+      [
+       0.082,
+       0.4137
+      ],
+      [
+       0.8648,
+       0.2965
+      ],
+      [
+       0.88,
+       0.4814
+      ],
+      [
+       0.0841,
+       0.6072
+      ]
+     ]
+    },
+    "lane_3": {
+     "rect": [
+      0.0841,
+      0.5043,
+      0.9028,
+      0.8189
+     ],
+     "quad_TL_TR_BR_BL": [
+      [
+       0.0841,
+       0.6263
+      ],
+      [
+       0.8865,
+       0.5043
+      ],
+      [
+       0.9028,
+       0.7026
+      ],
+      [
+       0.0896,
+       0.8189
+      ]
+     ]
+    }
+   },
+   "slots": {
+    "slot_1": [
+     0.0858,
+     0.2212,
+     0.1672,
+     0.3851
+    ],
+    "slot_2": [
+     0.0858,
+     0.4185,
+     0.1743,
+     0.5996
+    ],
+    "slot_3": [
+     0.0858,
+     0.633,
+     0.1797,
+     0.817
+    ],
+    "slot_4": [
+     0.7264,
+     0.1163,
+     0.8295,
+     0.2736
+    ],
+    "slot_5": [
+     0.7573,
+     0.307,
+     0.8648,
+     0.4776
+    ],
+    "slot_6": [
+     0.7915,
+     0.5119,
+     0.8974,
+     0.6997
+    ]
+   },
+   "slot_lane_map": {
+    "slot_1": "lane_1 left",
+    "slot_2": "lane_2 left",
+    "slot_3": "lane_3 left",
+    "slot_4": "lane_1 right",
+    "slot_5": "lane_2 right",
+    "slot_6": "lane_3 right"
+   }
+  }
+ ]
+}

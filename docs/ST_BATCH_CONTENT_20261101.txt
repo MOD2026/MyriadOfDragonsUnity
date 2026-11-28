@@ -1,0 +1,93 @@
+ST BATCH 2026-11-01 (MT-173): ms strings that were still English, English source; merged with --update (the keys exist in the table)
+Languages: ms
+Rules: values only; keys, placeholders and numbers unchanged; a returned value of KEEP means the table value was left as it is (those keys are not in this file: shoppresenter_kit.legion, shoppresenter_kit.scout, shoppresenter_kit.sigil, shoppresenter_kit.warband)
+ST BATCH 2026-10-25 (MT-162): the 14 game-content strings still missing from the ms table, English source
+Languages: ms (zh-Hans lacks the same 14 keys; the same file serves it, translate for each language you are asked)
+Rules: translate values only; keep keys, placeholders, numbers and symbols exactly; use the glossary terms below; no invented meaning. Return JSON per language in the requested order.
+=== GLOSSARY (copied from each language table)
+ms: Gold=Emas; Stamina=Stamina; Materials=Bahan; XP=XP; Gems=Permata; Battle Pass=BATTLE PASS; Guild=GUILD
+id: Gold=Emas; Stamina=Stamina; Materials=Material; XP=XP; Gems=Permata; Battle Pass=PAS TEMPUR; Guild=GUILD
+th: Gold=ทอง; Stamina=พลังกาย; Materials=วัสดุ; XP=XP; Gems=อัญมณี; Battle Pass=บัตรศึก; Guild=กิลด์
+vi: Gold=Vàng; Stamina=Thể lực; Materials=Vật liệu; XP=XP; Gems=Gem; Battle Pass=THẺ CHIẾN; Guild=BANG HỘI
+zh-Hans: Gold=金币; Stamina=体力; Materials=材料; XP=经验; Gems=宝石; Battle Pass=战令; Guild=公会
+ja: Gold=ゴールド; Stamina=スタミナ; Materials=素材; XP=XP; Gems=ジェム; Battle Pass=バトルパス; Guild=ギルド
+ko: Gold=골드; Stamina=스태미나; Materials=재료; XP=XP; Gems=젬; Battle Pass=배틀 패스; Guild=길드
+de: Gold=Gold; Stamina=Ausdauer; Materials=Materialien; XP=EP; Gems=Edelsteine; Battle Pass=KAMPFPASS; Guild=GILDE
+fr: Gold=Or; Stamina=Endurance; Materials=Matériaux; XP=XP; Gems=Gemmes; Battle Pass=PASSE DE COMBAT; Guild=GUILDE
+es-419: Gold=Oro; Stamina=Energía; Materials=Materiales; XP=XP; Gems=Gemas; Battle Pass=PASE DE BATALLA; Guild=GREMIO
+it: Gold=Oro; Stamina=Stamina; Materials=Materiali; XP=XP; Gems=Gemme; Battle Pass=PASS BATTAGLIA; Guild=GILDA
+pt-BR: Gold=Ouro; Stamina=Energia; Materials=Materiais; XP=XP; Gems=Gemas; Battle Pass=PASSE DE BATALHA; Guild=GUILDA
+ru: Gold=Золото; Stamina=Выносливость; Materials=Материалы; XP=XP; Gems=Самоцветы; Battle Pass=БОЕВОЙ ПРОПУСК; Guild=ГИЛЬДИЯ
+tr: Gold=Altın; Stamina=Dayanıklılık; Materials=Malzeme; XP=XP; Gems=Mücevher; Battle Pass=SAVAŞ BİLETİ; Guild=LONCA
+pl: Gold=Złoto; Stamina=Wytrzymałość; Materials=Materiały; XP=XP; Gems=Gems; Battle Pass=PRZEPUSTKA BOJOWA; Guild=GILDIA
+nl: Gold=Goud; Stamina=Stamina; Materials=Materialen; XP=XP; Gems=Gems; Battle Pass=BATTLE PASS; Guild=GILDE
+=== LINES
+agescreenpresenter.mm | MM | Age gate; max 3 chars
+agescreenpresenter.yyyy | YYYY | Age gate; max 6 chars
+avatarpresenter.avatar | AVATAR | Avatar; max 9 chars
+avatarpresenter_kit3d.the_lady | The Lady | Avatar; max 12 chars
+avatarpresenter_summaryv2.atk | +{0} ATK | Avatar; keep {0} max 12 chars
+avatarpresenter_summaryv2.hp | +{0} HP | Avatar; keep {0} max 11 chars
+battle.auto_toggle | AUTO | Battle HUD; max 6 chars
+battlepasspresenter.battle_pass | BATTLE PASS | Battle Pass; max 17 chars
+battlepasspresenter_kit.battle_pass | BATTLE PASS | Battle Pass; max 17 chars
+battlepasspresenter_kit3d.battle_pass | BATTLE PASS | Battle Pass; max 17 chars
+battlepasspresenter_kit3d.premium | PREMIUM | Battle Pass; max 11 chars
+battleresultrewards.permit | +{0} Permit | Battle result; keep {0} max 17 chars
+campaign.flatmap.best | Best | Campaign map / stage popup; max 6 chars
+campaign.flatmap.enemy | Enemy | Campaign map / stage popup; max 8 chars
+campaign.flatmap.play | PLAY | Campaign map / stage popup; max 6 chars
+campaign.flatmap.rewards | Rewards | Campaign map / stage popup; max 11 chars
+collectionpresenter_cards3d.a_z | A-Z | Cards; max 5 chars
+collectionpresenter_cards3d.atk | ATK  {0} | Cards; keep {0} max 12 chars
+collectionpresenter_cards3d.hp | HP  {0} | Cards; keep {0} max 11 chars
+dailyloginquestspresenter.quest_xp | XP {0} | Daily Login; keep {0} max 9 chars
+dailyloginquestspresenter.reward_stamina | {0} Stamina | Daily Login; keep {0} max 17 chars
+dailyloginquestspresenter.reward_xp | {0} XP | Daily Login; keep {0} max 9 chars
+deckbuilderpresenter.auto | AUTO | Deck; max 6 chars
+deckbuilderpresenter_cards3d.atk | ATK {0} | Deck; keep {0} max 11 chars
+deckbuilderpresenter_cards3d.bonus | Bonus + | Deck; max 11 chars
+deckbuilderpresenter_cards3d.hp | HP {0} | Deck; keep {0} max 9 chars
+deckformationlogic.atk | +{0} ATK | Deck / Lineup; keep {0} max 12 chars
+deckformationlogic.hp | +{0} HP | Deck / Lineup; keep {0} max 11 chars
+eventspresenter.battle_pass | BATTLE PASS | Events; max 17 chars
+fieldoperationshubkit.vanguard | VANGUARD | Vanguard hub; max 12 chars
+fieldoperationshubkit.vein_relay | VEIN RELAY | Vanguard hub; max 15 chars
+frontier.section.vein_relay | Vein Relay | Events (Frontier); max 15 chars
+guildhallentrypresenter.guild | GUILD | Guild (hidden in closed test); max 8 chars
+guildsocialactionspresenter.guild | GUILD | Guild (hidden in closed test); max 8 chars
+homepagepresenter.global | GLOBAL | Home; max 9 chars
+homepagepresenter.guild | GUILD | Home; max 8 chars
+homepagepresenter.vanguard | VANGUARD | Home; max 12 chars
+homepagepresenter.vein_relay | VEIN RELAY | Home; max 15 chars
+logincreateaccountpresenter.mm | MM | Create account / date of birth; max 3 chars
+logincreateaccountpresenter.yyyy | YYYY | Create account / date of birth; max 6 chars
+packoddscopy.premium_x | Premium x | Shop odds window; max 14 chars
+packoddscopy.standard_x | Standard x | Shop odds window; max 15 chars
+packopenoverlaypresenter.skip | SKIP | Pack open; max 6 chars
+settings.nav.audio | AUDIO | Settings; max 8 chars
+settings.section.audio | AUDIO | Settings; max 8 chars
+shoppresenter.stamina | +{0} STAMINA | Shop; keep {0} max 18 chars
+shoppresenter_kit.pity_5 | Pity 5+ | Shop; max 11 chars
+shoppresenter_kit.pity_7 | Pity 7 | Shop; max 9 chars
+shopsuppliesreviewkit.100_stamina | +100 Stamina | Shop Supplies; max 18 chars
+shopsuppliesreviewkit.1_000_stamina | +1,000 Stamina | Shop Supplies; max 21 chars
+shopsuppliesreviewkit.250_stamina | +250 Stamina | Shop Supplies; max 18 chars
+shopsuppliesreviewkit.500_stamina | +500 Stamina | Shop Supplies; max 18 chars
+shopsuppliesreviewkit.50_stamina | +50 Stamina | Shop Supplies; max 17 chars
+solocircuitpresenter.done | DONE | Command Circuit; max 6 chars
+spellloadoutpickerpresenter_library3d.buff | BUFF | Spells; max 6 chars
+spellloadoutpickerpresenter_library3d.dmg | DMG | Spells; max 5 chars
+startupsoftlandingpresenter.myriad_of_dragons | MYRIAD OF DRAGONS | Landing / title; max 26 chars
+tacticalpuzzlepresenter.reset | RESET | Command Circuit; max 8 chars
+tutorialpointeroverlay.skip | SKIP | Tutorial; max 6 chars
+vipsubscriptionpresenter.vip | VIP | VIP (hidden in closed test); max 5 chars
+worldmapreviewkit.exp | EXP | World Map (hidden in closed test); max 5 chars
+worldmapreviewkit.gem | GEM | World Map (hidden in closed test); max 5 chars
+battlelanelegend.back | Back | Battle placing (lane legend); max 6 chars
+battlelanelegend.bonus_atk | +{0} ATK | Battle placing (lane legend); keep {0} max 12 chars
+battlelanelegend.bonus_energy | +{0} Energy | Battle placing (lane legend); keep {0} max 17 chars
+battlelanelegend.bonus_hp | +{0} HP | Battle placing (lane legend); keep {0} max 11 chars
+battlelanelegend.front | Front | Battle placing (lane legend); max 8 chars
+battlelanelegend.middle | Middle | Battle placing (lane legend); max 9 chars
+battlelanelegend.per_clash | per clash | Battle placing (lane legend); max 14 chars

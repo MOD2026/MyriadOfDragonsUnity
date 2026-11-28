@@ -1,0 +1,3 @@
+Myriad of Dragons est un jeu mobile de cartes fantastique pour Android, développé par Bridged.
+
+Bâtissez votre Royaume, préparez votre deck et guidez votre Avatar dans une campagne de fantasy sombre. Livrez des batailles, gérez vos cartes et utilisez les fonctions de Guilde, notamment le chat et le courrier. Le jeu invité est disponible. La sauvegarde cloud et les fonctions de compte utilisent Unity Gaming Services et les services de jeu de Bridged. Les Gemmes sont une monnaie virtuelle achetée via Google Play Billing.

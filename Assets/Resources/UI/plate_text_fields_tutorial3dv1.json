@@ -1,0 +1,83 @@
+{
+  "Callout_Frame": {
+    "body_window": [
+      0.0377,
+      0.109,
+      0.9658,
+      0.7193
+    ],
+    "tail_anchor": [
+      0.066,
+      0.9564,
+      0.0762,
+      0.9891
+    ]
+  },
+  "Frame_Advisor_Portrait": {
+    "portrait_window": [
+      0.1064,
+      0.1861,
+      0.8936,
+      0.8698
+    ]
+  },
+  "Button_Next_Normal": {
+    "label_window": [
+      0.15,
+      0.25,
+      0.85,
+      0.75
+    ]
+  },
+  "Button_Next_Pressed": {
+    "label_window": [
+      0.15,
+      0.25,
+      0.85,
+      0.75
+    ]
+  },
+  "Button_Skip_Normal": {
+    "label_window": [
+      0.15,
+      0.25,
+      0.85,
+      0.75
+    ]
+  },
+  "Button_Skip_Pressed": {
+    "label_window": [
+      0.15,
+      0.25,
+      0.85,
+      0.75
+    ]
+  },
+  "Pointer_Arrow": {},
+  "Ring_Highlight": {
+    "ring_window": [
+      0.1952,
+      0.1894,
+      0.8081,
+      0.8106
+    ]
+  },
+  "Badge_Hint": {
+    "icon_window": [
+      0.2202,
+      0.2062,
+      0.7727,
+      0.7586
+    ]
+  },
+  "Tutorial_Hand_Pointer": {},
+  "Tutorial_Pulse_Ring": {},
+  "Tutorial_Bubble_Frame": {
+    "text_window": [
+      0.07,
+      0.12,
+      0.93,
+      0.66
+    ]
+  }
+}

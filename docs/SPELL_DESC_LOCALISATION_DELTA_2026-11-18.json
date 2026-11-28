@@ -1,0 +1,254 @@
+[
+ {
+  "key": "spell.firestorm.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.mend.desc",
+  "en": "Restore {value} Health to every friendly unit in a lane.",
+  "ms": "Memulihkan {value} Kesihatan setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位恢复 {value} 点生命。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.war_cry.desc",
+  "en": "Permanently grant +{value} Attack to a friendly lane.",
+  "ms": "Memberi +{value} Serangan secara kekal kepada satu lorong sekutu.",
+  "zh": "永久为一条友方战线提供 +{value} 攻击。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.divine_bolt.desc",
+  "en": "Strike the enemy Avatar directly for {value}.",
+  "ms": "Menyerang Avatar musuh secara terus sebanyak {value}.",
+  "zh": "直接对敌方化身造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.cinder_lash.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.ember_wave.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.fault_line.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.vital_spark.desc",
+  "en": "Restore {value} Health to every friendly unit in a lane.",
+  "ms": "Memulihkan {value} Kesihatan setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位恢复 {value} 点生命。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.renewal.desc",
+  "en": "Restore {value} Health to every friendly unit in a lane.",
+  "ms": "Memulihkan {value} Kesihatan setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位恢复 {value} 点生命。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.rallying_gale.desc",
+  "en": "Permanently grant +{value} Attack to a friendly lane.",
+  "ms": "Memberi +{value} Serangan secara kekal kepada satu lorong sekutu.",
+  "zh": "永久为一条友方战线提供 +{value} 攻击。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.banner_of_ashes.desc",
+  "en": "Permanently grant +{value} Attack to a friendly lane.",
+  "ms": "Memberi +{value} Serangan secara kekal kepada satu lorong sekutu.",
+  "zh": "永久为一条友方战线提供 +{value} 攻击。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.sun_lance.desc",
+  "en": "Strike the enemy Avatar directly for {value}.",
+  "ms": "Menyerang Avatar musuh secara terus sebanyak {value}.",
+  "zh": "直接对敌方化身造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.stone_judgment.desc",
+  "en": "Strike the enemy Avatar directly for {value}.",
+  "ms": "Menyerang Avatar musuh secara terus sebanyak {value}.",
+  "zh": "直接对敌方化身造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.tempest_brand.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.magma_rend.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.blood_price.desc",
+  "en": "Strike the enemy Avatar directly for {value}.",
+  "ms": "Menyerang Avatar musuh secara terus sebanyak {value}.",
+  "zh": "直接对敌方化身造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.grave_mend.desc",
+  "en": "Restore {value} Health to every friendly unit in a lane.",
+  "ms": "Memulihkan {value} Kesihatan setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位恢复 {value} 点生命。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.celestial_verdict.desc",
+  "en": "Strike the enemy Avatar directly for {value}.",
+  "ms": "Menyerang Avatar musuh secara terus sebanyak {value}.",
+  "zh": "直接对敌方化身造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.aegis_return.desc",
+  "en": "Restore {value} Health to every friendly unit in a lane.",
+  "ms": "Memulihkan {value} Kesihatan setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位恢复 {value} 点生命。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.ember_guard.desc",
+  "en": "Grant a Shield absorbing {value} damage to every friendly unit in a lane.",
+  "ms": "Memberi Perisai yang menyerap {value} kerosakan kepada setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位提供可吸收 {value} 点伤害的护盾。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.earthward.desc",
+  "en": "Grant a Shield absorbing {value} damage to every friendly unit in a lane.",
+  "ms": "Memberi Perisai yang menyerap {value} kerosakan kepada setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位提供可吸收 {value} 点伤害的护盾。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.stonewall.desc",
+  "en": "Grant a Shield absorbing {value} damage to every friendly unit in a lane.",
+  "ms": "Memberi Perisai yang menyerap {value} kerosakan kepada setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位提供可吸收 {value} 点伤害的护盾。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.veil_of_zeus.desc",
+  "en": "Grant a Shield absorbing {value} damage to every friendly unit in a lane.",
+  "ms": "Memberi Perisai yang menyerap {value} kerosakan kepada setiap unit sekutu dalam satu lorong.",
+  "zh": "为一条战线上的每个友方单位提供可吸收 {value} 点伤害的护盾。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.cleansing_root.desc",
+  "en": "Remove the Vulnerability mark from every friendly unit in a lane.",
+  "ms": "Membuang tanda Kerentanan daripada setiap unit sekutu dalam satu lorong.",
+  "zh": "移除一条战线上每个友方单位的易伤标记。",
+  "placeholders": ""
+ },
+ {
+  "key": "spell.gale_break.desc",
+  "en": "Remove Shield from every enemy unit in a lane.",
+  "ms": "Membuang Perisai daripada setiap unit musuh dalam satu lorong.",
+  "zh": "移除一条战线上的每个敌方单位的护盾。",
+  "placeholders": ""
+ },
+ {
+  "key": "spell.infernal_mark.desc",
+  "en": "Mark every enemy unit in a lane: their next hit taken deals +1 damage.",
+  "ms": "Menandai setiap unit musuh dalam satu lorong: pukulan seterusnya yang diterima mengenakan +1 kerosakan.",
+  "zh": "标记一条战线上的每个敌方单位：其受到的下一次攻击额外造成 +1 点伤害。",
+  "placeholders": ""
+ },
+ {
+  "key": "spell.thunder_decree.desc",
+  "en": "Permanently grant +{value} Attack to every friendly lane.",
+  "ms": "Memberi +{value} Serangan secara kekal kepada setiap lorong sekutu.",
+  "zh": "永久为每条友方战线提供 +{value} 攻击。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.ashfall.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane, and {value2} to each adjacent lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong, dan {value2} kepada setiap lorong bersebelahan.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害，并对每条相邻战线造成 {value2} 点。",
+  "placeholders": "value,value2"
+ },
+ {
+  "key": "spell.stormchain.desc",
+  "en": "Deal {value} damage to every enemy unit in a lane, and {value2} to each adjacent lane.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh dalam satu lorong, dan {value2} kepada setiap lorong bersebelahan.",
+  "zh": "对一条战线上的每个敌方单位造成 {value} 点伤害，并对每条相邻战线造成 {value2} 点。",
+  "placeholders": "value,value2"
+ },
+ {
+  "key": "spell.scorched_sky.desc",
+  "en": "Deal {value} damage to every enemy unit, independently, in all three enemy lanes.",
+  "ms": "Mengenakan {value} kerosakan kepada setiap unit musuh, secara berasingan, dalam ketiga-tiga lorong musuh.",
+  "zh": "对三条敌方战线上的每个敌方单位分别造成 {value} 点伤害。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.leyline_draw.desc",
+  "en": "Draw {value} cards.",
+  "ms": "Tarik {value} kad.",
+  "zh": "抽 {value} 张牌。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.oracle_sight.desc",
+  "en": "Draw {value} cards.",
+  "ms": "Tarik {value} kad.",
+  "zh": "抽 {value} 张牌。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.windstep.desc",
+  "en": "Move one friendly unit to an adjacent lane.",
+  "ms": "Alihkan satu unit sekutu ke lorong bersebelahan.",
+  "zh": "将一个友方单位移动到相邻战线。",
+  "placeholders": ""
+ },
+ {
+  "key": "spell.seismic_swap.desc",
+  "en": "Exchange two friendly units' lanes.",
+  "ms": "Tukar lorong dua unit sekutu.",
+  "zh": "交换两个友方单位所在的战线。",
+  "placeholders": ""
+ },
+ {
+  "key": "spell.volcanic_prison.desc",
+  "en": "Silence one enemy unit's triggered ability for {value} clash.",
+  "ms": "Senyapkan keupayaan tercetus satu unit musuh selama {value} pertembungan.",
+  "zh": "使一个敌方单位的触发能力沉默 {value} 次交锋。",
+  "placeholders": "value"
+ },
+ {
+  "key": "spell.titan_seal.desc",
+  "en": "Silence one enemy unit's triggered ability for {value} clashes.",
+  "ms": "Senyapkan keupayaan tercetus satu unit musuh selama {value} pertembungan.",
+  "zh": "使一个敌方单位的触发能力沉默 {value} 次交锋。",
+  "placeholders": "value"
+ }
+]

@@ -1,0 +1,182 @@
+{
+  "Ring_Portrait": {
+    "icon_window": [
+      0.1774,
+      0.2596,
+      0.8205,
+      0.8129
+    ]
+  },
+  "Plate_Name": {
+    "label_left": [
+      0.1224,
+      0.5674,
+      0.4957,
+      0.7721
+    ],
+    "label_right": [
+      0.5692,
+      0.5674,
+      0.8788,
+      0.7721
+    ]
+  },
+  "Chip_Toggle_Off": {
+    "icon_window": [
+      0.1577,
+      0.2866,
+      0.3826,
+      0.7134
+    ],
+    "label": [
+      0.4295,
+      0.2166,
+      0.8591,
+      0.7898
+    ]
+  },
+  "Frame_Dialogue": {
+    "content": [
+      0.0952,
+      0.233,
+      0.9048,
+      0.8351
+    ]
+  },
+  "Chip_Toggle_On": {
+    "icon_window": [
+      0.1683,
+      0.2981,
+      0.3861,
+      0.7143
+    ],
+    "label": [
+      0.4224,
+      0.2174,
+      0.8548,
+      0.7702
+    ]
+  },
+  "Button_Choice_Pressed": {
+    "label": [
+      0.1238,
+      0.2436,
+      0.8743,
+      0.7885
+    ]
+  },
+  "Button_Choice_Disabled": {
+    "label": [
+      0.1192,
+      0.2516,
+      0.879,
+      0.7935
+    ]
+  },
+  "Button_Choice_Normal": {
+    "label": [
+      0.1215,
+      0.2434,
+      0.8804,
+      0.7895
+    ]
+  },
+  "Frame_Dialogue_Slim": {
+    "text_window": [
+      0.0165,
+      0.1038,
+      0.9835,
+      0.8962
+    ]
+  },
+  "Plate_Name_Tab": {
+    "label_window": [
+      0.2079,
+      0.1182,
+      0.8781,
+      0.8636
+    ]
+  },
+  "Button_Auto_Normal": {
+    "hit_area": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "Button_Auto_Pressed": {
+    "hit_area": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "Button_Skip_Normal": {
+    "hit_area": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "Button_Skip_Pressed": {
+    "hit_area": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "Dot_Progress_Lit": {},
+  "Dot_Progress_Dim": {},
+  "Panel_Story_Dark_Wide": {
+    "name_window": [
+      0.0899,
+      0.0523,
+      0.3023,
+      0.2386
+    ],
+    "text_window": [
+      0.0345,
+      0.2974,
+      0.9643,
+      0.9183
+    ]
+  },
+  "Pill_Story_Dark_A": {
+    "label_window": [
+      0.1273,
+      0.1609,
+      0.8727,
+      0.8391
+    ]
+  },
+  "Pill_Story_Gold_A": {
+    "label_window": [
+      0.1269,
+      0.1591,
+      0.8731,
+      0.8409
+    ]
+  },
+  "Pill_Story_Dark_B": {
+    "label_window": [
+      0.1269,
+      0.1591,
+      0.8731,
+      0.8409
+    ]
+  },
+  "Pill_Story_Gold_B": {
+    "label_window": [
+      0.1269,
+      0.1591,
+      0.8731,
+      0.8409
+    ]
+  },
+  "Diamond_Story_Lit": {},
+  "Diamond_Story_Dark": {}
+}

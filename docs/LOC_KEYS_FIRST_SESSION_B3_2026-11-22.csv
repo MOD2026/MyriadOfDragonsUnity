@@ -1,0 +1,57 @@
+key,english,placeholders
+battle.ui.auto_formation,AUTO FORMATION,
+battle.ui.back,BACK,
+battle.ui.cancel,CANCEL,
+battle.ui.card_atk,ATK {n},{n}
+battle.ui.card_cost,Cost {n},{n}
+battle.ui.card_hp,HP {n},{n}
+battle.ui.card_need,Need {n},{n}
+battle.ui.clash_pip,CLASH {n},{n}
+battle.ui.combat_resolution,COMBAT RESOLUTION,
+battle.ui.confirm,CONFIRM,
+battle.ui.continue,Continue,
+battle.ui.deck_counter,Deck: {n},{n}
+battle.ui.deployed_caption,Deployed - tap to take back,
+battle.ui.deselect,Deselect,
+battle.ui.done,Done,
+battle.ui.energy_counter,Energy: {energy}/{max},{energy} {max}
+battle.ui.energy_ring_max,/{max},{max}
+battle.ui.formation_title,Formation,
+battle.ui.hand_counter,HAND {n},{n}
+battle.ui.hint_deploy_one,Deploy at least one card into a lane before starting the battle.,
+battle.ui.hint_follow_card,Follow the tutorial: tap the highlighted card.,
+battle.ui.hint_follow_enemy_lane,Follow the tutorial: tap the highlighted enemy lane.,
+battle.ui.hint_follow_lane,Follow the tutorial: tap the highlighted lane.,
+battle.ui.hint_follow_spell,Follow the tutorial: tap the highlighted spell.,
+battle.ui.hint_no_room,No room in {lane}. Try another row.,{lane}
+battle.ui.hint_no_room_card,No room in {lane} for {card} (needs {slots} slot(s)). Try another lane.,{card} {lane} {slots}
+battle.ui.hint_not_enough_reinforce,Not enough Resource to reinforce with {card} (needs {cost}).,{card} {cost}
+battle.ui.hint_not_enough_resource,Not enough Resource for {card} (needs {cost}).,{card} {cost}
+battle.ui.hint_place_all_three,"Place all three starter cards - Front, Middle, and Back - before starting the battle.",
+battle.ui.hint_reinforce_closed_next,Reinforcements are closed. The next window opens at Clash {n}.,{n}
+battle.ui.hint_reinforce_closed_none,Reinforcements are closed. There are no more windows this battle.,
+battle.ui.hint_reinforce_info,"Reinforcements: on Clash 4 and Clash 8 you may deploy hand cards (Resource cost, lane needs room).",
+battle.ui.hint_reinforce_now,"Reinforce now: tap a hand card, then a lane. Each card costs its Resource; no limit on cards while the window is open.",
+battle.ui.hint_tap_card_first,"Tap a card in your hand first, then tap a lane to deploy it.",
+battle.ui.lane_totals,ATK {atk}\nOVF {ovf},{atk} {ovf}
+battle.ui.leave,LEAVE,
+battle.ui.leave_confirm,Leave,
+battle.ui.leave_confirm_title,Leave this battle?,
+battle.ui.next,Next,
+battle.ui.next_stage,Next Stage,
+battle.ui.opponent,OPPONENT,
+battle.ui.play,Play,
+battle.ui.play_again,Play Again,
+battle.ui.reinforce_open,"OPEN - tap a hand card, then a lane",
+battle.ui.reinforce_title,REINFORCE,
+battle.ui.reset,Reset,
+battle.ui.resource_counter,Resource: {resource}/{cap},{cap} {resource}
+battle.ui.result_title,Battle Result,
+battle.ui.return_to_city,Return to City,
+battle.ui.skip,Skip,
+battle.ui.skip_battle,SKIP,
+battle.ui.skip_tutorial,SKIP TUTORIAL,
+battle.ui.spells_ready,SPELLS - READY TO CAST,
+battle.ui.spells_title,SPELLS,
+battle.ui.start_battle,START BATTLE,
+battle.ui.stay,Stay,

@@ -1,0 +1,9 @@
+# BE server-test output; keep source, projects and authored fixtures tracked.
+*.err
+*.out
+*.pid
+TestResults/
+*_out/
+run3*
+be[0-9]*
+final*

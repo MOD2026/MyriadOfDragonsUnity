@@ -1,0 +1,7 @@
+Product ID,Published State,Purchase Type,Auto Translate,Locale; Title; Description,Auto Fill Prices,Price,Pricing Template ID
+gems_150,unpublished,managed_by_android,false,en_US; Gem Pack 150; Receive 150 Gems.; ms_MY; Pek Permata 150; Terima 150 Permata.,true,990000,
+gems_750,unpublished,managed_by_android,false,en_US; Gem Pack 750; Receive 750 Gems.; ms_MY; Pek Permata 750; Terima 750 Permata.,true,4990000,
+gems_1500,unpublished,managed_by_android,false,en_US; Gem Pack 1500; Receive 1500 Gems.; ms_MY; Pek Permata 1500; Terima 1500 Permata.,true,9990000,
+gems_3000,unpublished,managed_by_android,false,en_US; Gem Pack 3000; Receive 3000 Gems.; ms_MY; Pek Permata 3000; Terima 3000 Permata.,true,19990000,
+gems_7500,unpublished,managed_by_android,false,en_US; Gem Pack 7500; Receive 7500 Gems.; ms_MY; Pek Permata 7500; Terima 7500 Permata.,true,49990000,
+first_muster_bundle,unpublished,managed_by_android,false,en_US; First Muster Bundle; Receive the First Muster Bundle once per account.; ms_MY; Bundel Himpunan Pertama; Terima Bundel Himpunan Pertama sekali bagi setiap akaun.,true,9990000,

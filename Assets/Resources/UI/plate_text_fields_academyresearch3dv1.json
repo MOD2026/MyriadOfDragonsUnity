@@ -1,0 +1,100 @@
+{
+  "Detail_Panel_Frame": {
+    "orb_slot": [
+      0.1171,
+      0.0983,
+      0.378,
+      0.293
+    ],
+    "title": [
+      0.4024,
+      0.1985,
+      0.9439,
+      0.2741
+    ],
+    "description_and_need_rows": [
+      0.0854,
+      0.3062,
+      0.9146,
+      0.5595
+    ],
+    "button_label": [
+      0.1171,
+      0.7618,
+      0.9146,
+      0.9225
+    ]
+  },
+  "Slot_Plate_Empty": {
+    "timer": [
+      0.18,
+      0.8,
+      0.82,
+      0.93
+    ]
+  },
+  "Slot_Plate_Books": {
+    "timer": [
+      0.18,
+      0.8,
+      0.82,
+      0.93
+    ]
+  },
+  "Slot_Plate_Crystal": {
+    "timer": [
+      0.18,
+      0.8,
+      0.82,
+      0.93
+    ]
+  },
+  "Slot_Plate_Locked": {
+    "timer": [
+      0.18,
+      0.8,
+      0.82,
+      0.93
+    ]
+  },
+  "Slot_Plate_Active": {
+    "timer": [
+      0.18,
+      0.8,
+      0.82,
+      0.93
+    ]
+  },
+  "TreeLabel_Bar_Blue": {
+    "label": [
+      0.0797,
+      0.2182,
+      0.9203,
+      0.7818
+    ]
+  },
+  "TreeLabel_Bar_Purple": {
+    "label": [
+      0.0824,
+      0.2182,
+      0.9176,
+      0.8182
+    ]
+  },
+  "Plate_Wide_Start_SlotBar": {
+    "label": [
+      0.1394,
+      0.1801,
+      0.8588,
+      0.8075
+    ]
+  },
+  "TreeLabel_Bar_Green": {
+    "label": [
+      0.0806,
+      0.1569,
+      0.914,
+      0.7647
+    ]
+  }
+}

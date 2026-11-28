@@ -1,7 +1,14 @@
 {
     "name": "MyriadOfDragons.Runtime",
     "rootNamespace": "",
-    "references": [],
+    "references": [
+        "Unity.Services.Core",
+        "Unity.Services.Authentication",
+        "Unity.Services.CloudCode",
+        "Unity.Services.CloudSave",
+        "Unity.Purchasing",
+        "Unity.Notifications.Android"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
@@ -9,6 +16,22 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.services.cloudsave",
+            "expression": "3.4",
+            "define": "MOD_CLOUD_SAVE"
+        },
+        {
+            "name": "com.unity.purchasing",
+            "expression": "5.0",
+            "define": "MOD_STORE_IAP"
+        },
+        {
+            "name": "com.unity.mobile.notifications",
+            "expression": "2.3",
+            "define": "MOD_MOBILE_NOTIFICATIONS"
+        }
+    ],
     "noEngineReferences": false
 }

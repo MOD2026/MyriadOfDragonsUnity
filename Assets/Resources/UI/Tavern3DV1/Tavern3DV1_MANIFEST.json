@@ -1,0 +1,626 @@
+{
+ "kit": "Tavern3DV1",
+ "source": "UX166_Tavern_PieceBoard_Magenta_3D.png",
+ "naming": "role class + row-major index; wells are the largest flat dark areas, ordered by size",
+ "pieces": [
+  {
+   "piece": "Frame_Modal",
+   "file": "pieces/Frame_Modal.png",
+   "source_rect_px": [
+    26,
+    4,
+    789,
+    532
+   ],
+   "size": [
+    763,
+    528
+   ],
+   "centre_alpha": 0,
+   "oldName": "Frame_Large_01",
+   "pocket_transparent": true
+  },
+  {
+   "piece": "Header_Primary",
+   "file": "pieces/Header_Primary.png",
+   "source_rect_px": [
+    829,
+    1,
+    1506,
+    127
+   ],
+   "size": [
+    677,
+    126
+   ],
+   "oldName": "Bar_01"
+  },
+  {
+   "piece": "Tab_Selected",
+   "file": "pieces/Tab_Selected.png",
+   "source_rect_px": [
+    812,
+    125,
+    988,
+    214
+   ],
+   "size": [
+    176,
+    89
+   ],
+   "oldName": "Plate_01"
+  },
+  {
+   "piece": "Tab_Normal_1",
+   "file": "pieces/Tab_Normal_1.png",
+   "source_rect_px": [
+    988,
+    125,
+    1163,
+    214
+   ],
+   "size": [
+    175,
+    89
+   ],
+   "oldName": "Plate_02"
+  },
+  {
+   "piece": "Tab_Normal_2",
+   "file": "pieces/Tab_Normal_2.png",
+   "source_rect_px": [
+    1162,
+    124,
+    1340,
+    215
+   ],
+   "size": [
+    178,
+    91
+   ],
+   "oldName": "Plate_03"
+  },
+  {
+   "piece": "Tab_Normal_3",
+   "file": "pieces/Tab_Normal_3.png",
+   "source_rect_px": [
+    1339,
+    124,
+    1517,
+    215
+   ],
+   "size": [
+    178,
+    91
+   ],
+   "oldName": "Plate_04"
+  },
+  {
+   "piece": "Row_Normal",
+   "file": "pieces/Row_Normal.png",
+   "source_rect_px": [
+    810,
+    218,
+    1518,
+    299
+   ],
+   "size": [
+    708,
+    81
+   ],
+   "oldName": "Bar_02"
+  },
+  {
+   "piece": "Row_Selected",
+   "file": "pieces/Row_Selected.png",
+   "source_rect_px": [
+    811,
+    290,
+    1518,
+    374
+   ],
+   "size": [
+    707,
+    84
+   ],
+   "oldName": "Bar_03"
+  },
+  {
+   "piece": "Row_Disabled",
+   "file": "pieces/Row_Disabled.png",
+   "source_rect_px": [
+    811,
+    365,
+    1518,
+    448
+   ],
+   "size": [
+    707,
+    83
+   ],
+   "oldName": "Bar_04"
+  },
+  {
+   "piece": "Row_Locked",
+   "file": "pieces/Row_Locked.png",
+   "source_rect_px": [
+    811,
+    441,
+    1518,
+    523
+   ],
+   "size": [
+    707,
+    82
+   ],
+   "oldName": "Bar_05"
+  },
+  {
+   "piece": "Card_Available",
+   "file": "pieces/Card_Available.png",
+   "source_rect_px": [
+    24,
+    531,
+    312,
+    926
+   ],
+   "size": [
+    288,
+    395
+   ],
+   "oldName": "Card_Tall_01"
+  },
+  {
+   "piece": "Card_Locked",
+   "file": "pieces/Card_Locked.png",
+   "source_rect_px": [
+    327,
+    531,
+    617,
+    926
+   ],
+   "size": [
+    290,
+    395
+   ],
+   "oldName": "Card_Tall_02"
+  },
+  {
+   "piece": "Card_Active",
+   "file": "pieces/Card_Active.png",
+   "source_rect_px": [
+    632,
+    530,
+    924,
+    925
+   ],
+   "size": [
+    292,
+    395
+   ],
+   "oldName": "Card_Tall_03"
+  },
+  {
+   "piece": "Button_Primary_Normal",
+   "file": "pieces/Button_Primary_Normal.png",
+   "source_rect_px": [
+    942,
+    536,
+    1122,
+    604
+   ],
+   "size": [
+    180,
+    68
+   ],
+   "oldName": "Plate_05"
+  },
+  {
+   "piece": "Button_Primary_Pressed",
+   "file": "pieces/Button_Primary_Pressed.png",
+   "source_rect_px": [
+    1134,
+    536,
+    1321,
+    603
+   ],
+   "size": [
+    187,
+    67
+   ],
+   "oldName": "Plate_06"
+  },
+  {
+   "piece": "Button_Primary_Disabled",
+   "file": "pieces/Button_Primary_Disabled.png",
+   "source_rect_px": [
+    1333,
+    536,
+    1518,
+    602
+   ],
+   "size": [
+    185,
+    66
+   ],
+   "oldName": "Row_01"
+  },
+  {
+   "piece": "Button_Secondary_Normal",
+   "file": "pieces/Button_Secondary_Normal.png",
+   "source_rect_px": [
+    942,
+    601,
+    1122,
+    668
+   ],
+   "size": [
+    180,
+    67
+   ],
+   "oldName": "Plate_07"
+  },
+  {
+   "piece": "Button_Secondary_Pressed",
+   "file": "pieces/Button_Secondary_Pressed.png",
+   "source_rect_px": [
+    1135,
+    601,
+    1321,
+    668
+   ],
+   "size": [
+    186,
+    67
+   ],
+   "oldName": "Plate_08"
+  },
+  {
+   "piece": "Button_Secondary_Disabled",
+   "file": "pieces/Button_Secondary_Disabled.png",
+   "source_rect_px": [
+    1333,
+    602,
+    1518,
+    667
+   ],
+   "size": [
+    185,
+    65
+   ],
+   "oldName": "Row_02"
+  },
+  {
+   "piece": "Button_Danger_Normal",
+   "file": "pieces/Button_Danger_Normal.png",
+   "source_rect_px": [
+    942,
+    666,
+    1122,
+    735
+   ],
+   "size": [
+    180,
+    69
+   ],
+   "oldName": "Plate_09"
+  },
+  {
+   "piece": "Button_Danger_Pressed",
+   "file": "pieces/Button_Danger_Pressed.png",
+   "source_rect_px": [
+    1135,
+    666,
+    1321,
+    735
+   ],
+   "size": [
+    186,
+    69
+   ],
+   "oldName": "Plate_10"
+  },
+  {
+   "piece": "Button_Danger_Disabled",
+   "file": "pieces/Button_Danger_Disabled.png",
+   "source_rect_px": [
+    1334,
+    667,
+    1518,
+    734
+   ],
+   "size": [
+    184,
+    67
+   ],
+   "oldName": "Plate_11"
+  },
+  {
+   "piece": "Bar_Progress_Green",
+   "file": "pieces/Bar_Progress_Green.png",
+   "source_rect_px": [
+    939,
+    739,
+    1169,
+    777
+   ],
+   "size": [
+    230,
+    38
+   ],
+   "oldName": "Bar_06"
+  },
+  {
+   "piece": "Badge_Banner_Blue_Wheel",
+   "file": "pieces/Badge_Banner_Blue_Wheel.png",
+   "source_rect_px": [
+    1178,
+    740,
+    1274,
+    871
+   ],
+   "size": [
+    96,
+    131
+   ],
+   "oldName": "Icon_01"
+  },
+  {
+   "piece": "Badge_Banner_Green_Stag",
+   "file": "pieces/Badge_Banner_Green_Stag.png",
+   "source_rect_px": [
+    1266,
+    740,
+    1356,
+    870
+   ],
+   "size": [
+    90,
+    130
+   ],
+   "oldName": "Icon_02"
+  },
+  {
+   "piece": "Badge_Banner_Red_Dragon",
+   "file": "pieces/Badge_Banner_Red_Dragon.png",
+   "source_rect_px": [
+    1348,
+    739,
+    1438,
+    868
+   ],
+   "size": [
+    90,
+    129
+   ],
+   "oldName": "Icon_03"
+  },
+  {
+   "piece": "Badge_Banner_Brown_Crate",
+   "file": "pieces/Badge_Banner_Brown_Crate.png",
+   "source_rect_px": [
+    1430,
+    739,
+    1522,
+    865
+   ],
+   "size": [
+    92,
+    126
+   ],
+   "oldName": "Icon_04"
+  },
+  {
+   "piece": "Bar_Progress_Green_Full",
+   "file": "pieces/Bar_Progress_Green_Full.png",
+   "source_rect_px": [
+    939,
+    771,
+    1169,
+    811
+   ],
+   "size": [
+    230,
+    40
+   ],
+   "oldName": "Bar_07"
+  },
+  {
+   "piece": "Bar_Progress_Gold",
+   "file": "pieces/Bar_Progress_Gold.png",
+   "source_rect_px": [
+    939,
+    806,
+    1169,
+    845
+   ],
+   "size": [
+    230,
+    39
+   ],
+   "oldName": "Bar_08"
+  },
+  {
+   "piece": "Bar_Progress_Red",
+   "file": "pieces/Bar_Progress_Red.png",
+   "source_rect_px": [
+    939,
+    838,
+    1169,
+    878
+   ],
+   "size": [
+    230,
+    40
+   ],
+   "oldName": "Bar_09"
+  },
+  {
+   "piece": "Bar_Progress_Empty",
+   "file": "pieces/Bar_Progress_Empty.png",
+   "source_rect_px": [
+    939,
+    874,
+    1169,
+    915
+   ],
+   "size": [
+    230,
+    41
+   ],
+   "oldName": "Bar_10"
+  },
+  {
+   "piece": "Icon_Coins",
+   "file": "pieces/Icon_Coins.png",
+   "source_rect_px": [
+    634,
+    923,
+    727,
+    1017
+   ],
+   "size": [
+    93,
+    94
+   ],
+   "oldName": "Icon_05"
+  },
+  {
+   "piece": "Icon_Ingot",
+   "file": "pieces/Icon_Ingot.png",
+   "source_rect_px": [
+    731,
+    923,
+    823,
+    1017
+   ],
+   "size": [
+    92,
+    94
+   ],
+   "oldName": "Icon_06"
+  },
+  {
+   "piece": "Icon_Crystal",
+   "file": "pieces/Icon_Crystal.png",
+   "source_rect_px": [
+    829,
+    923,
+    922,
+    1017
+   ],
+   "size": [
+    93,
+    94
+   ],
+   "oldName": "Icon_07"
+  },
+  {
+   "piece": "Icon_Scroll",
+   "file": "pieces/Icon_Scroll.png",
+   "source_rect_px": [
+    927,
+    923,
+    1021,
+    1017
+   ],
+   "size": [
+    94,
+    94
+   ],
+   "oldName": "Icon_08"
+  },
+  {
+   "piece": "Icon_Meat",
+   "file": "pieces/Icon_Meat.png",
+   "source_rect_px": [
+    1024,
+    923,
+    1117,
+    1017
+   ],
+   "size": [
+    93,
+    94
+   ],
+   "oldName": "Icon_09"
+  },
+  {
+   "piece": "Icon_Horn",
+   "file": "pieces/Icon_Horn.png",
+   "source_rect_px": [
+    1119,
+    923,
+    1213,
+    1017
+   ],
+   "size": [
+    94,
+    94
+   ],
+   "oldName": "Icon_10"
+  },
+  {
+   "piece": "Icon_Barrel",
+   "file": "pieces/Icon_Barrel.png",
+   "source_rect_px": [
+    1214,
+    923,
+    1308,
+    1017
+   ],
+   "size": [
+    94,
+    94
+   ],
+   "oldName": "Icon_11"
+  },
+  {
+   "piece": "Icon_Herb",
+   "file": "pieces/Icon_Herb.png",
+   "source_rect_px": [
+    1310,
+    923,
+    1403,
+    1017
+   ],
+   "size": [
+    93,
+    94
+   ],
+   "oldName": "Icon_12"
+  },
+  {
+   "piece": "Backdrop_Tavern_Clean",
+   "role": "Backdrop_Tavern_Clean",
+   "file": "pieces/Backdrop_Tavern_Clean.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "source": "UX191_Tavern_CleanPlate_1920x1080.png",
+   "kind": "backdrop, opaque, pixels unmodified (RGBA source with alpha 218-255 at the edges, saved as RGB so it is fully opaque)",
+   "windows": {
+    "header_window": [
+     0.4167,
+     0.0278,
+     0.9635,
+     0.1759
+    ],
+    "mission_list_window": [
+     0.4167,
+     0.1991,
+     0.6927,
+     0.6481
+    ],
+    "detail_pane_window": [
+     0.7031,
+     0.1991,
+     0.9635,
+     0.6481
+    ]
+   },
+   "note": "The plate is a photographic scene, not a framed UI: the three windows are PLACEMENT GUIDES set by eye on the large clear wooden wall (header = top beam band, list = left of the wall, detail = right of the wall), NOT detected wells; about +-20 px."
+  }
+ ]
+}

@@ -83,7 +83,7 @@ namespace MyriadOfDragons.AI
     /// Generates a per-match AI opponent scaled to the player's current Empire progression.
     ///
     /// This replaces the previous arrangement where the enemy was pinned at Avatar 1 / Castle 1
-    /// forever (GameBootstrap) while the player gained +3 Avatar levels per win - which meant the
+    /// forever (GameBootstrap) while the player gained Avatar levels per win - which meant the
     /// game got monotonically *easier* the longer it was played, the concrete "it's unbalanced"
     /// problem this system exists to solve.
     ///
@@ -138,8 +138,91 @@ namespace MyriadOfDragons.AI
         {
             if (playerEmpire == null) throw new ArgumentNullException(nameof(playerEmpire));
 
-            AIDifficultyTier tier = DetermineTier(playerEmpire.AvatarLevel);
+            return Build(playerEmpire, DetermineTier(playerEmpire.AvatarLevel), archetype);
+        }
 
+        /// <summary>CR-1650: the enemy Avatar HP of a Campaign stage with the per-stage retune scale forced to 1 (player starting HP x the chapter tier ratio): the floor of the adaptive enemy HP.</summary>
+        public static int TierHpForStage(int playerStartingHp, string stageId)
+        {
+            int chapter = ChapterOfStage(stageId);
+            AIDifficultyTier tier = TierForChapter(chapter > 0 ? chapter : 1);
+            return Mathf.Max(1, Mathf.RoundToInt(playerStartingHp * GetHpRatio(tier)));
+        }
+
+        /// <summary>CR-202 (owner decision): a Campaign opponent's tier follows the CHAPTER and stage, not the player's Avatar level. The stage's enemy cards stay fixed, the enemy Avatar HP stays the player's own
+        /// starting HP times the tier ratio (HP parity), but the ratio no longer climbs when the player levels up (grinding early stages used to hand a level-11 player an Apprentice AI on stage 1-4).
+        /// A stage id that is not "chapter-stage" falls back to the level-based tier.</summary>
+        public AIBattleProfile GenerateAIOpponentForStage(PlayerEmpireData playerEmpire, string stageId,
+            AIArchetype archetype = AIArchetype.Balanced)
+        {
+            if (playerEmpire == null) throw new ArgumentNullException(nameof(playerEmpire));
+            int chapter = ChapterOfStage(stageId);
+            if (chapter <= 0) return GenerateAIOpponent(playerEmpire, archetype);
+            AIBattleProfile profile = Build(playerEmpire, TierForChapter(chapter), archetype);
+            float k = StageHpScaleOf(stageId);      // CR-385: a measured per-stage retune (default 1: no change)
+            if (!Mathf.Approximately(k, 1f)) profile.MaxAvatarHealth = Mathf.Max(1, Mathf.RoundToInt(profile.MaxAvatarHealth * k));
+            return profile;
+        }
+
+        // CR-385 (CC13 decision): a stage that a fresh player wins on fewer than 3 of the 5 measured seeds (42, 7, 19, 31, 58) gets its enemy HP scaled down by the smallest step that reaches 4/5 (measured: StageWinRateMeasurementTests).
+        // The multipliers are DATA, in Resources/Config/stage_enemy_hp_scale.json (one entry per stage, each with its note). Only the listed stages change; the tier by chapter and the mirrored-AI rules are untouched.
+        public const string StageHpScaleResource = "Config/stage_enemy_hp_scale";
+        [System.Serializable] private sealed class StageHpScaleEntry { public string stageId; public float hpScale = 1f; public string note; }
+        [System.Serializable] private sealed class StageHpScaleFile { public StageHpScaleEntry[] stages = new StageHpScaleEntry[0]; }
+        private static readonly System.Collections.Generic.Dictionary<string, float> StageHpScale = new System.Collections.Generic.Dictionary<string, float>();
+        private static bool _stageHpScaleLoaded;
+
+        private static void EnsureStageHpScaleLoaded()
+        {
+            if (_stageHpScaleLoaded) return;
+            _stageHpScaleLoaded = true;
+            TextAsset asset = Resources.Load<TextAsset>(StageHpScaleResource);
+            if (asset == null) return;
+            StageHpScaleFile file = JsonUtility.FromJson<StageHpScaleFile>(asset.text);
+            if (file?.stages == null) return;
+            foreach (StageHpScaleEntry e in file.stages) if (e != null && !string.IsNullOrEmpty(e.stageId) && e.hpScale > 0f && !StageHpScale.ContainsKey(e.stageId)) StageHpScale[e.stageId] = e.hpScale;
+        }
+
+        /// <summary>The enemy-HP multiplier of one stage (1 = the chapter tier as is), from the data file.</summary>
+        public static float StageHpScaleOf(string stageId)
+        {
+            EnsureStageHpScaleLoaded();
+            return stageId != null && StageHpScale.TryGetValue(stageId, out float k) ? k : 1f;
+        }
+
+        /// <summary>The stage ids that carry a retune (for tests and reports).</summary>
+        public static System.Collections.Generic.IReadOnlyCollection<string> RetunedStageIds() { EnsureStageHpScaleLoaded(); return StageHpScale.Keys; }
+
+        /// <summary>Test and measurement hook: sets (or clears, with null) a stage multiplier.</summary>
+        public static void SetStageHpScaleForTests(string stageId, float? scale)
+        {
+            if (string.IsNullOrEmpty(stageId)) return;
+            EnsureStageHpScaleLoaded();
+            if (scale.HasValue) StageHpScale[stageId] = scale.Value; else StageHpScale.Remove(stageId);
+        }
+
+        /// <summary>Measurement hook (CR-202 check): lowers every chapter tier by this many steps (0 = production). Never used outside tests.</summary>
+        public static int ChapterTierShiftForTests;
+
+        /// <summary>The chapter number of a "chapter-stage" id such as "3-12"; 0 when the id is not in that form.</summary>
+        public static int ChapterOfStage(string stageId)
+        {
+            if (string.IsNullOrEmpty(stageId)) return 0;
+            int dash = stageId.IndexOf('-');
+            return dash > 0 && int.TryParse(stageId.Substring(0, dash), out int chapter) && chapter > 0 ? chapter : 0;
+        }
+
+        /// <summary>Tier by chapter, matched to the Avatar level a BS-53 regular player has at that chapter (docs/SIM_DECISIONS_2026-10-17.md section 4): chapter 1 Novice (0.85), chapter 2 Veteran
+        /// (1.15, levels 25-45), chapter 3 Master (1.30, 49-80), chapter 4 onward Titan (1.50). Never falls as the chapter rises.</summary>
+        public static AIDifficultyTier TierForChapter(int chapter)
+        {
+            int step = chapter <= 1 ? 0 : chapter == 2 ? 1 : chapter == 3 ? 2 : 3;
+            step = Mathf.Clamp(step - ChapterTierShiftForTests, 0, 3);
+            return step == 0 ? AIDifficultyTier.Novice : step == 1 ? AIDifficultyTier.Veteran : step == 2 ? AIDifficultyTier.Master : AIDifficultyTier.Titan;
+        }
+
+        private AIBattleProfile Build(PlayerEmpireData playerEmpire, AIDifficultyTier tier, AIArchetype archetype)
+        {
             int playerHealth = playerEmpire.StartingAvatarHealth;
             int playerResourceCap = playerEmpire.ResourceCap;
 
@@ -153,10 +236,13 @@ namespace MyriadOfDragons.AI
                 Archetype = archetype,
                 MaxAvatarHealth = Mathf.Max(1, scaledHealth),
                 StartingResourceCap = Mathf.Max(1, scaledResourceCap),
-                // Matches the player's own Turn-1 rule (PlayerEmpireData.Turn1ResourceFraction is
-                // currently 1.0 - full cap from Turn 1), rather than inventing a separate ramp
-                // that would silently diverge if the player's rule is retuned later.
-                Turn1Resource = Mathf.Max(1, scaledResourceCap),
+                // Matches the player's own Turn-1 fraction. Production match construction in
+                // GameBootstrap currently passes the player's exact Turn1Resource for both sides
+                // (AI formation-resource parity), so this field is the profile's documented
+                // baseline rather than a second economy - but it reads the real constant instead
+                // of a second hardcoded 0.6f, so a future retune of Turn1ResourceFraction can't
+                // leave this baseline silently stale.
+                Turn1Resource = Mathf.Max(1, Mathf.RoundToInt(scaledResourceCap * PlayerEmpireData.Turn1ResourceFraction)),
             };
         }
 
