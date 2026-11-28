@@ -4,6 +4,7 @@
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
+[Bb]in/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
@@ -23,6 +24,9 @@
 *.unityproj
 *.sln
 *.slnx
+!CloudCode/**/*.csproj
+!tools/sim/*.csproj
+!CloudCode/**/*.sln
 .vsconfig
 *.suo
 *.user
@@ -47,8 +51,68 @@ crashlytics-build.properties
 results.xml
 run.log
 *.testresults.xml
+# Every ad-hoc named batch-run result/log dropped at repo root (block_*, _mvp_*, full_run.log, etc.)
+# 104+ of these accumulated uncommitted before the 2026-08-23 cleanup - regenerate, never commit.
+/*.xml
+/*.log
+
+# Claude Code local session settings (machine-specific, not shared)
+.claude/settings.local.json
+
+# Cross-seat Unity exclusive-access lock (tools/run_editmode_tests.ps1) - machine-local, never commit
+.unity_batch.lock
+
+# Nested worktrees created inside this checkout are local coordination state, not project files.
+/.worktrees/
 
 # OS noise
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Command Centre � local test / batch junk (do not commit)
+*.log
+*-results.xml
+*-results*.xml
+chapter1-balance-*
+home-*.log
+home-*.xml
+results-home*.xml
+run-home*.log
+full-*.log
+final-test-run.log
+combined-run.log
+testtext.log
+text-render-run.log
+.utmp/
+# Per-run machine-readable status written by tools/run_editmode_tests.ps1 (verdict, real Unity exit code, blocker)
+*.runner.json
+runner_status.json
+last_test_*.txt
+vip_scrim_capture_out/
+tools/scratch_*/
+
+# Local generated evidence/output containers; preserve authored handover files elsewhere.
+/artifacts/
+/Assets/_Recovery/
+/artifacts/*.log
+
+tools/CAPTURE_LOCK.txt
+
+# Server/test-run output; reproducible and never source-of-truth.
+**/*.err
+**/*.out
+**/*.pid
+**/TestResults/
+**/*_out/
+CloudCode/RealmService.ServerTests/run3*
+CloudCode/RealmService.ServerTests/be[0-9]*
+CloudCode/RealmService.ServerTests/final*
+
+# Unity test framework output that must never ship in Resources
+Assets/Resources/PerformanceTestRunInfo.json*
+Assets/Resources/PerformanceTestRunSettings.json*
+artifacts/unity_queue_tickets/
+
+# CR-403: dev-only Tencent castle (98 MB) stays out of git
+Assets/Pilot3D_Dev/Castle_tencent*
