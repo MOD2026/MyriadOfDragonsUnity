@@ -1,0 +1,22 @@
+{
+ "dragonqueen": {
+  "charge": "clip_magic_charge_alt",
+  "release": "clip_standing_2h_magic_attack_01"
+ },
+ "archangel": {
+  "charge": "clip_praying",
+  "release": "clip_standing_1h_magic_attack_01"
+ },
+ "titan_chief": {
+  "charge": "clip_great_sword_power_up",
+  "release": "clip_mutant_jump_attack"
+ },
+ "dragon_rider": {
+  "charge": "clip_standing_melee_run_jump_attack",
+  "release": "clip_standing_melee_attack_downward"
+ },
+ "wolf_king": {
+  "charge": "clip_standing_taunt_chest_thump",
+  "release": "clip_roar"
+ }
+}

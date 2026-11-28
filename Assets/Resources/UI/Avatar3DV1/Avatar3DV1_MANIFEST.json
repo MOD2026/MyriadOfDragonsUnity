@@ -1,0 +1,521 @@
+{
+ "kit": "Avatar3DV1",
+ "source": "UX143c_AvatarVaeldrin_PieceBoard_Magenta.png",
+ "pieces": [
+  {
+   "piece": "Ring_Large",
+   "file": "pieces/Ring_Large.png",
+   "source_rect_px": [
+    36,
+    15,
+    748,
+    710
+   ],
+   "size": [
+    712,
+    695
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Socket_Round_2",
+   "file": "pieces/Socket_Round_2.png",
+   "source_rect_px": [
+    311,
+    698,
+    534,
+    901
+   ],
+   "size": [
+    223,
+    203
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Ring_Small",
+   "file": "pieces/Ring_Small.png",
+   "source_rect_px": [
+    756,
+    46,
+    1176,
+    538
+   ],
+   "size": [
+    420,
+    492
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "CardSlot_Empty",
+   "file": "pieces/CardSlot_Empty.png",
+   "source_rect_px": [
+    1185,
+    106,
+    1412,
+    482
+   ],
+   "size": [
+    227,
+    376
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "CardSlot_Selected",
+   "file": "pieces/CardSlot_Selected.png",
+   "source_rect_px": [
+    1428,
+    105,
+    1656,
+    482
+   ],
+   "size": [
+    228,
+    377
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "CardSlot_Locked",
+   "file": "pieces/CardSlot_Locked.png",
+   "source_rect_px": [
+    1672,
+    106,
+    1895,
+    481
+   ],
+   "size": [
+    223,
+    375
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Panel_Big",
+   "file": "pieces/Panel_Big.png",
+   "source_rect_px": [
+    1082,
+    478,
+    1898,
+    866
+   ],
+   "size": [
+    816,
+    388
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Socket_Round_1",
+   "file": "pieces/Socket_Round_1.png",
+   "source_rect_px": [
+    49,
+    674,
+    274,
+    898
+   ],
+   "size": [
+    225,
+    224
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Socket_Round_3",
+   "file": "pieces/Socket_Round_3.png",
+   "source_rect_px": [
+    572,
+    673,
+    796,
+    897
+   ],
+   "size": [
+    224,
+    224
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Socket_Round_4",
+   "file": "pieces/Socket_Round_4.png",
+   "source_rect_px": [
+    834,
+    673,
+    1058,
+    897
+   ],
+   "size": [
+    224,
+    224
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Pill_Manage",
+   "file": "pieces/Pill_Manage.png",
+   "source_rect_px": [
+    1225,
+    881,
+    1674,
+    1042
+   ],
+   "size": [
+    449,
+    161
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Button_Close",
+   "file": "pieces/Button_Close.png",
+   "source_rect_px": [
+    1708,
+    876,
+    1885,
+    1053
+   ],
+   "size": [
+    177,
+    177
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Plate_Wide_1",
+   "file": "pieces/Plate_Wide_1.png",
+   "source_rect_px": [
+    55,
+    910,
+    430,
+    1029
+   ],
+   "size": [
+    375,
+    119
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Plate_Wide_2",
+   "file": "pieces/Plate_Wide_2.png",
+   "source_rect_px": [
+    443,
+    910,
+    813,
+    1029
+   ],
+   "size": [
+    370,
+    119
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Plate_Wide_3",
+   "file": "pieces/Plate_Wide_3.png",
+   "source_rect_px": [
+    827,
+    910,
+    1196,
+    1029
+   ],
+   "size": [
+    369,
+    119
+   ],
+   "kind": "cut"
+  },
+  {
+   "piece": "Panel_Overview_Tall",
+   "file": "pieces/Panel_Overview_Tall.png",
+   "source_rect_px": [
+    27,
+    12,
+    640,
+    968
+   ],
+   "size": [
+    613,
+    956
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "SideTab_Info_Normal",
+   "file": "pieces/SideTab_Info_Normal.png",
+   "source_rect_px": [
+    704,
+    74,
+    1056,
+    175
+   ],
+   "size": [
+    352,
+    101
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "SideTab_Info_Selected",
+   "file": "pieces/SideTab_Info_Selected.png",
+   "source_rect_px": [
+    1103,
+    74,
+    1454,
+    175
+   ],
+   "size": [
+    351,
+    101
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "SideTab_Appearance_Normal",
+   "file": "pieces/SideTab_Appearance_Normal.png",
+   "source_rect_px": [
+    704,
+    200,
+    1056,
+    301
+   ],
+   "size": [
+    352,
+    101
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "SideTab_Appearance_Selected",
+   "file": "pieces/SideTab_Appearance_Selected.png",
+   "source_rect_px": [
+    1103,
+    200,
+    1454,
+    301
+   ],
+   "size": [
+    351,
+    101
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "SideTab_Emotes_Normal",
+   "file": "pieces/SideTab_Emotes_Normal.png",
+   "source_rect_px": [
+    704,
+    326,
+    1056,
+    427
+   ],
+   "size": [
+    352,
+    101
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "SideTab_Emotes_Selected",
+   "file": "pieces/SideTab_Emotes_Selected.png",
+   "source_rect_px": [
+    1103,
+    326,
+    1454,
+    427
+   ],
+   "size": [
+    351,
+    101
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_1_Normal",
+   "file": "pieces/TabSocket_1_Normal.png",
+   "source_rect_px": [
+    674,
+    461,
+    852,
+    592
+   ],
+   "size": [
+    178,
+    131
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_2_Normal",
+   "file": "pieces/TabSocket_2_Normal.png",
+   "source_rect_px": [
+    884,
+    461,
+    1063,
+    592
+   ],
+   "size": [
+    179,
+    131
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_3_Normal",
+   "file": "pieces/TabSocket_3_Normal.png",
+   "source_rect_px": [
+    1096,
+    461,
+    1275,
+    592
+   ],
+   "size": [
+    179,
+    131
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_4_Normal",
+   "file": "pieces/TabSocket_4_Normal.png",
+   "source_rect_px": [
+    1307,
+    461,
+    1486,
+    592
+   ],
+   "size": [
+    179,
+    131
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_1_Selected",
+   "file": "pieces/TabSocket_1_Selected.png",
+   "source_rect_px": [
+    674,
+    589,
+    852,
+    721
+   ],
+   "size": [
+    178,
+    132
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_2_Selected",
+   "file": "pieces/TabSocket_2_Selected.png",
+   "source_rect_px": [
+    884,
+    589,
+    1062,
+    721
+   ],
+   "size": [
+    178,
+    132
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_3_Selected",
+   "file": "pieces/TabSocket_3_Selected.png",
+   "source_rect_px": [
+    1096,
+    589,
+    1274,
+    721
+   ],
+   "size": [
+    178,
+    132
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "TabSocket_4_Selected",
+   "file": "pieces/TabSocket_4_Selected.png",
+   "source_rect_px": [
+    1307,
+    589,
+    1486,
+    721
+   ],
+   "size": [
+    179,
+    132
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "Emblem_ActiveAvatar",
+   "file": "pieces/Emblem_ActiveAvatar.png",
+   "source_rect_px": [
+    1174,
+    702,
+    1482,
+    1003
+   ],
+   "size": [
+    308,
+    301
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "Pill_Story",
+   "file": "pieces/Pill_Story.png",
+   "source_rect_px": [
+    709,
+    797,
+    1099,
+    903
+   ],
+   "size": [
+    390,
+    106
+   ],
+   "kind": "cut",
+   "source": "UX143c3_AvatarMissingPieces_Magenta.png"
+  },
+  {
+   "piece": "Frame_Hero_Arch",
+   "role": "Frame_Hero_Arch",
+   "file": "pieces/Frame_Hero_Arch.png",
+   "source_rect_px": [
+    21,
+    2,
+    894,
+    1054
+   ],
+   "size": [
+    873,
+    1052
+   ],
+   "source": "UX212_ProvenMissing_PieceBoard_Magenta_1920x1080.png",
+   "note": "portrait_window = the transparent arch hole (bounding box; the arch is rounded top and bottom, so keep content masked or inset); torch flame alpha kept soft; NOT 9-slice"
+  }
+ ],
+ "note": "the UX143c clean plate contains the Vaeldrin painting, so it is NOT installed; used only to read the layout"
+}

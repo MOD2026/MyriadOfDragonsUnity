@@ -1,0 +1,4 @@
+{
+  "_note": "CR-1595 (P1595): the Empire Home ground. realGround3D true = the Home stands on the pilot's real 3D terrain (procedural height noise, DioramaGround / splat material): flat inside the land rectangle (every building pad and the roads), hills outside it; no painted ground picture. false = the earlier painted ground on a flat mesh. One switch, no code change.",
+  "realGround3D": true
+}

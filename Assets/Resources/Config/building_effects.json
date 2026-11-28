@@ -1,0 +1,49 @@
+{
+ "_note": "CR-1772 (BS v1.1): the effects of the seven buildings upgradable behind building_ladders_v2. Level bands 1-5 / 6-10 / 11-15 / 16-20 / 21-25 / 26-30 (index 0..5). Storage: the Materials cap is storageMaterialsBaseCap plus, for EVERY level reached, the step of that level's band. Quarry: Materials per UTC day. Tree of Knowledge: Evolution Gold discount percent. Prison: skill-up Gold discount percent. Training Grounds: bonus XP on each daily training action. Academy: research slots from these levels. Embassy and Guild Hall: no change here. Flag off = none of this applies.",
+ "storageMaterialsBaseCap": 101640,
+ "storageStepPerLevelByBand": [
+  1000,
+  2000,
+  3000,
+  4000,
+  5000,
+  6000
+ ],
+ "quarryMaterialsPerDayByBand": [
+  10,
+  20,
+  30,
+  40,
+  50,
+  60
+ ],
+ "evolutionGoldDiscountPercentByBand": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "skillUpGoldDiscountPercentByBand": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "trainingBonusXpByBand": [
+  100,
+  200,
+  300,
+  400,
+  500,
+  600
+ ],
+ "academySlotMinLevels": [
+  1,
+  15,
+  25
+ ]
+}

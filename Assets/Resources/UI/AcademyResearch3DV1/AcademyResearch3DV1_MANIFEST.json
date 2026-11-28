@@ -1,0 +1,570 @@
+{
+ "kit": "AcademyResearch3DV1",
+ "source": "UX145b_AcademyResearch_PieceBoard_Magenta.png",
+ "board_size": [
+  1670,
+  941
+ ],
+ "pieces": [
+  {
+   "piece": "Pedestal_Node_Green",
+   "file": "pieces/Pedestal_Node_Green.png",
+   "source_rect_px": [
+    33,
+    20,
+    238,
+    217
+   ],
+   "size": [
+    205,
+    197
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Pedestal_Node_Blue",
+   "file": "pieces/Pedestal_Node_Blue.png",
+   "source_rect_px": [
+    267,
+    20,
+    470,
+    218
+   ],
+   "size": [
+    203,
+    198
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Pedestal_Node_Purple",
+   "file": "pieces/Pedestal_Node_Purple.png",
+   "source_rect_px": [
+    501,
+    19,
+    706,
+    216
+   ],
+   "size": [
+    205,
+    197
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Pedestal_Locked",
+   "file": "pieces/Pedestal_Locked.png",
+   "source_rect_px": [
+    738,
+    16,
+    943,
+    217
+   ],
+   "size": [
+    205,
+    201
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Pedestal_Active",
+   "file": "pieces/Pedestal_Active.png",
+   "source_rect_px": [
+    976,
+    5,
+    1192,
+    218
+   ],
+   "size": [
+    216,
+    213
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Rank_Socket_Empty",
+   "file": "pieces/Rank_Socket_Empty.png",
+   "source_rect_px": [
+    1255,
+    42,
+    1393,
+    186
+   ],
+   "size": [
+    138,
+    144
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Rank_Socket_Filled",
+   "file": "pieces/Rank_Socket_Filled.png",
+   "source_rect_px": [
+    1449,
+    42,
+    1585,
+    185
+   ],
+   "size": [
+    136,
+    143
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_Straight_Green",
+   "file": "pieces/Connector_Straight_Green.png",
+   "source_rect_px": [
+    41,
+    227,
+    298,
+    313
+   ],
+   "size": [
+    257,
+    86
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_Straight_Blue",
+   "file": "pieces/Connector_Straight_Blue.png",
+   "source_rect_px": [
+    337,
+    227,
+    587,
+    313
+   ],
+   "size": [
+    250,
+    86
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_Straight_Purple",
+   "file": "pieces/Connector_Straight_Purple.png",
+   "source_rect_px": [
+    620,
+    228,
+    865,
+    313
+   ],
+   "size": [
+    245,
+    85
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Hub_Book_Central",
+   "file": "pieces/Hub_Book_Central.png",
+   "source_rect_px": [
+    828,
+    209,
+    1226,
+    609
+   ],
+   "size": [
+    398,
+    400
+   ],
+   "kind": "cut",
+   "note": "central book hub; bottom spike tip trimmed at the green label bar"
+  },
+  {
+   "piece": "Detail_Panel_Frame",
+   "file": "pieces/Detail_Panel_Frame.png",
+   "source_rect_px": [
+    1237,
+    200,
+    1647,
+    729
+   ],
+   "size": [
+    410,
+    529
+   ],
+   "kind": "cut",
+   "note": "detail panel frame: the board paints it with a blue orb, a small title plate, a large text area, a divider and a blue button plate already inside (cannot be separated)"
+  },
+  {
+   "piece": "Connector_Curved_Green",
+   "file": "pieces/Connector_Curved_Green.png",
+   "source_rect_px": [
+    39,
+    310,
+    296,
+    416
+   ],
+   "size": [
+    257,
+    106
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_Curved_Blue",
+   "file": "pieces/Connector_Curved_Blue.png",
+   "source_rect_px": [
+    335,
+    311,
+    584,
+    416
+   ],
+   "size": [
+    249,
+    105
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_Curved_Purple",
+   "file": "pieces/Connector_Curved_Purple.png",
+   "source_rect_px": [
+    619,
+    311,
+    862,
+    414
+   ],
+   "size": [
+    243,
+    103
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_YBranch_Green",
+   "file": "pieces/Connector_YBranch_Green.png",
+   "source_rect_px": [
+    44,
+    415,
+    261,
+    588
+   ],
+   "size": [
+    217,
+    173
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_YBranch_Blue",
+   "file": "pieces/Connector_YBranch_Blue.png",
+   "source_rect_px": [
+    327,
+    415,
+    543,
+    588
+   ],
+   "size": [
+    216,
+    173
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Connector_YBranch_Purple",
+   "file": "pieces/Connector_YBranch_Purple.png",
+   "source_rect_px": [
+    602,
+    417,
+    801,
+    584
+   ],
+   "size": [
+    199,
+    167
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Slot_Plate_Empty",
+   "file": "pieces/Slot_Plate_Empty.png",
+   "source_rect_px": [
+    35,
+    604,
+    170,
+    758
+   ],
+   "size": [
+    135,
+    154
+   ],
+   "kind": "cut",
+   "note": "square slot plate"
+  },
+  {
+   "piece": "Slot_Plate_Books",
+   "file": "pieces/Slot_Plate_Books.png",
+   "source_rect_px": [
+    191,
+    604,
+    329,
+    758
+   ],
+   "size": [
+    138,
+    154
+   ],
+   "kind": "cut",
+   "note": "square slot plate"
+  },
+  {
+   "piece": "Slot_Plate_Crystal",
+   "file": "pieces/Slot_Plate_Crystal.png",
+   "source_rect_px": [
+    350,
+    604,
+    487,
+    758
+   ],
+   "size": [
+    137,
+    154
+   ],
+   "kind": "cut",
+   "note": "square slot plate"
+  },
+  {
+   "piece": "Slot_Plate_Locked",
+   "file": "pieces/Slot_Plate_Locked.png",
+   "source_rect_px": [
+    507,
+    604,
+    646,
+    758
+   ],
+   "size": [
+    139,
+    154
+   ],
+   "kind": "cut",
+   "note": "square slot plate"
+  },
+  {
+   "piece": "Slot_Plate_Active",
+   "file": "pieces/Slot_Plate_Active.png",
+   "source_rect_px": [
+    667,
+    604,
+    807,
+    757
+   ],
+   "size": [
+    140,
+    153
+   ],
+   "kind": "cut",
+   "note": "square slot plate"
+  },
+  {
+   "piece": "TreeLabel_Bar_Blue",
+   "file": "pieces/TreeLabel_Bar_Blue.png",
+   "source_rect_px": [
+    840,
+    659,
+    1204,
+    714
+   ],
+   "size": [
+    364,
+    55
+   ],
+   "kind": "cut",
+   "note": "tree label bar"
+  },
+  {
+   "piece": "TreeLabel_Bar_Purple",
+   "file": "pieces/TreeLabel_Bar_Purple.png",
+   "source_rect_px": [
+    840,
+    711,
+    1204,
+    766
+   ],
+   "size": [
+    364,
+    55
+   ],
+   "kind": "cut",
+   "note": "tree label bar"
+  },
+  {
+   "piece": "Plate_Wide_Start_SlotBar",
+   "file": "pieces/Plate_Wide_Start_SlotBar.png",
+   "source_rect_px": [
+    46,
+    770,
+    577,
+    931
+   ],
+   "size": [
+    531,
+    161
+   ],
+   "kind": "cut",
+   "note": "wide blue plate with ornamented tips: the START plate / wide slot bar (the board has only this one wide plate)"
+  },
+  {
+   "piece": "Armillary_Sphere",
+   "file": "pieces/Armillary_Sphere.png",
+   "source_rect_px": [
+    890,
+    777,
+    1018,
+    928
+   ],
+   "size": [
+    128,
+    151
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Star_Accent_Blue",
+   "file": "pieces/Star_Accent_Blue.png",
+   "source_rect_px": [
+    602,
+    787,
+    705,
+    910
+   ],
+   "size": [
+    103,
+    123
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Hourglass",
+   "file": "pieces/Hourglass.png",
+   "source_rect_px": [
+    734,
+    787,
+    850,
+    914
+   ],
+   "size": [
+    116,
+    127
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Star_Accent_Gold_Gem",
+   "file": "pieces/Star_Accent_Gold_Gem.png",
+   "source_rect_px": [
+    1053,
+    781,
+    1168,
+    917
+   ],
+   "size": [
+    115,
+    136
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Star_Accent_Gold_Small",
+   "file": "pieces/Star_Accent_Gold_Small.png",
+   "source_rect_px": [
+    1204,
+    795,
+    1275,
+    899
+   ],
+   "size": [
+    71,
+    104
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Laurel",
+   "file": "pieces/Laurel.png",
+   "source_rect_px": [
+    1312,
+    781,
+    1449,
+    923
+   ],
+   "size": [
+    137,
+    142
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "Brass_Knob",
+   "file": "pieces/Brass_Knob.png",
+   "source_rect_px": [
+    1485,
+    789,
+    1590,
+    895
+   ],
+   "size": [
+    105,
+    106
+   ],
+   "kind": "cut",
+   "note": ""
+  },
+  {
+   "piece": "TreeLabel_Bar_Green",
+   "file": "pieces/TreeLabel_Bar_Green.png",
+   "source_rect_px": [
+    838,
+    609,
+    1210,
+    660
+   ],
+   "size": [
+    372,
+    51
+   ],
+   "kind": "cut",
+   "note": "tree label bar (separated from the hub spike)"
+  },
+  {
+   "piece": "AcademyResearch_Backdrop_1920x1080",
+   "file": "pieces/AcademyResearch_Backdrop_1920x1080.png",
+   "source_rect_px": [
+    0,
+    0,
+    1670,
+    942
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "kind": "backdrop",
+   "note": "UX145b Backdrop_Only (1670x942) resized with Lanczos to 1920x1080 (x1.1497 horizontally, x1.1465 vertically), opaque"
+  }
+ ]
+}

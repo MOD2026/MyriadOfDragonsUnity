@@ -1,0 +1,14 @@
+{
+  "_note": "CR-490: the Lady on the Avatar screen in 3D. Clip names are the STATE names in the baked controller (set them to the clip names Mixamo gives); greetSeconds is the length of the greet used to return to Idle. handBone / staff* place the staff on the right hand at BAKE time (the staff's own 34 degree forward tilt is kept: the euler offset is applied on top of it, 0 = unchanged).",
+  "prefab": "Baked3D/Avatar/Lady_body_rigged",
+  "idleClip": "Idle",
+  "greetClip": "Greet",
+  "castClip": "Cast",
+  "greetSeconds": 3.0,
+  "handBone": "mixamorig:RightHand",
+  "staffLocalPos": { "x": 0.0, "y": 0.106, "z": 0.0 },
+  "staffLocalEuler": { "x": 0.0, "y": 0.0, "z": 0.0 },
+  "staffScale": 1.17,
+  "fov": 22.0,
+  "height": 1.8
+}

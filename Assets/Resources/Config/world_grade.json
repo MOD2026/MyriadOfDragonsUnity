@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "saturation": 1.04,
+  "contrast": 1.03,
+  "tint": { "r": 0.96, "g": 0.98, "b": 0.92, "a": 1.0 }
+}

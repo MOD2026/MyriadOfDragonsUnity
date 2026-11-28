@@ -1,0 +1,65 @@
+{
+ "_note": "CR-392: per-building anchors in the building's LOCAL space, in metres at the pilot scale, origin = centre of the footprint at ground level, +y up, the model's own yaw already applied. When the rebuilt models arrive only these numbers change. kind: banners (cloth planes), torches (flame + flicker light + embers), smoke (particle chimneys/forges), figures (billboards from the walker sheets: sheet = soldier|villager|worker|drill, dx/dz = patrol travel, 0 = stands).",
+   "fractions": [
+    { "id": "Academy", "torches": [ { "u": 0.18, "v": 0.2 }, { "u": 0.82, "v": 0.2 } ], "windows": [ { "u": 0.4, "v": 0.55 }, { "u": 0.6, "v": 0.55 } ] },
+    { "id": "Storage", "torches": [ { "u": 0.15, "v": 0.2 }, { "u": 0.85, "v": 0.2 } ] },
+    { "id": "TrainingGrounds", "banners": [ { "u": 0.92, "v": 0.95 } ], "torches": [ { "u": 0.1, "v": 0.2 }, { "u": 0.9, "v": 0.2 } ], "smoke": [ { "u": 0.5, "v": 0.92 } ] },
+    { "id": "Quarry", "smoke": [ { "u": 0.5, "v": 0.8 } ] }
+  ],
+  "buildings": [
+  {
+   "id": "Castle",
+   "banners": [ { "x": -2.4, "y": 6.6, "z": -2.2 }, { "x": 2.4, "y": 6.6, "z": -2.2 }, { "x": 0.0, "y": 4.2, "z": -3.0 } ],
+   "torches": [ { "x": -1.6, "y": 1.6, "z": -3.4 }, { "x": 1.6, "y": 1.6, "z": -3.4 } ],
+   "smoke": [ ],
+   "figures": [
+    { "x": -2.0, "y": 0.0, "z": -4.4, "sheet": "villager", "dx": 3.0, "dz": 0.0 },
+    { "x": 1.0, "y": 0.0, "z": -5.0, "sheet": "villager", "dx": -2.5, "dz": 0.4 },
+    { "x": 0.0, "y": 0.0, "z": -3.6, "sheet": "soldier", "dx": 0.0, "dz": 0.0 },
+    { "x": 3.2, "y": 0.0, "z": -3.8, "sheet": "villager", "dx": 0.0, "dz": 2.0 }
+   ]
+  },
+  {
+   "id": "Barracks",
+   "banners": [ { "x": -2.2, "y": 4.8, "z": -2.0 }, { "x": 2.2, "y": 4.8, "z": -2.0 } ],
+   "torches": [ { "x": -1.4, "y": 1.5, "z": -3.0 }, { "x": 1.4, "y": 1.5, "z": -3.0 } ],
+   "smoke": [ { "x": 1.0, "y": 6.6, "z": 0.0 } ],
+   "figures": [
+    { "x": -2.4, "y": 0.0, "z": -4.0, "sheet": "drill", "dx": 0.0, "dz": 0.0 },
+    { "x": -1.2, "y": 0.0, "z": -4.2, "sheet": "drill", "dx": 0.0, "dz": 0.0 },
+    { "x": 0.0, "y": 0.0, "z": -4.0, "sheet": "drill", "dx": 0.0, "dz": 0.0 },
+    { "x": 1.2, "y": 0.0, "z": -4.2, "sheet": "drill", "dx": 0.0, "dz": 0.0 },
+    { "x": 2.4, "y": 0.0, "z": -4.0, "sheet": "drill", "dx": 0.0, "dz": 0.0 },
+    { "x": 3.4, "y": 0.0, "z": -2.0, "sheet": "soldier", "dx": 0.0, "dz": 3.0 }
+   ]
+  },
+  {
+   "id": "Gate",
+   "banners": [ { "x": -2.0, "y": 5.4, "z": -1.4 }, { "x": 2.0, "y": 5.4, "z": -1.4 } ],
+   "torches": [ { "x": -1.3, "y": 1.7, "z": -2.0 }, { "x": 1.3, "y": 1.7, "z": -2.0 } ],
+   "smoke": [ ],
+   "figures": [
+    { "x": -1.1, "y": 0.0, "z": -2.6, "sheet": "soldier", "dx": 0.0, "dz": 0.0 },
+    { "x": 1.1, "y": 0.0, "z": -2.6, "sheet": "soldier", "dx": 0.0, "dz": 0.0 }
+   ]
+  },
+  { "id": "Castle_Lit",
+   "banners": [ { "x": 0.3, "y": 9.0, "z": -0.2 }, { "x": -0.6, "y": 8.0, "z": -0.2 }, { "x": 2.6, "y": 4.6, "z": -0.2 } ],
+   "torches": [ { "x": 1.35, "y": 2.1, "z": -0.3 }, { "x": 2.5, "y": 2.4, "z": -0.3 } ],
+   "smoke": [ ],
+   "figures": [ { "x": 1.0, "y": 0.0, "z": -1.6, "sheet": "soldier", "dx": 0.0, "dz": 0.0 }, { "x": 2.6, "y": 0.0, "z": -1.9, "sheet": "villager", "dx": 2.0, "dz": 0.0 }, { "x": -2.0, "y": 0.0, "z": -1.7, "sheet": "villager", "dx": -2.0, "dz": 0.0 }, { "x": 0.0, "y": 0.0, "z": -2.2, "sheet": "soldier", "dx": 0.0, "dz": 0.0 } ]
+  },
+  { "id": "Barracks_Lit",
+   "banners": [ { "x": 1.2, "y": 5.8, "z": -0.2 }, { "x": -3.9, "y": 4.6, "z": -0.2 } ],
+   "torches": [ { "x": 1.9, "y": 2.0, "z": -0.3 }, { "x": 3.6, "y": 2.7, "z": -0.3 } ],
+   "smoke": [ { "x": -1.6, "y": 5.9, "z": -0.2 } ],
+   "figures": [ { "x": -2.4, "y": 0.0, "z": -1.5, "sheet": "drill", "dx": 0.0, "dz": 0.0 }, { "x": -1.2, "y": 0.0, "z": -1.7, "sheet": "drill", "dx": 0.0, "dz": 0.0 }, { "x": 0.0, "y": 0.0, "z": -1.5, "sheet": "drill", "dx": 0.0, "dz": 0.0 }, { "x": 1.2, "y": 0.0, "z": -1.7, "sheet": "drill", "dx": 0.0, "dz": 0.0 }, { "x": 2.4, "y": 0.0, "z": -1.5, "sheet": "drill", "dx": 0.0, "dz": 0.0 }, { "x": 3.4, "y": 0.0, "z": -2.0, "sheet": "soldier", "dx": 0.0, "dz": 2.0 } ]
+  },
+  { "id": "Gate_Lit",
+   "banners": [ { "x": 1.6, "y": 6.9, "z": -0.2 }, { "x": -1.7, "y": 6.3, "z": -0.2 } ],
+   "torches": [ { "x": -0.9, "y": 3.9, "z": -0.3 }, { "x": 1.75, "y": 4.5, "z": -0.3 } ],
+   "smoke": [ ],
+   "figures": [ { "x": -1.2, "y": 0.0, "z": -1.8, "sheet": "soldier", "dx": 0.0, "dz": 0.0 }, { "x": 1.2, "y": 0.0, "z": -1.8, "sheet": "soldier", "dx": 0.0, "dz": 0.0 } ]
+  }
+ ]
+}

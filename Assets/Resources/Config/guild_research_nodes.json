@@ -1,0 +1,7 @@
+{
+  "nodes": [
+    { "id": "COOP-01", "branch": "COOP", "citadelLevelGate": 1, "prerequisite": "", "contributionCostPerRank": 25, "rankCap": 5, "effectType": "HelpCapacity", "effectValuePerRank": 1, "sandboxVisible": true },
+    { "id": "COOP-02", "branch": "COOP", "citadelLevelGate": 1, "prerequisite": "COOP-01", "contributionCostPerRank": 25, "rankCap": 5, "effectType": "ConstructionDurationMultiplier", "effectValuePerRank": -1, "sandboxVisible": true },
+    { "id": "DEV-01", "branch": "DEV", "citadelLevelGate": 5, "prerequisite": "", "contributionCostPerRank": 25, "rankCap": 5, "effectType": "ResearchDurationMultiplier", "effectValuePerRank": -1, "sandboxVisible": true }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+ "_note": "CR-1283 / P1351 / P1369: building close-up FX placements. building + tier -> anchors {type banner|torch|smoke|forge|sparks, x, y in the piece's own 1024 x 1024 space (origin TOP-LEFT), size = effect height in that space, phase seconds}. The tier key is NOT in this file: it comes from code (CastleStages.StageOf for the castle S1..S5, bands from castle_stages.json; EmpireBaseMap.TierOf for the rest T1..T3), the same path as the Empire scene; a building with fewer tiers uses the nearest lower placement. Castle S1..S5 are placed by eye on CU's imported 1024 pieces (CR-1431); the Castle's T1..T3 entries are placeholders for the legacy art, used only when a stage piece is missing. Every other building was placed by eye on its new 1024 piece (grid overlay, about +-20 px). Empty tiers (Gate T1, Quarry T2, Storage T1/T2, Academy T2/T3, Tree of Knowledge) have nothing that suits an effect: no cloth, flame or chimney in the art. Storage has no chimney (the order's smoke there is not placed).",
+ "placements": [
+  {
+   "building": "Castle",
+   "tier": "T1",
+   "placeholder": true,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 317,
+     "y": 788,
+     "size": 96,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 532,
+     "y": 835,
+     "size": 96,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 614,
+     "y": 783,
+     "size": 96,
+     "phase": 0.62
+    },
+    {
+     "type": "smoke",
+     "x": 543,
+     "y": 532,
+     "size": 220,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 481,
+     "y": 225,
+     "size": 97,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 251,
+     "y": 655,
+     "size": 272,
+     "phase": 1.55
+    },
+    {
+     "type": "banner",
+     "x": 560,
+     "y": 655,
+     "size": 272,
+     "phase": 1.86
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "T2",
+   "placeholder": true,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 600,
+     "y": 753,
+     "size": 96,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 744,
+     "y": 763,
+     "size": 96,
+     "phase": 0.31
+    },
+    {
+     "type": "smoke",
+     "x": 451,
+     "y": 440,
+     "size": 220,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 568,
+     "y": 220,
+     "size": 370,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 466,
+     "y": 686,
+     "size": 195,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 604,
+     "y": 666,
+     "size": 195,
+     "phase": 1.55
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "T3",
+   "placeholder": true,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 512,
+     "y": 686,
+     "size": 96,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 266,
+     "y": 635,
+     "size": 96,
+     "phase": 0.31
+    },
+    {
+     "type": "smoke",
+     "x": 512,
+     "y": 471,
+     "size": 220,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 451,
+     "y": 164,
+     "size": 97,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 292,
+     "y": 307,
+     "size": 80,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 681,
+     "y": 394,
+     "size": 97,
+     "phase": 1.55
+    },
+    {
+     "type": "banner",
+     "x": 404,
+     "y": 645,
+     "size": 272,
+     "phase": 1.86
+    },
+    {
+     "type": "banner",
+     "x": 614,
+     "y": 609,
+     "size": 253,
+     "phase": 2.17
+    },
+    {
+     "type": "banner",
+     "x": 123,
+     "y": 640,
+     "size": 175,
+     "phase": 2.48
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "S1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 442,
+     "y": 812,
+     "size": 90,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 355,
+     "y": 913,
+     "size": 90,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 517,
+     "y": 913,
+     "size": 90,
+     "phase": 0.62
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "S2",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 365,
+     "y": 603,
+     "size": 130,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 293,
+     "y": 892,
+     "size": 90,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 450,
+     "y": 883,
+     "size": 90,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 73,
+     "y": 817,
+     "size": 90,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 540,
+     "y": 828,
+     "size": 90,
+     "phase": 1.24
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "S3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 362,
+     "y": 517,
+     "size": 140,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 305,
+     "y": 872,
+     "size": 90,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 483,
+     "y": 855,
+     "size": 90,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 62,
+     "y": 745,
+     "size": 90,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 307,
+     "y": 770,
+     "size": 90,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 487,
+     "y": 758,
+     "size": 90,
+     "phase": 1.55
+    },
+    {
+     "type": "banner",
+     "x": 567,
+     "y": 745,
+     "size": 90,
+     "phase": 1.86
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "S4",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 500,
+     "y": 347,
+     "size": 150,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 578,
+     "y": 850,
+     "size": 90,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 733,
+     "y": 833,
+     "size": 90,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 578,
+     "y": 747,
+     "size": 100,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 733,
+     "y": 728,
+     "size": 100,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 856,
+     "y": 722,
+     "size": 100,
+     "phase": 1.55
+    },
+    {
+     "type": "banner",
+     "x": 300,
+     "y": 802,
+     "size": 100,
+     "phase": 1.86
+    },
+    {
+     "type": "banner",
+     "x": 117,
+     "y": 756,
+     "size": 100,
+     "phase": 2.17
+    }
+   ]
+  },
+  {
+   "building": "Castle",
+   "tier": "S5",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 573,
+     "y": 222,
+     "size": 150,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 493,
+     "y": 742,
+     "size": 110,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 760,
+     "y": 711,
+     "size": 110,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 160,
+     "y": 667,
+     "size": 110,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 860,
+     "y": 656,
+     "size": 110,
+     "phase": 1.24
+    }
+   ]
+  },
+  {
+   "building": "Barracks",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 342,
+     "y": 353,
+     "size": 100,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 612,
+     "y": 653,
+     "size": 100,
+     "phase": 0.31
+    }
+   ]
+  },
+  {
+   "building": "Barracks",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 435,
+     "y": 387,
+     "size": 110,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 643,
+     "y": 358,
+     "size": 110,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 655,
+     "y": 642,
+     "size": 110,
+     "phase": 0.62
+    }
+   ]
+  },
+  {
+   "building": "Barracks",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 175,
+     "y": 342,
+     "size": 130,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 750,
+     "y": 250,
+     "size": 130,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 403,
+     "y": 358,
+     "size": 110,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 412,
+     "y": 658,
+     "size": 120,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 642,
+     "y": 638,
+     "size": 120,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 870,
+     "y": 658,
+     "size": 120,
+     "phase": 1.55
+    }
+   ]
+  },
+  {
+   "building": "Gate",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "Gate",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 405,
+     "y": 392,
+     "size": 130,
+     "phase": 0.0
+    }
+   ]
+  },
+  {
+   "building": "Gate",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 320,
+     "y": 683,
+     "size": 90,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 592,
+     "y": 708,
+     "size": 90,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 162,
+     "y": 342,
+     "size": 150,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 337,
+     "y": 397,
+     "size": 120,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 470,
+     "y": 397,
+     "size": 120,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 603,
+     "y": 450,
+     "size": 120,
+     "phase": 1.55
+    },
+    {
+     "type": "banner",
+     "x": 728,
+     "y": 425,
+     "size": 140,
+     "phase": 1.86
+    }
+   ]
+  },
+  {
+   "building": "Quarry",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "smoke",
+     "x": 338,
+     "y": 392,
+     "size": 200,
+     "phase": 0.0
+    }
+   ]
+  },
+  {
+   "building": "Quarry",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "Quarry",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "forge",
+     "x": 492,
+     "y": 753,
+     "size": 220,
+     "phase": 0.0
+    },
+    {
+     "type": "sparks",
+     "x": 492,
+     "y": 742,
+     "size": 260,
+     "phase": 0.31
+    }
+   ]
+  },
+  {
+   "building": "Embassy",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "smoke",
+     "x": 333,
+     "y": 392,
+     "size": 200,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 205,
+     "y": 777,
+     "size": 70,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 397,
+     "y": 880,
+     "size": 70,
+     "phase": 0.62
+    }
+   ]
+  },
+  {
+   "building": "Embassy",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 115,
+     "y": 375,
+     "size": 150,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 727,
+     "y": 392,
+     "size": 150,
+     "phase": 0.31
+    }
+   ]
+  },
+  {
+   "building": "Embassy",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 107,
+     "y": 358,
+     "size": 150,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 320,
+     "y": 167,
+     "size": 150,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 837,
+     "y": 375,
+     "size": 150,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 912,
+     "y": 350,
+     "size": 150,
+     "phase": 0.93
+    }
+   ]
+  },
+  {
+   "building": "Storage",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "Storage",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "Storage",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 465,
+     "y": 733,
+     "size": 90,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 867,
+     "y": 683,
+     "size": 90,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 428,
+     "y": 475,
+     "size": 120,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 845,
+     "y": 417,
+     "size": 120,
+     "phase": 0.93
+    }
+   ]
+  },
+  {
+   "building": "Academy",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 530,
+     "y": 825,
+     "size": 70,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 683,
+     "y": 820,
+     "size": 70,
+     "phase": 0.31
+    }
+   ]
+  },
+  {
+   "building": "Academy",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "Academy",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "TrainingGrounds",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 233,
+     "y": 350,
+     "size": 110,
+     "phase": 0.0
+    }
+   ]
+  },
+  {
+   "building": "TrainingGrounds",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 452,
+     "y": 153,
+     "size": 120,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 202,
+     "y": 220,
+     "size": 120,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 68,
+     "y": 392,
+     "size": 110,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 310,
+     "y": 308,
+     "size": 110,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 218,
+     "y": 758,
+     "size": 110,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 452,
+     "y": 817,
+     "size": 110,
+     "phase": 1.55
+    }
+   ]
+  },
+  {
+   "building": "TrainingGrounds",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "banner",
+     "x": 437,
+     "y": 250,
+     "size": 130,
+     "phase": 0.0
+    },
+    {
+     "type": "banner",
+     "x": 603,
+     "y": 250,
+     "size": 130,
+     "phase": 0.31
+    },
+    {
+     "type": "banner",
+     "x": 262,
+     "y": 617,
+     "size": 150,
+     "phase": 0.62
+    },
+    {
+     "type": "banner",
+     "x": 770,
+     "y": 617,
+     "size": 150,
+     "phase": 0.93
+    }
+   ]
+  },
+  {
+   "building": "Prison",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 245,
+     "y": 717,
+     "size": 80,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 450,
+     "y": 783,
+     "size": 80,
+     "phase": 0.31
+    }
+   ]
+  },
+  {
+   "building": "Prison",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 207,
+     "y": 697,
+     "size": 80,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 432,
+     "y": 775,
+     "size": 80,
+     "phase": 0.31
+    }
+   ]
+  },
+  {
+   "building": "Prison",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": [
+    {
+     "type": "torch",
+     "x": 237,
+     "y": 692,
+     "size": 80,
+     "phase": 0.0
+    },
+    {
+     "type": "torch",
+     "x": 467,
+     "y": 758,
+     "size": 80,
+     "phase": 0.31
+    },
+    {
+     "type": "torch",
+     "x": 245,
+     "y": 125,
+     "size": 90,
+     "phase": 0.62
+    },
+    {
+     "type": "torch",
+     "x": 837,
+     "y": 125,
+     "size": 90,
+     "phase": 0.93
+    },
+    {
+     "type": "banner",
+     "x": 195,
+     "y": 267,
+     "size": 120,
+     "phase": 1.24
+    },
+    {
+     "type": "banner",
+     "x": 883,
+     "y": 283,
+     "size": 120,
+     "phase": 1.55
+    }
+   ]
+  },
+  {
+   "building": "TreeOfKnowledge",
+   "tier": "T1",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "TreeOfKnowledge",
+   "tier": "T2",
+   "placeholder": false,
+   "fx": []
+  },
+  {
+   "building": "TreeOfKnowledge",
+   "tier": "T3",
+   "placeholder": false,
+   "fx": []
+  }
+ ]
+}

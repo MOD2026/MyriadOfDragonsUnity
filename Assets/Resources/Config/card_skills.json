@@ -1,0 +1,579 @@
+{
+ "_note": "CR-1700/1702/1705/1711/1716/1718/1721: the card skill catalog behind the card_skills flag. EVERY number lives here so BS can rescale without a code change: the per-archetype scalar by skill level 1-5, each card's archetype and rarity, skillLevelMilestones (BS final draft v1: the card level needed for skill level 1/2/3/4/5 per rarity band; skill 1's level is the unlock, below it the skill is locked, and the card level caps the skill level) and skillLevelUpgradeCost (FINAL beta prices, VS-confirmed v6: GOLD ONLY, 1->2 200; 2->3 400; 3->4 600; 4->5 800; no duplicates, no Skill Tomes, no Gems). Cards have no per-card unlock level: it comes from the rarity band. Card levels run to 100. With the flag off the four named abilities keep their old fixed magnitude 1 and nothing else changes. The ENEMY side is never gated: always unlocked, at skill level = its chapter (1-3).",
+ "skillLevelUpgradeCost": [
+  {
+   "toLevel": 2,
+   "gold": 200
+  },
+  {
+   "toLevel": 3,
+   "gold": 400
+  },
+  {
+   "toLevel": 4,
+   "gold": 600
+  },
+  {
+   "toLevel": 5,
+   "gold": 800
+  }
+ ],
+ "archetypes": [
+  {
+   "id": "HexSparkDamage",
+   "unit": "damage dealt to an opposing unit on the first clash",
+   "magnitudes": [
+    1,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ShieldDiscipline",
+   "unit": "damage reduction on the first hit taken",
+   "magnitudes": [
+    1,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "BattleMend",
+   "unit": "HP healed after the first clash",
+   "magnitudes": [
+    1,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "StrategistDraw",
+   "unit": "cards drawn when played",
+   "magnitudes": [
+    1,
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "PerfectBackDraw",
+   "unit": "cards drawn when played in the Back lane",
+   "magnitudes": [
+    1,
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "AshRebirth",
+   "unit": "HP retained instead of defeat, once",
+   "magnitudes": [
+    1,
+    1,
+    2,
+    2,
+    3
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "warrior",
+   "archetype": "HexSparkDamage",
+   "rarity": 3
+  },
+  {
+   "id": "archer_dragon",
+   "archetype": "HexSparkDamage",
+   "rarity": 5
+  },
+  {
+   "id": "cyclops",
+   "archetype": "ShieldDiscipline",
+   "rarity": 4
+  },
+  {
+   "id": "dragonqueen",
+   "archetype": "StrategistDraw",
+   "rarity": 7
+  },
+  {
+   "id": "medusa",
+   "archetype": "ShieldDiscipline",
+   "rarity": 5
+  },
+  {
+   "id": "minotaur",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "pandora",
+   "archetype": "BattleMend",
+   "rarity": 4
+  },
+  {
+   "id": "phoenix",
+   "archetype": "AshRebirth",
+   "rarity": 6
+  },
+  {
+   "id": "arcanemage",
+   "archetype": "StrategistDraw",
+   "rarity": 5
+  },
+  {
+   "id": "archangel",
+   "archetype": "HexSparkDamage",
+   "rarity": 7
+  },
+  {
+   "id": "archer_elf",
+   "archetype": "HexSparkDamage",
+   "rarity": 3
+  },
+  {
+   "id": "bunny",
+   "archetype": "PerfectBackDraw",
+   "rarity": 2
+  },
+  {
+   "id": "butterflyqueen",
+   "archetype": "BattleMend",
+   "rarity": 5
+  },
+  {
+   "id": "drain",
+   "archetype": "ShieldDiscipline",
+   "rarity": 4
+  },
+  {
+   "id": "elfangel",
+   "archetype": "PerfectBackDraw",
+   "rarity": 6
+  },
+  {
+   "id": "forest",
+   "archetype": "BattleMend",
+   "rarity": 3
+  },
+  {
+   "id": "fox",
+   "archetype": "HexSparkDamage",
+   "rarity": 3
+  },
+  {
+   "id": "ladyinlake",
+   "archetype": "ShieldDiscipline",
+   "rarity": 4
+  },
+  {
+   "id": "reign",
+   "archetype": "HexSparkDamage",
+   "rarity": 6
+  },
+  {
+   "id": "titan_chief",
+   "archetype": "StrategistDraw",
+   "rarity": 7
+  },
+  {
+   "id": "dragon_rider",
+   "archetype": "PerfectBackDraw",
+   "rarity": 7
+  },
+  {
+   "id": "dragon",
+   "archetype": "PerfectBackDraw",
+   "rarity": 7
+  },
+  {
+   "id": "guardian",
+   "archetype": "ShieldDiscipline",
+   "rarity": 6
+  },
+  {
+   "id": "leah",
+   "archetype": "HexSparkDamage",
+   "rarity": 6
+  },
+  {
+   "id": "princess",
+   "archetype": "StrategistDraw",
+   "rarity": 6
+  },
+  {
+   "id": "haroth",
+   "archetype": "HexSparkDamage",
+   "rarity": 5
+  },
+  {
+   "id": "berserker",
+   "archetype": "HexSparkDamage",
+   "rarity": 5
+  },
+  {
+   "id": "persian_immortal",
+   "archetype": "ShieldDiscipline",
+   "rarity": 5
+  },
+  {
+   "id": "dragon_tamer",
+   "archetype": "StrategistDraw",
+   "rarity": 5
+  },
+  {
+   "id": "necromancer",
+   "archetype": "StrategistDraw",
+   "rarity": 5
+  },
+  {
+   "id": "sea_serpent",
+   "archetype": "ShieldDiscipline",
+   "rarity": 5
+  },
+  {
+   "id": "dragonling",
+   "archetype": "PerfectBackDraw",
+   "rarity": 5
+  },
+  {
+   "id": "frost_enchantress",
+   "archetype": "BattleMend",
+   "rarity": 5
+  },
+  {
+   "id": "shaman",
+   "archetype": "BattleMend",
+   "rarity": 4
+  },
+  {
+   "id": "griffin",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "druid",
+   "archetype": "BattleMend",
+   "rarity": 4
+  },
+  {
+   "id": "witch",
+   "archetype": "StrategistDraw",
+   "rarity": 4
+  },
+  {
+   "id": "headhunter",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "persian_assassin",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "protector",
+   "archetype": "ShieldDiscipline",
+   "rarity": 4
+  },
+  {
+   "id": "centaur",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "goblin_shaman",
+   "archetype": "BattleMend",
+   "rarity": 3
+  },
+  {
+   "id": "ogre",
+   "archetype": "ShieldDiscipline",
+   "rarity": 3
+  },
+  {
+   "id": "cleric",
+   "archetype": "BattleMend",
+   "rarity": 3
+  },
+  {
+   "id": "screaming_knight",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "fire_mage",
+   "archetype": "BattleMend",
+   "rarity": 5
+  },
+  {
+   "id": "wolf_king",
+   "archetype": "HexSparkDamage",
+   "rarity": 6
+  },
+  {
+   "id": "glowing_sword_warrior",
+   "archetype": "HexSparkDamage",
+   "rarity": 5
+  },
+  {
+   "id": "barbarian",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "goblin_witch",
+   "archetype": "BattleMend",
+   "rarity": 3
+  },
+  {
+   "id": "titan_axe",
+   "archetype": "ShieldDiscipline",
+   "rarity": 6
+  },
+  {
+   "id": "ancient_dragon",
+   "archetype": "ShieldDiscipline",
+   "rarity": 7
+  },
+  {
+   "id": "forest_fairy",
+   "archetype": "BattleMend",
+   "rarity": 4
+  },
+  {
+   "id": "owl_keeper",
+   "archetype": "BattleMend",
+   "rarity": 3
+  },
+  {
+   "id": "castle_lady",
+   "archetype": "ShieldDiscipline",
+   "rarity": 4
+  },
+  {
+   "id": "dragon_helm_warrior",
+   "archetype": "HexSparkDamage",
+   "rarity": 5
+  },
+  {
+   "id": "crimson_sorceress",
+   "archetype": "BattleMend",
+   "rarity": 4
+  },
+  {
+   "id": "dark_elf_witch",
+   "archetype": "BattleMend",
+   "rarity": 4
+  },
+  {
+   "id": "cult_devotee",
+   "archetype": "StrategistDraw",
+   "rarity": 5
+  },
+  {
+   "id": "pirate_captain",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "fire_golem",
+   "archetype": "ShieldDiscipline",
+   "rarity": 6
+  },
+  {
+   "id": "hooded_rogue",
+   "archetype": "HexSparkDamage",
+   "rarity": 4
+  },
+  {
+   "id": "conquistador",
+   "archetype": "ShieldDiscipline",
+   "rarity": 3
+  },
+  {
+   "id": "elf_wanderer",
+   "archetype": "StrategistDraw",
+   "rarity": 3
+  },
+  {
+   "id": "abyssal_horror",
+   "archetype": "ShieldDiscipline",
+   "rarity": 7
+  },
+  {
+   "id": "butcher",
+   "archetype": "HexSparkDamage",
+   "rarity": 1
+  },
+  {
+   "id": "goblin_caster",
+   "archetype": "HexSparkDamage",
+   "rarity": 2
+  },
+  {
+   "id": "iron_dragon",
+   "archetype": "ShieldDiscipline",
+   "rarity": 3
+  },
+  {
+   "id": "persian_princess",
+   "archetype": "StrategistDraw",
+   "rarity": 3
+  },
+  {
+   "id": "werewolf",
+   "archetype": "HexSparkDamage",
+   "rarity": 2
+  },
+  {
+   "id": "undead_pirate",
+   "archetype": "HexSparkDamage",
+   "rarity": 2
+  },
+  {
+   "id": "succubus",
+   "archetype": "StrategistDraw",
+   "rarity": 3
+  },
+  {
+   "id": "novice_knight",
+   "archetype": "ShieldDiscipline",
+   "rarity": 2
+  },
+  {
+   "id": "wood_wizard",
+   "archetype": "BattleMend",
+   "rarity": 2
+  },
+  {
+   "id": "cursed_soldier",
+   "archetype": "HexSparkDamage",
+   "rarity": 1
+  },
+  {
+   "id": "mountain_harpy",
+   "archetype": "HexSparkDamage",
+   "rarity": 1
+  },
+  {
+   "id": "snake_archer",
+   "archetype": "HexSparkDamage",
+   "rarity": 1
+  },
+  {
+   "id": "elven_high_lord",
+   "archetype": "StrategistDraw",
+   "rarity": 3
+  },
+  {
+   "id": "fire_worm",
+   "archetype": "HexSparkDamage",
+   "rarity": 2
+  },
+  {
+   "id": "corrupted_warrior",
+   "archetype": "HexSparkDamage",
+   "rarity": 1
+  },
+  {
+   "id": "giant_worms",
+   "archetype": "ShieldDiscipline",
+   "rarity": 1
+  },
+  {
+   "id": "tribal_warrior",
+   "archetype": "HexSparkDamage",
+   "rarity": 1
+  },
+  {
+   "id": "undead_soldier",
+   "archetype": "ShieldDiscipline",
+   "rarity": 1
+  },
+  {
+   "id": "zombified_captain",
+   "archetype": "ShieldDiscipline",
+   "rarity": 2
+  },
+  {
+   "id": "eastern_sorcerer",
+   "archetype": "BattleMend",
+   "rarity": 2
+  }
+ ],
+ "skillLevelMilestones": [
+  {
+   "rarities": [
+    1,
+    2
+   ],
+   "cardLevels": [
+    2,
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "rarities": [
+    3,
+    4
+   ],
+   "cardLevels": [
+    3,
+    4,
+    6,
+    8,
+    12
+   ]
+  },
+  {
+   "rarities": [
+    5,
+    6
+   ],
+   "cardLevels": [
+    4,
+    6,
+    8,
+    10,
+    15
+   ]
+  },
+  {
+   "rarities": [
+    7
+   ],
+   "cardLevels": [
+    5,
+    8,
+    10,
+    12,
+    18
+   ]
+  }
+ ]
+  ,
+  "_skillsV2_note": "CR-1988 (P1991 S1), BS P1927 totals per battle for skill level 1 to 5; perActivation = total / activations. Used only with the card_skills flag on.",
+  "skillsV2": [
+    { "id": "HexSparkDamage", "activations": 3, "totals": [6, 9, 12, 18, 24], "trigger": "a clash after the first where the card is alive and an opposing unit lives in its lane; 3 activations on different clashes" },
+    { "id": "BattleMend", "activations": 3, "totals": [6, 9, 12, 18, 24], "trigger": "heals the most wounded ally in the lane after a clash in which a friendly unit of the lane was damaged" },
+    { "id": "ShieldDiscipline", "activations": 2, "totals": [2, 4, 6, 8, 10], "trigger": "reduces an incoming hit; per activation 1 to 5" },
+    { "id": "AshRebirth", "activations": 4, "totals": [4, 8, 12, 16, 24], "trigger": "RECURRING HEAL: own HP below 50 percent at clash start, once per clash, restores the per-activation amount (replaces survive-lethal)" },
+    { "id": "StrategistDraw", "activations": 2, "totals": [2, 4, 6, 8, 10], "trigger": "Resource +1 to +5 at each of the two open reinforcement windows (clashes 4 and 8; BS P2073), never above the Resource cap" },
+    { "id": "PerfectBackDraw", "activations": 12, "totals": [12, 24, 36, 48, 60], "trigger": "Energy +1 to +5 per clash while a Back-lane card with the skill lives, at most 12 clashes, never above Energy 100" }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+ "kit": "ActivitiesHub3DV1",
+ "source": "UX166_ActivitiesHub_PieceBoard_Magenta_3D.png",
+ "naming": "role class + row-major index; wells are the largest flat dark areas, ordered by size",
+ "pieces": [
+  {
+   "piece": "Frame_Panel",
+   "file": "pieces/Frame_Panel.png",
+   "source_rect_px": [
+    30,
+    5,
+    601,
+    500
+   ],
+   "size": [
+    571,
+    495
+   ],
+   "oldName": "Panel_01",
+   "pocket_transparent": true
+  },
+  {
+   "piece": "Strip_Tabs3",
+   "file": "pieces/Strip_Tabs3.png",
+   "source_rect_px": [
+    632,
+    18,
+    1290,
+    116
+   ],
+   "size": [
+    658,
+    98
+   ],
+   "oldName": "Bar_01",
+   "slots": [
+    [
+     0.0274,
+     0.3776,
+     0.3176,
+     0.8673
+    ],
+    [
+     0.3571,
+     0.3367,
+     0.6459,
+     0.8673
+    ],
+    [
+     0.6809,
+     0.3367,
+     0.9711,
+     0.8673
+    ]
+   ]
+  },
+  {
+   "piece": "Tab_Disabled",
+   "file": "pieces/Tab_Disabled.png",
+   "source_rect_px": [
+    1281,
+    18,
+    1510,
+    117
+   ],
+   "size": [
+    229,
+    99
+   ],
+   "oldName": "Plate_01"
+  },
+  {
+   "piece": "Card_Available",
+   "file": "pieces/Card_Available.png",
+   "source_rect_px": [
+    1086,
+    126,
+    1509,
+    332
+   ],
+   "size": [
+    423,
+    206
+   ],
+   "oldName": "Plate_02"
+  },
+  {
+   "piece": "Row_Selected",
+   "file": "pieces/Row_Selected.png",
+   "source_rect_px": [
+    634,
+    130,
+    1068,
+    218
+   ],
+   "size": [
+    434,
+    88
+   ],
+   "oldName": "Bar_02"
+  },
+  {
+   "piece": "Row_Normal_1",
+   "file": "pieces/Row_Normal_1.png",
+   "source_rect_px": [
+    634,
+    216,
+    1066,
+    305
+   ],
+   "size": [
+    432,
+    89
+   ],
+   "oldName": "Row_01"
+  },
+  {
+   "piece": "Row_Normal_2",
+   "file": "pieces/Row_Normal_2.png",
+   "source_rect_px": [
+    634,
+    303,
+    1066,
+    392
+   ],
+   "size": [
+    432,
+    89
+   ],
+   "oldName": "Row_02"
+  },
+  {
+   "piece": "Card_Locked",
+   "file": "pieces/Card_Locked.png",
+   "source_rect_px": [
+    1086,
+    325,
+    1508,
+    525
+   ],
+   "size": [
+    422,
+    200
+   ],
+   "oldName": "Plate_03"
+  },
+  {
+   "piece": "Row_Disabled",
+   "file": "pieces/Row_Disabled.png",
+   "source_rect_px": [
+    634,
+    390,
+    1066,
+    478
+   ],
+   "size": [
+    432,
+    88
+   ],
+   "oldName": "Bar_03"
+  },
+  {
+   "piece": "Button_Primary_Normal",
+   "file": "pieces/Button_Primary_Normal.png",
+   "source_rect_px": [
+    30,
+    512,
+    243,
+    586
+   ],
+   "size": [
+    213,
+    74
+   ],
+   "oldName": "Row_03"
+  },
+  {
+   "piece": "Button_Primary_Pressed",
+   "file": "pieces/Button_Primary_Pressed.png",
+   "source_rect_px": [
+    252,
+    510,
+    466,
+    588
+   ],
+   "size": [
+    214,
+    78
+   ],
+   "oldName": "Plate_04"
+  },
+  {
+   "piece": "Button_Primary_Disabled",
+   "file": "pieces/Button_Primary_Disabled.png",
+   "source_rect_px": [
+    474,
+    512,
+    686,
+    586
+   ],
+   "size": [
+    212,
+    74
+   ],
+   "oldName": "Row_04"
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    706,
+    494,
+    1067,
+    548
+   ],
+   "size": [
+    361,
+    54
+   ],
+   "oldName": "Bar_04"
+  },
+  {
+   "piece": "Card_Active",
+   "file": "pieces/Card_Active.png",
+   "source_rect_px": [
+    1086,
+    523,
+    1508,
+    734
+   ],
+   "size": [
+    422,
+    211
+   ],
+   "oldName": "Plate_05"
+  },
+  {
+   "piece": "Bar_Progress_Segmented_Blue",
+   "file": "pieces/Bar_Progress_Segmented_Blue.png",
+   "source_rect_px": [
+    706,
+    553,
+    1067,
+    606
+   ],
+   "size": [
+    361,
+    53
+   ],
+   "oldName": "Bar_05"
+  },
+  {
+   "piece": "Button_Secondary_Normal",
+   "file": "pieces/Button_Secondary_Normal.png",
+   "source_rect_px": [
+    30,
+    590,
+    244,
+    662
+   ],
+   "size": [
+    214,
+    72
+   ],
+   "oldName": "Row_05"
+  },
+  {
+   "piece": "Button_Secondary_Pressed",
+   "file": "pieces/Button_Secondary_Pressed.png",
+   "source_rect_px": [
+    251,
+    588,
+    466,
+    663
+   ],
+   "size": [
+    215,
+    75
+   ],
+   "oldName": "Row_06"
+  },
+  {
+   "piece": "Button_Secondary_Disabled",
+   "file": "pieces/Button_Secondary_Disabled.png",
+   "source_rect_px": [
+    473,
+    590,
+    686,
+    662
+   ],
+   "size": [
+    213,
+    72
+   ],
+   "oldName": "Row_07"
+  },
+  {
+   "piece": "Bar_Progress_Gold",
+   "file": "pieces/Bar_Progress_Gold.png",
+   "source_rect_px": [
+    706,
+    611,
+    1067,
+    664
+   ],
+   "size": [
+    361,
+    53
+   ],
+   "oldName": "Bar_06"
+  },
+  {
+   "piece": "Button_Tertiary_Normal",
+   "file": "pieces/Button_Tertiary_Normal.png",
+   "source_rect_px": [
+    32,
+    666,
+    242,
+    735
+   ],
+   "size": [
+    210,
+    69
+   ],
+   "oldName": "Row_08"
+  },
+  {
+   "piece": "Button_Tertiary_Pressed",
+   "file": "pieces/Button_Tertiary_Pressed.png",
+   "source_rect_px": [
+    253,
+    664,
+    464,
+    736
+   ],
+   "size": [
+    211,
+    72
+   ],
+   "oldName": "Row_09"
+  },
+  {
+   "piece": "Button_Tertiary_Disabled",
+   "file": "pieces/Button_Tertiary_Disabled.png",
+   "source_rect_px": [
+    475,
+    666,
+    685,
+    734
+   ],
+   "size": [
+    210,
+    68
+   ],
+   "oldName": "Row_10"
+  },
+  {
+   "piece": "Bar_Progress_Empty",
+   "file": "pieces/Bar_Progress_Empty.png",
+   "source_rect_px": [
+    706,
+    669,
+    1067,
+    722
+   ],
+   "size": [
+    361,
+    53
+   ],
+   "oldName": "Bar_07"
+  },
+  {
+   "piece": "Badge_Hex_Compass",
+   "file": "pieces/Badge_Hex_Compass.png",
+   "source_rect_px": [
+    27,
+    746,
+    146,
+    880
+   ],
+   "size": [
+    119,
+    134
+   ],
+   "oldName": "Icon_01"
+  },
+  {
+   "piece": "Badge_Hex_Crystal",
+   "file": "pieces/Badge_Hex_Crystal.png",
+   "source_rect_px": [
+    138,
+    746,
+    255,
+    880
+   ],
+   "size": [
+    117,
+    134
+   ],
+   "oldName": "Icon_02"
+  },
+  {
+   "piece": "Badge_Hex_Banner_Red",
+   "file": "pieces/Badge_Hex_Banner_Red.png",
+   "source_rect_px": [
+    246,
+    746,
+    360,
+    883
+   ],
+   "size": [
+    114,
+    137
+   ],
+   "oldName": "Icon_03"
+  },
+  {
+   "piece": "Badge_Hex_Handshake",
+   "file": "pieces/Badge_Hex_Handshake.png",
+   "source_rect_px": [
+    352,
+    746,
+    469,
+    880
+   ],
+   "size": [
+    117,
+    134
+   ],
+   "oldName": "Icon_04"
+  },
+  {
+   "piece": "Badge_Hex_Swords",
+   "file": "pieces/Badge_Hex_Swords.png",
+   "source_rect_px": [
+    461,
+    746,
+    580,
+    880
+   ],
+   "size": [
+    119,
+    134
+   ],
+   "oldName": "Icon_05"
+  },
+  {
+   "piece": "Badge_Hex_Crate",
+   "file": "pieces/Badge_Hex_Crate.png",
+   "source_rect_px": [
+    572,
+    746,
+    691,
+    880
+   ],
+   "size": [
+    119,
+    134
+   ],
+   "oldName": "Icon_06"
+  },
+  {
+   "piece": "Badge_Hex_Stag",
+   "file": "pieces/Badge_Hex_Stag.png",
+   "source_rect_px": [
+    683,
+    746,
+    801,
+    880
+   ],
+   "size": [
+    118,
+    134
+   ],
+   "oldName": "Icon_07"
+  },
+  {
+   "piece": "Badge_Hex_Wheel",
+   "file": "pieces/Badge_Hex_Wheel.png",
+   "source_rect_px": [
+    794,
+    746,
+    912,
+    880
+   ],
+   "size": [
+    118,
+    134
+   ],
+   "oldName": "Icon_08"
+  },
+  {
+   "piece": "Badge_Banner_Red_Snowflake",
+   "file": "pieces/Badge_Banner_Red_Snowflake.png",
+   "source_rect_px": [
+    923,
+    740,
+    1016,
+    970
+   ],
+   "size": [
+    93,
+    230
+   ],
+   "oldName": "Card_Tall_01"
+  },
+  {
+   "piece": "Badge_Banner_Blue_Lion",
+   "file": "pieces/Badge_Banner_Blue_Lion.png",
+   "source_rect_px": [
+    1015,
+    739,
+    1111,
+    965
+   ],
+   "size": [
+    96,
+    226
+   ],
+   "oldName": "Card_Tall_02"
+  },
+  {
+   "piece": "Badge_Banner_Green_Stag",
+   "file": "pieces/Badge_Banner_Green_Stag.png",
+   "source_rect_px": [
+    1110,
+    739,
+    1207,
+    965
+   ],
+   "size": [
+    97,
+    226
+   ],
+   "oldName": "Card_Tall_03"
+  },
+  {
+   "piece": "Badge_Banner_Purple_Wheel",
+   "file": "pieces/Badge_Banner_Purple_Wheel.png",
+   "source_rect_px": [
+    1205,
+    739,
+    1301,
+    965
+   ],
+   "size": [
+    96,
+    226
+   ],
+   "oldName": "Card_Tall_04"
+  },
+  {
+   "piece": "Icon_Gem_Green",
+   "file": "pieces/Icon_Gem_Green.png",
+   "source_rect_px": [
+    1336,
+    755,
+    1383,
+    824
+   ],
+   "size": [
+    47,
+    69
+   ],
+   "oldName": "Icon_09"
+  },
+  {
+   "piece": "Badge_Crystal_Blue",
+   "file": "pieces/Badge_Crystal_Blue.png",
+   "source_rect_px": [
+    1394,
+    741,
+    1511,
+    874
+   ],
+   "size": [
+    117,
+    133
+   ],
+   "oldName": "Icon_10"
+  },
+  {
+   "piece": "Icon_Gem_Amber",
+   "file": "pieces/Icon_Gem_Amber.png",
+   "source_rect_px": [
+    1334,
+    823,
+    1385,
+    889
+   ],
+   "size": [
+    51,
+    66
+   ],
+   "oldName": "Icon_11"
+  },
+  {
+   "piece": "Icon_Lock",
+   "file": "pieces/Icon_Lock.png",
+   "source_rect_px": [
+    1328,
+    886,
+    1391,
+    976
+   ],
+   "size": [
+    63,
+    90
+   ],
+   "oldName": "Icon_12"
+  },
+  {
+   "piece": "Icon_Crystal",
+   "file": "pieces/Icon_Crystal.png",
+   "source_rect_px": [
+    34,
+    898,
+    82,
+    967
+   ],
+   "size": [
+    48,
+    69
+   ],
+   "oldName": "Icon_13"
+  },
+  {
+   "piece": "Icon_Crate",
+   "file": "pieces/Icon_Crate.png",
+   "source_rect_px": [
+    95,
+    902,
+    156,
+    967
+   ],
+   "size": [
+    61,
+    65
+   ],
+   "oldName": "Icon_14"
+  },
+  {
+   "piece": "Icon_Handshake",
+   "file": "pieces/Icon_Handshake.png",
+   "source_rect_px": [
+    167,
+    910,
+    229,
+    960
+   ],
+   "size": [
+    62,
+    50
+   ],
+   "oldName": "Icon_15"
+  },
+  {
+   "piece": "Icon_Swords",
+   "file": "pieces/Icon_Swords.png",
+   "source_rect_px": [
+    232,
+    905,
+    286,
+    964
+   ],
+   "size": [
+    54,
+    59
+   ],
+   "oldName": "Icon_16"
+  },
+  {
+   "piece": "Icon_Scroll_Rolled",
+   "file": "pieces/Icon_Scroll_Rolled.png",
+   "source_rect_px": [
+    294,
+    902,
+    353,
+    967
+   ],
+   "size": [
+    59,
+    65
+   ],
+   "oldName": "Icon_17"
+  },
+  {
+   "piece": "Icon_Scroll",
+   "file": "pieces/Icon_Scroll.png",
+   "source_rect_px": [
+    356,
+    902,
+    417,
+    966
+   ],
+   "size": [
+    61,
+    64
+   ],
+   "oldName": "Icon_18"
+  },
+  {
+   "piece": "Icon_Flag",
+   "file": "pieces/Icon_Flag.png",
+   "source_rect_px": [
+    428,
+    898,
+    483,
+    969
+   ],
+   "size": [
+    55,
+    71
+   ],
+   "oldName": "Icon_19"
+  },
+  {
+   "piece": "Icon_Pin",
+   "file": "pieces/Icon_Pin.png",
+   "source_rect_px": [
+    492,
+    902,
+    538,
+    967
+   ],
+   "size": [
+    46,
+    65
+   ],
+   "oldName": "Icon_20"
+  },
+  {
+   "piece": "Icon_Shield",
+   "file": "pieces/Icon_Shield.png",
+   "source_rect_px": [
+    550,
+    902,
+    604,
+    970
+   ],
+   "size": [
+    54,
+    68
+   ],
+   "oldName": "Icon_21"
+  },
+  {
+   "piece": "Icon_Crown",
+   "file": "pieces/Icon_Crown.png",
+   "source_rect_px": [
+    611,
+    904,
+    678,
+    962
+   ],
+   "size": [
+    67,
+    58
+   ],
+   "oldName": "Icon_22"
+  },
+  {
+   "piece": "Icon_People",
+   "file": "pieces/Icon_People.png",
+   "source_rect_px": [
+    685,
+    906,
+    746,
+    960
+   ],
+   "size": [
+    61,
+    54
+   ],
+   "oldName": "Icon_23"
+  },
+  {
+   "piece": "Icon_Nodes",
+   "file": "pieces/Icon_Nodes.png",
+   "source_rect_px": [
+    751,
+    905,
+    812,
+    963
+   ],
+   "size": [
+    61,
+    58
+   ],
+   "oldName": "Icon_24"
+  },
+  {
+   "piece": "Icon_Gear",
+   "file": "pieces/Icon_Gear.png",
+   "source_rect_px": [
+    820,
+    902,
+    885,
+    967
+   ],
+   "size": [
+    65,
+    65
+   ],
+   "oldName": "Icon_25"
+  },
+  {
+   "piece": "Banner_Events_Hero",
+   "role": "Banner_Events_Hero",
+   "file": "pieces/Banner_Events_Hero.png",
+   "source_rect_px": [
+    20,
+    22,
+    873,
+    273
+   ],
+   "size": [
+    853,
+    251
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Strip_Festival_6",
+   "role": "Strip_Festival_6",
+   "file": "pieces/Strip_Festival_6.png",
+   "source_rect_px": [
+    881,
+    72,
+    1667,
+    259
+   ],
+   "size": [
+    786,
+    187
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Tile_Art_CommandCircuit",
+   "role": "Tile_Art_CommandCircuit",
+   "file": "pieces/Tile_Art_CommandCircuit.png",
+   "source_rect_px": [
+    21,
+    33,
+    634,
+    356
+   ],
+   "size": [
+    640,
+    335
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.909)"
+  },
+  {
+   "piece": "Tile_Art_MemoryExpedition",
+   "role": "Tile_Art_MemoryExpedition",
+   "file": "pieces/Tile_Art_MemoryExpedition.png",
+   "source_rect_px": [
+    653,
+    33,
+    1267,
+    356
+   ],
+   "size": [
+    640,
+    334
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.912)"
+  },
+  {
+   "piece": "Tile_Art_EmpireExpedition",
+   "role": "Tile_Art_EmpireExpedition",
+   "file": "pieces/Tile_Art_EmpireExpedition.png",
+   "source_rect_px": [
+    1286,
+    34,
+    1899,
+    356
+   ],
+   "size": [
+    640,
+    334
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.915)"
+  },
+  {
+   "piece": "Tile_Art_GuildExpedition",
+   "role": "Tile_Art_GuildExpedition",
+   "file": "pieces/Tile_Art_GuildExpedition.png",
+   "source_rect_px": [
+    22,
+    378,
+    630,
+    701
+   ],
+   "size": [
+    640,
+    338
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.893)"
+  },
+  {
+   "piece": "Tile_Art_WarRoom",
+   "role": "Tile_Art_WarRoom",
+   "file": "pieces/Tile_Art_WarRoom.png",
+   "source_rect_px": [
+    655,
+    378,
+    1267,
+    701
+   ],
+   "size": [
+    640,
+    335
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.906)"
+  },
+  {
+   "piece": "Tile_Art_Cargo",
+   "role": "Tile_Art_Cargo",
+   "file": "pieces/Tile_Art_Cargo.png",
+   "source_rect_px": [
+    1286,
+    378,
+    1899,
+    701
+   ],
+   "size": [
+    640,
+    335
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.909)"
+  },
+  {
+   "piece": "Tile_Art_VeinRelay",
+   "role": "Tile_Art_VeinRelay",
+   "file": "pieces/Tile_Art_VeinRelay.png",
+   "source_rect_px": [
+    21,
+    722,
+    581,
+    1047
+   ],
+   "size": [
+    640,
+    369
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "opaque art tile, board rect inset 2 px, downscaled to 640 wide (aspect 1.732)"
+  }
+ ]
+}

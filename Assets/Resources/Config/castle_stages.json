@@ -1,0 +1,12 @@
+{
+ "note": "CR-407: ONE castle, two places. The castle level cap is PlayerEmpireData.MaxCastleLevel (30); five stages in equal bands of six levels. Stage 5 exists as a model already (Tencent); stages 1-4 use it until AN delivers theirs, named Castle_S1 .. Castle_S4 in Assets/Pilot3D_Dev. The World Map draws impostor sprites pre-rendered from the same stage model (Assets/Resources/UI/WorldMap3DV1/buildings/Castle3D_S1..S5, _Grey, _Red).",
+ "maxLevel": 30,
+ "widthNote": "CR-418: world footprint width per stage in game units (the wider of the model X/Z extents); S1 smallest, S5 largest.",
+ "stages": [
+  { "stage": 1, "minLevel": 1, "width": 9.0 },
+  { "stage": 2, "minLevel": 7, "width": 10.5 },
+  { "stage": 3, "minLevel": 13, "width": 12.3 },
+  { "stage": 4, "minLevel": 19, "width": 14.3 },
+  { "stage": 5, "minLevel": 25, "width": 16.5 }
+ ]
+}

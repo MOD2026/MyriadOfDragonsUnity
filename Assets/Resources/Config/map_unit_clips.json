@@ -1,0 +1,14 @@
+{
+  "figure": "hooded_rogue",
+  "marchClip": "clip_walking",
+  "runClip": "clip_running",
+  "sprintClip": "clip_sprint",
+  "loop": true,
+  "speedThreshold": 1.35,
+  "maxFigures": 3,
+  "sizePx": 180,
+  "mirrorWhenLeft": true,
+  "retrySeconds": 0.25,
+  "giveUpSeconds": 12,
+  "note": "FigureBillboard resolves clips3 after clips2; callers select running above speedThreshold. Root motion remains disabled."
+}

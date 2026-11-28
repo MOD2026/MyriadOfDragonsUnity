@@ -1,0 +1,94 @@
+{
+  "_note": "CR-511: extra Y rotation in degrees per card id for the 3D figures on the Battle board, added to the global facing (200 player side, 160 enemy side). Default 0 = not listed. The six BETA_FIGURES_V2 cards start at 0: edit the number after the CU capture (positive turns the figure clockwise seen from above).",
+  "entries": [
+    { "id": "griffin", "yaw": 90 },
+    { "id": "sea_serpent", "yaw": 90 },
+    { "id": "iron_dragon", "yaw": 0, "size": 1.0, "measured": true },
+    { "id": "giant_worms", "yaw": -90, "size": 1.0, "measured": false, "check": "CR-1763: mouth faces -X, tilted slightly toward +Z: verify in Unity" },
+    { "id": "headhunter", "yaw": 0 },
+    { "id": "ogre", "yaw": 0 },
+    { "id": "cyclops", "yaw": 0 },
+    { "id": "undead_soldier", "yaw": 0 },
+    { "id": "goblin_caster", "yaw": 0 },
+    { "id": "tribal_warrior", "yaw": 0 },
+    { "id": "forest", "yaw": 0 },
+    { "id": "fox", "yaw": 0 },
+    { "id": "bunny", "yaw": 0 },
+    { "id": "persian_assassin", "yaw": 0 },
+    { "id": "persian_immortal", "yaw": 0 },
+    { "id": "pirate_captain", "yaw": 0 },
+    { "id": "werewolf", "yaw": 0 },
+    { "id": "titan_axe", "yaw": 0 },
+    { "id": "titan_chief", "yaw": 0 },
+    { "id": "reign", "yaw": 0 },
+    { "id": "haroth", "yaw": 0 },
+    { "id": "dragon_tamer", "yaw": 0 },
+    { "id": "dragon_rider", "yaw": 0 }
+    ,{ "id": "butcher", "yaw": 0 }
+    ,{ "id": "cursed_soldier", "yaw": 0 }
+    ,{ "id": "cult_devotee", "yaw": 0 }
+    ,{ "id": "elf_wanderer", "yaw": 0 }
+    ,{ "id": "elven_high_lord", "yaw": 0 }
+    ,{ "id": "hooded_rogue", "yaw": 0 }
+    ,{ "id": "fire_mage", "yaw": 0 }
+    ,{ "id": "witch", "yaw": 0 }
+    ,{ "id": "barbarian", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "butterflyqueen", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "crimson_sorceress", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "dark_elf_witch", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "dragonqueen", "yaw": 0, "size": 1.25, "measured": false }
+    ,{ "id": "drain", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "druid", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "eastern_sorcerer", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "fire_golem", "yaw": 0, "size": 1.25, "measured": false }
+    ,{ "id": "forest_fairy", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "frost_enchantress", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "guardian", "yaw": 0, "size": 1.15, "measured": false }
+    ,{ "id": "leah", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "medusa", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "minotaur", "yaw": 0, "size": 1.2, "measured": false }
+    ,{ "id": "necromancer", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "owl_keeper", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "pandora", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "persian_princess", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "princess", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "screaming_knight", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "shaman", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "wolf_king", "yaw": 0, "size": 1.2, "measured": false }
+    ,{ "id": "wood_wizard", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "archangel", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "berserker", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "conquistador", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "corrupted_warrior", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "dragon_helm_warrior", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "elfangel", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "goblin_shaman", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "goblin_witch", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "succubus", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "zombified_captain", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "princess_premium", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "leah_premium", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "titan_chief_premium", "yaw": 0, "size": 1.2, "measured": false }
+    ,{ "id": "warrior_premium", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "goblin_caster_premium", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "bunny_premium", "yaw": 0, "size": 0.8, "measured": false }
+    ,{ "id": "tribal_warrior_premium", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "fox_premium", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "guardian_v2", "yaw": 0, "size": 1.15, "measured": false }
+    ,{ "id": "dragonqueen_v2", "yaw": 0, "size": 1.25, "measured": false }
+    ,{ "id": "leah_v2", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "reign_v2", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "dragon_rider_v3", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "ancient_dragon", "yaw": 90, "size": 1.0, "measured": false }
+    ,{ "id": "dragon", "yaw": 90, "size": 1.0, "measured": false }
+    ,{ "id": "dragonling", "yaw": 90, "size": 1.0, "measured": false }
+    ,{ "id": "abyssal_horror", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "archer_dragon", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "centaur", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "mountain_harpy", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "phoenix", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "snake_archer", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "ladyinlake", "yaw": 0, "size": 1.0, "measured": false }
+    ,{ "id": "fire_worm", "yaw": 90, "size": 1.0, "measured": false }
+  ]
+}

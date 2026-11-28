@@ -1,0 +1,1229 @@
+{
+ "kit": "Battle3DV1",
+ "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Rail_Reserve",
+   "role": "Rail_Reserve",
+   "file": "pieces/Rail_Reserve.png",
+   "source_rect_px": [
+    1366,
+    2,
+    1639,
+    773
+   ],
+   "size": [
+    273,
+    771
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "slots": [
+    [
+     0.2051,
+     0.1375,
+     0.7912,
+     0.3165
+    ],
+    [
+     0.2051,
+     0.3346,
+     0.7912,
+     0.5136
+    ],
+    [
+     0.2051,
+     0.5318,
+     0.7912,
+     0.7108
+    ],
+    [
+     0.2051,
+     0.7302,
+     0.7912,
+     0.9079
+    ]
+   ]
+  },
+  {
+   "piece": "Board_Tiered_3Lane",
+   "role": "Board_Tiered_3Lane",
+   "file": "pieces/Board_Tiered_3Lane.png",
+   "source_rect_px": [
+    26,
+    24,
+    1367,
+    621
+   ],
+   "size": [
+    1341,
+    597
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "slot_centres": {
+    "slot_1": [
+     0.3822,
+     0.1776
+    ],
+    "slot_2": [
+     0.528,
+     0.1776
+    ],
+    "slot_3": [
+     0.6741,
+     0.1776
+    ],
+    "slot_4": [
+     0.3684,
+     0.4539
+    ],
+    "slot_5": [
+     0.5268,
+     0.4539
+    ],
+    "slot_6": [
+     0.6853,
+     0.4539
+    ],
+    "slot_7": [
+     0.3565,
+     0.7621
+    ],
+    "slot_8": [
+     0.525,
+     0.7621
+    ],
+    "slot_9": [
+     0.6965,
+     0.7638
+    ]
+   },
+   "slots": [
+    [
+     0.3326,
+     0.0972,
+     0.4318,
+     0.258
+    ],
+    [
+     0.4787,
+     0.0972,
+     0.5772,
+     0.258
+    ],
+    [
+     0.6257,
+     0.0972,
+     0.7226,
+     0.258
+    ],
+    [
+     0.3147,
+     0.3618,
+     0.4221,
+     0.5461
+    ],
+    [
+     0.4728,
+     0.3618,
+     0.5809,
+     0.5461
+    ],
+    [
+     0.6309,
+     0.3618,
+     0.7397,
+     0.5461
+    ],
+    [
+     0.2998,
+     0.66,
+     0.4131,
+     0.8643
+    ],
+    [
+     0.4691,
+     0.66,
+     0.5809,
+     0.8643
+    ],
+    [
+     0.6406,
+     0.6549,
+     0.7524,
+     0.8727
+    ]
+   ],
+   "note": "slot_1..3 = back lane (top, red banner), 4..6 = middle (blue), 7..9 = front (green), left to right; wells measured on the board by eye (+-6 px) because the stone floor defeats the detector. Banners are BAKED into the board at the left of each lane; banner_back/middle/front are their rects. Lane names are not painted."
+  },
+  {
+   "piece": "Plate_Lane_Enemy",
+   "role": "Plate_Lane_Enemy",
+   "file": "pieces/Plate_Lane_Enemy.png",
+   "source_rect_px": [
+    722,
+    633,
+    1343,
+    765
+   ],
+   "size": [
+    621,
+    132
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "player plate blue (card well left), enemy plate red (card well right); label = the empty groove, pips = the five diamond markers; measured from the board by eye"
+  },
+  {
+   "piece": "Plate_Lane_Player",
+   "role": "Plate_Lane_Player",
+   "file": "pieces/Plate_Lane_Player.png",
+   "source_rect_px": [
+    50,
+    634,
+    680,
+    765
+   ],
+   "size": [
+    630,
+    131
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "player plate blue (card well left), enemy plate red (card well right); label = the empty groove, pips = the five diamond markers; measured from the board by eye"
+  },
+  {
+   "piece": "Button_Cancel_Normal",
+   "role": "Button_Cancel_Normal",
+   "file": "pieces/Button_Cancel_Normal.png",
+   "source_rect_px": [
+    31,
+    778,
+    287,
+    882
+   ],
+   "size": [
+    256,
+    104
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "gem baked at the bottom centre; label above it"
+  },
+  {
+   "piece": "Button_Cancel_Pressed",
+   "role": "Button_Cancel_Pressed",
+   "file": "pieces/Button_Cancel_Pressed.png",
+   "source_rect_px": [
+    282,
+    778,
+    534,
+    882
+   ],
+   "size": [
+    252,
+    104
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "gem baked at the bottom centre; label above it"
+  },
+  {
+   "piece": "Button_Cancel_Disabled",
+   "role": "Button_Cancel_Disabled",
+   "file": "pieces/Button_Cancel_Disabled.png",
+   "source_rect_px": [
+    529,
+    778,
+    790,
+    882
+   ],
+   "size": [
+    261,
+    104
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "gem baked at the bottom centre; label above it"
+  },
+  {
+   "piece": "Button_Confirm_Normal",
+   "role": "Button_Confirm_Normal",
+   "file": "pieces/Button_Confirm_Normal.png",
+   "source_rect_px": [
+    891,
+    778,
+    1148,
+    882
+   ],
+   "size": [
+    257,
+    104
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "gem baked at the bottom centre; label above it"
+  },
+  {
+   "piece": "Button_Confirm_Pressed",
+   "role": "Button_Confirm_Pressed",
+   "file": "pieces/Button_Confirm_Pressed.png",
+   "source_rect_px": [
+    1143,
+    778,
+    1393,
+    882
+   ],
+   "size": [
+    250,
+    104
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "gem baked at the bottom centre; label above it"
+  },
+  {
+   "piece": "Button_Confirm_Disabled",
+   "role": "Button_Confirm_Disabled",
+   "file": "pieces/Button_Confirm_Disabled.png",
+   "source_rect_px": [
+    1388,
+    778,
+    1643,
+    882
+   ],
+   "size": [
+    255,
+    104
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png",
+   "note": "gem baked at the bottom centre; label above it"
+  },
+  {
+   "piece": "Bar_Timeline",
+   "role": "Bar_Timeline",
+   "file": "pieces/Bar_Timeline.png",
+   "source_rect_px": [
+    598,
+    868,
+    1075,
+    941
+   ],
+   "size": [
+    477,
+    73
+   ],
+   "source": "UX194_BattleArena_MissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Marker_Reinforcements",
+   "role": "Marker_Reinforcements",
+   "file": "pieces/Marker_Reinforcements.png",
+   "source_rect_px": [
+    378,
+    52,
+    1157,
+    920
+   ],
+   "size": [
+    779,
+    868
+   ],
+   "source": "UX196_ReinforcementsMarker/Marker_Reinforcements_Magenta_3D.png",
+   "nine_slice_note": "single four-point star, do not 9-slice",
+   "note": "icon_window = true square (side 106 px of 779x868) inscribed in the central inner gem diamond (centre 390,431, half-diagonal 118), inset 10 percent; measured on the image"
+  },
+  {
+   "piece": "Rail_Spells",
+   "role": "Rail_Spells",
+   "file": "pieces/Rail_Spells.png",
+   "source_rect_px": [
+    20,
+    0,
+    243,
+    854
+   ],
+   "size": [
+    223,
+    854
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png"
+  },
+  {
+   "piece": "Avatar_Player",
+   "role": "Avatar_Player",
+   "file": "pieces/Avatar_Player.png",
+   "source_rect_px": [
+    262,
+    10,
+    884,
+    277
+   ],
+   "size": [
+    622,
+    267
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "ring/portrait well, HP bar and dots measured by colour; name rect is a GUESS (no name plate painted)"
+  },
+  {
+   "piece": "Avatar_Enemy",
+   "role": "Avatar_Enemy",
+   "file": "pieces/Avatar_Enemy.png",
+   "source_rect_px": [
+    896,
+    10,
+    1556,
+    278
+   ],
+   "size": [
+    660,
+    268
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "ring/portrait well, HP bar and dots measured by colour; name rect is a GUESS (no name plate painted)"
+  },
+  {
+   "piece": "Button_Home",
+   "role": "Button_Home",
+   "file": "pieces/Button_Home.png",
+   "source_rect_px": [
+    1127,
+    247,
+    1253,
+    360
+   ],
+   "size": [
+    126,
+    113
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "icon (home/reset/crossed swords/fast-forward) baked in the centre; icon_window is the centre square"
+  },
+  {
+   "piece": "Button_Reset",
+   "role": "Button_Reset",
+   "file": "pieces/Button_Reset.png",
+   "source_rect_px": [
+    1254,
+    246,
+    1381,
+    360
+   ],
+   "size": [
+    127,
+    114
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "icon (home/reset/crossed swords/fast-forward) baked in the centre; icon_window is the centre square"
+  },
+  {
+   "piece": "Button_Auto",
+   "role": "Button_Auto",
+   "file": "pieces/Button_Auto.png",
+   "source_rect_px": [
+    1383,
+    247,
+    1508,
+    360
+   ],
+   "size": [
+    125,
+    113
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "icon (home/reset/crossed swords/fast-forward) baked in the centre; icon_window is the centre square"
+  },
+  {
+   "piece": "Button_Speed",
+   "role": "Button_Speed",
+   "file": "pieces/Button_Speed.png",
+   "source_rect_px": [
+    1509,
+    247,
+    1635,
+    360
+   ],
+   "size": [
+    126,
+    113
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "icon (home/reset/crossed swords/fast-forward) baked in the centre; icon_window is the centre square"
+  },
+  {
+   "piece": "Energy_Orb_Bar",
+   "role": "Energy_Orb_Bar",
+   "file": "pieces/Energy_Orb_Bar.png",
+   "source_rect_px": [
+    255,
+    270,
+    1085,
+    547
+   ],
+   "size": [
+    830,
+    277
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Start",
+   "role": "Button_Start",
+   "file": "pieces/Button_Start.png",
+   "source_rect_px": [
+    1117,
+    356,
+    1486,
+    519
+   ],
+   "size": [
+    369,
+    163
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png"
+  },
+  {
+   "piece": "Toggle_AutoBattle",
+   "role": "Toggle_AutoBattle",
+   "file": "pieces/Toggle_AutoBattle.png",
+   "source_rect_px": [
+    1498,
+    388,
+    1639,
+    469
+   ],
+   "size": [
+    141,
+    81
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "one state only (green knob left); on/off not painted; knob/track rects are estimates"
+  },
+  {
+   "piece": "Rail_Hand_Right",
+   "role": "Rail_Hand_Right",
+   "file": "pieces/Rail_Hand_Right.png",
+   "source_rect_px": [
+    1406,
+    498,
+    1632,
+    934
+   ],
+   "size": [
+    226,
+    436
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Unit_Player",
+   "role": "Plate_Unit_Player",
+   "file": "pieces/Plate_Unit_Player.png",
+   "source_rect_px": [
+    262,
+    543,
+    781,
+    771
+   ],
+   "size": [
+    519,
+    228
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "portrait, name, hp_bar and three dot sockets measured by colour/darkness"
+  },
+  {
+   "piece": "Frame_Hand_Card",
+   "role": "Frame_Hand_Card",
+   "file": "pieces/Frame_Hand_Card.png",
+   "source_rect_px": [
+    1028,
+    730,
+    1179,
+    934
+   ],
+   "size": [
+    151,
+    204
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "split from the Plate_Unit_Enemy blob (they touched on the board)"
+  },
+  {
+   "piece": "Plate_Unit_Enemy",
+   "role": "Plate_Unit_Enemy",
+   "file": "pieces/Plate_Unit_Enemy.png",
+   "source_rect_px": [
+    788,
+    543,
+    1305,
+    768
+   ],
+   "size": [
+    517,
+    225
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png",
+   "note": "portrait, name, hp_bar and three dot sockets measured by colour/darkness"
+  },
+  {
+   "piece": "Chip_Attack",
+   "role": "Chip_Attack",
+   "file": "pieces/Chip_Attack.png",
+   "source_rect_px": [
+    284,
+    777,
+    586,
+    912
+   ],
+   "size": [
+    302,
+    135
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Star",
+   "role": "Chip_Star",
+   "file": "pieces/Chip_Star.png",
+   "source_rect_px": [
+    589,
+    777,
+    894,
+    912
+   ],
+   "size": [
+    305,
+    135
+   ],
+   "source": "UX199_Wave1_BattleHUD_M1-M6_Magenta_3D.png"
+  },
+  {
+   "piece": "Reticle_Spell",
+   "role": "Reticle_Spell",
+   "file": "pieces/Reticle_Spell.png",
+   "source_rect_px": [
+    1117,
+    440,
+    1477,
+    788
+   ],
+   "size": [
+    360,
+    348
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "split from Highlight_Lane (touching on the board): the reticle bottom spike is trimmed at y=782"
+  },
+  {
+   "piece": "Highlight_Lane",
+   "role": "Highlight_Lane",
+   "file": "pieces/Highlight_Lane.png",
+   "source_rect_px": [
+    928,
+    766,
+    1672,
+    912
+   ],
+   "size": [
+    744,
+    146
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "split from Reticle_Spell; the arrow tips at both ends are glow"
+  },
+  {
+   "piece": "Slot_Grid_Blue_3x3",
+   "role": "Slot_Grid_Blue_3x3",
+   "file": "pieces/Slot_Grid_Blue_3x3.png",
+   "source_rect_px": [
+    26,
+    13,
+    625,
+    596
+   ],
+   "size": [
+    599,
+    583
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png",
+   "note": "the nine cell interiors were a baked grey-white checkerboard (fake transparency) on the board; they are now truly transparent holes (neutral light pixels removed, holes filled and shaved 1 px). cell_r_c = the hole rects, measured from the alpha. Known flaw: the thin pale-gold highlight line along some cell borders was near-white and a few short stretches of it (about 15 px) were removed with the checker; the borders themselves are intact."
+  },
+  {
+   "piece": "Slot_Grid_Red_3x3",
+   "role": "Slot_Grid_Red_3x3",
+   "file": "pieces/Slot_Grid_Red_3x3.png",
+   "source_rect_px": [
+    652,
+    14,
+    1248,
+    595
+   ],
+   "size": [
+    596,
+    581
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png",
+   "note": "the nine cell interiors were a baked grey-white checkerboard (fake transparency) on the board; they are now truly transparent holes (neutral light pixels removed, holes filled and shaved 1 px). cell_r_c = the hole rects, measured from the alpha. Known flaw: the thin pale-gold highlight line along some cell borders was near-white and a few short stretches of it (about 15 px) were removed with the checker; the borders themselves are intact."
+  },
+  {
+   "piece": "Chip_Overflow_Red",
+   "role": "Chip_Overflow_Red",
+   "file": "pieces/Chip_Overflow_Red.png",
+   "source_rect_px": [
+    1300,
+    52,
+    1508,
+    258
+   ],
+   "size": [
+    208,
+    206
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png",
+   "note": "red gem disc: value_window = the gem"
+  },
+  {
+   "piece": "Rail_Spells_Orb",
+   "role": "Rail_Spells_Orb",
+   "file": "pieces/Rail_Spells_Orb.png",
+   "source_rect_px": [
+    1228,
+    296,
+    1661,
+    503
+   ],
+   "size": [
+    433,
+    207
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png",
+   "note": "the two socket interiors were a baked checkerboard and are now transparent holes; the orb is a baked blue energy orb (orb_window = its centre disc)"
+  },
+  {
+   "piece": "Rail_Hand_Banner",
+   "role": "Rail_Hand_Banner",
+   "file": "pieces/Rail_Hand_Banner.png",
+   "source_rect_px": [
+    36,
+    578,
+    274,
+    940
+   ],
+   "size": [
+    238,
+    362
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Name_Player_Blue",
+   "role": "Plate_Name_Player_Blue",
+   "file": "pieces/Plate_Name_Player_Blue.png",
+   "source_rect_px": [
+    369,
+    583,
+    842,
+    781
+   ],
+   "size": [
+    473,
+    198
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Name_Enemy_Red",
+   "role": "Plate_Name_Enemy_Red",
+   "file": "pieces/Plate_Name_Enemy_Red.png",
+   "source_rect_px": [
+    872,
+    583,
+    1325,
+    781
+   ],
+   "size": [
+    453,
+    198
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Diamond_Blank",
+   "role": "Plate_Diamond_Blank",
+   "file": "pieces/Plate_Diamond_Blank.png",
+   "source_rect_px": [
+    1361,
+    616,
+    1660,
+    763
+   ],
+   "size": [
+    299,
+    147
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png",
+   "note": "GUESS name: an empty diamond-badge plate with a dark bar and no icon or label painted; identified only from its look"
+  },
+  {
+   "piece": "Plate_Attack_Red",
+   "role": "Plate_Attack_Red",
+   "file": "pieces/Plate_Attack_Red.png",
+   "source_rect_px": [
+    563,
+    758,
+    1096,
+    927
+   ],
+   "size": [
+    533,
+    169
+   ],
+   "source": "UX201_BattleArenaV3_ProvenMissingPieces_Magenta_3D.png"
+  },
+  {
+   "piece": "Backdrop_Arena_Dark_NoGrid",
+   "role": "Backdrop_Arena_Dark_NoGrid",
+   "file": "pieces/Backdrop_Arena_Dark_NoGrid.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "UX201_BattleArenaV3_RealisticDarkArena_NoGrid_1920x1080.png",
+   "note": "copied unmodified; the file is 1672x941 despite its name (scale x1.148 to reach 1920x1080)"
+  },
+  {
+   "piece": "Gauge_Attack_Sword_Frame",
+   "role": "Gauge_Attack_Sword_Frame",
+   "file": "pieces/Gauge_Attack_Sword_Frame.png",
+   "source_rect_px": [
+    32,
+    12,
+    1888,
+    384
+   ],
+   "size": [
+    1856,
+    372
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Gauge_Attack_Sword_Fill",
+   "role": "Gauge_Attack_Sword_Fill",
+   "file": "pieces/Gauge_Attack_Sword_Fill.png",
+   "source_rect_px": [
+    481,
+    307,
+    1772,
+    378
+   ],
+   "size": [
+    1291,
+    71
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png",
+   "note": "red lava strip, tapered tip on the right; drive by cropping/scaling width"
+  },
+  {
+   "piece": "Gauge_Overflow_Frame",
+   "role": "Gauge_Overflow_Frame",
+   "file": "pieces/Gauge_Overflow_Frame.png",
+   "source_rect_px": [
+    242,
+    411,
+    1677,
+    522
+   ],
+   "size": [
+    1435,
+    111
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Gauge_Overflow_Fill",
+   "role": "Gauge_Overflow_Fill",
+   "file": "pieces/Gauge_Overflow_Fill.png",
+   "source_rect_px": [
+    326,
+    518,
+    1607,
+    574
+   ],
+   "size": [
+    1281,
+    56
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png",
+   "note": "red lava strip, tapered tip on the right; drive by cropping/scaling width"
+  },
+  {
+   "piece": "Orb_Energy_Ring",
+   "role": "Orb_Energy_Ring",
+   "file": "pieces/Orb_Energy_Ring.png",
+   "source_rect_px": [
+    40,
+    571,
+    510,
+    1032
+   ],
+   "size": [
+    470,
+    461
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Ring_Cooldown",
+   "role": "Ring_Cooldown",
+   "file": "pieces/Ring_Cooldown.png",
+   "source_rect_px": [
+    1432,
+    591,
+    1867,
+    999
+   ],
+   "size": [
+    435,
+    408
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png",
+   "note": "opaque dark ring with a transparent wedge: wedge spans about 15 to 95 degrees (counter-clockwise from +x, i.e. from 15 at the right edge to 95), about 80 degrees wide; the central hole (radius ~55 px) is also transparent and joined to it"
+  },
+  {
+   "piece": "Pips_Energy_Empty",
+   "role": "Pips_Energy_Empty",
+   "file": "pieces/Pips_Energy_Empty.png",
+   "source_rect_px": [
+    623,
+    609,
+    1274,
+    749
+   ],
+   "size": [
+    651,
+    140
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png",
+   "note": "five pips in one piece; pip_n are true squares at ~0.8 of each well, centres measured on the board"
+  },
+  {
+   "piece": "Pips_Cost_Empty",
+   "role": "Pips_Cost_Empty",
+   "file": "pieces/Pips_Cost_Empty.png",
+   "source_rect_px": [
+    610,
+    768,
+    1307,
+    889
+   ],
+   "size": [
+    697,
+    121
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png",
+   "note": "five pips in one piece; pip_n are true squares at ~0.8 of each well, centres measured on the board"
+  },
+  {
+   "piece": "Pips_Cost_Lit",
+   "role": "Pips_Cost_Lit",
+   "file": "pieces/Pips_Cost_Lit.png",
+   "source_rect_px": [
+    608,
+    910,
+    1305,
+    1030
+   ],
+   "size": [
+    697,
+    120
+   ],
+   "source": "UX206_BattleGauges_PieceBoard_Magenta_1920x1080.png",
+   "note": "five pips in one piece; pip_n are true squares at ~0.8 of each well, centres measured on the board"
+  },
+  {
+   "piece": "Base_Unit_Blue",
+   "role": "Base_Unit_Blue",
+   "file": "pieces/Base_Unit_Blue.png",
+   "source_rect_px": [
+    76,
+    28,
+    503,
+    292
+   ],
+   "size": [
+    427,
+    264
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "foot_window = the central part of the top face where a figure stands (estimated, not a well)"
+  },
+  {
+   "piece": "Base_Unit_Red",
+   "role": "Base_Unit_Red",
+   "file": "pieces/Base_Unit_Red.png",
+   "source_rect_px": [
+    544,
+    28,
+    971,
+    292
+   ],
+   "size": [
+    427,
+    264
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "foot_window = the central part of the top face where a figure stands (estimated, not a well)"
+  },
+  {
+   "piece": "Base_Unit_Wide",
+   "role": "Base_Unit_Wide",
+   "file": "pieces/Base_Unit_Wide.png",
+   "source_rect_px": [
+    1009,
+    34,
+    1862,
+    293
+   ],
+   "size": [
+    853,
+    259
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "double-slot base: two foot windows (left and right disc), estimated from the two compass medallions"
+  },
+  {
+   "piece": "Marker_Cell_Neutral_Idle",
+   "role": "Marker_Cell_Neutral_Idle",
+   "file": "pieces/Marker_Cell_Neutral_Idle.png",
+   "source_rect_px": [
+    128,
+    310,
+    520,
+    470
+   ],
+   "size": [
+    392,
+    160
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow: soft key, falloff kept; centre_window = the small diamond at the middle of the ring"
+  },
+  {
+   "piece": "Marker_Cell_Blue_Idle",
+   "role": "Marker_Cell_Blue_Idle",
+   "file": "pieces/Marker_Cell_Blue_Idle.png",
+   "source_rect_px": [
+    769,
+    310,
+    1159,
+    470
+   ],
+   "size": [
+    390,
+    160
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow: soft key, falloff kept; centre_window = the small diamond at the middle of the ring"
+  },
+  {
+   "piece": "Marker_Cell_Red_Idle",
+   "role": "Marker_Cell_Red_Idle",
+   "file": "pieces/Marker_Cell_Red_Idle.png",
+   "source_rect_px": [
+    1400,
+    311,
+    1787,
+    470
+   ],
+   "size": [
+    387,
+    159
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow: soft key, falloff kept; centre_window = the small diamond at the middle of the ring"
+  },
+  {
+   "piece": "Marker_Cell_Neutral_Bright",
+   "role": "Marker_Cell_Neutral_Bright",
+   "file": "pieces/Marker_Cell_Neutral_Bright.png",
+   "source_rect_px": [
+    105,
+    470,
+    530,
+    636
+   ],
+   "size": [
+    425,
+    166
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow: soft key, falloff kept; centre_window = the small diamond at the middle of the ring"
+  },
+  {
+   "piece": "Marker_Cell_Blue_Bright",
+   "role": "Marker_Cell_Blue_Bright",
+   "file": "pieces/Marker_Cell_Blue_Bright.png",
+   "source_rect_px": [
+    760,
+    470,
+    1165,
+    636
+   ],
+   "size": [
+    405,
+    166
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow: soft key, falloff kept; centre_window = the small diamond at the middle of the ring"
+  },
+  {
+   "piece": "Marker_Cell_Red_Bright",
+   "role": "Marker_Cell_Red_Bright",
+   "file": "pieces/Marker_Cell_Red_Bright.png",
+   "source_rect_px": [
+    1385,
+    470,
+    1795,
+    636
+   ],
+   "size": [
+    410,
+    166
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow: soft key, falloff kept; centre_window = the small diamond at the middle of the ring"
+  },
+  {
+   "piece": "Plaque_Lane_Front_Blue",
+   "role": "Plaque_Lane_Front_Blue",
+   "file": "pieces/Plaque_Lane_Front_Blue.png",
+   "source_rect_px": [
+    39,
+    640,
+    318,
+    863
+   ],
+   "size": [
+    279,
+    223
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "emblem (crossed swords / shield / swirl) baked in; icon_window = the central emblem area"
+  },
+  {
+   "piece": "Plaque_Lane_Front_Red",
+   "role": "Plaque_Lane_Front_Red",
+   "file": "pieces/Plaque_Lane_Front_Red.png",
+   "source_rect_px": [
+    324,
+    640,
+    604,
+    862
+   ],
+   "size": [
+    280,
+    222
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "emblem (crossed swords / shield / swirl) baked in; icon_window = the central emblem area"
+  },
+  {
+   "piece": "Plaque_Lane_Shield_Blue",
+   "role": "Plaque_Lane_Shield_Blue",
+   "file": "pieces/Plaque_Lane_Shield_Blue.png",
+   "source_rect_px": [
+    678,
+    640,
+    958,
+    868
+   ],
+   "size": [
+    280,
+    228
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "emblem (crossed swords / shield / swirl) baked in; icon_window = the central emblem area"
+  },
+  {
+   "piece": "Plaque_Lane_Shield_Red",
+   "role": "Plaque_Lane_Shield_Red",
+   "file": "pieces/Plaque_Lane_Shield_Red.png",
+   "source_rect_px": [
+    961,
+    640,
+    1241,
+    868
+   ],
+   "size": [
+    280,
+    228
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "emblem (crossed swords / shield / swirl) baked in; icon_window = the central emblem area"
+  },
+  {
+   "piece": "Plaque_Lane_Swirl_Blue",
+   "role": "Plaque_Lane_Swirl_Blue",
+   "file": "pieces/Plaque_Lane_Swirl_Blue.png",
+   "source_rect_px": [
+    1312,
+    640,
+    1591,
+    868
+   ],
+   "size": [
+    279,
+    228
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "emblem (crossed swords / shield / swirl) baked in; icon_window = the central emblem area"
+  },
+  {
+   "piece": "Plaque_Lane_Swirl_Red",
+   "role": "Plaque_Lane_Swirl_Red",
+   "file": "pieces/Plaque_Lane_Swirl_Red.png",
+   "source_rect_px": [
+    1599,
+    640,
+    1878,
+    868
+   ],
+   "size": [
+    279,
+    228
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "emblem (crossed swords / shield / swirl) baked in; icon_window = the central emblem area"
+  },
+  {
+   "piece": "Decal_Selected_Blue",
+   "role": "Decal_Selected_Blue",
+   "file": "pieces/Decal_Selected_Blue.png",
+   "source_rect_px": [
+    225,
+    870,
+    885,
+    1070
+   ],
+   "size": [
+    660,
+    200
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow ring with sparks; centre_window = the clear middle of the ellipse"
+  },
+  {
+   "piece": "Decal_Selected_Red",
+   "role": "Decal_Selected_Red",
+   "file": "pieces/Decal_Selected_Red.png",
+   "source_rect_px": [
+    1011,
+    870,
+    1681,
+    1070
+   ],
+   "size": [
+    670,
+    200
+   ],
+   "source": "UX208_BattleArtIndicators_PieceBoard_Magenta_1920x1080.png",
+   "note": "soft glow ring with sparks; centre_window = the clear middle of the ellipse"
+  }
+ ],
+ "missing": []
+}

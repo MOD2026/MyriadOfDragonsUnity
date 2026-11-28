@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "runOut": { "seconds": 0.45, "longGownUsesWalk": true },
+  "meleeA": "meleeA",
+  "meleeB": "meleeB",
+  "hitReact": "hitReact",
+  "runBack": "runBack",
+  "rangedCast": { "minDistance": 260, "projectile": "auto" },
+  "spreadPoints": 6
+}

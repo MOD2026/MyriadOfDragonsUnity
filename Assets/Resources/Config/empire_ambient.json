@@ -1,0 +1,282 @@
+{
+ "torches": [
+  [
+   90,
+   180
+  ],
+  [
+   193,
+   158
+  ],
+  [
+   122,
+   405
+  ],
+  [
+   72,
+   430
+  ],
+  [
+   1085,
+   523
+  ],
+  [
+   1139,
+   533
+  ],
+  [
+   1243,
+   508
+  ],
+  [
+   1283,
+   484
+  ],
+  [
+   1437,
+   507
+  ],
+  [
+   1334,
+   549
+  ],
+  [
+   1460,
+   604
+  ],
+  [
+   1218,
+   795
+  ]
+ ],
+ "banners": [],
+ "stations": [
+  {
+   "building": "Quarry",
+   "spot": 0,
+   "anim": "Worker_Hammering",
+   "dx": -50,
+   "dy": 10
+  },
+  {
+   "building": "Quarry",
+   "spot": 1,
+   "anim": "Worker_CarryingCrate",
+   "dx": 40,
+   "dy": 14
+  },
+  {
+   "building": "Storage",
+   "spot": 0,
+   "anim": "Worker_CarryingCrate",
+   "dx": -20,
+   "dy": 8
+  },
+  {
+   "building": "Storage",
+   "spot": 1,
+   "anim": "Worker_Hammering",
+   "dx": 24,
+   "dy": 6
+  },
+  {
+   "building": "Barracks",
+   "spot": 0,
+   "anim": "Soldier_Drilling",
+   "dx": -30,
+   "dy": 6
+  },
+  {
+   "building": "Barracks",
+   "spot": 1,
+   "anim": "Soldier_Drilling",
+   "dx": 30,
+   "dy": 10
+  },
+  {
+   "building": "TrainingGrounds",
+   "spot": 0,
+   "anim": "Soldier_Drilling",
+   "dx": -40,
+   "dy": 8
+  },
+  {
+   "building": "TrainingGrounds",
+   "spot": 1,
+   "anim": "Soldier_Drilling",
+   "dx": 36,
+   "dy": 4
+  },
+  {
+   "building": "Gate",
+   "spot": 0,
+   "anim": "Soldier_Drilling",
+   "dx": 0,
+   "dy": 10
+  },
+  {
+   "building": "Castle",
+   "spot": 0,
+   "anim": "Soldier_Drilling",
+   "dx": -24,
+   "dy": 12
+  },
+  {
+   "building": "Academy",
+   "spot": 0,
+   "anim": "Scholar_Reading",
+   "dx": 0,
+   "dy": 10
+  },
+  {
+   "building": "GuildHall",
+   "spot": 0,
+   "anim": "Worker_CarryingCrate",
+   "dx": -20,
+   "dy": 8
+  }
+ ],
+ "mist": {
+  "count": 6,
+  "minSpeed": 4,
+  "maxSpeed": 10,
+  "minAlpha": 0.1,
+  "maxAlpha": 0.18
+ },
+ "clouds": {
+  "count": 4,
+  "minSpeed": 3,
+  "maxSpeed": 6,
+  "minAlpha": 0.16,
+  "maxAlpha": 0.26
+ },
+ "spectacle": {
+  "minSeconds": 40,
+  "maxSeconds": 90,
+  "flightSeconds": 16
+ },
+ "weather": {
+  "kind": "snow",
+  "rainChapters": [],
+  "intensity": 0.85,
+  "snowAlpha": 0.85,
+  "reducedFlakeFraction": 0.35,
+  "rainAlpha": 0.3,
+  "rainMax": 90,
+  "dustMax": 20,
+  "emberMax": 20
+ },
+ "npc": {
+  "min": 10,
+  "max": 14,
+  "speed": 1.0,
+  "worldHeight": 0.5
+ },
+ "effects": {
+  "smokeParticles": 20,
+  "emberParticles": 6,
+  "flagSway": 0.45,
+  "glowPulse": 0.12,
+  "coolFill": 0.25,
+  "windowLight": 0.25
+ },
+ "torches3D": [
+  [
+   441,
+   40
+  ],
+  [
+   1377,
+   65
+  ],
+  [
+   576,
+   79
+  ],
+  [
+   547,
+   80
+  ],
+  [
+   490,
+   95
+  ],
+  [
+   919,
+   136
+  ],
+  [
+   333,
+   176
+  ],
+  [
+   891,
+   217
+  ],
+  [
+   415,
+   219
+  ],
+  [
+   761,
+   259
+  ],
+  [
+   541,
+   268
+  ],
+  [
+   928,
+   292
+  ],
+  [
+   44,
+   324
+  ],
+  [
+   1662,
+   484
+  ],
+  [
+   1721,
+   486
+  ],
+  [
+   1442,
+   575
+  ],
+  [
+   1705,
+   583
+  ],
+  [
+   1877,
+   585
+  ],
+  [
+   1480,
+   699
+  ],
+  [
+   443,
+   729
+  ],
+  [
+   1753,
+   791
+  ],
+  [
+   161,
+   795
+  ],
+  [
+   58,
+   655
+  ],
+  [
+   812,
+   92
+  ]
+ ],
+ "torches3DNote": "CR-146/147: the 24 torch positions verified on the BareLandBase3D plate (AN6_PLAN.md section 2: 22 verified on an overlay + 2 braziers by eye), scene px 1920x1080 top-left origin. Used only by the bare-land scene; \"torches\" above belongs to the old painted scene."
+}

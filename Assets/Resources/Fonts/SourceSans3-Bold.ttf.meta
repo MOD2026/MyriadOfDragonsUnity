@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 52b7351b575a4c13bd435e10dae3b989
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Source Sans 3 Bold
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: d7c727f7906e4cb09b2ac0abd179cf6f, type: 3}
+  - {fileID: 12800000, guid: 131b70cb0da04ee1a6da113e2d979ed6, type: 3}
+  - {fileID: 12800000, guid: 4128a31626a74f7b9eb423d242b61a46, type: 3}
+  - {fileID: 12800000, guid: ce6a2f22b9054b08863d36c49e5b6311, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

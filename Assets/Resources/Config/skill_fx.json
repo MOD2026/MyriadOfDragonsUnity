@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "hitStopMs": 150,
+  "punchMs": 150,
+  "punchScale": 1.08,
+  "speedLineMs": 260,
+  "impactFlashMs": 100
+}

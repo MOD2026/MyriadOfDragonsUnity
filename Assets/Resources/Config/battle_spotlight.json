@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "laneGapMs": 200,
+  "spotlightFadeMs": 150,
+  "clashMs": 6000,
+  "contactNormalized": 0.45,
+  "specialClashes": [4, 8, 12]
+}

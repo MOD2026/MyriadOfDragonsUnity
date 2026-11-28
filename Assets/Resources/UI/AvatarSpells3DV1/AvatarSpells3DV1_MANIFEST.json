@@ -1,0 +1,506 @@
+{
+ "kit": "AvatarSpells3DV1",
+ "source_board": "UX-139",
+ "board_size": [
+  1536,
+  1024
+ ],
+ "pieces": [
+  {
+   "piece": "Avatar_Lady_Statue_On_Dais",
+   "file": "pieces/Avatar_Lady_Statue_On_Dais.png",
+   "source_rect_px": [
+    0,
+    15,
+    463,
+    943
+   ],
+   "size": [
+    463,
+    928
+   ],
+   "kind": "cut",
+   "note": "MERGED render: lady, stone dais and crystal shards are one painted image and overlap (her dress covers the dais ring); not separable without repainting. Single selectable avatar piece."
+  },
+  {
+   "piece": "Spell_Orb_Fire",
+   "file": "pieces/Spell_Orb_Fire.png",
+   "source_rect_px": [
+    422,
+    30,
+    642,
+    279
+   ],
+   "size": [
+    220,
+    249
+   ],
+   "kind": "cut",
+   "note": "element orb with bronze ring; ring spikes may be trimmed where neighbours touched"
+  },
+  {
+   "piece": "Spell_Orb_Water",
+   "file": "pieces/Spell_Orb_Water.png",
+   "source_rect_px": [
+    642,
+    30,
+    854,
+    279
+   ],
+   "size": [
+    212,
+    249
+   ],
+   "kind": "cut",
+   "note": "element orb with bronze ring; ring spikes may be trimmed where neighbours touched"
+  },
+  {
+   "piece": "Spell_Orb_Void",
+   "file": "pieces/Spell_Orb_Void.png",
+   "source_rect_px": [
+    854,
+    30,
+    1079,
+    279
+   ],
+   "size": [
+    225,
+    249
+   ],
+   "kind": "cut",
+   "note": "element orb with bronze ring; ring spikes may be trimmed where neighbours touched"
+  },
+  {
+   "piece": "Spell_Orb_Nature",
+   "file": "pieces/Spell_Orb_Nature.png",
+   "source_rect_px": [
+    420,
+    279,
+    641,
+    525
+   ],
+   "size": [
+    221,
+    246
+   ],
+   "kind": "cut",
+   "note": "element orb with bronze ring; ring spikes may be trimmed where neighbours touched"
+  },
+  {
+   "piece": "Spell_Orb_Light",
+   "file": "pieces/Spell_Orb_Light.png",
+   "source_rect_px": [
+    641,
+    279,
+    854,
+    526
+   ],
+   "size": [
+    213,
+    247
+   ],
+   "kind": "cut",
+   "note": "element orb with bronze ring; ring spikes may be trimmed where neighbours touched"
+  },
+  {
+   "piece": "Spell_Orb_Storm",
+   "file": "pieces/Spell_Orb_Storm.png",
+   "source_rect_px": [
+    854,
+    279,
+    1079,
+    526
+   ],
+   "size": [
+    225,
+    247
+   ],
+   "kind": "cut",
+   "note": "element orb with bronze ring; ring spikes may be trimmed where neighbours touched"
+  },
+  {
+   "piece": "Spell_Tile_Fire",
+   "file": "pieces/Spell_Tile_Fire.png",
+   "source_rect_px": [
+    467,
+    556,
+    609,
+    736
+   ],
+   "size": [
+    142,
+    180
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Ice",
+   "file": "pieces/Spell_Tile_Ice.png",
+   "source_rect_px": [
+    609,
+    563,
+    749,
+    735
+   ],
+   "size": [
+    140,
+    172
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Void",
+   "file": "pieces/Spell_Tile_Void.png",
+   "source_rect_px": [
+    749,
+    563,
+    889,
+    735
+   ],
+   "size": [
+    140,
+    172
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Nature",
+   "file": "pieces/Spell_Tile_Nature.png",
+   "source_rect_px": [
+    889,
+    561,
+    1027,
+    740
+   ],
+   "size": [
+    138,
+    179
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Light",
+   "file": "pieces/Spell_Tile_Light.png",
+   "source_rect_px": [
+    1027,
+    564,
+    1168,
+    735
+   ],
+   "size": [
+    141,
+    171
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Storm",
+   "file": "pieces/Spell_Tile_Storm.png",
+   "source_rect_px": [
+    1178,
+    565,
+    1322,
+    736
+   ],
+   "size": [
+    144,
+    171
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Earth",
+   "file": "pieces/Spell_Tile_Earth.png",
+   "source_rect_px": [
+    1331,
+    565,
+    1476,
+    737
+   ],
+   "size": [
+    145,
+    172
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Wave",
+   "file": "pieces/Spell_Tile_Wave.png",
+   "source_rect_px": [
+    464,
+    758,
+    606,
+    929
+   ],
+   "size": [
+    142,
+    171
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Shield",
+   "file": "pieces/Spell_Tile_Shield.png",
+   "source_rect_px": [
+    606,
+    758,
+    748,
+    930
+   ],
+   "size": [
+    142,
+    172
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Dark",
+   "file": "pieces/Spell_Tile_Dark.png",
+   "source_rect_px": [
+    748,
+    752,
+    888,
+    928
+   ],
+   "size": [
+    140,
+    176
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Holy",
+   "file": "pieces/Spell_Tile_Holy.png",
+   "source_rect_px": [
+    888,
+    758,
+    1027,
+    930
+   ],
+   "size": [
+    139,
+    172
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Blood",
+   "file": "pieces/Spell_Tile_Blood.png",
+   "source_rect_px": [
+    1027,
+    759,
+    1167,
+    929
+   ],
+   "size": [
+    140,
+    170
+   ],
+   "kind": "cut",
+   "note": "diamond tile"
+  },
+  {
+   "piece": "Spell_Tile_Frame_Empty",
+   "file": "pieces/Spell_Tile_Frame_Empty.png",
+   "source_rect_px": [
+    1172,
+    758,
+    1319,
+    930
+   ],
+   "size": [
+    147,
+    172
+   ],
+   "kind": "cut",
+   "note": "empty diamond frame"
+  },
+  {
+   "piece": "Spell_Tile_Frame_Selected",
+   "file": "pieces/Spell_Tile_Frame_Selected.png",
+   "source_rect_px": [
+    1319,
+    747,
+    1492,
+    941
+   ],
+   "size": [
+    173,
+    194
+   ],
+   "kind": "cut",
+   "note": "empty diamond frame with blue selection glow"
+  },
+  {
+   "piece": "Avatar_Panel_Baked",
+   "file": "pieces/Avatar_Panel_Baked.png",
+   "source_rect_px": [
+    1086,
+    47,
+    1509,
+    513
+   ],
+   "size": [
+    423,
+    466
+   ],
+   "kind": "cut",
+   "note": "whole avatar panel with portrait, six sockets, strip and header BAKED in; reference/plate use"
+  },
+  {
+   "piece": "Avatar_Socket_Fire_OnPanel",
+   "file": "pieces/Avatar_Socket_Fire_OnPanel.png",
+   "source_rect_px": [
+    1243,
+    152,
+    1330,
+    244
+   ],
+   "size": [
+    87,
+    92
+   ],
+   "kind": "crop",
+   "note": "FILLED socket (orb inside) cropped from the panel, opaque rect on dark panel; no empty socket exists on the board (MISSING)"
+  },
+  {
+   "piece": "Avatar_Socket_Water_OnPanel",
+   "file": "pieces/Avatar_Socket_Water_OnPanel.png",
+   "source_rect_px": [
+    1329,
+    152,
+    1409,
+    244
+   ],
+   "size": [
+    80,
+    92
+   ],
+   "kind": "crop",
+   "note": "FILLED socket (orb inside) cropped from the panel, opaque rect on dark panel; no empty socket exists on the board (MISSING)"
+  },
+  {
+   "piece": "Avatar_Socket_Void_OnPanel",
+   "file": "pieces/Avatar_Socket_Void_OnPanel.png",
+   "source_rect_px": [
+    1410,
+    152,
+    1495,
+    244
+   ],
+   "size": [
+    85,
+    92
+   ],
+   "kind": "crop",
+   "note": "FILLED socket (orb inside) cropped from the panel, opaque rect on dark panel; no empty socket exists on the board (MISSING)"
+  },
+  {
+   "piece": "Avatar_Socket_Nature_OnPanel",
+   "file": "pieces/Avatar_Socket_Nature_OnPanel.png",
+   "source_rect_px": [
+    1243,
+    245,
+    1330,
+    335
+   ],
+   "size": [
+    87,
+    90
+   ],
+   "kind": "crop",
+   "note": "FILLED socket (orb inside) cropped from the panel, opaque rect on dark panel; no empty socket exists on the board (MISSING)"
+  },
+  {
+   "piece": "Avatar_Socket_Light_OnPanel",
+   "file": "pieces/Avatar_Socket_Light_OnPanel.png",
+   "source_rect_px": [
+    1329,
+    245,
+    1409,
+    335
+   ],
+   "size": [
+    80,
+    90
+   ],
+   "kind": "crop",
+   "note": "FILLED socket (orb inside) cropped from the panel, opaque rect on dark panel; no empty socket exists on the board (MISSING)"
+  },
+  {
+   "piece": "Avatar_Socket_Storm_OnPanel",
+   "file": "pieces/Avatar_Socket_Storm_OnPanel.png",
+   "source_rect_px": [
+    1410,
+    245,
+    1495,
+    335
+   ],
+   "size": [
+    85,
+    90
+   ],
+   "kind": "crop",
+   "note": "FILLED socket (orb inside) cropped from the panel, opaque rect on dark panel; no empty socket exists on the board (MISSING)"
+  },
+  {
+   "piece": "Avatar_Strip_Slot_Empty_A",
+   "file": "pieces/Avatar_Strip_Slot_Empty_A.png",
+   "source_rect_px": [
+    1360,
+    392,
+    1405,
+    442
+   ],
+   "size": [
+    45,
+    50
+   ],
+   "kind": "crop",
+   "note": "empty strip slot cropped from panel (opaque)"
+  },
+  {
+   "piece": "Avatar_Strip_Slot_Empty_B",
+   "file": "pieces/Avatar_Strip_Slot_Empty_B.png",
+   "source_rect_px": [
+    1403,
+    392,
+    1448,
+    442
+   ],
+   "size": [
+    45,
+    50
+   ],
+   "kind": "crop",
+   "note": "empty strip slot cropped from panel (opaque)"
+  },
+  {
+   "piece": "Avatar_Strip_Slot_Empty_C",
+   "file": "pieces/Avatar_Strip_Slot_Empty_C.png",
+   "source_rect_px": [
+    1442,
+    392,
+    1490,
+    442
+   ],
+   "size": [
+    48,
+    50
+   ],
+   "kind": "crop",
+   "note": "empty strip slot cropped from panel (opaque)"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "introMs": 3000,
+  "clashMs": [2700, 2700, 2800, 2900, 2800, 2800, 2850, 2900, 2800, 2800, 2850, 2900],
+  "repeatCompressionEnabled": true,
+  "repeatClashMs": [2050, 2050, 2150, 2250, 2150, 2150, 2200, 2250, 2150, 2150, 2200, 2250],
+  "laneStaggerMs": 200,
+  "lanePhase": { "anticipationMs": 250, "runOutMs": 450, "attackMs": 850, "supportMs": 0, "impactMs": 300, "damageNumberMs": 250, "reactionMs": 450, "deathHoldMs": 400, "recoveryMs": 350, "laneReadMs": 200 },
+  "victoryMs": 4000,
+  "finalBlowSlowMotionMs": 200,
+  "finalBlowTimeScale": 0.35,
+  "finalBlowMicroShakeMs": 80,
+  "reinforcementCalloutClashes": [4, 8],
+  "reinforcementPushPercent": 0.06,
+  "note": "FR-445 / BS-10: presentation timing only; combat state may end early and the victory sequence remains 4000 ms. Speed is limited to 1x and 2x."
+}

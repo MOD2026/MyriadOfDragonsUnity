@@ -1,0 +1,27 @@
+{
+  "archetypes": [
+    {"key":"HexSparkDamage","icon":"Hexspark"},
+    {"key":"ShieldDiscipline","icon":"Shield_Discipline"},
+    {"key":"BattleMend","icon":"Battle_Mend"},
+    {"key":"StrategistDraw","icon":"Strategist_Resource_Gain"},
+    {"key":"PerfectBackDraw","icon":"Perfect_Back_Energy_Gain"},
+    {"key":"AshRebirth","icon":"Ashen_Rebirth"}
+  ],
+  "branches": [
+    {"key":"CapacitySupport","icon":"Capacity_Support"},
+    {"key":"ConstructionPlanning","icon":"Construction_Planning"},
+    {"key":"CodexAccess","icon":"Codex_Access"},
+    {"key":"ExpeditionUtility","icon":"Expedition_Utility"},
+    {"key":"FormationDoctrine","icon":"Codex_Access"}
+  ],
+  "research": [
+    {"key":"CG-01","icon":"CG-01_Builders_Accounting"},
+    {"key":"CG-02","icon":"CG-02_Royal_Ledger"},
+    {"key":"Help_Capacity","icon":"Capacity_Support"},
+    {"key":"Construction_Time","icon":"Construction_Planning"},
+    {"key":"Research_Time","icon":"Expedition_Utility"},
+    {"key":"Community|guild_banner","icon":"Capacity_Support"},
+    {"key":"Cooperation|guild_archive","icon":"Construction_Planning"},
+    {"key":"Development|guild_forge","icon":"Expedition_Utility"}
+  ]
+}

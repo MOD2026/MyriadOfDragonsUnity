@@ -1,0 +1,14 @@
+{
+  "entries": [
+    { "id": "Castle", "thresholds": [1, 7, 13, 19, 25] },
+    { "id": "Barracks", "thresholds": [1, 10, 20] },
+    { "id": "Gate", "thresholds": [1, 10, 20] },
+    { "id": "TrainingGrounds", "thresholds": [1, 10, 20] },
+    { "id": "Quarry", "thresholds": [1, 10, 20] },
+    { "id": "Academy", "thresholds": [1, 10, 20] },
+    { "id": "Storage", "thresholds": [1, 10, 20] },
+    { "id": "Embassy", "thresholds": [1, 10, 20] },
+    { "id": "Prison", "thresholds": [1, 10, 20] },
+    { "id": "TreeOfKnowledge", "thresholds": [1, 10, 20] }
+  ]
+}

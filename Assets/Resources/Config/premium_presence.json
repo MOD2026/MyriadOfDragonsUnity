@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "introSeconds": 0.6,
+  "pulseSeconds": 2.4,
+  "ringAlpha": 0.42,
+  "_note": "Premium-only presentation. Low tier omits the extra Image; Reduced Motion keeps the ring static and skips the entrance scale/flash."
+}

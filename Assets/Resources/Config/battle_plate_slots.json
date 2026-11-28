@@ -1,0 +1,430 @@
+{
+ "version": 1,
+ "use": "final_clean_2026_11_04",
+ "note": "ONE table of the 18 slot centres (canvas px, 1920x1080, rows top to bottom, columns left to right; the blue columns run outermost first, the red columns nearest the centre first). Swap the plate by editing 'use': nothing else reads positions. 'reference' is the owner-approved plate of 2026-11-02 (BattleArena_CleanPlate_1920x1080, ring centres read from the plate: each row has its OWN x values, the rows lean with perspective; the bottom-left blue and bottom-right red rings are nudged inward to keep 24 px from the screen edge). 'legacy_board4' is the measured Battle4DV1 plate (CR-312/318), kept as the fallback. Per plate: 'sprite' (a Resources path; a plate whose sprite is missing falls back to the shipping board sprite), 'rings' (ring width x height per row), 'figureScale' (figure scale per row, ring width over the front ring), 'feetDrop' (share of the ring height the feet stand below its centre). CR-536: 'final_clean_2026_11_04' = FINAL_BATTLE_PLATE_CLEAN_2026-11-04 (1672x941 scaled to 1920x1080); ring centres measured by tools/measure_battle_plate.py (fitted ellipses of the glow); 'rings' = the outer gold ring (tap size), figureScale = ring width over the front ring, feetDrop 0 = feet on the ring centre. CR-536 decision 2026-11-04: the plate and every ring coordinate are scaled by boardScale 0.84 about the screen centre (960, 540) so the board sits inside the HUD margins of Placing v4 / Combat v3; figure size is NOT tied to the ring size (BattleFigure3D.Sync), so figures keep their height.",
+ "plates": [
+  {
+   "id": "legacy_board4",
+   "sprite": "",
+   "slotSize": {
+    "x": 205,
+    "y": 115
+   },
+   "topHud": {
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 185
+   },
+   "tray": {
+    "x": 480,
+    "y": 850,
+    "w": 910,
+    "h": 200
+   },
+   "blue": [
+    {
+     "x": 332,
+     "y": 310
+    },
+    {
+     "x": 560,
+     "y": 310
+    },
+    {
+     "x": 788,
+     "y": 310
+    },
+    {
+     "x": 296,
+     "y": 504
+    },
+    {
+     "x": 542,
+     "y": 504
+    },
+    {
+     "x": 779,
+     "y": 504
+    },
+    {
+     "x": 270,
+     "y": 721
+    },
+    {
+     "x": 520,
+     "y": 721
+    },
+    {
+     "x": 780,
+     "y": 721
+    }
+   ],
+   "red": [
+    {
+     "x": 1131,
+     "y": 310
+    },
+    {
+     "x": 1359,
+     "y": 310
+    },
+    {
+     "x": 1590,
+     "y": 310
+    },
+    {
+     "x": 1143,
+     "y": 504
+    },
+    {
+     "x": 1380,
+     "y": 504
+    },
+    {
+     "x": 1625,
+     "y": 504
+    },
+    {
+     "x": 1140,
+     "y": 721
+    },
+    {
+     "x": 1398,
+     "y": 721
+    },
+    {
+     "x": 1658,
+     "y": 721
+    }
+   ],
+   "rings": [
+    {
+     "x": 205,
+     "y": 100
+    },
+    {
+     "x": 215,
+     "y": 115
+    },
+    {
+     "x": 225,
+     "y": 128
+    }
+   ],
+   "figureScale": [
+    0.767,
+    0.867,
+    1.0
+   ],
+   "feetDrop": 0.06
+  },
+  {
+   "id": "reference",
+   "sprite": "UI/BattlePlate/Plate_Reference",
+   "slotSize": {
+    "x": 235,
+    "y": 120
+   },
+   "topHud": {
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 150
+   },
+   "tray": {
+    "x": 480,
+    "y": 840,
+    "w": 910,
+    "h": 240
+   },
+   "blue": [
+    {
+     "x": 245,
+     "y": 432
+    },
+    {
+     "x": 485,
+     "y": 432
+    },
+    {
+     "x": 725,
+     "y": 432
+    },
+    {
+     "x": 185,
+     "y": 548
+    },
+    {
+     "x": 445,
+     "y": 548
+    },
+    {
+     "x": 710,
+     "y": 548
+    },
+    {
+     "x": 142,
+     "y": 685
+    },
+    {
+     "x": 405,
+     "y": 685
+    },
+    {
+     "x": 690,
+     "y": 685
+    }
+   ],
+   "red": [
+    {
+     "x": 1195,
+     "y": 432
+    },
+    {
+     "x": 1435,
+     "y": 432
+    },
+    {
+     "x": 1675,
+     "y": 432
+    },
+    {
+     "x": 1215,
+     "y": 548
+    },
+    {
+     "x": 1475,
+     "y": 548
+    },
+    {
+     "x": 1740,
+     "y": 548
+    },
+    {
+     "x": 1230,
+     "y": 685
+    },
+    {
+     "x": 1515,
+     "y": 685
+    },
+    {
+     "x": 1778,
+     "y": 685
+    }
+   ],
+   "rings": [
+    {
+     "x": 200,
+     "y": 85
+    },
+    {
+     "x": 215,
+     "y": 100
+    },
+    {
+     "x": 235,
+     "y": 120
+    }
+   ],
+   "figureScale": [
+    0.851,
+    0.915,
+    1.0
+   ],
+   "feetDrop": 0.0
+  },
+  {
+   "id": "final_clean_2026_11_04",
+   "sprite": "UI/BattlePlate/Plate_Final",
+   "slotSize": {
+    "x": 202,
+    "y": 109
+   },
+   "topHud": {
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 150
+   },
+   "tray": {
+    "x": 470,
+    "y": 810,
+    "w": 950,
+    "h": 180
+   },
+   "detected": [
+    {
+     "x": 244.0,
+     "y": 429.5
+    },
+    {
+     "x": 486.1,
+     "y": 429.5
+    },
+    {
+     "x": 727.6,
+     "y": 429.5
+    },
+    {
+     "x": 186.0,
+     "y": 544.2
+    },
+    {
+     "x": 446.0,
+     "y": 544.2
+    },
+    {
+     "x": 709.3,
+     "y": 544.2
+    },
+    {
+     "x": 119.9,
+     "y": 680.3
+    },
+    {
+     "x": 407.1,
+     "y": 680.3
+    },
+    {
+     "x": 690.9,
+     "y": 680.3
+    },
+    {
+     "x": 1192.7,
+     "y": 429.5
+    },
+    {
+     "x": 1434.7,
+     "y": 429.5
+    },
+    {
+     "x": 1677.0,
+     "y": 429.5
+    },
+    {
+     "x": 1211.1,
+     "y": 544.2
+    },
+    {
+     "x": 1473.8,
+     "y": 544.2
+    },
+    {
+     "x": 1736.0,
+     "y": 544.2
+    },
+    {
+     "x": 1230.5,
+     "y": 680.3
+    },
+    {
+     "x": 1515.7,
+     "y": 680.3
+    },
+    {
+     "x": 1800.8,
+     "y": 680.3
+    }
+   ],
+   "blue": [
+    {
+     "x": 410,
+     "y": 447
+    },
+    {
+     "x": 600,
+     "y": 447
+    },
+    {
+     "x": 790,
+     "y": 447
+    },
+    {
+     "x": 360,
+     "y": 544
+    },
+    {
+     "x": 590,
+     "y": 544
+    },
+    {
+     "x": 800,
+     "y": 544
+    },
+    {
+     "x": 320,
+     "y": 658
+    },
+    {
+     "x": 580,
+     "y": 658
+    },
+    {
+     "x": 800,
+     "y": 658
+    }
+   ],
+   "red": [
+    {
+     "x": 1110,
+     "y": 447
+    },
+    {
+     "x": 1320,
+     "y": 447
+    },
+    {
+     "x": 1530,
+     "y": 447
+    },
+    {
+     "x": 1120,
+     "y": 544
+    },
+    {
+     "x": 1330,
+     "y": 544
+    },
+    {
+     "x": 1540,
+     "y": 544
+    },
+    {
+     "x": 1130,
+     "y": 658
+    },
+    {
+     "x": 1340,
+     "y": 658
+    },
+    {
+     "x": 1550,
+     "y": 658
+    }
+   ],
+   "rings": [
+    {
+     "x": 176,
+     "y": 80
+    },
+    {
+     "x": 185,
+     "y": 89
+    },
+    {
+     "x": 202,
+     "y": 109
+    }
+   ],
+   "figureScale": [
+    0.875,
+    0.917,
+    1.0
+   ],
+   "feetDrop": 0.0,
+   "boardScale": 0.84
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "seasonStartUtc": "2026-11-02T00:00:00Z",
+  "events": [
+    { "id": "chapter_onboarding", "titleKey": "events.live.chapter_onboarding.title", "title": "Chapter Onboarding", "subtitleKey": "events.live.chapter_onboarding.subtitle", "subtitle": "Finish your first chapter objectives", "startDay": 0, "durationDays": 7, "gold": 17, "materials": 8, "isPass": false },
+    { "id": "memory_expedition_week", "titleKey": "events.live.memory_expedition_week.title", "title": "Memory Expedition Week", "subtitleKey": "events.live.memory_expedition_week.subtitle", "subtitle": "Walk the Tree of Knowledge's memories each day", "startDay": 7, "durationDays": 7, "gold": 17, "materials": 8, "isPass": false },
+    { "id": "frontier_outer_mid", "titleKey": "events.live.frontier_outer_mid.title", "title": "Frontier Outer and Mid Spotlight", "subtitleKey": "", "subtitle": "", "startDay": 14, "durationDays": 7, "gold": 0, "materials": 0, "isPass": false },
+    { "id": "guild_milestone", "titleKey": "events.live.guild_milestone.title", "title": "Guild Cooperative Milestone", "subtitleKey": "", "subtitle": "", "startDay": 21, "durationDays": 7, "gold": 0, "materials": 0, "isPass": false },
+    { "id": "season_boundary", "titleKey": "events.live.season_boundary.title", "title": "Season Boundary", "subtitleKey": "", "subtitle": "", "startDay": 28, "durationDays": 7, "gold": 0, "materials": 0, "isPass": false },
+    { "id": "frontier_inner_central", "titleKey": "events.live.frontier_inner_central.title", "title": "Frontier Inner and Central Spotlight", "subtitleKey": "", "subtitle": "", "startDay": 35, "durationDays": 7, "gold": 0, "materials": 0, "isPass": false },
+    { "id": "festival_login_board", "titleKey": "events.live.festival_login_board.title", "title": "Festival Login Board", "subtitleKey": "", "subtitle": "", "startDay": 42, "durationDays": 7, "gold": 0, "materials": 0, "isPass": false },
+    { "id": "guild_competition_review", "titleKey": "events.live.guild_competition_review.title", "title": "Guild Competition and Review", "subtitleKey": "", "subtitle": "", "startDay": 49, "durationDays": 7, "gold": 0, "materials": 0, "isPass": false },
+    { "id": "battle_pass_s1", "titleKey": "events.live.battle_pass_s1.title", "title": "Battle Pass Season 1", "subtitleKey": "events.live.battle_pass_s1.subtitle", "subtitle": "Earn Season XP and claim your tiers", "startDay": 0, "durationDays": 28, "gold": 0, "materials": 0, "isPass": true }
+  ]
+}

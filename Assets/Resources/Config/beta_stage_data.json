@@ -1,0 +1,640 @@
+{
+  "_note": "CR-1988 (r6 step 5). Source: docs/BETA_STAGE_DATA_SPEC_2026-11-18 (.csv rows, .md section B) with the tutorial values VERIFIED by VS (P2011): enemy Avatar HP 240 / 200 / 120, seeds 1301 / 1302 / 1303, the reserve novice_knight ONLY in 1-3. Acceptance: 5-6, 5-6 and 5 clashes with a deterministic win. Ruleset data: it is in CombatCodePaths. enemySkillLevel (CR-1988 P2136): 0 = the enemy has no skills on that stage; the first tester build has 0 on 1-1..1-6 and 1-12 and the chapter value (1 to 3) everywhere else; the values may change after VS P2135. A row without the field keeps the old behaviour (the chapter).",
+  "stages": [
+    {
+      "stageId": "1-1",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 5,
+      "enemySkillLevel": 0,
+      "spongeCapMultiple": 2
+    },
+    {
+      "stageId": "1-2",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 6,
+      "enemySkillLevel": 0,
+      "spongeCapMultiple": 2
+    },
+    {
+      "stageId": "1-3",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 6,
+      "enemySkillLevel": 0,
+      "spongeCapMultiple": 2
+    },
+    {
+      "stageId": "1-4",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 8,
+      "enemySkillLevel": 0
+    },
+    {
+      "stageId": "1-5",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 9,
+      "enemySkillLevel": 0
+    },
+    {
+      "stageId": "1-6",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 10,
+      "enemySkillLevel": 0
+    },
+    {
+      "stageId": "1-7",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 12,
+      "enemySkillLevel": 1
+    },
+    {
+      "stageId": "1-8",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 13,
+      "enemySkillLevel": 1
+    },
+    {
+      "stageId": "1-9",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 14,
+      "enemySkillLevel": 1
+    },
+    {
+      "stageId": "1-10",
+      "bandTemplate": "ch1_c",
+      "isMajor": true,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 1
+    },
+    {
+      "stageId": "1-11",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 15,
+      "enemySkillLevel": 1
+    },
+    {
+      "stageId": "1-12",
+      "bandTemplate": "ch1_c",
+      "isMajor": false,
+      "isBoss": true,
+      "wave2": true,
+      "targetClashes": 21,
+      "enemySkillLevel": 0
+    },
+    {
+      "stageId": "2-1",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 14,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-2",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 14,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-3",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 15,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-4",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 15,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-5",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 16,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-6",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 16,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-7",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 17,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-8",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 17,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-9",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-10",
+      "bandTemplate": "ch2",
+      "isMajor": true,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-11",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-12",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-13",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-14",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-15",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-16",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-17",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-18",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-19",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-20",
+      "bandTemplate": "ch2",
+      "isMajor": true,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "2-21",
+      "bandTemplate": "ch2",
+      "isMajor": false,
+      "isBoss": true,
+      "wave2": true,
+      "targetClashes": 21,
+      "enemySkillLevel": 2
+    },
+    {
+      "stageId": "3-1",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-2",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 18,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-3",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-4",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-5",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 19,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-6",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-7",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-8",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-9",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-10",
+      "bandTemplate": "ch3_c",
+      "isMajor": true,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-11",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-12",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-13",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-14",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-15",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-16",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 20,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-17",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-18",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-19",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-20",
+      "bandTemplate": "ch3_c",
+      "isMajor": true,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-21",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-22",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-23",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-24",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-25",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-26",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-27",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-28",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-29",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": false,
+      "wave2": false,
+      "targetClashes": 21,
+      "enemySkillLevel": 3
+    },
+    {
+      "stageId": "3-30",
+      "bandTemplate": "ch3_c",
+      "isMajor": false,
+      "isBoss": true,
+      "wave2": true,
+      "targetClashes": 24,
+      "enemySkillLevel": 3
+    }
+  ],
+  "tutorial": [
+    {
+      "stageId": "1-1",
+      "enemyAvatarHp": 40,
+      "enemyCardHealth": 40,
+      "enemyCardAttackPercent": 30,
+      "playerCardHealthPercent": 100,
+      "seed": 1301,
+      "playerDeployed": [
+        "warrior",
+        "bunny",
+        "forest"
+      ],
+      "reserve": "",
+      "enemyDeck": [
+        "giant_worms",
+        "mountain_harpy",
+        "snake_archer"
+      ],
+      "expectedClashesMin": 9,
+      "expectedClashesMax": 12
+    },
+    {
+      "stageId": "1-2",
+      "enemyAvatarHp": 40,
+      "enemyCardHealth": 25,
+      "enemyCardAttackPercent": 30,
+      "playerCardHealthPercent": 150,
+      "seed": 1302,
+      "playerDeployed": [
+        "warrior",
+        "bunny",
+        "forest"
+      ],
+      "reserve": "",
+      "enemyDeck": [
+        "fire_worm",
+        "butcher",
+        "cursed_soldier"
+      ],
+      "expectedClashesMin": 5,
+      "expectedClashesMax": 7
+    },
+    {
+      "stageId": "1-3",
+      "enemyAvatarHp": 60,
+      "enemyCardHealth": 25,
+      "enemyCardAttackPercent": 30,
+      "playerCardHealthPercent": 300,
+      "seed": 1303,
+      "playerDeployed": [
+        "warrior",
+        "bunny",
+        "forest"
+      ],
+      "reserve": "novice_knight",
+      "enemyDeck": [
+        "ogre",
+        "werewolf",
+        "wood_wizard"
+      ],
+      "expectedClashesMin": 5,
+      "expectedClashesMax": 7
+    }
+  ]
+}

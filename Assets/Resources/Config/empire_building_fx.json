@@ -1,0 +1,230 @@
+{
+ "maxLayersPerBuilding": 3,
+ "globalCap": 24,
+ "buildings": {
+  "Castle": [
+   {
+    "effect": "strip",
+    "res": "UI/Empire/Ambient/Empire_Banner_Flutter_loop_8",
+    "ax": 0.5,
+    "ay": 0.1,
+    "size": 60,
+    "fps": 9
+   }
+  ],
+  "Barracks": [
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_forge_fire_glow",
+    "fallback": "pulse",
+    "tint": [
+     1,
+     0.5,
+     0.15,
+     1
+    ],
+    "ax": 0.35,
+    "ay": 0.7,
+    "size": 100,
+    "min": 0.2,
+    "max": 0.6,
+    "period": 1.6
+   },
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_sparks_embers",
+    "fallback": "motes",
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "ax": 0.35,
+    "ay": 0.55,
+    "size": 90,
+    "count": 5,
+    "spread": 30
+   },
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_chimney_smoke",
+    "fallback": "puffs",
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "ax": 0.7,
+    "ay": 0.14,
+    "size": 110,
+    "count": 4,
+    "spread": 50,
+    "period": 4.0
+   }
+  ],
+  "Gate": [
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_torch_flame",
+    "ax": 0.22,
+    "ay": 0.62,
+    "size": 60,
+    "fps": 12,
+    "fallback": "none"
+   },
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_torch_flame",
+    "ax": 0.78,
+    "ay": 0.62,
+    "size": 60,
+    "fps": 12,
+    "fallback": "none"
+   }
+  ],
+  "Storage": [
+   {
+    "effect": "strip",
+    "res": "UI/Empire/Ambient/Torch_Flicker_loop_8",
+    "ax": 0.5,
+    "ay": 0.3,
+    "size": 26,
+    "fps": 12,
+    "tint": [
+     1,
+     0.8,
+     0.45,
+     1
+    ]
+   },
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_chimney_smoke",
+    "fallback": "puffs",
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "ax": 0.68,
+    "ay": 0.14,
+    "size": 110,
+    "count": 4,
+    "spread": 50,
+    "period": 4.0
+   }
+  ],
+  "TrainingGrounds": [
+   {
+    "effect": "strip",
+    "res": "UI/Empire/Ambient/Training_Sparring_loop_8",
+    "ax": 0.5,
+    "ay": 0.75,
+    "size": 70,
+    "fps": 8
+   }
+  ],
+  "Quarry": [
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_sparks_embers",
+    "fallback": "motes",
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "ax": 0.3,
+    "ay": 0.5,
+    "size": 90,
+    "count": 5,
+    "spread": 30
+   },
+   {
+    "effect": "strip",
+    "res": "UI/Empire/Ambient/Quarry_Workers_loop_8",
+    "ax": 0.55,
+    "ay": 0.75,
+    "size": 80,
+    "fps": 8
+   }
+  ],
+  "Academy": [
+   {
+    "effect": "pulse",
+    "tint": [
+     0.55,
+     0.65,
+     1,
+     1
+    ],
+    "ax": 0.5,
+    "ay": 0.35,
+    "size": 110,
+    "min": 0.12,
+    "max": 0.45,
+    "period": 3.0
+   }
+  ],
+  "Embassy": [
+   {
+    "effect": "strip",
+    "res": "UI/Empire/Ambient/Empire_Banner_Flutter_loop_8",
+    "ax": 0.5,
+    "ay": 0.12,
+    "size": 50,
+    "fps": 9
+   }
+  ],
+  "Prison": [
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_torch_flame",
+    "ax": 0.5,
+    "ay": 0.62,
+    "size": 60,
+    "fps": 12,
+    "fallback": "none"
+   }
+  ],
+  "TreeOfKnowledge": [
+   {
+    "effect": "motes",
+    "tint": [
+     0.7,
+     1,
+     0.8,
+     1
+    ],
+    "ax": 0.5,
+    "ay": 0.4,
+    "size": 7,
+    "count": 8,
+    "spread": 70
+   }
+  ],
+  "GuildHall": [
+   {
+    "effect": "sheet",
+    "res": "UI/Empire/Fx/Fx_chimney_smoke",
+    "fallback": "puffs",
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "ax": 0.72,
+    "ay": 0.12,
+    "size": 110,
+    "count": 4,
+    "spread": 50,
+    "period": 4.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "spell": "firestorm",
+  "school": "Andras",
+  "charge": "clip_magic_charge_alt",
+  "release": "clip_standing_2h_magic_area_attack_01",
+  "finisher": "clip_standing_2h_magic_attack_05",
+  "note": "LaneDamage: signature 30e lane blast: arms overhead charge, hop and spread-arms area release, crouch-and-rise finisher"
+ },
+ {
+  "spell": "cinder_lash",
+  "school": "Andras",
+  "charge": "clip_standing_1h_cast_spell_01",
+  "release": "clip_standing_1h_magic_attack_02",
+  "finisher": null,
+  "note": "LaneDamage: cheap 18e: one-hand flick, quick one-arm thrust"
+ },
+ {
+  "spell": "ember_wave",
+  "school": "Andras",
+  "charge": "clip_wide_arm_spell_casting",
+  "release": "clip_standing_2h_magic_attack_02",
+  "finisher": null,
+  "note": "LaneDamage: 26e: wide-arm sweep charge, both-arms forward lunge pushes a wave"
+ },
+ {
+  "spell": "fault_line",
+  "school": "Ktini",
+  "charge": "clip_standing_2h_magic_attack_05",
+  "release": "clip_great_sword_casting",
+  "finisher": "clip_standing_2h_magic_area_attack_02",
+  "note": "LaneDamage: 44e earth: low crouch charge, arms overhead then slam down to the ground, arms-wide finisher"
+ },
+ {
+  "spell": "tempest_brand",
+  "school": "Pnevmas",
+  "charge": "clip_magic_spell_casting",
+  "release": "clip_standing_2h_magic_area_attack_02",
+  "finisher": null,
+  "note": "LaneDamage: 36e wind: flourish charge, arms thrown fully wide"
+ },
+ {
+  "spell": "mend",
+  "school": "Ktini",
+  "charge": "clip_praying",
+  "release": "clip_magic_heal",
+  "finisher": null,
+  "note": "LaneHeal: 25e: hands together, palm pushed forward"
+ },
+ {
+  "spell": "vital_spark",
+  "school": "Ktini",
+  "charge": "clip_beckoning",
+  "release": "clip_pointing_gesture",
+  "finisher": null,
+  "note": "LaneHeal: cheap 18e heal: beckon in, single pointing flick at the lane"
+ },
+ {
+  "spell": "renewal",
+  "school": "Ktini",
+  "charge": "clip_praying",
+  "release": "clip_two_hand_spell_casting",
+  "finisher": "clip_magic_heal",
+  "note": "LaneHeal: 45e: prayer, then both arms raised and pushed out, palm-forward finisher"
+ },
+ {
+  "spell": "war_cry",
+  "school": "Pnevmas",
+  "charge": "clip_sword_and_shield_power_up",
+  "release": "clip_standing_taunt_chest_thump",
+  "finisher": null,
+  "note": "LaneAttackBuff: 40e: power-up pose, chest thump battle cry"
+ },
+ {
+  "spell": "rallying_gale",
+  "school": "Pnevmas",
+  "charge": "clip_sword_and_shield_power_up",
+  "release": "clip_standing_fist_pump",
+  "finisher": null,
+  "note": "LaneAttackBuff: cheap 24e: power-up, fist pump"
+ },
+ {
+  "spell": "banner_of_ashes",
+  "school": "Andras",
+  "charge": "clip_pointing_forward",
+  "release": "clip_sword_and_shield_casting",
+  "finisher": "clip_roar",
+  "note": "LaneAttackBuff: 55e: point forward, arm raised high then bow forward (planting a banner), roar finisher (5.4 s: trim to the first 2 s)"
+ },
+ {
+  "spell": "divine_bolt",
+  "school": "Pnevmas",
+  "charge": "clip_magic_charge_alt",
+  "release": "clip_standing_1h_magic_attack_03",
+  "finisher": "clip_spell_cast",
+  "note": "AvatarStrike: 100 dmg: crouch, one arm thrown high then lunge (bolt from above), quick thrust finisher"
+ },
+ {
+  "spell": "sun_lance",
+  "school": "Pnevmas",
+  "charge": "clip_standing_1h_cast_spell_01",
+  "release": "clip_standing_2h_magic_attack_03",
+  "finisher": "clip_spell_cast",
+  "note": "AvatarStrike: 75 dmg: two-hand forward thrust (lance)"
+ },
+ {
+  "spell": "stone_judgment",
+  "school": "Ktini",
+  "charge": "clip_standing_2h_magic_attack_05",
+  "release": "clip_standing_2h_magic_attack_04",
+  "finisher": "clip_standing_2h_magic_area_attack_01",
+  "note": "AvatarStrike: 120 dmg: low crouch charge, arms held forward (channel), hop-and-spread finisher"
+ }
+]

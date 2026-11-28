@@ -1,0 +1,8 @@
+{
+  "_note": "MT-55: server endpoints and environment ids in ONE file. Placeholders only: never put a secret here. An empty value means not configured and the client stays offline for that part (fail closed).",
+  "environment": "staging",
+  "unityProjectId": "",
+  "unityEnvironmentId": "",
+  "unityEnvironmentName": "",
+  "cloudRunBaseUrl": ""
+}

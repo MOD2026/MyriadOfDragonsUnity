@@ -1,0 +1,119 @@
+{
+ "infantry": {
+  "march": "clip_sword_and_shield_walk",
+  "run": "clip_running",
+  "idle": [
+   "clip_sword_and_shield_idle",
+   "clip_great_sword_idle",
+   "clip_ready_idle"
+  ],
+  "work": [
+   "clip_sword_and_shield_attack",
+   "clip_light_attack_slash"
+  ]
+ },
+ "archer": {
+  "march": "clip_standing_aim_walk_forward",
+  "run": "clip_standing_run_forward",
+  "idle": [
+   "clip_standing_aim_idle_01",
+   "clip_standing_aim_idle_02_looking",
+   "clip_ready_idle"
+  ],
+  "work": [
+   "clip_ranged_draw",
+   "clip_ranged_release"
+  ]
+ },
+ "cavalry": {
+  "march": "clip_running",
+  "run": "clip_sprint",
+  "idle": [
+   "clip_warrior_idle",
+   "clip_charge"
+  ],
+  "work": [
+   "clip_charge",
+   "clip_great_sword_jump_attack"
+  ],
+  "note": "no horse/riding clip exists in Mixamo; mount needs its own art"
+ },
+ "mage": {
+  "march": "clip_standing_walk_forward",
+  "run": "clip_standing_run_forward",
+  "idle": [
+   "clip_standing_idle_02",
+   "clip_standing_idle_03",
+   "clip_standing_idle_04"
+  ],
+  "work": [
+   "clip_magic_spell_casting",
+   "clip_spell_cast"
+  ]
+ },
+ "worker": {
+  "march": "clip_dwarf_walk",
+  "run": "clip_wheelbarrow_walk",
+  "idle": [
+   "clip_idle_adjust",
+   "clip_carrying"
+  ],
+  "work": [
+   "clip_digging",
+   "clip_pushing",
+   "clip_lifting_object",
+   "clip_pulling_a_rope"
+  ]
+ },
+ "merchant": {
+  "march": "clip_walking_with_shopping_bag",
+  "run": "clip_happy_walk",
+  "idle": [
+   "clip_idle_breathing",
+   "clip_looking_around"
+  ],
+  "work": [
+   "clip_beckoning",
+   "clip_hands_forward_gesture",
+   "clip_waving_gesture"
+  ]
+ },
+ "scout": {
+  "march": "clip_crouch_walk_forward",
+  "run": "clip_sneak_walk",
+  "idle": [
+   "clip_crouch_idle",
+   "clip_crouch_idle_03_looking_over",
+   "clip_looking_around"
+  ],
+  "work": [
+   "clip_sneaking_forward",
+   "clip_nervously_look_around"
+  ]
+ },
+ "guard": {
+  "march": "clip_sword_and_shield_walk",
+  "run": "clip_running",
+  "idle": [
+   "clip_standing_block_idle",
+   "clip_sword_and_shield_idle",
+   "clip_2hand_idle"
+  ],
+  "work": [
+   "clip_looking_around",
+   "clip_pointing_gesture"
+  ]
+ },
+ "caravan": {
+  "march": "clip_wheelbarrow_walk",
+  "run": "clip_dwarf_walk",
+  "idle": [
+   "clip_wheelbarrow_idle",
+   "clip_carrying"
+  ],
+  "work": [
+   "clip_pulling_a_rope",
+   "clip_pushing"
+  ]
+ }
+}

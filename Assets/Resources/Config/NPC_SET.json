@@ -1,0 +1,88 @@
+[
+ {
+  "role": "villager",
+  "walk": "clip_happy_walk",
+  "work": [
+   "clip_watering",
+   "clip_harvesting",
+   "clip_dig_and_plant_seeds"
+  ],
+  "idle": [
+   "clip_looking_around",
+   "clip_waving",
+   "clip_neutral_idle"
+  ]
+ },
+ {
+  "role": "worker",
+  "walk": "clip_dwarf_walk",
+  "work": [
+   "clip_digging",
+   "clip_pushing",
+   "clip_lifting_object",
+   "clip_pulling_a_rope",
+   "clip_wheelbarrow_walk"
+  ],
+  "idle": [
+   "clip_idle_adjust",
+   "clip_carrying",
+   "clip_idle_look"
+  ]
+ },
+ {
+  "role": "soldier",
+  "walk": "clip_great_sword_walk",
+  "work": [
+   "clip_light_attack_slash",
+   "clip_stable_sword_inward_slash",
+   "clip_sword_and_shield_attack"
+  ],
+  "idle": [
+   "clip_sword_and_shield_idle",
+   "clip_great_sword_idle",
+   "clip_ready_idle"
+  ]
+ },
+ {
+  "role": "merchant",
+  "walk": "clip_walking_with_shopping_bag",
+  "work": [
+   "clip_beckoning",
+   "clip_hands_forward_gesture",
+   "clip_waving_gesture"
+  ],
+  "idle": [
+   "clip_idle_breathing",
+   "clip_idle_adjust",
+   "clip_looking_around"
+  ]
+ },
+ {
+  "role": "scholar",
+  "walk": "clip_walk_with_briefcase",
+  "work": [
+   "clip_writing",
+   "clip_looking_through_files_low",
+   "clip_head_nod_yes"
+  ],
+  "idle": [
+   "clip_sitting_idle",
+   "clip_talking",
+   "clip_neutral_idle"
+  ]
+ },
+ {
+  "role": "guard",
+  "walk": "clip_sword_and_shield_walk",
+  "work": [
+   "clip_looking_around",
+   "clip_look_around",
+   "clip_pointing_gesture"
+  ],
+  "idle": [
+   "clip_sword_and_shield_idle",
+   "clip_2hand_idle",
+   "clip_ready_idle"
+  ]
+ }
+]

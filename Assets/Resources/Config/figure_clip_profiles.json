@@ -1,0 +1,2228 @@
+{
+ "entries": [
+  {
+   "id": "arcanemage",
+   "idle": [
+    "clip_standing_idle_03",
+    "clip_neutral_idle",
+    "clip_idle_breathing"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_standing_2h_magic_attack_03",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_dissolve",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "archangel",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [
+    "clip_praying",
+    "clip_magic_heal",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "archer_elf",
+   "idle": [
+    "clip_ready_idle",
+    "clip_standing_aim_idle_02_looking",
+    "clip_looking_around"
+   ],
+   "attack": [
+    "clip_ranged_release",
+    "clip_standing_aim_overdraw",
+    "clip_ranged_draw"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_standing_death_left_02",
+    "clip_death_from_right"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "barbarian",
+   "idle": [
+    "clip_2hand_idle",
+    "clip_orc_idle",
+    "clip_great_sword_idle"
+   ],
+   "attack": [
+    "clip_standing_melee_combo_attack_ver_1",
+    "clip_heavy_weapon_swing",
+    "clip_heavy_attack_sweep",
+    "clip_great_sword_high_spin_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_knockback"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_standing_taunt_chest_thump"
+   ]
+  },
+  {
+   "id": "berserker",
+   "idle": [
+    "clip_idle_ready",
+    "clip_mutant_idle",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_smash",
+    "clip_heavy_attack_twohand",
+    "clip_brute_impact_alt",
+    "clip_uppercut"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_from_the_front",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_roar"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {
+   "id": "bunny",
+   "idle": [
+    "clip_nervously_look_around",
+    "clip_looking_around",
+    "clip_idle_adjust"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_magic_cast_alt",
+    "clip_magic_heal"
+   ],
+   "hit": [
+    "clip_hit_react_left",
+    "clip_standing_react_small_from_right"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_standing_death_left_01"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "butcher",
+   "idle": [
+    "clip_great_sword_idle",
+    "clip_orc_idle",
+    "clip_mutant_idle"
+   ],
+   "attack": [
+    "clip_standing_melee_attack_backhand",
+    "clip_one_hand_club_combo",
+    "clip_heavy_attack_twohand",
+    "clip_brute_impact_alt"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_knockback"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_standing_taunt_chest_thump"
+   ]
+  },
+  {
+   "id": "butterflyqueen",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_cast_release",
+    "clip_magic_cast_alt",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_magic_cast_alt",
+    "clip_magic_heal"
+   ],
+   "hit": [
+    "clip_stagger",
+    "clip_standing_react_small_from_right"
+   ],
+   "death": [
+    "clip_death",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "cleric",
+   "idle": [
+    "clip_idle_breathing",
+    "clip_unarmed_idle",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [
+    "clip_praying",
+    "clip_magic_heal",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_hit_react_left",
+    "clip_hit_react_right"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "conquistador",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_stable_sword_inward_slash",
+    "clip_light_attack_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_react_right",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "corrupted_warrior",
+   "idle": [
+    "clip_orc_idle",
+    "clip_mutant_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_heavy_weapon_swing",
+    "clip_melee_slash",
+    "clip_light_attack_overhead",
+    "clip_heavy_attack_twohand"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_knockback",
+    "clip_standing_block_react_large"
+   ],
+   "death": [
+    "clip_death",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_roar"
+   ],
+   "taunt": [
+    "clip_roar"
+   ]
+  },
+  {
+   "id": "crimson_sorceress",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_cast_release"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_right",
+    "clip_hit_react_right"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_dissolve"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "cult_devotee",
+   "idle": [
+    "clip_nervously_look_around",
+    "clip_looking_around",
+    "clip_idle_adjust"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_spell_casting"
+   ],
+   "hit": [
+    "clip_hit_react_right",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "cursed_soldier",
+   "idle": [
+    "clip_injured_idle",
+    "clip_idle_look",
+    "clip_sad_idle"
+   ],
+   "attack": [
+    "clip_light_attack_overhead",
+    "clip_melee_slash",
+    "clip_heavy_attack_twohand"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_react_right",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "cyclops",
+   "idle": [
+    "clip_orc_idle",
+    "clip_great_sword_idle",
+    "clip_mutant_idle"
+   ],
+   "attack": [
+    "clip_two_hand_club_combo",
+    "clip_one_hand_club_combo",
+    "clip_heavy_attack_twohand",
+    "clip_brute_impact_alt"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_two_handed_sword_death"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_standing_taunt_chest_thump"
+   ]
+  },
+  {
+   "id": "dark_elf_witch",
+   "idle": [
+    "clip_ninja_idle",
+    "clip_looking_around",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_spell_casting",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_headshot",
+    "clip_standing_react_small_from_left"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "dragon_helm_warrior",
+   "idle": [
+    "clip_2hand_idle",
+    "clip_warrior_idle",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_heavy_weapon_swing",
+    "clip_great_sword_high_spin_attack",
+    "clip_heavy_attack_sweep",
+    "clip_great_sword_jump_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "dragon_rider",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_ready_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_bayonet_stab",
+    "clip_standing_melee_run_jump_attack",
+    "clip_heavy_attack_sweep",
+    "clip_great_sword_high_spin_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_react_left",
+    "clip_hit_react_right"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "dragon_tamer",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_ready_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_cast_release",
+    "clip_magic_cast_alt",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_sword_and_shield_casting",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_standing_death_left_01",
+    "clip_standing_death_right_01"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "dragonqueen",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_magic_spell_casting",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_cast_release"
+   ],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "drain",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_being_cocky",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_two_hand_spell_casting",
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02"
+   ],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_death",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "druid",
+   "idle": [
+    "clip_idle_breathing",
+    "clip_unarmed_idle",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_heal",
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_charge_alt"
+   ],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_dissolve"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "eastern_sorcerer",
+   "idle": [
+    "clip_unarmed_idle",
+    "clip_idle_breathing",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_standing_2h_magic_attack_03",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_hit_react_right",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_burst",
+    "clip_death"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "elf_wanderer",
+   "idle": [
+    "clip_ready_idle",
+    "clip_looking_around",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_magic_cast_alt",
+    "clip_magic_heal"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_from_right",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "elfangel",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_cast_release",
+    "clip_magic_cast_alt",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_praying",
+    "clip_magic_heal",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_headshot",
+    "clip_standing_react_small_from_left"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "elven_high_lord",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_neutral_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_two_hand_spell_casting",
+    "clip_cast_release",
+    "clip_magic_charge_alt"
+   ],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "fire_golem",
+   "idle": [
+    "clip_mutant_idle",
+    "clip_orc_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_brute_impact_alt",
+    "clip_heavy_attack_twohand",
+    "clip_smash",
+    "clip_uppercut"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_knockback"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_roar"
+   ]
+  },
+  {
+   "id": "fire_mage",
+   "idle": [
+    "clip_idle_ready",
+    "clip_mutant_idle",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_cast_release",
+    "clip_magic_cast_alt",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_cast_release",
+    "clip_magic_spell_casting"
+   ],
+   "hit": [
+    "clip_stagger",
+    "clip_standing_react_small_from_right"
+   ],
+   "death": [
+    "clip_death",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {
+   "id": "forest",
+   "idle": [
+    "clip_idle_breathing",
+    "clip_unarmed_idle",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_light_attack_thrust",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_charge_alt",
+    "clip_magic_cast_alt"
+   ],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "forest_fairy",
+   "idle": [
+    "clip_unarmed_idle",
+    "clip_idle_breathing",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_magic_spell_casting",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_magic_cast_alt",
+    "clip_magic_heal"
+   ],
+   "hit": [
+    "clip_hit_react_right",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_burst",
+    "clip_death"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "fox",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_stable_sword_inward_slash",
+    "clip_double_dagger_stab",
+    "clip_light_attack_thrust",
+    "clip_hurricane_kick"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_standing_death_left_02",
+    "clip_death_from_right"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "frost_enchantress",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_cast_alt"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_headshot",
+    "clip_standing_react_small_from_left"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "glowing_sword_warrior",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_ready_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "goblin_caster",
+   "idle": [
+    "clip_looking_around",
+    "clip_nervously_look_around",
+    "clip_idle_adjust"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_magic_spell_casting",
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_cast_alt"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_headshot",
+    "clip_standing_react_small_from_back"
+   ],
+   "death": [
+    "clip_standing_death_left_01",
+    "clip_standing_death_right_01"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "goblin_shaman",
+   "idle": [
+    "clip_nervously_look_around",
+    "clip_looking_around",
+    "clip_idle_adjust"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_sword_and_shield_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_death",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "goblin_witch",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_spell_casting",
+    "clip_two_hand_spell_casting",
+    "clip_wide_arm_spell_casting"
+   ],
+   "hit": [
+    "clip_hit_react_left",
+    "clip_standing_react_small_from_right"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_dissolve"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "guardian",
+   "idle": [
+    "clip_unarmed_idle",
+    "clip_idle_breathing",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_heavy_attack_sweep",
+    "clip_great_sword_high_spin_attack",
+    "clip_great_sword_jump_attack",
+    "clip_smash"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_knockback",
+    "clip_standing_block_react_large"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "haroth",
+   "idle": [
+    "clip_unarmed_idle",
+    "clip_neutral_idle",
+    "clip_warrior_idle"
+   ],
+   "attack": [
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_react_left",
+    "clip_hit_react_right"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "headhunter",
+   "idle": [
+    "clip_idle_ready",
+    "clip_mutant_idle",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_standing_melee_attack_backhand",
+    "clip_uppercut",
+    "clip_mma_kick",
+    "clip_hurricane_kick"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_from_right",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_roar"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {
+   "id": "hooded_rogue",
+   "idle": [
+    "clip_ninja_idle",
+    "clip_looking_around",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_double_dagger_stab",
+    "clip_light_attack_thrust",
+    "clip_stable_sword_inward_slash",
+    "clip_hurricane_kick"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_from_right",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "leah",
+   "idle": [
+    "clip_ready_idle",
+    "clip_warrior_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_stable_sword_inward_slash",
+    "clip_light_attack_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "leah_premium",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_standing_death_left_01"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "medusa",
+   "idle": [
+    "clip_ninja_idle",
+    "clip_looking_around",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_double_dagger_stab",
+    "clip_light_attack_thrust",
+    "clip_stable_sword_inward_slash",
+    "clip_hurricane_kick"
+   ],
+   "cast": [
+    "clip_magic_spell_casting",
+    "clip_two_hand_spell_casting",
+    "clip_wide_arm_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "minotaur",
+   "idle": [
+    "clip_mutant_idle",
+    "clip_orc_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_standing_melee_combo_attack_ver_3",
+    "clip_heavy_weapon_swing",
+    "clip_brute_impact_alt",
+    "clip_heavy_attack_twohand"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_block_react_large",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_standing_death_forward_02",
+    "clip_death_stagger"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_roar"
+   ]
+  },
+  {
+   "id": "necromancer",
+   "idle": [
+    "clip_sad_idle",
+    "clip_idle_look",
+    "clip_injured_idle"
+   ],
+   "attack": [
+    "clip_cast_release",
+    "clip_magic_cast_alt",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_two_hand_spell_casting",
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02"
+   ],
+   "hit": [
+    "clip_hit_react_right",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {
+   "id": "novice_knight",
+   "idle": [
+    "clip_nervously_look_around",
+    "clip_looking_around",
+    "clip_idle_adjust"
+   ],
+   "attack": [
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "ogre",
+   "idle": [
+    "clip_great_sword_idle",
+    "clip_orc_idle",
+    "clip_mutant_idle"
+   ],
+   "attack": [
+    "clip_one_hand_club_combo",
+    "clip_two_hand_club_combo",
+    "clip_smash",
+    "clip_heavy_attack_twohand"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_from_the_front",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_standing_taunt_chest_thump"
+   ]
+  },
+  {
+   "id": "pandora",
+   "idle": [
+    "clip_idle_adjust",
+    "clip_nervously_look_around",
+    "clip_looking_around"
+   ],
+   "attack": [
+    "clip_light_attack_thrust",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_headshot",
+    "clip_standing_react_small_from_left"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_death_collapse"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "persian_assassin",
+   "idle": [
+    "clip_looking_around",
+    "clip_ninja_idle",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_light_attack_thrust",
+    "clip_double_dagger_stab",
+    "clip_stable_sword_inward_slash",
+    "clip_hurricane_kick"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_headshot",
+    "clip_standing_react_small_from_back"
+   ],
+   "death": [
+    "clip_standing_death_left_01",
+    "clip_standing_death_right_01"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "persian_immortal",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "persian_princess",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_neutral_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_magic_spell_casting",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_charge_alt",
+    "clip_standing_2h_magic_attack_03",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_dissolve",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "pirate_captain",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_standing_melee_attack_360_high",
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_sword_and_shield_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_standing_death_left_02",
+    "clip_death_from_right"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "princess",
+   "idle": [
+    "clip_neutral_idle",
+    "clip_warrior_idle",
+    "clip_unarmed_idle"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_two_hand_spell_casting",
+    "clip_magic_spell_casting",
+    "clip_praying"
+   ],
+   "hit": [
+    "clip_stagger",
+    "clip_standing_react_small_from_right"
+   ],
+   "death": [
+    "clip_death",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "princess_premium",
+   "idle": [
+    "clip_standing_idle_03",
+    "clip_neutral_idle",
+    "clip_warrior_idle"
+   ],
+   "attack": [
+    "clip_magic_spell_casting",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_praying",
+    "clip_magic_heal",
+    "clip_two_hand_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_right",
+    "clip_hit_react_right"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_dissolve"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "protector",
+   "idle": [
+    "clip_2hand_idle",
+    "clip_ready_idle",
+    "clip_warrior_idle"
+   ],
+   "attack": [
+    "clip_heavy_weapon_swing",
+    "clip_great_sword_high_spin_attack",
+    "clip_heavy_attack_sweep",
+    "clip_great_sword_jump_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_knockback",
+    "clip_standing_block_react_large"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "reign",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_dual_weapon_combo",
+    "clip_double_dagger_stab",
+    "clip_light_attack_thrust",
+    "clip_stable_sword_inward_slash"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_react_left",
+    "clip_standing_react_small_from_right"
+   ],
+   "death": [
+    "clip_standing_react_death_backward",
+    "clip_standing_death_left_01"
+   ],
+   "victory": [
+    "clip_cheering",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "screaming_knight",
+   "idle": [
+    "clip_idle_ready",
+    "clip_mutant_idle",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_heavy_weapon_swing",
+    "clip_great_sword_jump_attack",
+    "clip_heavy_attack_sweep",
+    "clip_great_sword_high_spin_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_knockback",
+    "clip_standing_block_react_large"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {
+   "id": "shaman",
+   "idle": [
+    "clip_idle_breathing",
+    "clip_unarmed_idle",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_magic_cast_alt",
+    "clip_cast_release",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_sword_and_shield_casting",
+    "clip_two_hand_spell_casting",
+    "clip_wide_arm_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_large_from_back",
+    "clip_hit_react_left"
+   ],
+   "death": [
+    "clip_death_collapse",
+    "clip_death_dissolve"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "succubus",
+   "idle": [
+    "clip_being_cocky",
+    "clip_warrior_idle",
+    "clip_ninja_idle"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_magic_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_right",
+    "clip_standing_react_small_from_left"
+   ],
+   "death": [
+    "clip_death_burst",
+    "clip_death"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "titan_axe",
+   "idle": [
+    "clip_2hand_idle",
+    "clip_orc_idle",
+    "clip_great_sword_idle"
+   ],
+   "attack": [
+    "clip_standing_melee_run_jump_attack",
+    "clip_heavy_weapon_swing",
+    "clip_standing_melee_attack_backhand",
+    "clip_great_sword_jump_attack"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_block_react_large",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_standing_death_forward_02",
+    "clip_death_stagger"
+   ],
+   "victory": [
+    "clip_standing_fist_pump",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_standing_taunt_chest_thump"
+   ]
+  },
+  {
+   "id": "titan_chief",
+   "idle": [
+    "clip_orc_idle",
+    "clip_neutral_idle",
+    "clip_warrior_idle"
+   ],
+   "attack": [
+    "clip_standing_1h_cast_spell_01",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_wide_arm_spell_casting",
+    "clip_standing_2h_magic_area_attack_02",
+    "clip_sword_and_shield_casting"
+   ],
+   "hit": [
+    "clip_standing_block_react_large",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_standing_death_forward_02",
+    "clip_death_stagger"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_victory_bow"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "titan_chief_premium",
+   "idle": [
+    "clip_great_sword_idle",
+    "clip_orc_idle",
+    "clip_mutant_idle"
+   ],
+   "attack": [
+    "clip_standing_2h_magic_attack_03",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_cast_release",
+    "clip_magic_spell_casting",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "hit": [
+    "clip_knockback",
+    "clip_standing_block_react_large"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_death_from_the_front"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_standing_taunt_chest_thump"
+   ]
+  },
+  {
+   "id": "tribal_warrior",
+   "idle": [
+    "clip_mutant_idle",
+    "clip_idle_ready",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_bayonet_stab",
+    "clip_one_hand_club_combo",
+    "clip_mma_kick",
+    "clip_uppercut"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_standing_react_small_from_headshot"
+   ],
+   "death": [
+    "clip_death_from_right",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_mutant_flexing_muscles",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {
+   "id": "undead_soldier",
+   "idle": [
+    "clip_injured_idle",
+    "clip_idle_look",
+    "clip_sad_idle"
+   ],
+   "attack": [
+    "clip_melee_slash",
+    "clip_light_attack_overhead",
+    "clip_heavy_attack_twohand"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_salute"
+   ],
+   "taunt": [
+    "clip_angry_gesture"
+   ]
+  },
+  {
+   "id": "warrior",
+   "idle": [
+    "clip_warrior_idle",
+    "clip_ready_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_light_attack_slash",
+    "clip_stable_sword_inward_slash",
+    "clip_sword_and_shield_attack",
+    "clip_light_attack_overhead"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_stagger",
+    "clip_hit_to_body"
+   ],
+   "death": [
+    "clip_two_handed_sword_death",
+    "clip_sword_and_shield_death"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_standing_fist_pump"
+   ],
+   "taunt": [
+    "clip_taunt"
+   ]
+  },
+  {
+   "id": "werewolf",
+   "idle": [
+    "clip_mutant_idle",
+    "clip_orc_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_heavy_attack_twohand",
+    "clip_melee_slash",
+    "clip_brute_impact_alt"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_standing_react_small_from_right",
+    "clip_standing_react_small_from_left"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_roar"
+   ]
+  },
+  {
+   "id": "witch",
+   "idle": [
+    "clip_ninja_idle",
+    "clip_looking_around",
+    "clip_ready_idle"
+   ],
+   "attack": [
+    "clip_cast_release",
+    "clip_magic_cast_alt",
+    "clip_standing_2h_magic_attack_03"
+   ],
+   "cast": [
+    "clip_magic_spell_casting",
+    "clip_two_hand_spell_casting",
+    "clip_wide_arm_spell_casting"
+   ],
+   "hit": [
+    "clip_standing_react_small_from_left",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_dissolve",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_salute",
+    "clip_cheering"
+   ],
+   "taunt": [
+    "clip_insult"
+   ]
+  },
+  {
+   "id": "wolf_king",
+   "idle": [
+    "clip_orc_idle",
+    "clip_mutant_idle",
+    "clip_idle_ready"
+   ],
+   "attack": [
+    "clip_hurricane_kick",
+    "clip_heavy_attack_twohand",
+    "clip_melee_slash"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_stagger"
+   ],
+   "death": [
+    "clip_death_stagger",
+    "clip_standing_death_forward_02"
+   ],
+   "victory": [
+    "clip_roar",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_roar"
+   ]
+  },
+  {
+   "id": "wood_wizard",
+   "idle": [
+    "clip_unarmed_idle",
+    "clip_idle_breathing",
+    "clip_neutral_idle"
+   ],
+   "attack": [
+    "clip_light_attack_thrust",
+    "clip_magic_cast_alt",
+    "clip_cast_release"
+   ],
+   "cast": [
+    "clip_magic_cast_alt",
+    "clip_magic_heal",
+    "clip_standing_1h_cast_spell_01"
+   ],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_death",
+    "clip_standing_react_death_backward"
+   ],
+   "victory": [
+    "clip_victory_bow",
+    "clip_victory_raise"
+   ],
+   "taunt": [
+    "clip_taunt_gesture"
+   ]
+  },
+  {
+   "id": "zombified_captain",
+   "idle": [
+    "clip_sad_idle",
+    "clip_idle_look",
+    "clip_injured_idle"
+   ],
+   "attack": [
+    "clip_light_attack_overhead",
+    "clip_melee_slash",
+    "clip_heavy_attack_twohand"
+   ],
+   "cast": [],
+   "hit": [
+    "clip_hit_to_body",
+    "clip_standing_react_large_from_back"
+   ],
+   "death": [
+    "clip_death",
+    "clip_death_burst"
+   ],
+   "victory": [
+    "clip_victory_raise",
+    "clip_mutant_flexing_muscles"
+   ],
+   "taunt": [
+    "clip_threatening"
+   ]
+  },
+  {"id":"cleric_premium","idle":["clip_idle_breathing","clip_unarmed_idle","clip_neutral_idle"],"attack":["clip_light_attack_slash","clip_stable_sword_inward_slash","clip_sword_and_shield_attack","clip_light_attack_overhead"],"cast":["clip_praying","clip_magic_heal","clip_two_hand_spell_casting"],"hit":["clip_hit_react_left","clip_hit_react_right"],"death":["clip_death_collapse","clip_death_from_the_front"],"victory":["clip_victory_bow","clip_victory_raise"],"taunt":["clip_taunt_gesture"]},
+  {"id":"archer_elf_premium","idle":["clip_ready_idle","clip_standing_aim_idle_02_looking","clip_looking_around"],"attack":["clip_ranged_release","clip_standing_aim_overdraw","clip_ranged_draw"],"cast":[],"hit":["clip_standing_react_small_from_back","clip_hit_react_left"],"death":["clip_standing_death_left_02","clip_death_from_right"],"victory":["clip_standing_fist_pump","clip_salute"],"taunt":["clip_taunt"]},
+  {"id":"arcanemage_premium","idle":["clip_standing_idle_03","clip_neutral_idle","clip_idle_breathing"],"attack":["clip_magic_cast_alt","clip_cast_release","clip_standing_2h_magic_attack_03"],"cast":["clip_magic_charge_alt","clip_standing_2h_magic_attack_03","clip_two_hand_spell_casting"],"hit":["clip_standing_react_small_from_left","clip_stagger"],"death":["clip_death_dissolve","clip_death_burst"],"victory":["clip_victory_raise","clip_victory_bow"],"taunt":["clip_taunt_gesture"]},
+  {"id":"novice_knight_premium","idle":["clip_nervously_look_around","clip_looking_around","clip_idle_adjust"],"attack":["clip_sword_and_shield_attack","clip_light_attack_slash","clip_stable_sword_inward_slash","clip_light_attack_overhead"],"cast":[],"hit":["clip_stagger","clip_hit_to_body"],"death":["clip_two_handed_sword_death","clip_sword_and_shield_death"],"victory":["clip_cheering","clip_victory_raise"],"taunt":["clip_angry_gesture"]},
+  {"id":"barbarian_premium","idle":["clip_2hand_idle","clip_orc_idle","clip_great_sword_idle"],"attack":["clip_standing_melee_combo_attack_ver_1","clip_heavy_weapon_swing","clip_heavy_attack_sweep","clip_great_sword_high_spin_attack"],"cast":[],"hit":["clip_stagger","clip_knockback"],"death":["clip_death_stagger","clip_death_collapse"],"victory":["clip_mutant_flexing_muscles","clip_standing_fist_pump"],"taunt":["clip_standing_taunt_chest_thump"]},
+  {"id":"hooded_rogue_premium","idle":["clip_ninja_idle","clip_looking_around","clip_ready_idle"],"attack":["clip_double_dagger_stab","clip_light_attack_thrust","clip_stable_sword_inward_slash","clip_hurricane_kick"],"cast":[],"hit":["clip_standing_react_small_from_left","clip_standing_react_small_from_headshot"],"death":["clip_death_from_right","clip_standing_react_death_backward"],"victory":["clip_salute","clip_cheering"],"taunt":["clip_insult"]},
+  {"id":"elfangel_premium","idle":["clip_neutral_idle","clip_warrior_idle","clip_unarmed_idle"],"attack":["clip_cast_release","clip_magic_cast_alt","clip_standing_2h_magic_attack_03"],"cast":["clip_praying","clip_magic_heal","clip_two_hand_spell_casting"],"hit":["clip_standing_react_small_from_headshot","clip_standing_react_small_from_left"],"death":["clip_standing_react_death_backward","clip_death_collapse"],"victory":["clip_victory_bow","clip_salute"],"taunt":["clip_taunt_gesture"]},
+  {"id":"succubus_premium","idle":["clip_being_cocky","clip_warrior_idle","clip_ninja_idle"],"attack":["clip_standing_2h_magic_area_attack_02","clip_magic_cast_alt","clip_cast_release"],"cast":["clip_wide_arm_spell_casting","clip_standing_2h_magic_area_attack_02","clip_magic_spell_casting"],"hit":["clip_standing_react_small_from_right","clip_standing_react_small_from_left"],"death":["clip_death_burst","clip_death"],"victory":["clip_standing_fist_pump","clip_cheering"],"taunt":["clip_insult"]},
+  {"id":"titan_axe_premium","idle":["clip_2hand_idle","clip_orc_idle","clip_great_sword_idle"],"attack":["clip_standing_melee_run_jump_attack","clip_heavy_weapon_swing","clip_standing_melee_attack_backhand","clip_great_sword_jump_attack"],"cast":[],"hit":["clip_standing_block_react_large","clip_standing_react_large_from_back"],"death":["clip_standing_death_forward_02","clip_death_stagger"],"victory":["clip_standing_fist_pump","clip_mutant_flexing_muscles"],"taunt":["clip_standing_taunt_chest_thump"]},
+  {"id":"persian_princess_premium","idle":["clip_warrior_idle","clip_neutral_idle","clip_unarmed_idle"],"attack":["clip_magic_spell_casting","clip_magic_cast_alt","clip_cast_release"],"cast":["clip_magic_charge_alt","clip_standing_2h_magic_attack_03","clip_two_hand_spell_casting"],"hit":["clip_standing_react_small_from_left","clip_stagger"],"death":["clip_death_dissolve","clip_death_burst"],"victory":["clip_victory_bow","clip_salute"],"taunt":["clip_taunt_gesture"]},
+  {"id":"eastern_sorcerer_premium","idle":["clip_unarmed_idle","clip_idle_breathing","clip_neutral_idle"],"attack":["clip_magic_cast_alt","clip_cast_release","clip_standing_2h_magic_attack_03"],"cast":["clip_magic_charge_alt","clip_standing_2h_magic_attack_03","clip_two_hand_spell_casting"],"hit":["clip_hit_react_right","clip_standing_react_small_from_headshot"],"death":["clip_death_burst","clip_death"],"victory":["clip_victory_bow","clip_victory_raise"],"taunt":["clip_taunt_gesture"]},
+  {"id":"wolf_king_premium","idle":["clip_orc_idle","clip_mutant_idle","clip_idle_ready"],"attack":["clip_hurricane_kick","clip_heavy_attack_twohand","clip_melee_slash"],"cast":[],"hit":["clip_hit_to_body","clip_stagger"],"death":["clip_death_stagger","clip_standing_death_forward_02"],"victory":["clip_roar","clip_mutant_flexing_muscles"],"taunt":["clip_roar"]},
+  {"id":"butcher_premium","idle":["clip_great_sword_idle","clip_orc_idle","clip_mutant_idle"],"attack":["clip_standing_melee_attack_backhand","clip_one_hand_club_combo","clip_heavy_attack_twohand","clip_brute_impact_alt"],"cast":[],"hit":["clip_stagger","clip_knockback"],"death":["clip_death_stagger","clip_death_collapse"],"victory":["clip_mutant_flexing_muscles","clip_standing_fist_pump"],"taunt":["clip_standing_taunt_chest_thump"]},
+  {"id":"guardian_premium","idle":["clip_unarmed_idle","clip_idle_breathing","clip_neutral_idle"],"attack":["clip_heavy_attack_sweep","clip_great_sword_high_spin_attack","clip_great_sword_jump_attack","clip_smash"],"cast":[],"hit":["clip_knockback","clip_standing_block_react_large"],"death":["clip_two_handed_sword_death","clip_death_from_the_front"],"victory":["clip_victory_raise","clip_victory_bow"],"taunt":["clip_taunt_gesture"]},
+  {"id":"butterflyqueen_premium","idle":["clip_neutral_idle","clip_warrior_idle","clip_unarmed_idle"],"attack":["clip_cast_release","clip_magic_cast_alt","clip_standing_2h_magic_attack_03"],"cast":["clip_magic_charge_alt","clip_magic_cast_alt","clip_magic_heal"],"hit":["clip_stagger","clip_standing_react_small_from_right"],"death":["clip_death","clip_standing_react_death_backward"],"victory":["clip_victory_bow","clip_salute"],"taunt":["clip_taunt_gesture"]},
+  {"id":"archangel_premium","idle":["clip_neutral_idle","clip_warrior_idle","clip_unarmed_idle"],"attack":["clip_light_attack_slash","clip_stable_sword_inward_slash","clip_sword_and_shield_attack","clip_light_attack_overhead"],"cast":["clip_praying","clip_magic_heal","clip_two_hand_spell_casting"],"hit":["clip_stagger","clip_hit_to_body"],"death":["clip_death_collapse","clip_death_from_the_front"],"victory":["clip_victory_bow","clip_salute"],"taunt":["clip_taunt_gesture"]},
+  {"id":"cursed_soldier_premium","idle":["clip_injured_idle","clip_idle_look","clip_sad_idle"],"attack":["clip_light_attack_overhead","clip_melee_slash","clip_heavy_attack_twohand"],"cast":[],"hit":["clip_hit_react_right","clip_stagger"],"death":["clip_death_stagger","clip_standing_death_forward_02"],"victory":["clip_victory_raise","clip_salute"],"taunt":["clip_angry_gesture"]},
+  {"id":"warrior_premium","idle":["clip_warrior_idle","clip_ready_idle","clip_idle_ready"],"attack":["clip_light_attack_slash","clip_stable_sword_inward_slash","clip_sword_and_shield_attack","clip_light_attack_overhead"],"cast":[],"hit":["clip_stagger","clip_hit_to_body"],"death":["clip_two_handed_sword_death","clip_sword_and_shield_death"],"victory":["clip_salute","clip_standing_fist_pump"],"taunt":["clip_taunt"]},
+  {"id":"goblin_caster_premium","idle":["clip_looking_around","clip_nervously_look_around","clip_idle_adjust"],"attack":["clip_magic_cast_alt","clip_cast_release","clip_standing_2h_magic_attack_03"],"cast":["clip_magic_spell_casting","clip_standing_1h_cast_spell_01","clip_magic_cast_alt"],"hit":["clip_standing_react_small_from_headshot","clip_standing_react_small_from_back"],"death":["clip_standing_death_left_01","clip_standing_death_right_01"],"victory":["clip_standing_fist_pump","clip_cheering"],"taunt":["clip_angry_gesture"]},
+  {"id":"bunny_premium","idle":["clip_nervously_look_around","clip_looking_around","clip_idle_adjust"],"attack":["clip_magic_cast_alt","clip_cast_release","clip_standing_2h_magic_attack_03"],"cast":["clip_magic_charge_alt","clip_magic_cast_alt","clip_magic_heal"],"hit":["clip_hit_react_left","clip_standing_react_small_from_right"],"death":["clip_standing_react_death_backward","clip_standing_death_left_01"],"victory":["clip_cheering","clip_victory_raise"],"taunt":["clip_angry_gesture"]},
+  {"id":"tribal_warrior_premium","idle":["clip_mutant_idle","clip_idle_ready","clip_ready_idle"],"attack":["clip_bayonet_stab","clip_one_hand_club_combo","clip_mma_kick","clip_uppercut"],"cast":[],"hit":["clip_standing_react_small_from_left","clip_standing_react_small_from_headshot"],"death":["clip_death_from_right","clip_standing_react_death_backward"],"victory":["clip_mutant_flexing_muscles","clip_standing_fist_pump"],"taunt":["clip_threatening"]},
+  {"id":"fox_premium","idle":["clip_being_cocky","clip_warrior_idle","clip_ninja_idle"],"attack":["clip_stable_sword_inward_slash","clip_double_dagger_stab","clip_light_attack_thrust","clip_hurricane_kick"],"cast":[],"hit":["clip_standing_react_small_from_back","clip_hit_react_left"],"death":["clip_standing_death_left_02","clip_death_from_right"],"victory":["clip_cheering","clip_standing_fist_pump"],"taunt":["clip_insult"]}
+ ]
+}

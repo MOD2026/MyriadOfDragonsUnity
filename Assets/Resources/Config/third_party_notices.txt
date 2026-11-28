@@ -1,0 +1,12 @@
+Engine
+This game uses the Unity engine (Unity Technologies).
+
+Fonts (licensed under the SIL Open Font License 1.1; the licence text ships with the game)
+Noto Sans CJK, Noto Sans Thai (Copyright 2022 The Noto Project Authors, https://github.com/notofonts/thai)
+Cinzel (Copyright 2020 The Cinzel Project Authors, https://github.com/NDISCOVER/Cinzel)
+Cinzel Decorative (Copyright (c) 2012 Natanael Gama, info@ndiscovered.com, with Reserved Font Name 'Cinzel')
+Inter (Copyright 2020 The Inter Project Authors, https://github.com/rsms/inter)
+Lilita One (Copyright (c) 2011 Juan Montoreano, juan@remolacha.biz, with Reserved Font Name Lilita)
+
+Animation
+Character animations from Adobe Mixamo, used under the Adobe Mixamo terms.

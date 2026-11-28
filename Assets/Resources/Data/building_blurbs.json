@@ -1,0 +1,16 @@
+{
+  "note": "CC13 2026-11-09. Only Castle, Barracks and Gate have real effects today (EmpireCopyD112); every other building shows the honest later-update line.",
+  "buildings": [
+    { "kind": "Castle", "name": "Castle", "blurb": "Raises your Resource cap and starting HP." },
+    { "kind": "Barracks", "name": "Barracks", "blurb": "Adds deck slots." },
+    { "kind": "Gate", "name": "Gate", "blurb": "Opens more campaign chapters." },
+    { "kind": "Storage", "name": "Storage", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "TrainingGrounds", "name": "Training Grounds", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "Quarry", "name": "Quarry", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "Academy", "name": "Academy", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "Embassy", "name": "Embassy", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "TreeOfKnowledge", "name": "Tree of Knowledge", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "Prison", "name": "Prison", "blurb": "Upgrades for this building arrive in a later update." },
+    { "kind": "GuildHall", "name": "Guild Hall", "blurb": "Upgrades for this building arrive in a later update." }
+  ]
+}

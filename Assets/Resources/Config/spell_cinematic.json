@@ -1,0 +1,8 @@
+{
+  "fullMs": 5000,
+  "shortMs": 1200,
+  "bannerMs": 600,
+  "reducedMs": 400,
+  "skipFlashMs": 500,
+  "maxFullPerBattle": 1
+}

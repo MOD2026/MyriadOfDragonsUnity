@@ -1,0 +1,31 @@
+{
+  "note": "CC13 2026-11-09 PROPOSAL for owner check. 'Getting Stronger' chain: 5 stages x 3 tasks. Triggers are existing systems only. Reward sizes stay inside the current daily-quest scale (gems 25, gold 150-300, materials 200, stamina 10); no new currency.",
+  "chain": "getting_stronger",
+  "stages": [
+    { "id": 1, "title": "Set Your Formation", "tasks": [
+      { "id": "s1_deck",   "trigger": "confirm_deck",    "target": 1, "go": "DeckBuilder", "reward": { "gold": 150 } },
+      { "id": "s1_form",   "trigger": "save_formation",  "target": 1, "go": "DeckBuilder", "reward": { "gold": 150 } },
+      { "id": "s1_win",    "trigger": "win_battle",      "target": 1, "go": "Campaign",    "reward": { "gems": 25 } } ],
+      "claim": { "materials": 200 } },
+    { "id": 2, "title": "Test Your Strength", "tasks": [
+      { "id": "s2_win3",   "trigger": "win_battle",      "target": 3, "go": "Campaign",    "reward": { "gold": 200 } },
+      { "id": "s2_play",   "trigger": "play_battle",     "target": 2, "go": "Campaign",    "reward": { "stamina": 10 } },
+      { "id": "s2_login",  "trigger": "claim_daily_login","target": 1, "go": "DailyLogin", "reward": { "gems": 25 } } ],
+      "claim": { "gold": 300 } },
+    { "id": 3, "title": "Strengthen Your Empire", "tasks": [
+      { "id": "s3_up1",    "trigger": "upgrade_building","target": 1, "go": "Empire",      "reward": { "gold": 200 } },
+      { "id": "s3_shop",   "trigger": "open_shop",       "target": 1, "go": "Shop",        "reward": { "gold": 150 } },
+      { "id": "s3_win5",   "trigger": "win_battle",      "target": 5, "go": "Campaign",    "reward": { "gems": 25 } } ],
+      "claim": { "materials": 200 } },
+    { "id": 4, "title": "Refine Your Deck", "tasks": [
+      { "id": "s4_deck",   "trigger": "confirm_deck",    "target": 1, "go": "DeckBuilder", "reward": { "gold": 200 } },
+      { "id": "s4_win8",   "trigger": "win_battle",      "target": 8, "go": "Campaign",    "reward": { "gold": 300 } },
+      { "id": "s4_up2",    "trigger": "upgrade_building","target": 2, "go": "Empire",      "reward": { "gems": 25 } } ],
+      "claim": { "gold": 300 } },
+    { "id": 5, "title": "Face the Next Clash", "tasks": [
+      { "id": "s5_win12",  "trigger": "win_battle",      "target": 12, "go": "Campaign",   "reward": { "gold": 300 } },
+      { "id": "s5_login",  "trigger": "claim_daily_login","target": 3, "go": "DailyLogin", "reward": { "gems": 25 } },
+      { "id": "s5_up3",    "trigger": "upgrade_building","target": 3, "go": "Empire",      "reward": { "stamina": 10 } } ],
+      "claim": { "gems": 25 } }
+  ]
+}

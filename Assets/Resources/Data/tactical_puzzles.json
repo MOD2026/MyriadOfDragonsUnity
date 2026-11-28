@@ -1,0 +1,263 @@
+{
+  "puzzles": [
+    {
+      "PuzzleId": "tac_beta_d01",
+      "DisplayName": "Hold the Front",
+      "Brief": "Deploy the Warrior where it can meet the marked enemy.",
+      "StartingResource": 3,
+      "ResourceCap": 3,
+      "AvatarHealth": 100,
+      "ActionBudget": 1,
+      "Hand": [
+        "warrior"
+      ],
+      "PlayerBoard": [],
+      "EnemyBoard": [
+        {
+          "CardId": "ogre",
+          "Lane": 0,
+          "PreDamage": 6
+        }
+      ],
+      "Objective": {
+        "Kind": 1,
+        "ClashCount": 0,
+        "MarkedTarget": {
+          "Side": 1,
+          "Lane": 0,
+          "IndexInLane": 0
+        },
+        "ProtectedLane": 0,
+        "ResourceBudget": 0
+      },
+      "Envelope": [
+        {
+          "Description": "ASSUMED intended solution: deploy Warrior to Front.",
+          "Actions": [
+            {
+              "Kind": 0,
+              "HandIndex": 0,
+              "Lane": 0,
+              "UnitA": {
+                "Side": 0,
+                "Lane": 0,
+                "IndexInLane": 0
+              },
+              "UnitB": {
+                "Side": 0,
+                "Lane": 0,
+                "IndexInLane": 0
+              }
+            }
+          ],
+          "ExpectedStatus": 0,
+          "ExpectedFailedActionIndex": -1
+        }
+      ]
+    },
+    {
+      "PuzzleId": "tac_beta_d02",
+      "DisplayName": "Step Into Danger",
+      "Brief": "Move the archer into the Front lane before the clash.",
+      "StartingResource": 0,
+      "ResourceCap": 1,
+      "AvatarHealth": 100,
+      "ActionBudget": 1,
+      "Hand": [],
+      "PlayerBoard": [
+        {
+          "CardId": "mountain_harpy",
+          "Lane": 0,
+          "PreDamage": 0
+        },
+        {
+          "CardId": "archer_elf",
+          "Lane": 1,
+          "PreDamage": 0
+        }
+      ],
+      "EnemyBoard": [
+        {
+          "CardId": "ogre",
+          "Lane": 0,
+          "PreDamage": 0
+        }
+      ],
+      "Objective": {
+        "Kind": 2,
+        "ClashCount": 0,
+        "MarkedTarget": {
+          "Side": 1,
+          "Lane": 0,
+          "IndexInLane": 0
+        },
+        "ProtectedLane": 0,
+        "ResourceBudget": 0
+      },
+      "Envelope": [
+        {
+          "Description": "ASSUMED intended solution: Windstep Archer Elf from Middle to Front.",
+          "Actions": [
+            {
+              "Kind": 1,
+              "HandIndex": 0,
+              "Lane": 0,
+              "UnitA": {
+                "Side": 0,
+                "Lane": 1,
+                "IndexInLane": 0
+              },
+              "UnitB": {
+                "Side": 0,
+                "Lane": 0,
+                "IndexInLane": 0
+              }
+            }
+          ],
+          "ExpectedStatus": 0,
+          "ExpectedFailedActionIndex": -1
+        }
+      ]
+    },
+    {
+      "PuzzleId": "tac_beta_d03",
+      "DisplayName": "Windstep the Keeper",
+      "Brief": "Windstep the Forest Keeper from Middle to Back so the Back lane survives.",
+      "StartingResource": 1,
+      "ResourceCap": 1,
+      "AvatarHealth": 100,
+      "ActionBudget": 1,
+      "Hand": [
+        "bunny"
+      ],
+      "PlayerBoard": [
+        {
+          "CardId": "forest",
+          "Lane": 1,
+          "PreDamage": 0
+        },
+        {
+          "CardId": "warrior",
+          "Lane": 0,
+          "PreDamage": 0
+        }
+      ],
+      "EnemyBoard": [
+        {
+          "CardId": "butcher",
+          "Lane": 1,
+          "PreDamage": 0
+        },
+        {
+          "CardId": "cursed_soldier",
+          "Lane": 2,
+          "PreDamage": 0
+        }
+      ],
+      "Objective": {
+        "Kind": 2,
+        "ClashCount": 0,
+        "MarkedTarget": {
+          "Side": 1,
+          "Lane": 1,
+          "IndexInLane": 0
+        },
+        "ProtectedLane": 2,
+        "ResourceBudget": 0
+      },
+      "Envelope": [
+        {
+          "Description": "Windstep the Forest Keeper from Middle to Back so the Back lane survives.",
+          "Actions": [
+            {
+              "Kind": 1,
+              "HandIndex": 0,
+              "Lane": 2,
+              "UnitA": {
+                "Side": 0,
+                "Lane": 1,
+                "IndexInLane": 0
+              },
+              "UnitB": {
+                "Side": 0,
+                "Lane": 0,
+                "IndexInLane": 0
+              }
+            }
+          ],
+          "ExpectedStatus": 0,
+          "ExpectedFailedActionIndex": -1
+        }
+      ]
+    },
+    {
+      "PuzzleId": "tac_beta_d04",
+      "DisplayName": "Windstep the Cyclops",
+      "Brief": "Windstep the Cyclops from Middle to Back to survive 4 clashes.",
+      "StartingResource": 0,
+      "ResourceCap": 1,
+      "AvatarHealth": 100,
+      "ActionBudget": 1,
+      "Hand": [],
+      "PlayerBoard": [
+        {
+          "CardId": "butcher",
+          "Lane": 0,
+          "PreDamage": 4
+        },
+        {
+          "CardId": "cyclops",
+          "Lane": 1,
+          "PreDamage": 11
+        }
+      ],
+      "EnemyBoard": [
+        {
+          "CardId": "minotaur",
+          "Lane": 0,
+          "PreDamage": 0
+        },
+        {
+          "CardId": "pandora",
+          "Lane": 1,
+          "PreDamage": 0
+        }
+      ],
+      "Objective": {
+        "Kind": 0,
+        "ClashCount": 4,
+        "MarkedTarget": {
+          "Side": 1,
+          "Lane": 0,
+          "IndexInLane": 0
+        },
+        "ProtectedLane": 0,
+        "ResourceBudget": 0
+      },
+      "Envelope": [
+        {
+          "Description": "Windstep the Cyclops from Middle to Back; every other line fails the 4-clash survival.",
+          "Actions": [
+            {
+              "Kind": 1,
+              "HandIndex": 0,
+              "Lane": 2,
+              "UnitA": {
+                "Side": 0,
+                "Lane": 1,
+                "IndexInLane": 0
+              },
+              "UnitB": {
+                "Side": 0,
+                "Lane": 0,
+                "IndexInLane": 0
+              }
+            }
+          ],
+          "ExpectedStatus": 0,
+          "ExpectedFailedActionIndex": -1
+        }
+      ]
+    }
+  ]
+}

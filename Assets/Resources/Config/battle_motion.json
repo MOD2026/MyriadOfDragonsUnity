@@ -1,0 +1,21 @@
+{
+  "_note": "CR-446: battle motion timings and curves (seconds at battle speed x1, pixels in the 1920x1080 canvas). Read by BattleMotion; docs/BATTLE_MOTION_SPEC_2026-10-24.md explains every number. Only used while the release flag battle_motion_v2 is on.",
+  "polish": { "enabled": true, "cameraShake": false, "reduceShake": false, "dustPuffs": true, "projectileTrails": true, "damageNumberStyles": true, "cleanDeaths": true, "sidePoses": true, "poolingAudit": true },
+  "attack": { "anticipation": 0.14, "anticipationPx": 8, "strike": 0.14, "overshoot": 0.04, "overshootFraction": 0.08, "recovery": 0.18, "contactHitStop": 0.05, "heavyHitStop": 0.07, "reachFraction": 0.15, "maxPx": 28, "squash": 0.04, "approachFraction": 0.25, "approachMaxPx": 600, "approachSeconds": 0.9, "v2TimeScale": 3.5 },
+  "hit": { "flashSeconds": 0.15, "flashPeak": 0.9, "recoilBase": 8, "recoilPerDamage": 2, "recoilMax": 28, "recoilOut": 0.06, "recoilBack": 0.09, "shakeBase": 1.5, "shakePerDamage": 0.8, "shakeMax": 9, "shakeSeconds": 0.2, "shakeHz": 38, "heavyDamage": 3 },
+  "impact": { "lightSheet": "Blood_Splash", "heavySheet": "Critical_Slash", "deathSheet": "Kill_Burst", "fps": 24, "lightSize": 120, "heavySize": 170, "popScale": 1.14, "fadeSeconds": 0.12 },
+  "number": { "popIn": 0.12, "popOut": 0.12, "startScale": 0.5, "peakScale": 1.35, "risePx": 70, "seconds": 1.10, "fadeFraction": 0.27 },
+  "death": { "hitStop": 0.10, "seconds": 0.70, "tiltDeg": 70, "fallPx": 24, "edge": 0.04 },
+  "idle": { "periodSeconds": 2.4, "swayPx": 4, "rollDeg": 2 },
+  "figure": { "fps": 30, "attackRangeStart": 0.55, "attackRangeEnd": 1.55, "attackContactSource": 0.93, "attackSpeed": 1.5, "deathSource": 2.57, "deathSpeed": 2.5, "idleRangeEnd": 4.000 },
+  "_figuresNote": "CR-540: optional per-figure clip sets, keyed by card id; clip files in Assets/BattleFigureSource/<id>/<id>_idle|attack|hit|death.fbx. A figure with no entry keeps the shared clips and the shared figure trim. Do not put idleRangeEnd here (a tool rewrites that key by regex).",
+  "figures": [ { "id": "ogre", "attackRangeStart": 0.45, "attackRangeEnd": 1.45, "attackContactSource": 0.83 }, { "id": "cyclops", "attackRangeStart": 0.55, "attackRangeEnd": 1.55, "attackContactSource": 0.93 } ],
+  "_weaponsNote": "CR-451: weapon sockets. Offsets are from the hand bone; start at zero and are tuned on the real rig (not yet done). Weapon prefabs: Resources/BattleFigures/Weapons/<figureId>.",
+  "weapons": [
+    { "figureId": "barbarian", "handSide": "right", "localPos": { "x": 0, "y": 0, "z": 0 }, "localEuler": { "x": 0, "y": 0, "z": 0 }, "scale": 1 },
+    { "figureId": "minotaur", "handSide": "left", "localPos": { "x": 0, "y": 0, "z": 0 }, "localEuler": { "x": 0, "y": 0, "z": 0 }, "scale": 1 },
+    { "figureId": "archer_elf", "handSide": "left", "localPos": { "x": 0, "y": 0, "z": 0 }, "localEuler": { "x": 0, "y": 0, "z": 0 }, "scale": 1 },
+    { "figureId": "cleric", "handSide": "left", "localPos": { "x": 0, "y": 0, "z": 0 }, "localEuler": { "x": 0, "y": 0, "z": 0 }, "scale": 1 },
+    { "figureId": "undead_pirate", "handSide": "right", "localPos": { "x": 0, "y": 0, "z": 0 }, "localEuler": { "x": 0, "y": 0, "z": 0 }, "scale": 1 }
+  ]
+}

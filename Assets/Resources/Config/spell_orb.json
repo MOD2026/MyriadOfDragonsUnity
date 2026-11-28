@@ -1,0 +1,17 @@
+{
+  "_note": "CR-485: the 3D spell orb. One category per spell effect family (colour, glow, particle style and count) and one tint per school. Particle counts are per orb; the total of all orbs alive at once is capped by maxParticlesTotal.",
+  "orbTurnSeconds": 10,
+  "maxParticlesTotal": 120,
+  "categories": [
+    { "id": "damage",  "color": "FF6A2A", "emission": 2.2, "particle": "sparks", "count": 40, "life": 0.9, "speed": 1.6, "size": 0.07, "angle": 28 },
+    { "id": "heal",    "color": "5CE08A", "emission": 1.6, "particle": "motes",  "count": 36, "life": 1.8, "speed": 0.5, "size": 0.09, "angle": 70 },
+    { "id": "buff",    "color": "FFD04A", "emission": 1.8, "particle": "rings",  "count": 24, "life": 1.4, "speed": 0.6, "size": 0.16, "angle": 4 },
+    { "id": "control", "color": "4A8CFF", "emission": 1.8, "particle": "swirl",  "count": 36, "life": 1.6, "speed": 0.8, "size": 0.08, "angle": 40 },
+    { "id": "utility", "color": "F2F6FF", "emission": 1.4, "particle": "sparkle","count": 30, "life": 0.7, "speed": 0.4, "size": 0.05, "angle": 60 }
+  ],
+  "schools": [
+    { "id": "Andras",  "tint": "FF9A5A" },
+    { "id": "Ktini",   "tint": "A878FF" },
+    { "id": "Pnevmas", "tint": "6AE0FF" }
+  ]
+}

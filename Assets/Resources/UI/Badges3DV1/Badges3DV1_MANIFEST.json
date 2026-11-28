@@ -1,0 +1,328 @@
+{
+ "kit": "Badges3DV1",
+ "pieces": [
+  {
+   "piece": "Tier_0_Ring",
+   "role": "Tier_0_Ring",
+   "file": "pieces/Tier_0_Ring.png",
+   "source_rect_px": [
+    32,
+    350,
+    256,
+    576
+   ],
+   "size": [
+    126,
+    128
+   ],
+   "source": "UX237_B_RankLeagueBadges_Magenta_1920x1080.png",
+   "note": "badge resized to 128 px max; named by picture (Tier_1 = four small diamonds, Tier_2 = four-point star, Tier_3 = spear + small wings, Tier_4 = shield, Tier_5 = winged shield)"
+  },
+  {
+   "piece": "Tier_1_Diamonds",
+   "role": "Tier_1_Diamonds",
+   "file": "pieces/Tier_1_Diamonds.png",
+   "source_rect_px": [
+    276,
+    336,
+    525,
+    587
+   ],
+   "size": [
+    126,
+    128
+   ],
+   "source": "UX237_B_RankLeagueBadges_Magenta_1920x1080.png",
+   "note": "badge resized to 128 px max; named by picture (Tier_1 = four small diamonds, Tier_2 = four-point star, Tier_3 = spear + small wings, Tier_4 = shield, Tier_5 = winged shield)"
+  },
+  {
+   "piece": "Tier_2_Star",
+   "role": "Tier_2_Star",
+   "file": "pieces/Tier_2_Star.png",
+   "source_rect_px": [
+    538,
+    329,
+    787,
+    591
+   ],
+   "size": [
+    121,
+    128
+   ],
+   "source": "UX237_B_RankLeagueBadges_Magenta_1920x1080.png",
+   "note": "badge resized to 128 px max; named by picture (Tier_1 = four small diamonds, Tier_2 = four-point star, Tier_3 = spear + small wings, Tier_4 = shield, Tier_5 = winged shield)"
+  },
+  {
+   "piece": "Tier_3_Spear",
+   "role": "Tier_3_Spear",
+   "file": "pieces/Tier_3_Spear.png",
+   "source_rect_px": [
+    803,
+    308,
+    1057,
+    606
+   ],
+   "size": [
+    109,
+    128
+   ],
+   "source": "UX237_B_RankLeagueBadges_Magenta_1920x1080.png",
+   "note": "badge resized to 128 px max; named by picture (Tier_1 = four small diamonds, Tier_2 = four-point star, Tier_3 = spear + small wings, Tier_4 = shield, Tier_5 = winged shield)"
+  },
+  {
+   "piece": "Tier_4_Shield",
+   "role": "Tier_4_Shield",
+   "file": "pieces/Tier_4_Shield.png",
+   "source_rect_px": [
+    1073,
+    316,
+    1338,
+    600
+   ],
+   "size": [
+    119,
+    128
+   ],
+   "source": "UX237_B_RankLeagueBadges_Magenta_1920x1080.png",
+   "note": "badge resized to 128 px max; named by picture (Tier_1 = four small diamonds, Tier_2 = four-point star, Tier_3 = spear + small wings, Tier_4 = shield, Tier_5 = winged shield)"
+  },
+  {
+   "piece": "Tier_5_Winged",
+   "role": "Tier_5_Winged",
+   "file": "pieces/Tier_5_Winged.png",
+   "source_rect_px": [
+    1349,
+    270,
+    1648,
+    629
+   ],
+   "size": [
+    106,
+    128
+   ],
+   "source": "UX237_B_RankLeagueBadges_Magenta_1920x1080.png",
+   "note": "badge resized to 128 px max; named by picture (Tier_1 = four small diamonds, Tier_2 = four-point star, Tier_3 = spear + small wings, Tier_4 = shield, Tier_5 = winged shield)"
+  },
+  {
+   "piece": "Medal_FirstWin",
+   "role": "Medal_FirstWin",
+   "file": "pieces/Medal_FirstWin.png",
+   "source_rect_px": [
+    27,
+    55,
+    356,
+    462
+   ],
+   "size": [
+    103,
+    128
+   ],
+   "source": "UX237_C_AchievementMedals_Magenta_1920x1080.png",
+   "note": "medal resized to 128 px max"
+  },
+  {
+   "piece": "Medal_FirstEvolve",
+   "role": "Medal_FirstEvolve",
+   "file": "pieces/Medal_FirstEvolve.png",
+   "source_rect_px": [
+    373,
+    90,
+    656,
+    455
+   ],
+   "size": [
+    99,
+    128
+   ],
+   "source": "UX237_C_AchievementMedals_Magenta_1920x1080.png",
+   "note": "medal resized to 128 px max"
+  },
+  {
+   "piece": "Medal_GuildJoined",
+   "role": "Medal_GuildJoined",
+   "file": "pieces/Medal_GuildJoined.png",
+   "source_rect_px": [
+    686,
+    65,
+    990,
+    455
+   ],
+   "size": [
+    99,
+    128
+   ],
+   "source": "UX237_C_AchievementMedals_Magenta_1920x1080.png",
+   "note": "medal resized to 128 px max"
+  },
+  {
+   "piece": "Medal_ChapterCleared",
+   "role": "Medal_ChapterCleared",
+   "file": "pieces/Medal_ChapterCleared.png",
+   "source_rect_px": [
+    1021,
+    67,
+    1312,
+    468
+   ],
+   "size": [
+    92,
+    128
+   ],
+   "source": "UX237_C_AchievementMedals_Magenta_1920x1080.png",
+   "note": "medal resized to 128 px max"
+  },
+  {
+   "piece": "Medal_Login7",
+   "role": "Medal_Login7",
+   "file": "pieces/Medal_Login7.png",
+   "source_rect_px": [
+    1344,
+    67,
+    1639,
+    454
+   ],
+   "size": [
+    97,
+    128
+   ],
+   "source": "UX237_C_AchievementMedals_Magenta_1920x1080.png",
+   "note": "medal resized to 128 px max"
+  },
+  {
+   "piece": "Frame_TrophyCabinet",
+   "role": "Frame_TrophyCabinet",
+   "file": "pieces/Frame_TrophyCabinet.png",
+   "source_rect_px": [
+    349,
+    471,
+    1323,
+    894
+   ],
+   "size": [
+    640,
+    277
+   ],
+   "source": "UX237_C_AchievementMedals_Magenta_1920x1080.png",
+   "note": "trophy cabinet; three display niches (shelf_window_1..3, hand-set from the board); resized to 640 wide"
+  },
+  {
+   "piece": "Medal_Locked",
+   "role": "Medal_Locked",
+   "file": "pieces/Medal_Locked.png",
+   "source_rect_px": [
+    633,
+    137,
+    1141,
+    738
+   ],
+   "size": [
+    108,
+    128
+   ],
+   "source": "UX240_4_MedalLocked_128px_MagentaBoard.png",
+   "note": "resized to 108x128; transparent"
+  },
+  {
+   "piece": "Tier_Large_0",
+   "role": "Tier_Large_0",
+   "file": "pieces/Tier_Large_0.png",
+   "source_rect_px": [
+    114,
+    23,
+    564,
+    465
+   ],
+   "size": [
+    256,
+    251
+   ],
+   "source": "UX241_TierCrests_Large_3x2_Magenta_1920x1080.png",
+   "note": "large tier crest, 256 px wide, aspect kept (rows: 0,1,2 / 3,4,5)"
+  },
+  {
+   "piece": "Tier_Large_1",
+   "role": "Tier_Large_1",
+   "file": "pieces/Tier_Large_1.png",
+   "source_rect_px": [
+    723,
+    16,
+    1185,
+    469
+   ],
+   "size": [
+    256,
+    251
+   ],
+   "source": "UX241_TierCrests_Large_3x2_Magenta_1920x1080.png",
+   "note": "large tier crest, 256 px wide, aspect kept (rows: 0,1,2 / 3,4,5)"
+  },
+  {
+   "piece": "Tier_Large_2",
+   "role": "Tier_Large_2",
+   "file": "pieces/Tier_Large_2.png",
+   "source_rect_px": [
+    1332,
+    13,
+    1813,
+    483
+   ],
+   "size": [
+    256,
+    250
+   ],
+   "source": "UX241_TierCrests_Large_3x2_Magenta_1920x1080.png",
+   "note": "large tier crest, 256 px wide, aspect kept (rows: 0,1,2 / 3,4,5)"
+  },
+  {
+   "piece": "Tier_Large_3",
+   "role": "Tier_Large_3",
+   "file": "pieces/Tier_Large_3.png",
+   "source_rect_px": [
+    108,
+    481,
+    558,
+    1054
+   ],
+   "size": [
+    256,
+    325
+   ],
+   "source": "UX241_TierCrests_Large_3x2_Magenta_1920x1080.png",
+   "note": "large tier crest, 256 px wide, aspect kept (rows: 0,1,2 / 3,4,5)"
+  },
+  {
+   "piece": "Tier_Large_4",
+   "role": "Tier_Large_4",
+   "file": "pieces/Tier_Large_4.png",
+   "source_rect_px": [
+    664,
+    490,
+    1247,
+    1053
+   ],
+   "size": [
+    256,
+    247
+   ],
+   "source": "UX241_TierCrests_Large_3x2_Magenta_1920x1080.png",
+   "note": "large tier crest, 256 px wide, aspect kept (rows: 0,1,2 / 3,4,5)"
+  },
+  {
+   "piece": "Tier_Large_5",
+   "role": "Tier_Large_5",
+   "file": "pieces/Tier_Large_5.png",
+   "source_rect_px": [
+    1267,
+    480,
+    1888,
+    1053
+   ],
+   "size": [
+    256,
+    236
+   ],
+   "source": "UX241_TierCrests_Large_3x2_Magenta_1920x1080.png",
+   "note": "large tier crest, 256 px wide, aspect kept (rows: 0,1,2 / 3,4,5)"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1497678353329717353
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6874584590210671055, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.55751514
+      objectReference: {fileID: 0}
+    - target: {fileID: -6874584590210671055, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.58997846
+      objectReference: {fileID: 0}
+    - target: {fileID: -6874584590210671055, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.53407896
+      objectReference: {fileID: 0}
+    - target: {fileID: -6874584590210671055, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.23635168
+      objectReference: {fileID: 0}
+    - target: {fileID: -2072040086291044643, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.111804366
+      objectReference: {fileID: 0}
+    - target: {fileID: -2072040086291044643, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.08698827
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_Name
+      value: persian_princess_premium
+      objectReference: {fileID: 0}
+    - target: {fileID: 2106145266610383287, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 95276b5cf4a173144a9b5809c092bd67, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 17c8cc7928d125e4e91ddf77ad76fdfe, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8957039866192310110}
+  m_SourcePrefab: {fileID: 100100000, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+--- !u!1 &1732121514474454328 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0b949d5d49f1ca34bb980215ceee0a96, type: 3}
+  m_PrefabInstance: {fileID: 1497678353329717353}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8957039866192310110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732121514474454328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc255e45ad1c7ec46a6d647f31782dc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MyriadOfDragons.Runtime::MyriadOfDragons.UI.BattleFigureEvents

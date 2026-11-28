@@ -1,0 +1,4 @@
+{
+  "_note": "MT-201 (owner decision 2026-11-03): the one-time free Gems every closed-test tester gets so the Gems-for-Stamina potion can be tried offline. Ladder 30/60/120/240 Gems, 4 per 24 h (ShopStaminaCatalog). 500 = three potions on each of two days (3 x 30+60+120 = 2 x 210 = 420) with the rest spare. Proposed, owner to confirm. Applies only when social_network is off and the build is not the review build.",
+  "gems": 500
+}

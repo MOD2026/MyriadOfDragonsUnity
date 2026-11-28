@@ -1,0 +1,35 @@
+{
+  "_note": "EMP-3: NPC sheet config. Frames per row and rows come from the texture (width / cell, height / cell): a 16-24 frame, 192x192 cell, one-row-per-heading sheet drops in by editing this file only. 'walk' maps a walker kind to its walk sheet, 'work' maps a work loop to its sheet; 'sheets' gives cell size, fps, scale and feet (baseline fraction of the cell height) per sheet name.",
+  "walkerScale": 0.45,
+  "cartScale": 1.0,
+  "walk": {
+    "Villager": "NPC_Villager_Walk_96x96",
+    "Worker": "NPC_Worker_Walk_96x96",
+    "Soldier": "NPC_Soldier_Walk_96x96",
+    "Merchant": "NPC_Merchant_Walk_96x96",
+    "Cart": "NPC_CartHorse_Walk_128x96"
+  },
+  "work": {
+    "Worker_Hammering": "NPC_Worker_Hammering_96x96",
+    "Worker_CarryingCrate": "NPC_Worker_CarryingCrate_96x96",
+    "Soldier_Drilling": "NPC_Soldier_Drilling_96x96",
+    "Scholar_Reading": "NPC_Scholar_Reading_96x96"
+  },
+  "reward": {
+    "Wayfarer": "NPC_Villager_Walk_96x96",
+    "Quartermaster": "NPC_Merchant_Walk_96x96",
+    "QuartermasterCarrying": "NPC_Worker_CarryingCrate_96x96",
+    "Scout": "NPC_Soldier_Walk_96x96"
+  },
+  "sheets": {
+    "NPC_Villager_Walk_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Worker_Walk_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Soldier_Walk_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Merchant_Walk_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_CartHorse_Walk_128x96": { "cell": [128, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Worker_Hammering_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Worker_CarryingCrate_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Soldier_Drilling_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 },
+    "NPC_Scholar_Reading_96x96": { "cell": [96, 96], "fps": 12, "scale": 1.0, "feet": 0.0833 }
+  }
+}

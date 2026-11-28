@@ -1,0 +1,2106 @@
+{
+  "_note": "CR-1988 (r6 step 5). Source: docs/BETA_BOARDS_FINAL_2026-11-18.md (waves 1) and docs/BETA_BOSS_WAVE2_2026-11-18.md (the boss SECOND WAVE of 1-12, 2-21, 3-30: 5 start units, then +2 at its own clash 4 and +2 at its own clash 8; it starts only after the first wave is cleared). The 5 starting units of wave 1 are the stage enemy deck (existing campaign data); this file carries the arrivals. Lanes empty = the production AUTO rule (Front, Middle, Back).",
+  "stages": [
+    {
+      "stageId": "1-1",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-2",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-3",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-4",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-5",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-6",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-7",
+      "waves": [
+        {
+          "clash": 3,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 7,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-8",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-9",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-10",
+      "waves": [
+        {
+          "clash": 3,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 7,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-11",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "1-12",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "cursed_soldier",
+              "lanes": []
+            },
+            {
+              "cardId": "fire_worm",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "tribal_warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "bunny",
+              "lanes": []
+            }
+          ]
+        }
+      ],
+      "second": {
+        "start": [
+          {
+            "cardId": "owl_keeper",
+            "lanes": []
+          },
+          {
+            "cardId": "goblin_witch",
+            "lanes": []
+          },
+          {
+            "cardId": "cleric",
+            "lanes": []
+          },
+          {
+            "cardId": "conquistador",
+            "lanes": []
+          },
+          {
+            "cardId": "elf_wanderer",
+            "lanes": []
+          }
+        ],
+        "waves": [
+          {
+            "clash": 4,
+            "arrivals": [
+              {
+                "cardId": "goblin_shaman",
+                "lanes": []
+              },
+              {
+                "cardId": "mountain_harpy",
+                "lanes": []
+              }
+            ]
+          },
+          {
+            "clash": 8,
+            "arrivals": [
+              {
+                "cardId": "snake_archer",
+                "lanes": []
+              },
+              {
+                "cardId": "goblin_caster",
+                "lanes": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stageId": "2-1",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-2",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-3",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-4",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-5",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-6",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-7",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-8",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-9",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-10",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-11",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-12",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-13",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-14",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-15",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-16",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-17",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-18",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-19",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-20",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "2-21",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "succubus",
+              "lanes": []
+            },
+            {
+              "cardId": "undead_pirate",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "warrior",
+              "lanes": []
+            },
+            {
+              "cardId": "werewolf",
+              "lanes": []
+            }
+          ]
+        }
+      ],
+      "second": {
+        "start": [
+          {
+            "cardId": "cleric",
+            "lanes": []
+          },
+          {
+            "cardId": "conquistador",
+            "lanes": []
+          },
+          {
+            "cardId": "elf_wanderer",
+            "lanes": []
+          },
+          {
+            "cardId": "goblin_shaman",
+            "lanes": []
+          },
+          {
+            "cardId": "persian_princess",
+            "lanes": []
+          }
+        ],
+        "waves": [
+          {
+            "clash": 4,
+            "arrivals": [
+              {
+                "cardId": "iron_dragon",
+                "lanes": []
+              },
+              {
+                "cardId": "witch",
+                "lanes": []
+              }
+            ]
+          },
+          {
+            "clash": 8,
+            "arrivals": [
+              {
+                "cardId": "protector",
+                "lanes": []
+              },
+              {
+                "cardId": "hooded_rogue",
+                "lanes": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stageId": "3-1",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-2",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-3",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-4",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-5",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-6",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-7",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-8",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-9",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-10",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-11",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-12",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-13",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-14",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-15",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-16",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-17",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-18",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-19",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-20",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-21",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-22",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-23",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-24",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-25",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-26",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-27",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-28",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-29",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "3-30",
+      "waves": [
+        {
+          "clash": 4,
+          "arrivals": [
+            {
+              "cardId": "griffin",
+              "lanes": []
+            },
+            {
+              "cardId": "headhunter",
+              "lanes": []
+            }
+          ]
+        },
+        {
+          "clash": 8,
+          "arrivals": [
+            {
+              "cardId": "minotaur",
+              "lanes": []
+            },
+            {
+              "cardId": "pirate_captain",
+              "lanes": []
+            }
+          ]
+        }
+      ],
+      "second": {
+        "start": [
+          {
+            "cardId": "persian_assassin",
+            "lanes": []
+          },
+          {
+            "cardId": "screaming_knight",
+            "lanes": []
+          },
+          {
+            "cardId": "castle_lady",
+            "lanes": []
+          },
+          {
+            "cardId": "crimson_sorceress",
+            "lanes": []
+          },
+          {
+            "cardId": "witch",
+            "lanes": []
+          }
+        ],
+        "waves": [
+          {
+            "clash": 4,
+            "arrivals": [
+              {
+                "cardId": "protector",
+                "lanes": []
+              },
+              {
+                "cardId": "hooded_rogue",
+                "lanes": []
+              }
+            ]
+          },
+          {
+            "clash": 8,
+            "arrivals": [
+              {
+                "cardId": "pandora",
+                "lanes": []
+              },
+              {
+                "cardId": "shaman",
+                "lanes": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

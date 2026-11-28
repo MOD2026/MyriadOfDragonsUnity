@@ -1,0 +1,13 @@
+{
+  "skills": [
+    {"key":"HexSparkDamage","overlay":"UI/BattleSkillOverlays/Skill_Hexspark_Badge","ring":"UI/BattleSkillOverlays/Skill_Hexspark_GlowRing"},
+    {"key":"ShieldDiscipline","overlay":"UI/BattleSkillOverlays/Skill_ShieldDiscipline_Badge","ring":"UI/BattleSkillOverlays/Skill_ShieldDiscipline_GlowRing"},
+    {"key":"BattleMend","overlay":"UI/BattleSkillOverlays/Skill_BattleMend_Badge","ring":"UI/BattleSkillOverlays/Skill_BattleMend_GlowRing"},
+    {"key":"StrategistDraw","overlay":"UI/BattleSkillOverlays/Skill_ResourceGain_Badge","ring":"UI/BattleSkillOverlays/Skill_ResourceGain_GlowRing"},
+    {"key":"PerfectBackDraw","overlay":"UI/BattleSkillOverlays/Skill_BackEnergyGain_Badge","ring":"UI/BattleSkillOverlays/Skill_BackEnergyGain_GlowRing"},
+    {"key":"AshRebirth","overlay":"UI/BattleSkillOverlays/Skill_AshenRebirth_Badge","ring":"UI/BattleSkillOverlays/Skill_AshenRebirth_GlowRing"}
+  ],
+  "lastStandFrame":"UI/BattleSkillOverlays/LastStand_AvatarFrame",
+  "reinforcementBadge":"UI/BattleSkillOverlays/Reinforcement_Badge",
+  "ashPips":"UI/BattleSkillOverlays/AshRebirth_Pips"
+}

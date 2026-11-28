@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1246591739786303142
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_Name
+      value: glowing_sword_warrior_premium
+      objectReference: {fileID: 0}
+    - target: {fileID: 2106145266610383287, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 530e081d9be95a440b0dd9d7ba543fd0, type: 2}
+    - target: {fileID: 2559285840627121667, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.006008058
+      objectReference: {fileID: 0}
+    - target: {fileID: 2559285840627121667, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.0040648244
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 17c8cc7928d125e4e91ddf77ad76fdfe, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2018460267317536361}
+  m_SourcePrefab: {fileID: 100100000, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+--- !u!1 &2129535515499375607 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 401707bfe2dd0e44d8db456744bf76e5, type: 3}
+  m_PrefabInstance: {fileID: 1246591739786303142}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2018460267317536361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129535515499375607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc255e45ad1c7ec46a6d647f31782dc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MyriadOfDragons.Runtime::MyriadOfDragons.UI.BattleFigureEvents

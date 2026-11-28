@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "profiles": [
+    { "id": "tutorial", "label": "Tutorial", "skillLevel": 0, "cards": [
+      { "id": "warrior", "level": 1 }, { "id": "bunny", "level": 1 }, { "id": "forest", "level": 1 }, { "id": "novice_knight", "level": 1 }
+    ] },
+    { "id": "skill_1", "label": "Skill-1 review", "skillLevel": 1, "cards": [
+      { "id": "giant_worms", "level": 2 }, { "id": "bunny", "level": 2 }, { "id": "goblin_caster", "level": 2 }, { "id": "novice_knight", "level": 2 }, { "id": "wood_wizard", "level": 2 },
+      { "id": "warrior", "level": 3 }, { "id": "forest", "level": 3 }, { "id": "cleric", "level": 3 }, { "id": "protector", "level": 3 }, { "id": "fox", "level": 3 }
+    ] },
+    { "id": "skill_3", "label": "Skill-3 review", "skillLevel": 3, "cards": [
+      { "id": "giant_worms", "level": 6 }, { "id": "bunny", "level": 6 }, { "id": "goblin_caster", "level": 6 }, { "id": "novice_knight", "level": 6 }, { "id": "wood_wizard", "level": 6 },
+      { "id": "warrior", "level": 8 }, { "id": "forest", "level": 8 }, { "id": "cleric", "level": 8 }, { "id": "protector", "level": 8 }, { "id": "fox", "level": 8 }
+    ] },
+    { "id": "max_skill", "label": "Max-skill review", "skillLevel": 5, "cards": [
+      { "id": "giant_worms", "level": 14 }, { "id": "bunny", "level": 14 }, { "id": "goblin_caster", "level": 14 }, { "id": "novice_knight", "level": 14 }, { "id": "wood_wizard", "level": 14 },
+      { "id": "warrior", "level": 18 }, { "id": "forest", "level": 18 }, { "id": "cleric", "level": 18 }, { "id": "protector", "level": 18 }, { "id": "fox", "level": 18 }
+    ] }
+  ]
+}

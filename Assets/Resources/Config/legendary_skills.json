@@ -1,0 +1,11 @@
+{
+  "entries": [
+    { "cardId": "dragonqueen", "clipPath": "Video/Spells/spell_celestial_verdict", "impactMs": 1200, "spellId": "celestial_verdict" },
+    { "cardId": "archangel", "clipPath": "Video/Spells/spell_sun_lance", "impactMs": 1200, "spellId": "sun_lance" },
+    { "cardId": "titan_chief", "clipPath": "Video/Spells/spell_magma_rend", "impactMs": 1200, "spellId": "magma_rend" },
+    { "cardId": "dragon_rider", "clipPath": "Video/Spells/spell_stormchain", "impactMs": 1200, "spellId": "stormchain" },
+    { "cardId": "ancient_dragon", "clipPath": "Video/Spells/spell_stonewall", "impactMs": 1200, "spellId": "stonewall" },
+    { "cardId": "abyssal_horror", "clipPath": "Video/Spells/spell_seismic_swap", "impactMs": 1200, "spellId": "seismic_swap" },
+    { "cardId": "wolf_king", "clipPath": "Video/Spells/spell_aegis_return", "impactMs": 1200, "spellId": "aegis_return" }
+  ]
+}

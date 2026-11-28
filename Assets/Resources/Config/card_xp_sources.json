@@ -1,0 +1,9 @@
+{
+ "_note": "CR-1733/1741 (CC14 decision, FINAL beta numbers, VS-confirmed v6): card XP sources, behind the card_skills flag, not wired to any UI. Win XP: winXp for EVERY card fielded in the battle, per win, for the first winsPerDay wins each UTC day (the day counter counts wins, not cards). Training action: trainingGold for trainingXp on ONE chosen card, once per UTC day. Burn XP is unchanged (CollectionBurnService). Numbers live here; the code holds the same values only as a fallback when this file is missing. CR-1800: dailyAccountXpCap (all XP sources together) and burnXpDailyCap (duplicate burn XP alone) per UTC day per account; 0 = no cap (the production value until BS/VS set it). The beta_xp_multiplier release flag multiplies each source BEFORE the caps apply.",
+ "winXp": 5,
+ "winsPerDay": 8,
+ "trainingGold": 20,
+ "trainingXp": 100,
+ "dailyAccountXpCap": 0,
+ "burnXpDailyCap": 0
+}

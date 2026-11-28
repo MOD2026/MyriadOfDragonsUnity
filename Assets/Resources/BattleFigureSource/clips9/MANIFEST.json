@@ -1,0 +1,645 @@
+{
+ "note": "30 fps, 25 bones, Without Skin. loopErr = mean joint distance between first and last frame / body height (<0.08 = loop-clean pose). rootTravelBodyH = hips travel first->last frame in body heights (<0.3 = in place). Not checked in Unity. P1234: added 7 clips + clip_standing_walk_forward (gown figures runOut/runBack). clip_fighting_idle, clip_great_sword_idle and other stance idles referenced only by figure_clip_profiles_v3.json battleIdle live in the repo BattleFigureSource, not in this folder.",
+ "clips": [
+  {
+   "clip": "clip_bayonet_stab",
+   "file": "clip_bayonet_stab.fbx",
+   "originalPack": "clips5",
+   "lengthS": 3.27,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_cast_release",
+   "file": "clip_cast_release.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.7,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_cheering",
+   "file": "clip_cheering.fbx",
+   "originalPack": "clips3",
+   "lengthS": 2.9,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_death",
+   "file": "clip_death.fbx",
+   "originalPack": "clips4",
+   "lengthS": 3.03,
+   "loopErr": 1.092,
+   "rootTravelBodyH": 1.44,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_death_burst",
+   "file": "clip_death_burst.fbx",
+   "originalPack": "clips2",
+   "lengthS": 4.33,
+   "loopErr": 0.94,
+   "rootTravelBodyH": 2.55,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_death_collapse",
+   "file": "clip_death_collapse.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.6,
+   "loopErr": 1.03,
+   "rootTravelBodyH": 1.58,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_death_dissolve",
+   "file": "clip_death_dissolve.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.57,
+   "loopErr": 1.154,
+   "rootTravelBodyH": 2.34,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_death_from_right",
+   "file": "clip_death_from_right.fbx",
+   "originalPack": "clips4",
+   "lengthS": 3.3,
+   "loopErr": 0.86,
+   "rootTravelBodyH": 1.06,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_death_from_the_front",
+   "file": "clip_death_from_the_front.fbx",
+   "originalPack": "clips4",
+   "lengthS": 3.43,
+   "loopErr": 0.96,
+   "rootTravelBodyH": 1.35,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_death_stagger",
+   "file": "clip_death_stagger.fbx",
+   "originalPack": "clips2",
+   "lengthS": 3.17,
+   "loopErr": 0.957,
+   "rootTravelBodyH": 2.23,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_double_dagger_stab",
+   "file": "clip_double_dagger_stab.fbx",
+   "originalPack": "clips3",
+   "lengthS": 3.07,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_heavy_attack_twohand",
+   "file": "clip_heavy_attack_twohand.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.67,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_heavy_weapon_swing",
+   "file": "clip_heavy_weapon_swing.fbx",
+   "originalPack": "clips5",
+   "lengthS": 5.2,
+   "loopErr": 0.001,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_hit_react_left",
+   "file": "clip_hit_react_left.fbx",
+   "originalPack": "clips2",
+   "lengthS": 1.03,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_hit_to_body",
+   "file": "clip_hit_to_body.fbx",
+   "originalPack": "clips4",
+   "lengthS": 1.33,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_light_attack_overhead",
+   "file": "clip_light_attack_overhead.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.27,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_light_attack_slash",
+   "file": "clip_light_attack_slash.fbx",
+   "originalPack": "clips2",
+   "lengthS": 1.67,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_light_attack_thrust",
+   "file": "clip_light_attack_thrust.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.4,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_magic_cast_alt",
+   "file": "clip_magic_cast_alt.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.3,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_magic_charge_alt",
+   "file": "clip_magic_charge_alt.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.17,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_magic_heal",
+   "file": "clip_magic_heal.fbx",
+   "originalPack": "clips3",
+   "lengthS": 2.67,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_magic_spell_casting",
+   "file": "clip_magic_spell_casting.fbx",
+   "originalPack": "clips4",
+   "lengthS": 4.27,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_melee_slash",
+   "file": "clip_melee_slash.fbx",
+   "originalPack": "clips2",
+   "lengthS": 4.63,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_mma_kick",
+   "file": "clip_mma_kick.fbx",
+   "originalPack": "clips3",
+   "lengthS": 1.6,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_mutant_flexing_muscles",
+   "file": "clip_mutant_flexing_muscles.fbx",
+   "originalPack": "clips4",
+   "lengthS": 4.67,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_praying",
+   "file": "clip_praying.fbx",
+   "originalPack": "clips3",
+   "lengthS": 1.17,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_roar",
+   "file": "clip_roar.fbx",
+   "originalPack": "clips3",
+   "lengthS": 5.4,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_salute",
+   "file": "clip_salute.fbx",
+   "originalPack": "clips3",
+   "lengthS": 2.83,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_smash",
+   "file": "clip_smash.fbx",
+   "originalPack": "clips3",
+   "lengthS": 3.0,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_stable_sword_inward_slash",
+   "file": "clip_stable_sword_inward_slash.fbx",
+   "originalPack": "clips3",
+   "lengthS": 2.2,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_stagger",
+   "file": "clip_stagger.fbx",
+   "originalPack": "clips2",
+   "lengthS": 1.83,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_1h_cast_spell_01",
+   "file": "clip_standing_1h_cast_spell_01.fbx",
+   "originalPack": "clips4",
+   "lengthS": 2.27,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_2h_magic_area_attack_02",
+   "file": "clip_standing_2h_magic_area_attack_02.fbx",
+   "originalPack": "clips3",
+   "lengthS": 3.27,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_2h_magic_attack_03",
+   "file": "clip_standing_2h_magic_attack_03.fbx",
+   "originalPack": "clips3",
+   "lengthS": 4.3,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_aim_overdraw",
+   "file": "clip_standing_aim_overdraw.fbx",
+   "originalPack": "clips3",
+   "lengthS": 3.77,
+   "loopErr": 0.052,
+   "rootTravelBodyH": 0.04,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_block_react_large",
+   "file": "clip_standing_block_react_large.fbx",
+   "originalPack": "clips4",
+   "lengthS": 1.33,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_death_forward_02",
+   "file": "clip_standing_death_forward_02.fbx",
+   "originalPack": "clips4",
+   "lengthS": 2.37,
+   "loopErr": 1.006,
+   "rootTravelBodyH": 1.81,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_standing_death_left_01",
+   "file": "clip_standing_death_left_01.fbx",
+   "originalPack": "clips3",
+   "lengthS": 2.27,
+   "loopErr": 0.734,
+   "rootTravelBodyH": 1.23,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_standing_death_left_02",
+   "file": "clip_standing_death_left_02.fbx",
+   "originalPack": "clips4",
+   "lengthS": 2.27,
+   "loopErr": 1.178,
+   "rootTravelBodyH": 1.03,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_standing_fist_pump",
+   "file": "clip_standing_fist_pump.fbx",
+   "originalPack": "clips4",
+   "lengthS": 3.77,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_melee_attack_360_high",
+   "file": "clip_standing_melee_attack_360_high.fbx",
+   "originalPack": "clips3",
+   "lengthS": 3.17,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_melee_attack_backhand",
+   "file": "clip_standing_melee_attack_backhand.fbx",
+   "originalPack": "clips5",
+   "lengthS": 3.17,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_melee_combo_attack_ver_3",
+   "file": "clip_standing_melee_combo_attack_ver_3.fbx",
+   "originalPack": "clips5",
+   "lengthS": 2.73,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_react_death_backward",
+   "file": "clip_standing_react_death_backward.fbx",
+   "originalPack": "clips4",
+   "lengthS": 3.63,
+   "loopErr": 1.099,
+   "rootTravelBodyH": 1.07,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_standing_react_small_from_back",
+   "file": "clip_standing_react_small_from_back.fbx",
+   "originalPack": "clips4",
+   "lengthS": 1.27,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_react_small_from_headshot",
+   "file": "clip_standing_react_small_from_headshot.fbx",
+   "originalPack": "clips4",
+   "lengthS": 0.97,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_react_small_from_left",
+   "file": "clip_standing_react_small_from_left.fbx",
+   "originalPack": "clips4",
+   "lengthS": 1.2,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_react_small_from_right",
+   "file": "clip_standing_react_small_from_right.fbx",
+   "originalPack": "clips4",
+   "lengthS": 1.0,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_run_forward",
+   "file": "clip_standing_run_forward.fbx",
+   "originalPack": "clips7",
+   "lengthS": 0.87,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_sword_and_shield_casting",
+   "file": "clip_sword_and_shield_casting.fbx",
+   "originalPack": "clips4",
+   "lengthS": 2.97,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_two_hand_spell_casting",
+   "file": "clip_two_hand_spell_casting.fbx",
+   "originalPack": "clips3",
+   "lengthS": 3.43,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_two_handed_sword_death",
+   "file": "clip_two_handed_sword_death.fbx",
+   "originalPack": "clips3",
+   "lengthS": 2.4,
+   "loopErr": 0.801,
+   "rootTravelBodyH": 0.88,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_uppercut",
+   "file": "clip_uppercut.fbx",
+   "originalPack": "clips3",
+   "lengthS": 1.33,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_victory_bow",
+   "file": "clip_victory_bow.fbx",
+   "originalPack": "clips2",
+   "lengthS": 2.73,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_victory_raise",
+   "file": "clip_victory_raise.fbx",
+   "originalPack": "clips2",
+   "lengthS": 1.87,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_wide_arm_spell_casting",
+   "file": "clip_wide_arm_spell_casting.fbx",
+   "originalPack": "clips4",
+   "lengthS": 3.53,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_mutant_breathing_idle",
+   "file": "clip_mutant_breathing_idle.fbx",
+   "originalPack": "clips9",
+   "lengthS": 4.03,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_mutant_dying",
+   "file": "clip_mutant_dying.fbx",
+   "originalPack": "clips9",
+   "lengthS": 4.6,
+   "loopErr": 0.906,
+   "rootTravelBodyH": 1.34,
+   "inPlace": false,
+   "loopClean": false
+  },
+  {
+   "clip": "clip_mutant_punch",
+   "file": "clip_mutant_punch.fbx",
+   "originalPack": "clips9",
+   "lengthS": 1.1,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_mutant_run",
+   "file": "clip_mutant_run.fbx",
+   "originalPack": "clips9",
+   "lengthS": 0.87,
+   "loopErr": 0.001,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_mutant_swiping",
+   "file": "clip_mutant_swiping.fbx",
+   "originalPack": "clips9",
+   "lengthS": 2.67,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_running_backward",
+   "file": "clip_running_backward.fbx",
+   "originalPack": "clips9",
+   "lengthS": 0.57,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_idle_ready_to_cast",
+   "file": "clip_standing_idle_ready_to_cast.fbx",
+   "originalPack": "clips9",
+   "lengthS": 1.87,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  },
+  {
+   "clip": "clip_standing_walk_forward",
+   "file": "clip_standing_walk_forward.fbx",
+   "originalPack": "clips7",
+   "lengthS": 1.13,
+   "loopErr": 0.0,
+   "rootTravelBodyH": 0.0,
+   "inPlace": true,
+   "loopClean": true
+  }
+ ]
+}

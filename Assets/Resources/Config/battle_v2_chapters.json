@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "siegeStart": 34,
+  "siegeRamp": [0.25, 0.25, 0.5, 0.5, 0.75, 0.75, 1.0],
+  "adaptiveTargetClashes": 38,
+  "bands": [
+    {
+      "chapter": 1, "boss": false, "book": "Novice",
+      "unitHpScalar": 2.0, "unitDamageScalar": 0.5,
+      "enemyUnitHpMultiplier": 1.0, "enemyUnitDamageMultiplier": 1.0, "avatarOverflowMultiplier": 0.5,
+      "spongeCapMultiple": 8,
+      "refill": { "count": 1, "cardOffsetAfterStart": true, "extra": [ { "clash": 8, "add": 1 }, { "clash": 12, "add": 1 } ] },
+      "stages": [
+        { "upToStage": 6, "enemyUnitDamageMultiplier": 0.35, "startUnits": 3, "refillClashes": [4, 8, 12, 16, 20, 24, 28, 32] },
+        { "upToStage": 9, "enemyUnitDamageMultiplier": 0.40, "startUnits": 3, "refillClashes": [4, 8, 12, 16, 20, 24, 28, 32] },
+        { "upToStage": 99, "enemyUnitDamageMultiplier": 0.45, "startUnits": 4, "refillClashes": [4, 8, 12, 16, 20, 24, 28] }
+      ]
+    },
+    {
+      "chapter": 1, "boss": true, "book": "Novice",
+      "unitHpScalar": 2.5, "unitDamageScalar": 0.5,
+      "enemyUnitHpMultiplier": 2.5, "enemyUnitDamageMultiplier": 1.0, "avatarOverflowMultiplier": 0.35,
+      "spongeCapMultiple": 10,
+      "refill": { "count": 1, "cardOffsetAfterStart": true, "extra": [] },
+      "stages": [
+        { "upToStage": 99, "enemyUnitDamageMultiplier": 0.45, "startUnits": 5, "refillClashes": [8, 12, 16, 20] }
+      ]
+    },
+    {
+      "chapter": 2, "boss": false, "book": "Veteran",
+      "unitHpScalar": 2.5, "unitDamageScalar": 0.7,
+      "enemyUnitHpMultiplier": 4.0, "enemyUnitDamageMultiplier": 0.8, "avatarOverflowMultiplier": 0.3,
+      "spongeCapMultiple": 8,
+      "refill": { "count": 2, "cardOffsetAfterStart": false, "extra": [] },
+      "stages": [ { "upToStage": 1, "refillClashes": [8, 16, 24, 32] }, { "upToStage": 2, "enemyUnitDamageMultiplier": 0.6, "refillClashes": [8, 16, 24, 32] }, { "upToStage": 99, "refillClashes": [8, 16, 24, 32] } ]
+    },
+    {
+      "chapter": 2, "boss": true, "book": "Veteran",
+      "unitHpScalar": 3.0, "unitDamageScalar": 0.65,
+      "enemyUnitHpMultiplier": 4.5, "enemyUnitDamageMultiplier": 0.75, "avatarOverflowMultiplier": 0.23,
+      "spongeCapMultiple": 10,
+      "refill": { "count": 2, "cardOffsetAfterStart": false, "extra": [] },
+      "stages": [ { "upToStage": 99, "refillClashes": [8, 16, 24, 32] } ]
+    },
+    {
+      "chapter": 3, "boss": false, "book": "Master",
+      "unitHpScalar": 3.0, "unitDamageScalar": 0.7,
+      "enemyUnitHpMultiplier": 3.0, "enemyUnitDamageMultiplier": 0.7, "avatarOverflowMultiplier": 0.6,
+      "spongeCapMultiple": 8,
+      "refill": { "count": 2, "cardOffsetAfterStart": false, "extra": [] },
+      "stages": [ { "upToStage": 99, "refillClashes": [8, 16, 24, 32] } ]
+    },
+    {
+      "chapter": 3, "boss": true, "book": "Master",
+      "unitHpScalar": 3.5, "unitDamageScalar": 0.65,
+      "enemyUnitHpMultiplier": 3.5, "enemyUnitDamageMultiplier": 0.65, "avatarOverflowMultiplier": 0.6,
+      "spongeCapMultiple": 10,
+      "refill": { "count": 2, "cardOffsetAfterStart": false, "extra": [] },
+      "stages": [ { "upToStage": 99, "refillClashes": [8, 16, 24, 32] } ]
+    },
+    {
+      "chapter": 4, "boss": false, "book": "Titan",
+      "unitHpScalar": 3.0, "unitDamageScalar": 0.7,
+      "enemyUnitHpMultiplier": 3.0, "enemyUnitDamageMultiplier": 0.7, "avatarOverflowMultiplier": 0.6,
+      "spongeCapMultiple": 8,
+      "refill": { "count": 2, "cardOffsetAfterStart": false, "extra": [] },
+      "stages": [ { "upToStage": 99, "refillClashes": [8, 16, 24, 32] } ]
+    }
+  ]
+}

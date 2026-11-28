@@ -1,0 +1,40 @@
+{
+  "entries": [
+    { "spellId": "firestorm", "clip": "Video/Spells/spell_firestorm", "impactMs": 1200, "targets": "row" },
+    { "spellId": "stone_judgment", "clip": "Video/Spells/spell_stone_judgment", "impactMs": 1200, "targets": "single" },
+    { "spellId": "divine_bolt", "clip": "Video/Spells/spell_divine_bolt", "impactMs": 1200, "targets": "single" },
+    { "spellId": "ember_wave", "clip": "Video/Spells/spell_ember_wave", "impactMs": 1200, "targets": "row" },
+    { "spellId": "cinder_lash", "clip": "Video/Spells/spell_cinder_lash", "impactMs": 1200, "targets": "row" },
+    { "spellId": "banner_of_ashes", "clip": "Video/Spells/spell_banner_of_ashes", "impactMs": 1200, "targets": "row" },
+    { "spellId": "fault_line", "clip": "Video/Spells/spell_fault_line", "impactMs": 1200, "targets": "row" },
+    { "spellId": "mend", "clip": "Video/Spells/spell_mend", "impactMs": 1200, "targets": "all" },
+    { "spellId": "vital_spark", "clip": "Video/Spells/spell_vital_spark", "impactMs": 1200, "targets": "single" },
+    { "spellId": "renewal", "clip": "Video/Spells/spell_renewal", "impactMs": 1200, "targets": "all" },
+    { "spellId": "tempest_brand", "clip": "Video/Spells/spell_tempest_brand", "impactMs": 1200, "targets": "single" },
+    { "spellId": "war_cry", "clip": "Video/Spells/spell_war_cry", "impactMs": 1200, "targets": "all" },
+    { "spellId": "rallying_gale", "clip": "Video/Spells/spell_rallying_gale", "impactMs": 1200, "targets": "all" }
+    ,{ "spellId": "celestial_verdict", "clip": "Video/Spells/spell_celestial_verdict", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "sun_lance", "clip": "Video/Spells/spell_sun_lance", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "magma_rend", "clip": "Video/Spells/spell_magma_rend", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "stormchain", "clip": "Video/Spells/spell_stormchain", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "stonewall", "clip": "Video/Spells/spell_stonewall", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "seismic_swap", "clip": "Video/Spells/spell_seismic_swap", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "aegis_return", "clip": "Video/Spells/spell_aegis_return", "impactMs": 1200, "targets": "all" }
+    ,{ "spellId": "ashfall", "clip": "Video/Spells/spell_ashfall", "impactMs": 1200, "targets": "row" }
+    ,{ "spellId": "blood_price", "clip": "Video/Spells/spell_blood_price", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "ember_guard", "clip": "Video/Spells/spell_ember_guard", "impactMs": 1200, "targets": "all" }
+    ,{ "spellId": "infernal_mark", "clip": "Video/Spells/spell_infernal_mark", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "scorched_sky", "clip": "Video/Spells/spell_scorched_sky", "impactMs": 1200, "targets": "row" }
+    ,{ "spellId": "volcanic_prison", "clip": "Video/Spells/spell_volcanic_prison", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "cleansing_root", "clip": "Video/Spells/spell_cleansing_root", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "earthward", "clip": "Video/Spells/spell_earthward", "impactMs": 1200, "targets": "all" }
+    ,{ "spellId": "grave_mend", "clip": "Video/Spells/spell_grave_mend", "impactMs": 1200, "targets": "all" }
+    ,{ "spellId": "leyline_draw", "clip": "Video/Spells/spell_leyline_draw", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "gale_break", "clip": "Video/Spells/spell_gale_break", "impactMs": 1200, "targets": "row" }
+    ,{ "spellId": "oracle_sight", "clip": "Video/Spells/spell_oracle_sight", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "thunder_decree", "clip": "Video/Spells/spell_thunder_decree", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "titan_seal", "clip": "Video/Spells/spell_titan_seal", "impactMs": 1200, "targets": "single" }
+    ,{ "spellId": "veil_of_zeus", "clip": "Video/Spells/spell_veil_of_zeus", "impactMs": 1200, "targets": "all" }
+    ,{ "spellId": "windstep", "clip": "Video/Spells/spell_windstep", "impactMs": 1200, "targets": "single" }
+  ]
+}

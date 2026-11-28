@@ -1,0 +1,16 @@
+{
+  "playerIds": ["princess", "leah", "titan_chief", "warrior", "cleric", "novice_knight", "archer_elf", "goblin_caster", "barbarian"],
+  "enemyIds": ["minotaur", "dragonqueen", "ogre", "fire_golem", "werewolf", "screaming_knight", "giant_worms", "mountain_harpy", "snake_archer"],
+  "scriptedSpells": ["Firestorm"],
+  "premiumIds": ["princess", "leah", "titan_chief"],
+  "spellClashes": [4, 8],
+  "enemyAvatarHealth": 360,
+  "playerAvatarHealth": 1200,
+  "playerResourceCap": 999,
+  "playerTurn1Resource": 999,
+  "enemyResourceCap": 999,
+  "enemyTurn1Resource": 999,
+  "playerCardHealthBonus": 1000,
+  "enemyCardHealthBonus": 500,
+  "_note": "DEMO/closed-test only. Premium model resolution is selected at evolution step 3 for princess/leah/titan_chief; normal stages do not read this file. The presentation path supplies the existing spotlight/cinematic and Skip behavior."
+}

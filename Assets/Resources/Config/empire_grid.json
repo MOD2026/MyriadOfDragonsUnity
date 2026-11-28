@@ -1,0 +1,126 @@
+{
+ "cellSize": 120,
+ "cellHeight": 60,
+ "origin": [
+  0,
+  60
+ ],
+ "cols": 16,
+ "rows": 16,
+ "footprints": {
+  "default": [
+   2,
+   2
+  ],
+  "Castle": [
+   4,
+   3
+  ],
+  "Gate": [
+   3,
+   2
+  ],
+  "Barracks": [
+   2,
+   2
+  ],
+  "Storage": [
+   2,
+   2
+  ],
+  "TrainingGrounds": [
+   3,
+   3
+  ],
+  "Quarry": [
+   3,
+   2
+  ],
+  "Academy": [
+   3,
+   3
+  ],
+  "Embassy": [
+   3,
+   3
+  ],
+  "TreeOfKnowledge": [
+   3,
+   3
+  ],
+  "Prison": [
+   2,
+   2
+  ],
+  "GuildHall": [
+   3,
+   2
+  ]
+ },
+ "mask": [
+  [
+   9,
+   2,
+   13,
+   5
+  ],
+  [
+   1,
+   5,
+   4,
+   7
+  ],
+  [
+   5,
+   5,
+   8,
+   7
+  ],
+  [
+   9,
+   5,
+   14,
+   8
+  ],
+  [
+   4,
+   7,
+   8,
+   8
+  ],
+  [
+   4,
+   8,
+   11,
+   10
+  ],
+  [
+   5,
+   10,
+   11,
+   11
+  ],
+  [
+   5,
+   11,
+   8,
+   13
+  ]
+ ],
+ "maskNote": "buildable cell rects [x0,y0,x1,y1] (x1,y1 exclusive), generated from docs/EMPIRE_BASE_MAP_2026-10-14.md plazas P1-P8 (+25 px margin) on BareLandBase 1672x941 scaled x1.148 to 1920x1080; Castle and Gate are fixed at Config/empire_base_map.json",
+ "defaultLayout": {
+  "Castle": [
+   3,
+   1
+  ],
+  "Gate": [
+   11,
+   8
+  ],
+  "Barracks": [
+   12,
+   5
+  ]
+ },
+ "defaultLayoutNote": "D394: a new profile has only Castle, Gate and Barracks placed (anchors = top-left cell; Castle and Gate are the fixed exceptions to the mask). The other eight are not drawn until the player places them; a saved placement is authoritative."
+}

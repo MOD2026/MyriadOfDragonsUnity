@@ -1,0 +1,13 @@
+{"entries":[
+{"id":"ancient_dragon","type":"dragon","runOutSeconds":1.2,"attackASeconds":0.9,"attackBSeconds":0.8,"hitSeconds":0.3,"deathSeconds":2.5,"idleSeconds":2.4,"bobCm":3,"recoilCm":10,"tiltDegrees":6},
+{"id":"iron_dragon","type":"dragon","runOutSeconds":1.2,"attackASeconds":0.6,"attackBSeconds":0.6,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":2.4,"bobCm":0,"recoilCm":8,"tiltDegrees":4},
+{"id":"dragonling","type":"dragon","runOutSeconds":0.7,"attackASeconds":0.3,"attackBSeconds":0.6,"hitSeconds":0.3,"deathSeconds":1.5,"idleSeconds":1.8,"bobCm":15,"recoilCm":20,"tiltDegrees":10},
+{"id":"griffin","type":"griffin","runOutSeconds":0.9,"attackASeconds":0.35,"attackBSeconds":0.7,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":2.2,"bobCm":20,"recoilCm":12,"tiltDegrees":8},
+{"id":"phoenix","type":"phoenix","runOutSeconds":1,"attackASeconds":0.8,"attackBSeconds":0.6,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":1,"bobCm":5,"recoilCm":15,"tiltDegrees":8},
+{"id":"sea_serpent","type":"serpent","runOutSeconds":1.4,"attackASeconds":0.5,"attackBSeconds":0.9,"hitSeconds":0.3,"deathSeconds":2.5,"idleSeconds":2.8,"bobCm":8,"recoilCm":15,"tiltDegrees":9},
+{"id":"giant_worms","type":"serpent","runOutSeconds":1.6,"attackASeconds":0.8,"attackBSeconds":0.7,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":2.5,"bobCm":5,"recoilCm":15,"tiltDegrees":7},
+{"id":"fire_worm","type":"serpent","runOutSeconds":1,"attackASeconds":0.9,"attackBSeconds":0.6,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":2,"bobCm":5,"recoilCm":15,"tiltDegrees":8},
+{"id":"mountain_harpy","type":"harpy","runOutSeconds":0.9,"attackASeconds":0.7,"attackBSeconds":0.6,"hitSeconds":0.3,"deathSeconds":1.8,"idleSeconds":2,"bobCm":30,"recoilCm":20,"tiltDegrees":10},
+{"id":"abyssal_horror","type":"blob","runOutSeconds":1.4,"attackASeconds":0.7,"attackBSeconds":0.6,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":2.8,"bobCm":4,"recoilCm":10,"tiltDegrees":7},
+{"id":"centaur","type":"centaur","runOutSeconds":0.7,"attackASeconds":0.8,"attackBSeconds":0.5,"hitSeconds":0.3,"deathSeconds":2,"idleSeconds":2.4,"bobCm":8,"recoilCm":12,"tiltDegrees":8}
+]}
