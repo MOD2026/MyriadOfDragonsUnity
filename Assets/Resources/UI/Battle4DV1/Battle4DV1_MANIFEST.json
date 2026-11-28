@@ -1,0 +1,1296 @@
+{
+ "kit": "Battle4DV1",
+ "note": "UX250 Battle V4 pieces (owner approved Placing mock). Hero textures: Android ASTC 6x6 (the import-policy default; nothing to whitelist). NOT bound in code (CR). All fields are fractions of the piece, origin top-left.",
+ "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+ "pieces": [
+  {
+   "piece": "Board_Plate",
+   "role": "Board_Plate",
+   "file": "pieces/Board_Plate.png",
+   "size": [
+    1282,
+    584
+   ],
+   "real_size_px": [
+    1282,
+    584
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    17,
+    13,
+    1299,
+    597
+   ],
+   "slot_centres_left": [
+    [
+     0.1927,
+     0.2577
+    ],
+    [
+     0.2988,
+     0.2577
+    ],
+    [
+     0.4056,
+     0.2577
+    ],
+    [
+     0.1837,
+     0.4726
+    ],
+    [
+     0.2937,
+     0.4726
+    ],
+    [
+     0.4041,
+     0.4726
+    ],
+    [
+     0.1747,
+     0.7029
+    ],
+    [
+     0.2886,
+     0.7021
+    ],
+    [
+     0.4009,
+     0.7029
+    ]
+   ],
+   "slot_centres_right": [
+    [
+     0.5936,
+     0.2577
+    ],
+    [
+     0.6989,
+     0.2577
+    ],
+    [
+     0.8073,
+     0.2568
+    ],
+    [
+     0.5971,
+     0.4726
+    ],
+    [
+     0.7055,
+     0.4726
+    ],
+    [
+     0.8159,
+     0.4726
+    ],
+    [
+     0.6006,
+     0.7029
+    ],
+    [
+     0.7133,
+     0.7029
+    ],
+    [
+     0.8253,
+     0.7029
+    ]
+   ],
+   "slot_order": "row-major, back row (top) to front row; L = left grid, R = right grid",
+   "note": "full stone board with two 3x3 grids and the centre divider; slot_L1..9 / slot_R1..9 are the 18 dark wells (measured), slot_centres_* their centres; lane_gauge_1..3 = three vertical gauge rects on the divider (hand-set between the divider ornaments); clash_text = the centre diamond (hand-set). Pad 6 px."
+  },
+  {
+   "piece": "Slot_Empty",
+   "role": "Slot_Empty",
+   "file": "pieces/Slot_Empty.png",
+   "size": [
+    284,
+    228
+   ],
+   "real_size_px": [
+    284,
+    228
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1292,
+    45,
+    1576,
+    273
+   ]
+  },
+  {
+   "piece": "Slot_Highlight",
+   "role": "Slot_Highlight",
+   "file": "pieces/Slot_Highlight.png",
+   "size": [
+    285,
+    228
+   ],
+   "real_size_px": [
+    285,
+    228
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1596,
+    45,
+    1881,
+    273
+   ]
+  },
+  {
+   "piece": "Timeline_Strip_Empty",
+   "role": "Timeline_Strip_Empty",
+   "file": "pieces/Timeline_Strip_Empty.png",
+   "size": [
+    615,
+    125
+   ],
+   "real_size_px": [
+    615,
+    125
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1280,
+    295,
+    1895,
+    420
+   ],
+   "orb_centres": [
+    [
+     0.1431,
+     0.496
+    ],
+    [
+     0.265,
+     0.496
+    ],
+    [
+     0.3415,
+     0.496
+    ],
+    [
+     0.4163,
+     0.496
+    ],
+    [
+     0.4927,
+     0.496
+    ],
+    [
+     0.5675,
+     0.496
+    ],
+    [
+     0.6439,
+     0.496
+    ],
+    [
+     0.7187,
+     0.496
+    ],
+    [
+     0.8488,
+     0.496
+    ]
+   ],
+   "orb_note": "9 orbs drawn: 2 big end sockets + 7 small; the brief expected 12 - the board draws only these 9"
+  },
+  {
+   "piece": "Timeline_Strip_Lit",
+   "role": "Timeline_Strip_Lit",
+   "file": "pieces/Timeline_Strip_Lit.png",
+   "size": [
+    609,
+    125
+   ],
+   "real_size_px": [
+    609,
+    125
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1286,
+    419,
+    1895,
+    544
+   ],
+   "orb_centres": [
+    [
+     0.1346,
+     0.488
+    ],
+    [
+     0.2578,
+     0.488
+    ],
+    [
+     0.335,
+     0.488
+    ],
+    [
+     0.4105,
+     0.488
+    ],
+    [
+     0.4877,
+     0.488
+    ],
+    [
+     0.5632,
+     0.488
+    ],
+    [
+     0.6404,
+     0.488
+    ],
+    [
+     0.7159,
+     0.488
+    ],
+    [
+     0.8473,
+     0.488
+    ]
+   ],
+   "orb_note": "9 orbs drawn: 2 big end sockets + 7 small; the brief expected 12 - the board draws only these 9"
+  },
+  {
+   "piece": "Orb_Dark",
+   "role": "Orb_Dark",
+   "file": "pieces/Orb_Dark.png",
+   "size": [
+    130,
+    143
+   ],
+   "real_size_px": [
+    130,
+    143
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1153,
+    613,
+    1283,
+    756
+   ]
+  },
+  {
+   "piece": "Orb_Blue",
+   "role": "Orb_Blue",
+   "file": "pieces/Orb_Blue.png",
+   "size": [
+    129,
+    143
+   ],
+   "real_size_px": [
+    129,
+    143
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1279,
+    613,
+    1408,
+    756
+   ]
+  },
+  {
+   "piece": "Orb_White",
+   "role": "Orb_White",
+   "file": "pieces/Orb_White.png",
+   "size": [
+    130,
+    143
+   ],
+   "real_size_px": [
+    130,
+    143
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1402,
+    613,
+    1532,
+    756
+   ]
+  },
+  {
+   "piece": "Orb_Purple",
+   "role": "Orb_Purple",
+   "file": "pieces/Orb_Purple.png",
+   "size": [
+    143,
+    156
+   ],
+   "real_size_px": [
+    143,
+    156
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1532,
+    600,
+    1675,
+    756
+   ]
+  },
+  {
+   "piece": "Energy_Orb",
+   "role": "Energy_Orb",
+   "file": "pieces/Energy_Orb.png",
+   "size": [
+    191,
+    196
+   ],
+   "real_size_px": [
+    191,
+    196
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1703,
+    573,
+    1894,
+    769
+   ]
+  },
+  {
+   "piece": "AvatarPlate_Left",
+   "role": "AvatarPlate_Left",
+   "file": "pieces/AvatarPlate_Left.png",
+   "size": [
+    573,
+    208
+   ],
+   "real_size_px": [
+    573,
+    208
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    32,
+    598,
+    605,
+    806
+   ]
+  },
+  {
+   "piece": "AvatarPlate_Right",
+   "role": "AvatarPlate_Right",
+   "file": "pieces/AvatarPlate_Right.png",
+   "size": [
+    530,
+    207
+   ],
+   "real_size_px": [
+    530,
+    207
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    623,
+    599,
+    1153,
+    806
+   ]
+  },
+  {
+   "piece": "SpellSlot_1",
+   "role": "SpellSlot_1",
+   "file": "pieces/SpellSlot_1.png",
+   "size": [
+    161,
+    188
+   ],
+   "real_size_px": [
+    161,
+    188
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    33,
+    836,
+    194,
+    1024
+   ]
+  },
+  {
+   "piece": "SpellSlot_2",
+   "role": "SpellSlot_2",
+   "file": "pieces/SpellSlot_2.png",
+   "size": [
+    160,
+    188
+   ],
+   "real_size_px": [
+    160,
+    188
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    198,
+    836,
+    358,
+    1024
+   ]
+  },
+  {
+   "piece": "SpellSlot_3",
+   "role": "SpellSlot_3",
+   "file": "pieces/SpellSlot_3.png",
+   "size": [
+    161,
+    188
+   ],
+   "real_size_px": [
+    161,
+    188
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    362,
+    836,
+    523,
+    1024
+   ]
+  },
+  {
+   "piece": "SpellSlot_4",
+   "role": "SpellSlot_4",
+   "file": "pieces/SpellSlot_4.png",
+   "size": [
+    160,
+    189
+   ],
+   "real_size_px": [
+    160,
+    189
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    527,
+    836,
+    687,
+    1025
+   ]
+  },
+  {
+   "piece": "HandTray",
+   "role": "HandTray",
+   "file": "pieces/HandTray.png",
+   "size": [
+    514,
+    228
+   ],
+   "real_size_px": [
+    514,
+    228
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    701,
+    818,
+    1215,
+    1046
+   ]
+  },
+  {
+   "piece": "CardStack_Icon",
+   "role": "CardStack_Icon",
+   "file": "pieces/CardStack_Icon.png",
+   "size": [
+    218,
+    226
+   ],
+   "real_size_px": [
+    218,
+    226
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1230,
+    807,
+    1448,
+    1033
+   ]
+  },
+  {
+   "piece": "Button_Undo_Blue",
+   "role": "Button_Undo_Blue",
+   "file": "pieces/Button_Undo_Blue.png",
+   "size": [
+    208,
+    85
+   ],
+   "real_size_px": [
+    208,
+    85
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1476,
+    788,
+    1684,
+    873
+   ]
+  },
+  {
+   "piece": "Button_Confirm_Blue",
+   "role": "Button_Confirm_Blue",
+   "file": "pieces/Button_Confirm_Blue.png",
+   "size": [
+    208,
+    85
+   ],
+   "real_size_px": [
+    208,
+    85
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1686,
+    788,
+    1894,
+    873
+   ]
+  },
+  {
+   "piece": "Button_Undo_BluePressed",
+   "role": "Button_Undo_BluePressed",
+   "file": "pieces/Button_Undo_BluePressed.png",
+   "size": [
+    208,
+    86
+   ],
+   "real_size_px": [
+    208,
+    86
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1476,
+    872,
+    1684,
+    958
+   ]
+  },
+  {
+   "piece": "Button_Confirm_BluePressed",
+   "role": "Button_Confirm_BluePressed",
+   "file": "pieces/Button_Confirm_BluePressed.png",
+   "size": [
+    208,
+    85
+   ],
+   "real_size_px": [
+    208,
+    85
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1686,
+    873,
+    1894,
+    958
+   ]
+  },
+  {
+   "piece": "Button_Undo_Grey",
+   "role": "Button_Undo_Grey",
+   "file": "pieces/Button_Undo_Grey.png",
+   "size": [
+    208,
+    86
+   ],
+   "real_size_px": [
+    208,
+    86
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1476,
+    957,
+    1684,
+    1043
+   ]
+  },
+  {
+   "piece": "Button_Confirm_Grey",
+   "role": "Button_Confirm_Grey",
+   "file": "pieces/Button_Confirm_Grey.png",
+   "size": [
+    208,
+    86
+   ],
+   "real_size_px": [
+    208,
+    86
+   ],
+   "source": "UX250_BattleV4_PieceBoard_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1686,
+    957,
+    1894,
+    1043
+   ]
+  },
+  {
+   "piece": "Plinth_Blue_Empty",
+   "role": "Plinth_Blue_Empty",
+   "file": "pieces/Plinth_Blue_Empty.png",
+   "size": [
+    390,
+    288
+   ],
+   "real_size_px": [
+    390,
+    288
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    27,
+    25,
+    417,
+    313
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Plinth_Blue_Occupied",
+   "role": "Plinth_Blue_Occupied",
+   "file": "pieces/Plinth_Blue_Occupied.png",
+   "size": [
+    394,
+    291
+   ],
+   "real_size_px": [
+    394,
+    291
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    424,
+    22,
+    818,
+    313
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Plinth_Red_Empty",
+   "role": "Plinth_Red_Empty",
+   "file": "pieces/Plinth_Red_Empty.png",
+   "size": [
+    389,
+    287
+   ],
+   "real_size_px": [
+    389,
+    287
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    827,
+    26,
+    1216,
+    313
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Plinth_Red_Occupied",
+   "role": "Plinth_Red_Occupied",
+   "file": "pieces/Plinth_Red_Occupied.png",
+   "size": [
+    394,
+    291
+   ],
+   "real_size_px": [
+    394,
+    291
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1224,
+    22,
+    1618,
+    313
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Tile_Blue",
+   "role": "Tile_Blue",
+   "file": "pieces/Tile_Blue.png",
+   "size": [
+    398,
+    322
+   ],
+   "real_size_px": [
+    398,
+    322
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    42,
+    379,
+    440,
+    701
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Tile_Red",
+   "role": "Tile_Red",
+   "file": "pieces/Tile_Red.png",
+   "size": [
+    399,
+    323
+   ],
+   "real_size_px": [
+    399,
+    323
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    442,
+    378,
+    841,
+    701
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Tile_Gold_DropTarget",
+   "role": "Tile_Gold_DropTarget",
+   "file": "pieces/Tile_Gold_DropTarget.png",
+   "size": [
+    406,
+    326
+   ],
+   "real_size_px": [
+    406,
+    326
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    841,
+    376,
+    1247,
+    702
+   ],
+   "note": "soft glow edge, keyed gently; check on dark ground. rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "SkillColumn_Frame",
+   "role": "SkillColumn_Frame",
+   "file": "pieces/SkillColumn_Frame.png",
+   "size": [
+    250,
+    535
+   ],
+   "real_size_px": [
+    250,
+    535
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1294,
+    306,
+    1544,
+    841
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "ReinforceColumn_Frame",
+   "role": "ReinforceColumn_Frame",
+   "file": "pieces/ReinforceColumn_Frame.png",
+   "size": [
+    275,
+    551
+   ],
+   "real_size_px": [
+    275,
+    551
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1599,
+    289,
+    1874,
+    840
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "HpGauge_Empty",
+   "role": "HpGauge_Empty",
+   "file": "pieces/HpGauge_Empty.png",
+   "size": [
+    630,
+    100
+   ],
+   "real_size_px": [
+    630,
+    100
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    35,
+    755,
+    665,
+    855
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin); HP fill rect = whole well (the Blue/Red art is drawn ~83% full)"
+  },
+  {
+   "piece": "HpGauge_Blue",
+   "role": "HpGauge_Blue",
+   "file": "pieces/HpGauge_Blue.png",
+   "size": [
+    630,
+    103
+   ],
+   "real_size_px": [
+    630,
+    103
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    35,
+    849,
+    665,
+    952
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin); HP fill rect = whole well (the Blue/Red art is drawn ~83% full)"
+  },
+  {
+   "piece": "HpGauge_Red",
+   "role": "HpGauge_Red",
+   "file": "pieces/HpGauge_Red.png",
+   "size": [
+    630,
+    103
+   ],
+   "real_size_px": [
+    630,
+    103
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    35,
+    947,
+    665,
+    1050
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin); HP fill rect = whole well (the Blue/Red art is drawn ~83% full)"
+  },
+  {
+   "piece": "HandCard_Frame",
+   "role": "HandCard_Frame",
+   "file": "pieces/HandCard_Frame.png",
+   "size": [
+    246,
+    305
+   ],
+   "real_size_px": [
+    246,
+    305
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    717,
+    748,
+    963,
+    1053
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Toggle_On",
+   "role": "Toggle_On",
+   "file": "pieces/Toggle_On.png",
+   "size": [
+    221,
+    110
+   ],
+   "real_size_px": [
+    221,
+    110
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1016,
+    803,
+    1237,
+    913
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin); Toggle: BOTH states draw the knob on the right"
+  },
+  {
+   "piece": "Toggle_Off",
+   "role": "Toggle_Off",
+   "file": "pieces/Toggle_Off.png",
+   "size": [
+    223,
+    112
+   ],
+   "real_size_px": [
+    223,
+    112
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1014,
+    917,
+    1237,
+    1029
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin); Toggle: BOTH states draw the knob on the right"
+  },
+  {
+   "piece": "Button_Undo_Normal",
+   "role": "Button_Undo_Normal",
+   "file": "pieces/Button_Undo_Normal.png",
+   "size": [
+    191,
+    105
+   ],
+   "real_size_px": [
+    191,
+    105
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1288,
+    835,
+    1479,
+    940
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Button_Undo_Glow",
+   "role": "Button_Undo_Glow",
+   "file": "pieces/Button_Undo_Glow.png",
+   "size": [
+    191,
+    108
+   ],
+   "real_size_px": [
+    191,
+    108
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1491,
+    834,
+    1682,
+    942
+   ],
+   "note": "soft glow edge, keyed gently; check on dark ground. rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Button_Undo_Dim",
+   "role": "Button_Undo_Dim",
+   "file": "pieces/Button_Undo_Dim.png",
+   "size": [
+    191,
+    105
+   ],
+   "real_size_px": [
+    191,
+    105
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1691,
+    835,
+    1882,
+    940
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Button_Confirm_Normal",
+   "role": "Button_Confirm_Normal",
+   "file": "pieces/Button_Confirm_Normal.png",
+   "size": [
+    195,
+    108
+   ],
+   "real_size_px": [
+    195,
+    108
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1284,
+    943,
+    1479,
+    1051
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Button_Confirm_Glow",
+   "role": "Button_Confirm_Glow",
+   "file": "pieces/Button_Confirm_Glow.png",
+   "size": [
+    196,
+    111
+   ],
+   "real_size_px": [
+    196,
+    111
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1487,
+    941,
+    1683,
+    1052
+   ],
+   "note": "soft glow edge, keyed gently; check on dark ground. rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Button_Confirm_Dim",
+   "role": "Button_Confirm_Dim",
+   "file": "pieces/Button_Confirm_Dim.png",
+   "size": [
+    196,
+    109
+   ],
+   "real_size_px": [
+    196,
+    109
+   ],
+   "source": "UX256_BattleV4_MissingPieces_Magenta_1920x1080.png",
+   "source_rect_px": [
+    1689,
+    943,
+    1885,
+    1052
+   ],
+   "note": "rects are hand-set from the board (fractions of the piece, top-left origin)"
+  },
+  {
+   "piece": "Arena_Floor_Base",
+   "role": "Arena_Floor_Base",
+   "file": "pieces/Arena_Floor_Base.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX260_BattleArenaFloor/ARENA_FLOOR_Base_RGBA_1920x1080.png",
+   "note": "CC13 2026-10-19: centres MEASURED from Arena_Floor_Base.png (UX's manifest centres were estimates that missed the recesses); row-major back to front, 3 per row; pixels on the 1920x1080 plate; verified with artifacts/aud_cmp/arena_slot_overlay2.png",
+   "slot_centres_blue": [
+    [
+     311,
+     337
+    ],
+    [
+     540,
+     337
+    ],
+    [
+     768,
+     334
+    ],
+    [
+     278,
+     494
+    ],
+    [
+     522,
+     491
+    ],
+    [
+     764,
+     492
+    ],
+    [
+     253,
+     678
+    ],
+    [
+     509,
+     673
+    ],
+    [
+     774,
+     682
+    ]
+   ],
+   "slot_centres_red": [
+    [
+     1126,
+     337
+    ],
+    [
+     1355,
+     337
+    ],
+    [
+     1592,
+     337
+    ],
+    [
+     1139,
+     496
+    ],
+    [
+     1378,
+     492
+    ],
+    [
+     1620,
+     495
+    ],
+    [
+     1143,
+     691
+    ],
+    [
+     1388,
+     675
+    ],
+    [
+     1667,
+     689
+    ]
+   ],
+   "slot_order": "row-major, back (y=350) to front (y=730); pixels on the 1920x1080 plate",
+   "recess_size_by_row": {
+    "back": [
+     190,
+     88
+    ],
+    "middle": [
+     196,
+     100
+    ],
+    "front": [
+     206,
+     118
+    ]
+   }
+  },
+  {
+   "piece": "Arena_Floor_Close",
+   "role": "Arena_Floor_Close",
+   "file": "pieces/Arena_Floor_Close.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX265_BattleFloorClose/ARENA_FLOOR_Close_RGBA_1920x1080.png",
+   "note": "copied unmodified, RGBA with transparent outside the board; Android ASTC 8x8 (Arena_Floor prefix already in UsesAstc8x8). CENTRES come from docs/BATTLE_FLOOR_CLOSE_SLOTS_2026-10-19.md, NOT from UX265 manifest. That doc says its values were checked on an overlay before a +9 px y shift; I used the numbers as printed in the doc.",
+   "slot_centres_blue_close": [
+    [
+     332,
+     312
+    ],
+    [
+     560,
+     312
+    ],
+    [
+     788,
+     312
+    ],
+    [
+     296,
+     509
+    ],
+    [
+     542,
+     509
+    ],
+    [
+     779,
+     509
+    ],
+    [
+     270,
+     714
+    ],
+    [
+     520,
+     714
+    ],
+    [
+     780,
+     714
+    ]
+   ],
+   "slot_centres_red_close": [
+    [
+     1131,
+     312
+    ],
+    [
+     1359,
+     312
+    ],
+    [
+     1590,
+     312
+    ],
+    [
+     1143,
+     509
+    ],
+    [
+     1380,
+     509
+    ],
+    [
+     1625,
+     509
+    ],
+    [
+     1140,
+     714
+    ],
+    [
+     1398,
+     714
+    ],
+    [
+     1658,
+     714
+    ]
+   ],
+   "recess_size_by_row_close": {
+    "back": [
+     205,
+     100
+    ],
+    "middle": [
+     215,
+     115
+    ],
+    "front": [
+     225,
+     128
+    ]
+   },
+   "slot_order": "row-major, back to front, 3 per row; pixels on the 1920x1080 plate"
+  }
+ ]
+}

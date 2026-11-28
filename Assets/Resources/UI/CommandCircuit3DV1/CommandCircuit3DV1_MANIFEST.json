@@ -1,0 +1,436 @@
+{
+ "kit": "CommandCircuit3DV1",
+ "source": "UX166_CommandCircuit_PieceBoard_Magenta_3D.png",
+ "naming": "role class + row-major index; wells are the largest flat dark areas, ordered by size",
+ "pieces": [
+  {
+   "piece": "Header_Primary",
+   "file": "pieces/Header_Primary.png",
+   "source_rect_px": [
+    3,
+    10,
+    1533,
+    151
+   ],
+   "size": [
+    1530,
+    141
+   ],
+   "oldName": "Header_Wide_01"
+  },
+  {
+   "piece": "Card_Available",
+   "file": "pieces/Card_Available.png",
+   "source_rect_px": [
+    18,
+    139,
+    412,
+    692
+   ],
+   "size": [
+    394,
+    553
+   ],
+   "centre_alpha": 255,
+   "oldName": "Frame_Large_01"
+  },
+  {
+   "piece": "Card_Locked",
+   "file": "pieces/Card_Locked.png",
+   "source_rect_px": [
+    420,
+    142,
+    776,
+    689
+   ],
+   "size": [
+    356,
+    547
+   ],
+   "centre_alpha": 255,
+   "oldName": "Frame_Large_02"
+  },
+  {
+   "piece": "Card_Claimed",
+   "file": "pieces/Card_Claimed.png",
+   "source_rect_px": [
+    784,
+    142,
+    1136,
+    694
+   ],
+   "size": [
+    352,
+    552
+   ],
+   "centre_alpha": 255,
+   "oldName": "Frame_Large_03"
+  },
+  {
+   "piece": "Cluster_Badges_Sun_SwordsRed_Lock",
+   "file": "pieces/Cluster_Badges_Sun_SwordsRed_Lock.png",
+   "source_rect_px": [
+    1149,
+    153,
+    1408,
+    415
+   ],
+   "size": [
+    259,
+    262
+   ],
+   "oldName": "Badge_01"
+  },
+  {
+   "piece": "Badge_Leaf_Green",
+   "file": "pieces/Badge_Leaf_Green.png",
+   "source_rect_px": [
+    1403,
+    158,
+    1523,
+    299
+   ],
+   "size": [
+    120,
+    141
+   ],
+   "oldName": "Icon_01"
+  },
+  {
+   "piece": "Button_Danger_Normal",
+   "file": "pieces/Button_Danger_Normal.png",
+   "source_rect_px": [
+    1143,
+    404,
+    1533,
+    509
+   ],
+   "size": [
+    390,
+    105
+   ],
+   "oldName": "Row_01"
+  },
+  {
+   "piece": "Button_Danger_Pressed",
+   "file": "pieces/Button_Danger_Pressed.png",
+   "source_rect_px": [
+    1144,
+    499,
+    1533,
+    601
+   ],
+   "size": [
+    389,
+    102
+   ],
+   "oldName": "Row_02"
+  },
+  {
+   "piece": "Button_Danger_Disabled",
+   "file": "pieces/Button_Danger_Disabled.png",
+   "source_rect_px": [
+    1144,
+    594,
+    1533,
+    700
+   ],
+   "size": [
+    389,
+    106
+   ],
+   "oldName": "Row_03"
+  },
+  {
+   "piece": "Row_Normal",
+   "file": "pieces/Row_Normal.png",
+   "source_rect_px": [
+    28,
+    697,
+    597,
+    792
+   ],
+   "size": [
+    569,
+    95
+   ],
+   "oldName": "Bar_01"
+  },
+  {
+   "piece": "Bar_Progress_Gold",
+   "file": "pieces/Bar_Progress_Gold.png",
+   "source_rect_px": [
+    617,
+    696,
+    1168,
+    760
+   ],
+   "size": [
+    551,
+    64
+   ],
+   "oldName": "Bar_02"
+  },
+  {
+   "piece": "Icon_Sword_Gold",
+   "file": "pieces/Icon_Sword_Gold.png",
+   "source_rect_px": [
+    1185,
+    702,
+    1283,
+    791
+   ],
+   "size": [
+    98,
+    89
+   ],
+   "oldName": "Icon_02"
+  },
+  {
+   "piece": "Icon_Sword_Blue",
+   "file": "pieces/Icon_Sword_Blue.png",
+   "source_rect_px": [
+    1292,
+    702,
+    1392,
+    791
+   ],
+   "size": [
+    100,
+    89
+   ],
+   "oldName": "Icon_03"
+  },
+  {
+   "piece": "Icon_Sword_Grey",
+   "file": "pieces/Icon_Sword_Grey.png",
+   "source_rect_px": [
+    1402,
+    702,
+    1502,
+    791
+   ],
+   "size": [
+    100,
+    89
+   ],
+   "oldName": "Icon_04"
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    617,
+    757,
+    1168,
+    821
+   ],
+   "size": [
+    551,
+    64
+   ],
+   "oldName": "Bar_03"
+  },
+  {
+   "piece": "Row_Selected",
+   "file": "pieces/Row_Selected.png",
+   "source_rect_px": [
+    28,
+    788,
+    597,
+    886
+   ],
+   "size": [
+    569,
+    98
+   ],
+   "oldName": "Bar_04"
+  },
+  {
+   "piece": "Icon_Leaf_Gold",
+   "file": "pieces/Icon_Leaf_Gold.png",
+   "source_rect_px": [
+    1185,
+    790,
+    1283,
+    883
+   ],
+   "size": [
+    98,
+    93
+   ],
+   "oldName": "Icon_05"
+  },
+  {
+   "piece": "Icon_Leaf_Blue",
+   "file": "pieces/Icon_Leaf_Blue.png",
+   "source_rect_px": [
+    1293,
+    791,
+    1392,
+    884
+   ],
+   "size": [
+    99,
+    93
+   ],
+   "oldName": "Icon_06"
+  },
+  {
+   "piece": "Icon_Leaf_Grey",
+   "file": "pieces/Icon_Leaf_Grey.png",
+   "source_rect_px": [
+    1402,
+    791,
+    1502,
+    884
+   ],
+   "size": [
+    100,
+    93
+   ],
+   "oldName": "Icon_07"
+  },
+  {
+   "piece": "Bar_Progress_Empty",
+   "file": "pieces/Bar_Progress_Empty.png",
+   "source_rect_px": [
+    617,
+    821,
+    1167,
+    886
+   ],
+   "size": [
+    550,
+    65
+   ],
+   "oldName": "Bar_05"
+  },
+  {
+   "piece": "Row_Disabled",
+   "file": "pieces/Row_Disabled.png",
+   "source_rect_px": [
+    28,
+    883,
+    597,
+    984
+   ],
+   "size": [
+    569,
+    101
+   ],
+   "oldName": "Bar_06"
+  },
+  {
+   "piece": "Bar_Progress_Nodes3",
+   "file": "pieces/Bar_Progress_Nodes3.png",
+   "source_rect_px": [
+    616,
+    884,
+    1172,
+    994
+   ],
+   "size": [
+    556,
+    110
+   ],
+   "oldName": "Bar_07"
+  },
+  {
+   "piece": "Icon_Lock_Gold",
+   "file": "pieces/Icon_Lock_Gold.png",
+   "source_rect_px": [
+    1185,
+    886,
+    1283,
+    982
+   ],
+   "size": [
+    98,
+    96
+   ],
+   "oldName": "Icon_08"
+  },
+  {
+   "piece": "Icon_Lock_Blue",
+   "file": "pieces/Icon_Lock_Blue.png",
+   "source_rect_px": [
+    1293,
+    886,
+    1392,
+    982
+   ],
+   "size": [
+    99,
+    96
+   ],
+   "oldName": "Icon_09"
+  },
+  {
+   "piece": "Icon_Lock_Grey",
+   "file": "pieces/Icon_Lock_Grey.png",
+   "source_rect_px": [
+    1402,
+    886,
+    1503,
+    982
+   ],
+   "size": [
+    101,
+    96
+   ],
+   "oldName": "Icon_10"
+  },
+  {
+   "piece": "TrialCard_Active",
+   "role": "TrialCard_Active",
+   "file": "pieces/TrialCard_Active.png",
+   "source_rect_px": [
+    45,
+    5,
+    645,
+    1048
+   ],
+   "size": [
+    600,
+    1043
+   ],
+   "source": "CommandCircuit_ThreeStates_EmptyArt.png",
+   "note": "empty-art trial card, golden glowing active state; art_window = the transparent arch hole (bbox inset 4 px; the hole is rounded at the top); other rects hand-set. Glow keyed softly"
+  },
+  {
+   "piece": "TrialCard_Cleared",
+   "role": "TrialCard_Cleared",
+   "file": "pieces/TrialCard_Cleared.png",
+   "source_rect_px": [
+    666,
+    5,
+    1254,
+    1050
+   ],
+   "size": [
+    588,
+    1045
+   ],
+   "source": "CommandCircuit_ThreeStates_EmptyArt.png",
+   "note": "empty-art trial card, green cleared state (check medallion); the green glow is art, not spill"
+  },
+  {
+   "piece": "TrialCard_Locked",
+   "role": "TrialCard_Locked",
+   "file": "pieces/TrialCard_Locked.png",
+   "source_rect_px": [
+    1274,
+    7,
+    1873,
+    1048
+   ],
+   "size": [
+    599,
+    1041
+   ],
+   "source": "CommandCircuit_ThreeStates_EmptyArt.png",
+   "note": "empty-art trial card, locked state: chains and padlock cross the arch hole (they are opaque and part of the art, so art_window is only the hole bbox; content shows behind the chains only through gaps)"
+  }
+ ]
+}

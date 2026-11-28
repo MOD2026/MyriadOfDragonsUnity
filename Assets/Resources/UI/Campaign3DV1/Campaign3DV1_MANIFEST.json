@@ -1,0 +1,514 @@
+{
+ "kit": "Campaign3DV1",
+ "pieces": [
+  {
+   "piece": "Frame_StageCard",
+   "role": "Frame_StageCard",
+   "file": "pieces/Frame_StageCard.png",
+   "source_rect_px": [
+    58,
+    14,
+    798,
+    911
+   ],
+   "size": [
+    740,
+    897
+   ],
+   "source": "UX171_E_Campaign",
+   "note": "v1 piece (gothic frame, does not match UX75); kept until MS-116 rebinds Campaign"
+  },
+  {
+   "piece": "Stage_Card_Parchment",
+   "role": "Stage_Card_Parchment",
+   "file": "pieces/Stage_Card_Parchment.png",
+   "source_rect_px": [
+    28,
+    10,
+    966,
+    620
+   ],
+   "size": [
+    938,
+    610
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png",
+   "note": "board card has a title plate (top), parchment (blank), a footer plate and a bottom pointer: NO star slots and NO separate ENTER well are painted on it"
+  },
+  {
+   "piece": "Stars_Empty_1",
+   "role": "Stars_Empty_1",
+   "file": "pieces/Stars_Empty_1.png",
+   "source_rect_px": [
+    1014,
+    23,
+    1178,
+    178
+   ],
+   "size": [
+    164,
+    155
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Empty_2",
+   "role": "Stars_Empty_2",
+   "file": "pieces/Stars_Empty_2.png",
+   "source_rect_px": [
+    1202,
+    23,
+    1366,
+    178
+   ],
+   "size": [
+    164,
+    155
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Empty_3",
+   "role": "Stars_Empty_3",
+   "file": "pieces/Stars_Empty_3.png",
+   "source_rect_px": [
+    1389,
+    22,
+    1553,
+    178
+   ],
+   "size": [
+    164,
+    156
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Filled_1",
+   "role": "Stars_Filled_1",
+   "file": "pieces/Stars_Filled_1.png",
+   "source_rect_px": [
+    1014,
+    173,
+    1178,
+    328
+   ],
+   "size": [
+    164,
+    155
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Filled_2",
+   "role": "Stars_Filled_2",
+   "file": "pieces/Stars_Filled_2.png",
+   "source_rect_px": [
+    1202,
+    172,
+    1366,
+    328
+   ],
+   "size": [
+    164,
+    156
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Filled_3",
+   "role": "Stars_Filled_3",
+   "file": "pieces/Stars_Filled_3.png",
+   "source_rect_px": [
+    1389,
+    172,
+    1553,
+    328
+   ],
+   "size": [
+    164,
+    156
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Enter_Normal",
+   "role": "Button_Enter_Normal",
+   "file": "pieces/Button_Enter_Normal.png",
+   "source_rect_px": [
+    933,
+    330,
+    1646,
+    474
+   ],
+   "size": [
+    713,
+    144
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png",
+   "note": "Pressed and Disabled added by GUI-121 from UX184"
+  },
+  {
+   "piece": "Next_Stage_Arrow_Hover",
+   "role": "Next_Stage_Arrow_Hover",
+   "file": "pieces/Next_Stage_Arrow_Hover.png",
+   "source_rect_px": [
+    1290,
+    470,
+    1645,
+    619
+   ],
+   "size": [
+    355,
+    149
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Next_Stage_Arrow_Normal",
+   "role": "Next_Stage_Arrow_Normal",
+   "file": "pieces/Next_Stage_Arrow_Normal.png",
+   "source_rect_px": [
+    936,
+    473,
+    1291,
+    617
+   ],
+   "size": [
+    355,
+    144
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Node_Open",
+   "role": "Node_Open",
+   "file": "pieces/Node_Open.png",
+   "source_rect_px": [
+    249,
+    589,
+    463,
+    894
+   ],
+   "size": [
+    214,
+    305
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Node_Current",
+   "role": "Node_Current",
+   "file": "pieces/Node_Current.png",
+   "source_rect_px": [
+    470,
+    589,
+    685,
+    894
+   ],
+   "size": [
+    215,
+    305
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Node_Cleared",
+   "role": "Node_Cleared",
+   "file": "pieces/Node_Cleared.png",
+   "source_rect_px": [
+    699,
+    589,
+    915,
+    894
+   ],
+   "size": [
+    216,
+    305
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Node_Locked",
+   "role": "Node_Locked",
+   "file": "pieces/Node_Locked.png",
+   "source_rect_px": [
+    31,
+    590,
+    246,
+    894
+   ],
+   "size": [
+    215,
+    304
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Next_Stage_Arrow_Disabled",
+   "role": "Next_Stage_Arrow_Disabled",
+   "file": "pieces/Next_Stage_Arrow_Disabled.png",
+   "source_rect_px": [
+    935,
+    612,
+    1291,
+    757
+   ],
+   "size": [
+    356,
+    145
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chevron_Hot",
+   "role": "Chevron_Hot",
+   "file": "pieces/Chevron_Hot.png",
+   "source_rect_px": [
+    1479,
+    629,
+    1615,
+    747
+   ],
+   "size": [
+    136,
+    118
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chevron_Normal",
+   "role": "Chevron_Normal",
+   "file": "pieces/Chevron_Normal.png",
+   "source_rect_px": [
+    1341,
+    634,
+    1466,
+    743
+   ],
+   "size": [
+    125,
+    109
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chapter_Title_Plate",
+   "role": "Chapter_Title_Plate",
+   "file": "pieces/Chapter_Title_Plate.png",
+   "source_rect_px": [
+    936,
+    757,
+    1644,
+    909
+   ],
+   "size": [
+    708,
+    152
+   ],
+   "source": "UX175_Campaign3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Enter_Pressed",
+   "role": "Button_Enter_Pressed",
+   "file": "pieces/Button_Enter_Pressed.png",
+   "source_rect_px": [
+    124,
+    77,
+    1859,
+    370
+   ],
+   "size": [
+    1735,
+    293
+   ],
+   "source": "UX184_CampaignEnter_Pressed_Disabled_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Enter_Disabled",
+   "role": "Button_Enter_Disabled",
+   "file": "pieces/Button_Enter_Disabled.png",
+   "source_rect_px": [
+    124,
+    420,
+    1859,
+    715
+   ],
+   "size": [
+    1735,
+    295
+   ],
+   "source": "UX184_CampaignEnter_Pressed_Disabled_Magenta_3D.png"
+  },
+  {
+   "piece": "Card_Stone_1",
+   "role": "Card_Stone_1",
+   "file": "pieces/Card_Stone_1.png",
+   "source_rect_px": [
+    26,
+    16,
+    330,
+    427
+   ],
+   "size": [
+    304,
+    411
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "stone stage card, diamond crest"
+  },
+  {
+   "piece": "Card_Stone_2",
+   "role": "Card_Stone_2",
+   "file": "pieces/Card_Stone_2.png",
+   "source_rect_px": [
+    354,
+    14,
+    660,
+    429
+   ],
+   "size": [
+    306,
+    415
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "stone stage card, round-socket crest"
+  },
+  {
+   "piece": "Card_Stone_3",
+   "role": "Card_Stone_3",
+   "file": "pieces/Card_Stone_3.png",
+   "source_rect_px": [
+    683,
+    9,
+    986,
+    426
+   ],
+   "size": [
+    303,
+    417
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "stone stage card, blue-gem crest"
+  },
+  {
+   "piece": "Card_Stone_4",
+   "role": "Card_Stone_4",
+   "file": "pieces/Card_Stone_4.png",
+   "source_rect_px": [
+    1011,
+    20,
+    1319,
+    426
+   ],
+   "size": [
+    308,
+    406
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "stone stage card, arch crest"
+  },
+  {
+   "piece": "Card_Stone_5",
+   "role": "Card_Stone_5",
+   "file": "pieces/Card_Stone_5.png",
+   "source_rect_px": [
+    1343,
+    11,
+    1650,
+    427
+   ],
+   "size": [
+    307,
+    416
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "stone stage card, star crest"
+  },
+  {
+   "piece": "Pedestal_Stage_Locked",
+   "role": "Pedestal_Stage_Locked",
+   "file": "pieces/Pedestal_Stage_Locked.png",
+   "source_rect_px": [
+    34,
+    443,
+    324,
+    692
+   ],
+   "size": [
+    290,
+    249
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "pedestal with padlock medallion (locked)"
+  },
+  {
+   "piece": "Pedestal_Stage_Empty",
+   "role": "Pedestal_Stage_Empty",
+   "file": "pieces/Pedestal_Stage_Empty.png",
+   "source_rect_px": [
+    367,
+    439,
+    654,
+    689
+   ],
+   "size": [
+    287,
+    250
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "pedestal with an empty medallion (available)"
+  },
+  {
+   "piece": "Pedestal_Stage_Active",
+   "role": "Pedestal_Stage_Active",
+   "file": "pieces/Pedestal_Stage_Active.png",
+   "source_rect_px": [
+    681,
+    426,
+    986,
+    698
+   ],
+   "size": [
+    305,
+    272
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "pedestal with blue gem medallion (current)"
+  },
+  {
+   "piece": "Pedestal_Stage_Cleared",
+   "role": "Pedestal_Stage_Cleared",
+   "file": "pieces/Pedestal_Stage_Cleared.png",
+   "source_rect_px": [
+    1016,
+    439,
+    1305,
+    688
+   ],
+   "size": [
+    289,
+    249
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "pedestal with a check medallion (cleared)"
+  },
+  {
+   "piece": "Ring_Stone_Socket",
+   "role": "Ring_Stone_Socket",
+   "file": "pieces/Ring_Stone_Socket.png",
+   "source_rect_px": [
+    36,
+    701,
+    258,
+    915
+   ],
+   "size": [
+    222,
+    214
+   ],
+   "source": "Campaign_StoneStageCards.png",
+   "note": "round stone ring socket; the board draws five identical, only one is cut. A second padlock pedestal (x1358) is identical to Locked and is not cut"
+  }
+ ]
+}

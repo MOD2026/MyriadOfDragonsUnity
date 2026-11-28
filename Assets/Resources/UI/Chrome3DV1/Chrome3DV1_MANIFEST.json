@@ -1,0 +1,350 @@
+{
+ "kit": "Chrome3DV1",
+ "pieces": [
+  {
+   "piece": "Wallet_Pill_Normal",
+   "role": "Wallet_Pill_Normal",
+   "file": "pieces/Wallet_Pill_Normal.png",
+   "source_rect_px": [
+    153,
+    26,
+    820,
+    193
+   ],
+   "size": [
+    667,
+    167
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Wallet_Pill_Pressed",
+   "role": "Wallet_Pill_Pressed",
+   "file": "pieces/Wallet_Pill_Pressed.png",
+   "source_rect_px": [
+    843,
+    26,
+    1511,
+    193
+   ],
+   "size": [
+    668,
+    167
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Back_Normal",
+   "role": "Back_Normal",
+   "file": "pieces/Back_Normal.png",
+   "source_rect_px": [
+    71,
+    205,
+    470,
+    358
+   ],
+   "size": [
+    399,
+    153
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Back_Pressed",
+   "role": "Back_Pressed",
+   "file": "pieces/Back_Pressed.png",
+   "source_rect_px": [
+    509,
+    204,
+    902,
+    359
+   ],
+   "size": [
+    393,
+    155
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "SideRail",
+   "role": "SideRail",
+   "file": "pieces/SideRail.png",
+   "source_rect_px": [
+    995,
+    212,
+    1178,
+    772
+   ],
+   "size": [
+    183,
+    560
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png",
+   "slots": [
+    [
+     0.2896,
+     0.1571,
+     0.7158,
+     0.2929
+    ],
+    [
+     0.2896,
+     0.3482,
+     0.7158,
+     0.4893
+    ],
+    [
+     0.2896,
+     0.5411,
+     0.7158,
+     0.6821
+    ],
+    [
+     0.2896,
+     0.7304,
+     0.7158,
+     0.8732
+    ]
+   ]
+  },
+  {
+   "piece": "Scrollbar_Track",
+   "role": "Scrollbar_Track",
+   "file": "pieces/Scrollbar_Track.png",
+   "source_rect_px": [
+    1468,
+    218,
+    1538,
+    744
+   ],
+   "size": [
+    70,
+    526
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Socket_Normal",
+   "role": "Socket_Normal",
+   "file": "pieces/Socket_Normal.png",
+   "source_rect_px": [
+    1231,
+    252,
+    1411,
+    479
+   ],
+   "size": [
+    180,
+    227
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Scrollbar_Handle",
+   "role": "Scrollbar_Handle",
+   "file": "pieces/Scrollbar_Handle.png",
+   "source_rect_px": [
+    1549,
+    326,
+    1612,
+    600
+   ],
+   "size": [
+    63,
+    274
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "TabTrio_Normal",
+   "role": "TabTrio_Normal",
+   "file": "pieces/TabTrio_Normal.png",
+   "source_rect_px": [
+    59,
+    362,
+    957,
+    509
+   ],
+   "size": [
+    898,
+    147
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png",
+   "slots": [
+    [
+     0.0768,
+     0.3061,
+     0.3307,
+     0.7823
+    ],
+    [
+     0.3385,
+     0.3129,
+     0.6604,
+     0.7823
+    ],
+    [
+     0.6704,
+     0.3061,
+     0.9243,
+     0.7823
+    ]
+   ]
+  },
+  {
+   "piece": "Socket_Selected",
+   "role": "Socket_Selected",
+   "file": "pieces/Socket_Selected.png",
+   "source_rect_px": [
+    1231,
+    481,
+    1410,
+    706
+   ],
+   "size": [
+    179,
+    225
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "TabTrio_Selected",
+   "role": "TabTrio_Selected",
+   "file": "pieces/TabTrio_Selected.png",
+   "source_rect_px": [
+    58,
+    491,
+    957,
+    631
+   ],
+   "size": [
+    899,
+    140
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png",
+   "note": "split at y=625 from a fused pair",
+   "slots": [
+    [
+     0.0779,
+     0.2214,
+     0.3281,
+     0.7857
+    ],
+    [
+     0.3448,
+     0.3,
+     0.6552,
+     0.7571
+    ],
+    [
+     0.6719,
+     0.2857,
+     0.9244,
+     0.7857
+    ]
+   ]
+  },
+  {
+   "piece": "TabTrio_Disabled",
+   "role": "TabTrio_Disabled",
+   "file": "pieces/TabTrio_Disabled.png",
+   "source_rect_px": [
+    58,
+    619,
+    957,
+    755
+   ],
+   "size": [
+    899,
+    136
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png",
+   "note": "split at y=625 from a fused pair",
+   "slots": [
+    [
+     0.0578,
+     0.2353,
+     0.3304,
+     0.7647
+    ],
+    [
+     0.337,
+     0.25,
+     0.663,
+     0.7574
+    ],
+    [
+     0.6696,
+     0.2647,
+     0.9399,
+     0.7647
+    ]
+   ]
+  },
+  {
+   "piece": "Tooltip_Frame",
+   "role": "Tooltip_Frame",
+   "file": "pieces/Tooltip_Frame.png",
+   "source_rect_px": [
+    914,
+    760,
+    1356,
+    919
+   ],
+   "size": [
+    442,
+    159
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Toast_Plate",
+   "role": "Toast_Plate",
+   "file": "pieces/Toast_Plate.png",
+   "source_rect_px": [
+    122,
+    762,
+    865,
+    909
+   ],
+   "size": [
+    743,
+    147
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Dot_Notification",
+   "role": "Dot_Notification",
+   "file": "pieces/Dot_Notification.png",
+   "source_rect_px": [
+    1429,
+    791,
+    1505,
+    867
+   ],
+   "size": [
+    76,
+    76
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Plus",
+   "role": "Button_Plus",
+   "file": "pieces/Button_Plus.png",
+   "source_rect_px": [
+    723,
+    26,
+    820,
+    193
+   ],
+   "size": [
+    97,
+    167
+   ],
+   "source": "UX172_Chrome3DV1_PieceBoard_Magenta_3D.png",
+   "note": "RECT CROP of the wallet pill right end: four-point-STAR glyph, not a plus (UX to confirm); still joined to the pill art"
+  }
+ ]
+}

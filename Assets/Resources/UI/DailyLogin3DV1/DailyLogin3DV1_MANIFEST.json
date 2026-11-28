@@ -1,0 +1,539 @@
+{
+ "kit": "DailyLogin3DV1",
+ "source": "UX169_DailyLogin7DayStreak_SeparatedPieces_Magenta_3D.png",
+ "not_cut": "blue gem, coins, card back, purple gem, chest (already in the project)",
+ "pieces": [
+  {
+   "piece": "Medallion_Day_Locked",
+   "role": "Medallion_Day_Locked",
+   "file": "pieces/Medallion_Day_Locked.png",
+   "source_rect_px": [
+    19,
+    108,
+    302,
+    401
+   ],
+   "size": [
+    283,
+    293
+   ],
+   "note": "these two touched at the spike tips on the board; split at the midline between their centres (spike tips trimmed equally)"
+  },
+  {
+   "piece": "Medallion_Day_Available",
+   "role": "Medallion_Day_Available",
+   "file": "pieces/Medallion_Day_Available.png",
+   "source_rect_px": [
+    290,
+    108,
+    576,
+    402
+   ],
+   "size": [
+    286,
+    294
+   ],
+   "note": "these two touched at the spike tips on the board; split at the midline between their centres (spike tips trimmed equally)"
+  },
+  {
+   "piece": "Medallion_Day_Claimed",
+   "role": "Medallion_Day_Claimed",
+   "file": "pieces/Medallion_Day_Claimed.png",
+   "source_rect_px": [
+    567,
+    108,
+    851,
+    402
+   ],
+   "size": [
+    284,
+    294
+   ],
+   "note": "superseded by ClaimedBlank + Check_Gold"
+  },
+  {
+   "piece": "Medallion_Day7_Locked",
+   "role": "Medallion_Day7_Locked",
+   "file": "pieces/Medallion_Day7_Locked.png",
+   "source_rect_px": [
+    884,
+    53,
+    1241,
+    449
+   ],
+   "size": [
+    357,
+    396
+   ],
+   "note": "icon_window re-measured from the pixels (grey disc centre); the disc sits about 0.03 of the width right of the sprite centre (the laurel is wider on its left), so the rect is centred on the disc, not on the sprite"
+  },
+  {
+   "piece": "Medallion_Day7_Available",
+   "role": "Medallion_Day7_Available",
+   "file": "pieces/Medallion_Day7_Available.png",
+   "source_rect_px": [
+    1232,
+    53,
+    1580,
+    446
+   ],
+   "size": [
+    348,
+    393
+   ]
+  },
+  {
+   "piece": "Medallion_Day7_Claimed",
+   "role": "Medallion_Day7_Claimed",
+   "file": "pieces/Medallion_Day7_Claimed.png",
+   "source_rect_px": [
+    1571,
+    54,
+    1930,
+    448
+   ],
+   "size": [
+    359,
+    394
+   ],
+   "note": "superseded by ClaimedBlank + Check_Gold"
+  },
+  {
+   "piece": "Link_Diamond",
+   "role": "Link_Diamond",
+   "file": "pieces/Link_Diamond.png",
+   "source_rect_px": [
+    37,
+    534,
+    248,
+    650
+   ],
+   "size": [
+    211,
+    116
+   ]
+  },
+  {
+   "piece": "Plate_DayName",
+   "role": "Plate_DayName",
+   "file": "pieces/Plate_DayName.png",
+   "source_rect_px": [
+    262,
+    512,
+    753,
+    677
+   ],
+   "size": [
+    491,
+    165
+   ]
+  },
+  {
+   "piece": "Medallion_Day_ClaimedBlank",
+   "role": "Medallion_Day_ClaimedBlank",
+   "file": "pieces/Medallion_Day_ClaimedBlank.png",
+   "source_rect_px": [
+    15,
+    188,
+    582,
+    750
+   ],
+   "size": [
+    567,
+    562
+   ],
+   "source": "UX170_DailyLoginClaimedFrames_Check_Magenta_3D.png",
+   "icon_window_note": "empty transparent round centre (alpha hole), measured from the pixels"
+  },
+  {
+   "piece": "Medallion_Day7_ClaimedBlank",
+   "role": "Medallion_Day7_ClaimedBlank",
+   "file": "pieces/Medallion_Day7_ClaimedBlank.png",
+   "source_rect_px": [
+    615,
+    104,
+    1302,
+    802
+   ],
+   "size": [
+    687,
+    698
+   ],
+   "source": "UX170_DailyLoginClaimedFrames_Check_Magenta_3D.png",
+   "icon_window_note": "empty transparent round centre (alpha hole), measured from the pixels"
+  },
+  {
+   "piece": "Check_Gold",
+   "role": "Check_Gold",
+   "file": "pieces/Check_Gold.png",
+   "source_rect_px": [
+    1355,
+    362,
+    1644,
+    632
+   ],
+   "size": [
+    289,
+    270
+   ],
+   "source": "UX170_DailyLoginClaimedFrames_Check_Magenta_3D.png"
+  },
+  {
+   "piece": "Row_Quest_A",
+   "role": "Row_Quest_A",
+   "file": "pieces/Row_Quest_A.png",
+   "source_rect_px": [
+    38,
+    364,
+    1418,
+    531
+   ],
+   "size": [
+    1380,
+    167
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "parchment row: left medallion (painted: crossed swords / helm) and reward medallion (painted: coins / gem) are BAKED in, not blank; progress groove has the blue/gold fill baked in; the button well holds a painted Go plate. Wells recorded from the board."
+  },
+  {
+   "piece": "Row_Quest_B",
+   "role": "Row_Quest_B",
+   "file": "pieces/Row_Quest_B.png",
+   "source_rect_px": [
+    38,
+    526,
+    1420,
+    690
+   ],
+   "size": [
+    1382,
+    164
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "parchment row: left medallion (painted: crossed swords / helm) and reward medallion (painted: coins / gem) are BAKED in, not blank; progress groove has the blue/gold fill baked in; the button well holds a painted Go plate. Wells recorded from the board."
+  },
+  {
+   "piece": "Button_Go_Normal",
+   "role": "Button_Go_Normal",
+   "file": "pieces/Button_Go_Normal.png",
+   "source_rect_px": [
+    40,
+    697,
+    368,
+    801
+   ],
+   "size": [
+    328,
+    104
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "painted chevron arrow baked on the right; label area is left of it"
+  },
+  {
+   "piece": "Button_Go_Pressed",
+   "role": "Button_Go_Pressed",
+   "file": "pieces/Button_Go_Pressed.png",
+   "source_rect_px": [
+    389,
+    697,
+    720,
+    801
+   ],
+   "size": [
+    331,
+    104
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "painted chevron arrow baked on the right; label area is left of it"
+  },
+  {
+   "piece": "Button_Go_Disabled",
+   "role": "Button_Go_Disabled",
+   "file": "pieces/Button_Go_Disabled.png",
+   "source_rect_px": [
+    740,
+    697,
+    1074,
+    800
+   ],
+   "size": [
+    334,
+    103
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "painted chevron arrow baked on the right; label area is left of it"
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "role": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    59,
+    806,
+    1053,
+    863
+   ],
+   "size": [
+    994,
+    57
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "fill baked (blue ~50 percent / gold ~92 percent); cannot be re-filled, use as a static art or mask"
+  },
+  {
+   "piece": "Bar_Progress_Gold",
+   "role": "Bar_Progress_Gold",
+   "file": "pieces/Bar_Progress_Gold.png",
+   "source_rect_px": [
+    56,
+    863,
+    1056,
+    928
+   ],
+   "size": [
+    1000,
+    65
+   ],
+   "source": "UX167_DailyLoginQuests_PieceBoard_Magenta_3D.png",
+   "note": "fill baked (blue ~50 percent / gold ~92 percent); cannot be re-filled, use as a static art or mask"
+  },
+  {
+   "piece": "Panel_Quests",
+   "role": "Panel_Quests",
+   "file": "pieces/Panel_Quests.png",
+   "source_rect_px": [
+    12,
+    10,
+    1013,
+    611
+   ],
+   "size": [
+    1001,
+    601
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png"
+  },
+  {
+   "piece": "Row_Quest_Blank_Normal",
+   "role": "Row_Quest_Blank_Normal",
+   "file": "pieces/Row_Quest_Blank_Normal.png",
+   "source_rect_px": [
+    1002,
+    95,
+    1705,
+    282
+   ],
+   "size": [
+    703,
+    187
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png",
+   "note": "parchment row, rings blank; NO button well is painted on this row (the board has no Go/Claim well in it): place Button_Go_* / Button_Claim_Grey over the right edge yourself. content = area above the groove, assumed from the layout.",
+   "sprite_border_px": {
+    "left": 222,
+    "right": 212,
+    "top": 0,
+    "bottom": 0
+   },
+   "slice_mode": "horizontal 3-slice: left 222 px (ring + cap) and right 212 px (ring + cap) fixed, middle 269 px stretches",
+   "windows": {
+    "quest_icon": [
+     0.1075,
+     0.2759,
+     0.2282,
+     0.7294
+    ],
+    "title": [
+     0.3158,
+     0.1283,
+     0.6984,
+     0.4064
+    ],
+    "bar_track": [
+     0.3115,
+     0.4492,
+     0.7027,
+     0.6631
+    ],
+    "reward_ring": [
+     0.7636,
+     0.2717,
+     0.8865,
+     0.7337
+    ],
+    "button_well": [
+     0.895,
+     0.2139,
+     0.982,
+     0.7914
+    ]
+   },
+   "button_well_note": "GUESS: no painted button well on this row; the strip right of the reward ring is only the end ornament (about 60 px wide), so this rect is a placement area over it. A real GO/CLAIM button must overlay or replace the reward ring.",
+   "proof_3slice": "artifacts/gui137/Row_Quest_Blank_3slice_703_1100_1500.png: ends stay crisp, no seam; the parchment and track texture stretch horizontally (about 4x at 1500 px), visible as soft streaks on the cracks"
+  },
+  {
+   "piece": "Row_Quest_Blank_Claimed",
+   "role": "Row_Quest_Blank_Claimed",
+   "file": "pieces/Row_Quest_Blank_Claimed.png",
+   "source_rect_px": [
+    1002,
+    295,
+    1705,
+    483
+   ],
+   "size": [
+    703,
+    188
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png",
+   "note": "parchment row, rings blank; NO button well is painted on this row (the board has no Go/Claim well in it): place Button_Go_* / Button_Claim_Grey over the right edge yourself. content = area above the groove, assumed from the layout."
+  },
+  {
+   "piece": "Button_Claim_Grey",
+   "role": "Button_Claim_Grey",
+   "file": "pieces/Button_Claim_Grey.png",
+   "source_rect_px": [
+    1147,
+    490,
+    1586,
+    616
+   ],
+   "size": [
+    439,
+    126
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png",
+   "note": "blank grey plate (no chevron): different from Button_Go_Disabled, which has a chevron baked in"
+  },
+  {
+   "piece": "Bar_Fill_Blue",
+   "role": "Bar_Fill_Blue",
+   "file": "pieces/Bar_Fill_Blue.png",
+   "source_rect_px": [
+    43,
+    633,
+    1089,
+    707
+   ],
+   "size": [
+    1046,
+    74
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png",
+   "tile_mode": "tile horizontally; no end caps; thin gold line top and bottom"
+  },
+  {
+   "piece": "Bar_Fill_Gold",
+   "role": "Bar_Fill_Gold",
+   "file": "pieces/Bar_Fill_Gold.png",
+   "source_rect_px": [
+    43,
+    714,
+    1089,
+    791
+   ],
+   "size": [
+    1046,
+    77
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png",
+   "tile_mode": "tile horizontally; no end caps; thin gold line top and bottom"
+  },
+  {
+   "piece": "Bar_Fill_Green",
+   "role": "Bar_Fill_Green",
+   "file": "pieces/Bar_Fill_Green.png",
+   "source_rect_px": [
+    43,
+    799,
+    1089,
+    875
+   ],
+   "size": [
+    1046,
+    76
+   ],
+   "source": "UX183_Quests_PanelRowsFills_Magenta_3D.png",
+   "tile_mode": "tile horizontally; no end caps; thin gold line top and bottom"
+  },
+  {
+   "piece": "Quests_Backdrop_1920x1080",
+   "file": "Quests_Backdrop_1920x1080.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "UX183_Quests_CleanBackdrop_1920x1080.png",
+   "note": "copied unmodified; the file is 1672x941 despite its name, scale x1.148 to fit 1920x1080"
+  },
+  {
+   "piece": "Button_Claim_Gold",
+   "role": "Button_Claim_Gold",
+   "file": "pieces/Button_Claim_Gold.png",
+   "source_rect_px": [
+    1252,
+    232,
+    1657,
+    354
+   ],
+   "size": [
+    405,
+    122
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "blank plate, no glyph"
+  },
+  {
+   "piece": "Bar_Track",
+   "role": "Bar_Track",
+   "file": "pieces/Bar_Track.png",
+   "source_rect_px": [
+    602,
+    536,
+    1336,
+    593
+   ],
+   "size": [
+    734,
+    57
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "empty dark track; the fills already exist as Bar_Fill_Blue/Gold/Green (UX-183)"
+  },
+  {
+   "piece": "Button_Go_Blue",
+   "role": "Button_Go_Blue",
+   "file": "pieces/Button_Go_Blue.png",
+   "source_rect_px": [
+    1338,
+    539,
+    1658,
+    655
+   ],
+   "size": [
+    320,
+    116
+   ],
+   "source": "UX193_ParchmentAndDrawer_PieceBoard_Magenta_3D.png",
+   "note": "blank plate, no glyph"
+  },
+  {
+   "piece": "Panel_Quests_Frame",
+   "role": "Panel_Quests_Frame",
+   "file": "pieces/Panel_Quests_Frame.png",
+   "source_rect_px": [
+    3,
+    0,
+    1590,
+    941
+   ],
+   "size": [
+    1587,
+    941
+   ],
+   "source": "UX195_QuestsPanelFrame_Magenta_3D.png",
+   "nine_slice_note": "Do NOT 9-slice: corner gems and edge diamonds are asymmetric. Use at native aspect or scale uniformly.",
+   "note": "header_window = dark leather band (title text), body_window = parchment (rows go here); both measured by colour segmentation. Differs from Panel_Quests (UX-183, blue header): this one has a leather header."
+  }
+ ]
+}

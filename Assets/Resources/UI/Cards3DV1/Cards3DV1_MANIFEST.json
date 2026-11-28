@@ -1,0 +1,2143 @@
+{
+ "kit": "Cards3DV1",
+ "source_board": "UX-136",
+ "board_size": [
+  1536,
+  1024
+ ],
+ "pieces": [
+  {
+   "piece": "Tab_Cards",
+   "file": "pieces/Tab_Cards.png",
+   "source_rect_px": [
+    15,
+    16,
+    244,
+    117
+   ],
+   "size": [
+    229,
+    101
+   ],
+   "kind": "cut",
+   "note": "tab strip piece; one field = empty area right of the icon"
+  },
+  {
+   "piece": "Tab_Evolve",
+   "file": "pieces/Tab_Evolve.png",
+   "source_rect_px": [
+    244,
+    25,
+    466,
+    115
+   ],
+   "size": [
+    222,
+    90
+   ],
+   "kind": "cut",
+   "note": "tab strip piece; one field = empty area right of the icon"
+  },
+  {
+   "piece": "Tab_Chest",
+   "file": "pieces/Tab_Chest.png",
+   "source_rect_px": [
+    466,
+    23,
+    684,
+    115
+   ],
+   "size": [
+    218,
+    92
+   ],
+   "kind": "cut",
+   "note": "tab strip piece; one field = empty area right of the icon"
+  },
+  {
+   "piece": "Tab_Friends",
+   "file": "pieces/Tab_Friends.png",
+   "source_rect_px": [
+    684,
+    25,
+    911,
+    115
+   ],
+   "size": [
+    227,
+    90
+   ],
+   "kind": "cut",
+   "note": "tab strip piece; one field = empty area right of the icon"
+  },
+  {
+   "piece": "Chip_Filter",
+   "file": "pieces/Chip_Filter.png",
+   "source_rect_px": [
+    933,
+    49,
+    1118,
+    115
+   ],
+   "size": [
+    185,
+    66
+   ],
+   "kind": "cut",
+   "note": "filter chip"
+  },
+  {
+   "piece": "Chip_Search",
+   "file": "pieces/Chip_Search.png",
+   "source_rect_px": [
+    1128,
+    50,
+    1334,
+    115
+   ],
+   "size": [
+    206,
+    65
+   ],
+   "kind": "cut",
+   "note": "search chip"
+  },
+  {
+   "piece": "Chip_Sort",
+   "file": "pieces/Chip_Sort.png",
+   "source_rect_px": [
+    1347,
+    49,
+    1519,
+    115
+   ],
+   "size": [
+    172,
+    66
+   ],
+   "kind": "cut",
+   "note": "sort chip"
+  },
+  {
+   "piece": "Card_Tile_1A",
+   "file": "pieces/Card_Tile_1A.png",
+   "source_rect_px": [
+    27,
+    126,
+    178,
+    326
+   ],
+   "size": [
+    151,
+    200
+   ],
+   "kind": "cut",
+   "note": "card tile frame with empty art well and cost gem"
+  },
+  {
+   "piece": "Card_Tile_1B",
+   "file": "pieces/Card_Tile_1B.png",
+   "source_rect_px": [
+    28,
+    326,
+    178,
+    525
+   ],
+   "size": [
+    150,
+    199
+   ],
+   "kind": "cut",
+   "note": "card tile frame with empty art well and cost gem"
+  },
+  {
+   "piece": "Card_Tile_2A",
+   "file": "pieces/Card_Tile_2A.png",
+   "source_rect_px": [
+    193,
+    126,
+    343,
+    326
+   ],
+   "size": [
+    150,
+    200
+   ],
+   "kind": "cut",
+   "note": "card tile frame with empty art well and cost gem"
+  },
+  {
+   "piece": "Card_Tile_2B",
+   "file": "pieces/Card_Tile_2B.png",
+   "source_rect_px": [
+    193,
+    326,
+    343,
+    525
+   ],
+   "size": [
+    150,
+    199
+   ],
+   "kind": "cut",
+   "note": "card tile frame with empty art well and cost gem"
+  },
+  {
+   "piece": "Card_Tile_3A",
+   "file": "pieces/Card_Tile_3A.png",
+   "source_rect_px": [
+    355,
+    126,
+    506,
+    326
+   ],
+   "size": [
+    151,
+    200
+   ],
+   "kind": "cut",
+   "note": "card tile frame with empty art well and cost gem"
+  },
+  {
+   "piece": "Card_Tile_3B",
+   "file": "pieces/Card_Tile_3B.png",
+   "source_rect_px": [
+    355,
+    326,
+    506,
+    525
+   ],
+   "size": [
+    151,
+    199
+   ],
+   "kind": "cut",
+   "note": "card tile frame with empty art well and cost gem"
+  },
+  {
+   "piece": "Card_Detail_Frame",
+   "file": "pieces/Card_Detail_Frame.png",
+   "source_rect_px": [
+    534,
+    126,
+    794,
+    526
+   ],
+   "size": [
+    260,
+    400
+   ],
+   "kind": "cut",
+   "note": "detail frame: art well, title/description plate and three stat circles"
+  },
+  {
+   "piece": "Evolution_Panel_Baked",
+   "file": "pieces/Evolution_Panel_Baked.png",
+   "source_rect_px": [
+    816,
+    139,
+    1522,
+    533
+   ],
+   "size": [
+    706,
+    394
+   ],
+   "kind": "cut",
+   "note": "whole Evolution panel with slots, step track, 4 rows and 2 buttons BAKED in; reference/plate use"
+  },
+  {
+   "piece": "Evolution_Card_Slot_Current",
+   "file": "pieces/Evolution_Card_Slot_Current.png",
+   "source_rect_px": [
+    836,
+    172,
+    990,
+    368
+   ],
+   "size": [
+    154,
+    196
+   ],
+   "kind": "crop",
+   "note": "orange card slot cropped from panel (opaque)"
+  },
+  {
+   "piece": "Evolution_Card_Slot_Next",
+   "file": "pieces/Evolution_Card_Slot_Next.png",
+   "source_rect_px": [
+    1058,
+    165,
+    1214,
+    368
+   ],
+   "size": [
+    156,
+    203
+   ],
+   "kind": "crop",
+   "note": "blue/silver card slot cropped from panel (opaque)"
+  },
+  {
+   "piece": "Evolution_Arrow",
+   "file": "pieces/Evolution_Arrow.png",
+   "source_rect_px": [
+    992,
+    225,
+    1052,
+    295
+   ],
+   "size": [
+    60,
+    70
+   ],
+   "kind": "crop",
+   "note": "orange chevron arrow with glow, cropped (opaque on dark)"
+  },
+  {
+   "piece": "Evolution_Step_Track",
+   "file": "pieces/Evolution_Step_Track.png",
+   "source_rect_px": [
+    905,
+    383,
+    1137,
+    440
+   ],
+   "size": [
+    232,
+    57
+   ],
+   "kind": "crop",
+   "note": "three-node step track cropped (opaque)"
+  },
+  {
+   "piece": "Evolution_NeedHave_Row_1",
+   "file": "pieces/Evolution_NeedHave_Row_1.png",
+   "source_rect_px": [
+    1228,
+    152,
+    1510,
+    215
+   ],
+   "size": [
+    282,
+    63
+   ],
+   "kind": "crop",
+   "note": "NEED/HAVE row: icon circle, text bar, red NEED gem, green HAVE gem; cropped opaque"
+  },
+  {
+   "piece": "Evolution_NeedHave_Row_2",
+   "file": "pieces/Evolution_NeedHave_Row_2.png",
+   "source_rect_px": [
+    1228,
+    215,
+    1510,
+    278
+   ],
+   "size": [
+    282,
+    63
+   ],
+   "kind": "crop",
+   "note": "NEED/HAVE row: icon circle, text bar, red NEED gem, green HAVE gem; cropped opaque"
+  },
+  {
+   "piece": "Evolution_NeedHave_Row_3",
+   "file": "pieces/Evolution_NeedHave_Row_3.png",
+   "source_rect_px": [
+    1228,
+    285,
+    1510,
+    345
+   ],
+   "size": [
+    282,
+    60
+   ],
+   "kind": "crop",
+   "note": "NEED/HAVE row: icon circle, text bar, red NEED gem, green HAVE gem; cropped opaque"
+  },
+  {
+   "piece": "Evolution_NeedHave_Row_4",
+   "file": "pieces/Evolution_NeedHave_Row_4.png",
+   "source_rect_px": [
+    1228,
+    345,
+    1510,
+    408
+   ],
+   "size": [
+    282,
+    63
+   ],
+   "kind": "crop",
+   "note": "NEED/HAVE row: icon circle, text bar, red NEED gem, green HAVE gem; cropped opaque"
+  },
+  {
+   "piece": "Evolution_Button_Silver",
+   "file": "pieces/Evolution_Button_Silver.png",
+   "source_rect_px": [
+    862,
+    447,
+    1136,
+    512
+   ],
+   "size": [
+    274,
+    65
+   ],
+   "kind": "crop",
+   "note": "silver plate cropped (opaque)"
+  },
+  {
+   "piece": "Evolution_Button_Gold",
+   "file": "pieces/Evolution_Button_Gold.png",
+   "source_rect_px": [
+    1168,
+    443,
+    1478,
+    515
+   ],
+   "size": [
+    310,
+    72
+   ],
+   "kind": "crop",
+   "note": "gold plate cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Grid_Baked",
+   "file": "pieces/Deck_Grid_Baked.png",
+   "source_rect_px": [
+    17,
+    541,
+    756,
+    982
+   ],
+   "size": [
+    739,
+    441
+   ],
+   "kind": "cut",
+   "note": "whole deck panel: 3 colour tabs, 4x3 slot grid, parchment list with 6 gem rows; BAKED"
+  },
+  {
+   "piece": "Deck_Tab_Blue",
+   "file": "pieces/Deck_Tab_Blue.png",
+   "source_rect_px": [
+    52,
+    543,
+    220,
+    610
+   ],
+   "size": [
+    168,
+    67
+   ],
+   "kind": "cut",
+   "note": "blue shield tab cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Tab_Green",
+   "file": "pieces/Deck_Tab_Green.png",
+   "source_rect_px": [
+    232,
+    543,
+    405,
+    610
+   ],
+   "size": [
+    173,
+    67
+   ],
+   "kind": "cut",
+   "note": "green shield tab cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Tab_Red",
+   "file": "pieces/Deck_Tab_Red.png",
+   "source_rect_px": [
+    416,
+    543,
+    590,
+    610
+   ],
+   "size": [
+    174,
+    67
+   ],
+   "kind": "cut",
+   "note": "red shield tab cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_01",
+   "file": "pieces/Deck_Slot_01.png",
+   "source_rect_px": [
+    44,
+    623,
+    140,
+    737
+   ],
+   "size": [
+    96,
+    114
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_02",
+   "file": "pieces/Deck_Slot_02.png",
+   "source_rect_px": [
+    147,
+    623,
+    243,
+    737
+   ],
+   "size": [
+    96,
+    114
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_03",
+   "file": "pieces/Deck_Slot_03.png",
+   "source_rect_px": [
+    250,
+    623,
+    346,
+    737
+   ],
+   "size": [
+    96,
+    114
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_04",
+   "file": "pieces/Deck_Slot_04.png",
+   "source_rect_px": [
+    353,
+    623,
+    449,
+    737
+   ],
+   "size": [
+    96,
+    114
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_05",
+   "file": "pieces/Deck_Slot_05.png",
+   "source_rect_px": [
+    44,
+    743,
+    140,
+    853
+   ],
+   "size": [
+    96,
+    110
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_06",
+   "file": "pieces/Deck_Slot_06.png",
+   "source_rect_px": [
+    147,
+    743,
+    243,
+    853
+   ],
+   "size": [
+    96,
+    110
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_07",
+   "file": "pieces/Deck_Slot_07.png",
+   "source_rect_px": [
+    250,
+    743,
+    346,
+    853
+   ],
+   "size": [
+    96,
+    110
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_08",
+   "file": "pieces/Deck_Slot_08.png",
+   "source_rect_px": [
+    353,
+    743,
+    449,
+    853
+   ],
+   "size": [
+    96,
+    110
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_09",
+   "file": "pieces/Deck_Slot_09.png",
+   "source_rect_px": [
+    44,
+    858,
+    140,
+    960
+   ],
+   "size": [
+    96,
+    102
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_10",
+   "file": "pieces/Deck_Slot_10.png",
+   "source_rect_px": [
+    147,
+    858,
+    243,
+    960
+   ],
+   "size": [
+    96,
+    102
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_11",
+   "file": "pieces/Deck_Slot_11.png",
+   "source_rect_px": [
+    250,
+    858,
+    346,
+    960
+   ],
+   "size": [
+    96,
+    102
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Slot_12",
+   "file": "pieces/Deck_Slot_12.png",
+   "source_rect_px": [
+    353,
+    858,
+    449,
+    960
+   ],
+   "size": [
+    96,
+    102
+   ],
+   "kind": "crop",
+   "note": "empty deck slot cropped (opaque)"
+  },
+  {
+   "piece": "Deck_Parchment_List",
+   "file": "pieces/Deck_Parchment_List.png",
+   "source_rect_px": [
+    470,
+    620,
+    738,
+    952
+   ],
+   "size": [
+    268,
+    332
+   ],
+   "kind": "crop",
+   "note": "parchment list with 6 gem rows cropped (opaque)"
+  },
+  {
+   "piece": "Lineup_Arena_3x3_Baked",
+   "file": "pieces/Lineup_Arena_3x3_Baked.png",
+   "source_rect_px": [
+    760,
+    538,
+    1525,
+    999
+   ],
+   "size": [
+    765,
+    461
+   ],
+   "kind": "cut",
+   "note": "whole 3x3 stone lineup arena with torches, rubble, three banners with name plates; BAKED"
+  },
+  {
+   "piece": "Lineup_Banner_Blue_Swords",
+   "file": "pieces/Lineup_Banner_Blue_Swords.png",
+   "source_rect_px": [
+    826,
+    610,
+    972,
+    690
+   ],
+   "size": [
+    146,
+    80
+   ],
+   "kind": "crop",
+   "note": "banner + name plate cropped (opaque)"
+  },
+  {
+   "piece": "Lineup_Banner_Red_Shield",
+   "file": "pieces/Lineup_Banner_Red_Shield.png",
+   "source_rect_px": [
+    820,
+    707,
+    960,
+    788
+   ],
+   "size": [
+    140,
+    81
+   ],
+   "kind": "crop",
+   "note": "banner + name plate cropped (opaque)"
+  },
+  {
+   "piece": "Lineup_Banner_Bow",
+   "file": "pieces/Lineup_Banner_Bow.png",
+   "source_rect_px": [
+    812,
+    805,
+    950,
+    882
+   ],
+   "size": [
+    138,
+    77
+   ],
+   "kind": "crop",
+   "note": "banner + name plate cropped (opaque)"
+  },
+  {
+   "piece": "Header_Title",
+   "role": "Header_Title",
+   "file": "pieces/Header_Title.png",
+   "source_rect_px": [
+    100,
+    31,
+    1306,
+    288
+   ],
+   "size": [
+    1206,
+    257
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Icon_Help",
+   "role": "Icon_Help",
+   "file": "pieces/Icon_Help.png",
+   "source_rect_px": [
+    1320,
+    31,
+    1578,
+    289
+   ],
+   "size": [
+    258,
+    258
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Search_Pill",
+   "role": "Search_Pill",
+   "file": "pieces/Search_Pill.png",
+   "source_rect_px": [
+    30,
+    276,
+    822,
+    475
+   ],
+   "size": [
+    792,
+    199
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Filter_Dot",
+   "role": "Chip_Filter_Dot",
+   "file": "pieces/Chip_Filter_Dot.png",
+   "source_rect_px": [
+    1403,
+    314,
+    1638,
+    438
+   ],
+   "size": [
+    235,
+    124
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Filter_Selected",
+   "role": "Chip_Filter_Selected",
+   "file": "pieces/Chip_Filter_Selected.png",
+   "source_rect_px": [
+    1139,
+    319,
+    1387,
+    439
+   ],
+   "size": [
+    248,
+    120
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Filter_Normal",
+   "role": "Chip_Filter_Normal",
+   "file": "pieces/Chip_Filter_Normal.png",
+   "source_rect_px": [
+    893,
+    321,
+    1124,
+    437
+   ],
+   "size": [
+    231,
+    116
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Badge_Lock",
+   "role": "Badge_Lock",
+   "file": "pieces/Badge_Lock.png",
+   "source_rect_px": [
+    1511,
+    447,
+    1652,
+    599
+   ],
+   "size": [
+    141,
+    152
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused pair at y=593"
+  },
+  {
+   "piece": "Badge_E",
+   "role": "Badge_E",
+   "file": "pieces/Badge_E.png",
+   "source_rect_px": [
+    1512,
+    587,
+    1652,
+    737
+   ],
+   "size": [
+    140,
+    150
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png",
+   "note": "split from a fused pair at y=593"
+  },
+  {
+   "piece": "Class_Ring",
+   "role": "Class_Ring",
+   "file": "pieces/Class_Ring.png",
+   "source_rect_px": [
+    996,
+    481,
+    1159,
+    656
+   ],
+   "size": [
+    163,
+    175
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Class_Warrior",
+   "role": "Class_Warrior",
+   "file": "pieces/Class_Warrior.png",
+   "source_rect_px": [
+    26,
+    483,
+    224,
+    700
+   ],
+   "size": [
+    198,
+    217
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Class_Knight",
+   "role": "Class_Knight",
+   "file": "pieces/Class_Knight.png",
+   "source_rect_px": [
+    219,
+    483,
+    417,
+    700
+   ],
+   "size": [
+    198,
+    217
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Class_Strategist",
+   "role": "Class_Strategist",
+   "file": "pieces/Class_Strategist.png",
+   "source_rect_px": [
+    411,
+    482,
+    609,
+    701
+   ],
+   "size": [
+    198,
+    219
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Class_Perfect",
+   "role": "Class_Perfect",
+   "file": "pieces/Class_Perfect.png",
+   "source_rect_px": [
+    603,
+    484,
+    801,
+    700
+   ],
+   "size": [
+    198,
+    216
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Class_Empty",
+   "role": "Class_Empty",
+   "file": "pieces/Class_Empty.png",
+   "source_rect_px": [
+    794,
+    484,
+    991,
+    700
+   ],
+   "size": [
+    197,
+    216
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Empty_Row",
+   "role": "Stars_Empty_Row",
+   "file": "pieces/Stars_Empty_Row.png",
+   "source_rect_px": [
+    1157,
+    484,
+    1507,
+    571
+   ],
+   "size": [
+    350,
+    87
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stars_Filled_Row",
+   "role": "Stars_Filled_Row",
+   "file": "pieces/Stars_Filled_Row.png",
+   "source_rect_px": [
+    1157,
+    587,
+    1512,
+    674
+   ],
+   "size": [
+    355,
+    87
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Skill_Row",
+   "role": "Skill_Row",
+   "file": "pieces/Skill_Row.png",
+   "source_rect_px": [
+    22,
+    711,
+    753,
+    901
+   ],
+   "size": [
+    731,
+    190
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Stat_Row",
+   "role": "Stat_Row",
+   "file": "pieces/Stat_Row.png",
+   "source_rect_px": [
+    761,
+    718,
+    1497,
+    900
+   ],
+   "size": [
+    736,
+    182
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Sort_Arrow",
+   "role": "Sort_Arrow",
+   "file": "pieces/Sort_Arrow.png",
+   "source_rect_px": [
+    1515,
+    753,
+    1636,
+    869
+   ],
+   "size": [
+    121,
+    116
+   ],
+   "source": "UX180_Cards_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Header_Title_Evolution",
+   "role": "Header_Title_Evolution",
+   "file": "pieces/Header_Title_Evolution.png",
+   "source_rect_px": [
+    229,
+    10,
+    1443,
+    253
+   ],
+   "size": [
+    1214,
+    243
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Close_Button_Round",
+   "role": "Close_Button_Round",
+   "file": "pieces/Close_Button_Round.png",
+   "source_rect_px": [
+    1444,
+    54,
+    1632,
+    232
+   ],
+   "size": [
+    188,
+    178
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Requirements",
+   "role": "Panel_Requirements",
+   "file": "pieces/Panel_Requirements.png",
+   "source_rect_px": [
+    232,
+    243,
+    1440,
+    445
+   ],
+   "size": [
+    1208,
+    202
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Socket_1",
+   "role": "Medallion_Socket_1",
+   "file": "pieces/Medallion_Socket_1.png",
+   "source_rect_px": [
+    310,
+    422,
+    547,
+    650
+   ],
+   "size": [
+    237,
+    228
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Socket_2",
+   "role": "Medallion_Socket_2",
+   "file": "pieces/Medallion_Socket_2.png",
+   "source_rect_px": [
+    579,
+    422,
+    816,
+    650
+   ],
+   "size": [
+    237,
+    228
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Socket_3",
+   "role": "Medallion_Socket_3",
+   "file": "pieces/Medallion_Socket_3.png",
+   "source_rect_px": [
+    849,
+    422,
+    1087,
+    650
+   ],
+   "size": [
+    238,
+    228
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Medallion_Socket_4",
+   "role": "Medallion_Socket_4",
+   "file": "pieces/Medallion_Socket_4.png",
+   "source_rect_px": [
+    1121,
+    422,
+    1359,
+    650
+   ],
+   "size": [
+    238,
+    228
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Row_Delta_Current",
+   "role": "Row_Delta_Current",
+   "file": "pieces/Row_Delta_Current.png",
+   "source_rect_px": [
+    205,
+    629,
+    772,
+    776
+   ],
+   "size": [
+    567,
+    147
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Row_Delta_Next",
+   "role": "Row_Delta_Next",
+   "file": "pieces/Row_Delta_Next.png",
+   "source_rect_px": [
+    898,
+    629,
+    1467,
+    777
+   ],
+   "size": [
+    569,
+    148
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Arrow_Delta_Green",
+   "role": "Arrow_Delta_Green",
+   "file": "pieces/Arrow_Delta_Green.png",
+   "source_rect_px": [
+    758,
+    642,
+    906,
+    764
+   ],
+   "size": [
+    148,
+    122
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Track_Progress_4Nodes",
+   "role": "Track_Progress_4Nodes",
+   "file": "pieces/Track_Progress_4Nodes.png",
+   "source_rect_px": [
+    124,
+    770,
+    1547,
+    920
+   ],
+   "size": [
+    1423,
+    150
+   ],
+   "source": "UX180_Evolution_PieceBoard_Magenta_3D.png",
+   "slots": [
+    [
+     0.0984,
+     0.22,
+     0.1567,
+     0.7533
+    ],
+    [
+     0.3457,
+     0.22,
+     0.4041,
+     0.7533
+    ],
+    [
+     0.5959,
+     0.22,
+     0.6543,
+     0.7533
+    ],
+    [
+     0.8412,
+     0.22,
+     0.9016,
+     0.7533
+    ]
+   ]
+  },
+  {
+   "piece": "Tab_Deck_Selected_Glow",
+   "role": "Tab_Deck_Selected_Glow",
+   "file": "pieces/Tab_Deck_Selected_Glow.png",
+   "source_rect_px": [
+    29,
+    59,
+    300,
+    231
+   ],
+   "size": [
+    271,
+    172
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Tab_Deck_Normal_1",
+   "role": "Tab_Deck_Normal_1",
+   "file": "pieces/Tab_Deck_Normal_1.png",
+   "source_rect_px": [
+    312,
+    59,
+    570,
+    230
+   ],
+   "size": [
+    258,
+    171
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Tab_Deck_Normal_2",
+   "role": "Tab_Deck_Normal_2",
+   "file": "pieces/Tab_Deck_Normal_2.png",
+   "source_rect_px": [
+    575,
+    59,
+    831,
+    230
+   ],
+   "size": [
+    256,
+    171
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Tab_Deck_Locked_1",
+   "role": "Tab_Deck_Locked_1",
+   "file": "pieces/Tab_Deck_Locked_1.png",
+   "source_rect_px": [
+    852,
+    58,
+    1101,
+    231
+   ],
+   "size": [
+    249,
+    173
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Tab_Deck_Locked_2",
+   "role": "Tab_Deck_Locked_2",
+   "file": "pieces/Tab_Deck_Locked_2.png",
+   "source_rect_px": [
+    1106,
+    59,
+    1352,
+    231
+   ],
+   "size": [
+    246,
+    172
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Tab_Deck_Locked_3",
+   "role": "Tab_Deck_Locked_3",
+   "file": "pieces/Tab_Deck_Locked_3.png",
+   "source_rect_px": [
+    1362,
+    59,
+    1620,
+    231
+   ],
+   "size": [
+    258,
+    172
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Banner_Recommended",
+   "role": "Banner_Recommended",
+   "file": "pieces/Banner_Recommended.png",
+   "source_rect_px": [
+    31,
+    252,
+    750,
+    557
+   ],
+   "size": [
+    719,
+    305
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Header_CostSpread_Crest",
+   "role": "Header_CostSpread_Crest",
+   "file": "pieces/Header_CostSpread_Crest.png",
+   "source_rect_px": [
+    1071,
+    254,
+    1651,
+    445
+   ],
+   "size": [
+    580,
+    191
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Pill_Hex_Active",
+   "role": "Pill_Hex_Active",
+   "file": "pieces/Pill_Hex_Active.png",
+   "source_rect_px": [
+    747,
+    301,
+    1055,
+    400
+   ],
+   "size": [
+    308,
+    99
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Pill_Hex_Inactive",
+   "role": "Pill_Hex_Inactive",
+   "file": "pieces/Pill_Hex_Inactive.png",
+   "source_rect_px": [
+    748,
+    404,
+    1055,
+    504
+   ],
+   "size": [
+    307,
+    100
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Hex_Active",
+   "role": "Chip_Hex_Active",
+   "file": "pieces/Chip_Hex_Active.png",
+   "source_rect_px": [
+    1076,
+    441,
+    1359,
+    532
+   ],
+   "size": [
+    283,
+    91
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Hex_Inactive",
+   "role": "Chip_Hex_Inactive",
+   "file": "pieces/Chip_Hex_Inactive.png",
+   "source_rect_px": [
+    1361,
+    441,
+    1647,
+    532
+   ],
+   "size": [
+    286,
+    91
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Panel_Recommended",
+   "role": "Panel_Recommended",
+   "file": "pieces/Panel_Recommended.png",
+   "source_rect_px": [
+    1067,
+    533,
+    1634,
+    888
+   ],
+   "size": [
+    567,
+    355
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png",
+   "slots": [
+    [
+     0.224,
+     0.2761,
+     0.903,
+     0.4169
+    ],
+    [
+     0.224,
+     0.4845,
+     0.903,
+     0.6225
+    ],
+    [
+     0.224,
+     0.6901,
+     0.903,
+     0.8282
+    ]
+   ]
+  },
+  {
+   "piece": "Panel_CostSpread",
+   "role": "Panel_CostSpread",
+   "file": "pieces/Panel_CostSpread.png",
+   "source_rect_px": [
+    349,
+    534,
+    1040,
+    898
+   ],
+   "size": [
+    691,
+    364
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png",
+   "slots": [
+    [
+     0.1577,
+     0.3104,
+     0.2229,
+     0.6209
+    ],
+    [
+     0.2605,
+     0.3104,
+     0.3271,
+     0.6209
+    ],
+    [
+     0.3647,
+     0.3104,
+     0.4298,
+     0.6209
+    ],
+    [
+     0.466,
+     0.3104,
+     0.5326,
+     0.6209
+    ],
+    [
+     0.5687,
+     0.3077,
+     0.6353,
+     0.6209
+    ],
+    [
+     0.6715,
+     0.3077,
+     0.7366,
+     0.6209
+    ],
+    [
+     0.7742,
+     0.3104,
+     0.8394,
+     0.6236
+    ]
+   ]
+  },
+  {
+   "piece": "Slot_Empty_Add",
+   "role": "Slot_Empty_Add",
+   "file": "pieces/Slot_Empty_Add.png",
+   "source_rect_px": [
+    34,
+    543,
+    309,
+    881
+   ],
+   "size": [
+    275,
+    338
+   ],
+   "source": "UX180_Deck_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Frame_Rarity7_Radiant",
+   "role": "Frame_Rarity7_Radiant",
+   "file": "pieces/Frame_Rarity7_Radiant.png",
+   "source_rect_px": [
+    1660,
+    7,
+    1967,
+    512
+   ],
+   "size": [
+    307,
+    505
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 307:505) or stretch uniformly. The art_window is a transparent hole in the PNG.",
+   "note": "the sparkle glow at the side centres is part of the art and reaches outside the frame bounds"
+  },
+  {
+   "piece": "Frame_Rarity5_Amethyst",
+   "role": "Frame_Rarity5_Amethyst",
+   "file": "pieces/Frame_Rarity5_Amethyst.png",
+   "source_rect_px": [
+    1083,
+    24,
+    1362,
+    499
+   ],
+   "size": [
+    279,
+    475
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 279:475) or stretch uniformly. The art_window is a transparent hole in the PNG.",
+   "note": "pink check: 41 pixels pass the strict magenta test but all have blue exceeding red by 46-69 (violet amethyst gem highlights, e.g. RGB 188,103,244); the key colour has R about equal to B. Loose fringe test after despill: 0. Treated as art, kept opaque."
+  },
+  {
+   "piece": "Frame_Rarity6_Crimson",
+   "role": "Frame_Rarity6_Crimson",
+   "file": "pieces/Frame_Rarity6_Crimson.png",
+   "source_rect_px": [
+    1366,
+    25,
+    1654,
+    501
+   ],
+   "size": [
+    288,
+    476
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 288:476) or stretch uniformly. The art_window is a transparent hole in the PNG."
+  },
+  {
+   "piece": "Frame_Rarity3_Emerald",
+   "role": "Frame_Rarity3_Emerald",
+   "file": "pieces/Frame_Rarity3_Emerald.png",
+   "source_rect_px": [
+    540,
+    30,
+    811,
+    497
+   ],
+   "size": [
+    271,
+    467
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 271:467) or stretch uniformly. The art_window is a transparent hole in the PNG."
+  },
+  {
+   "piece": "Frame_Rarity4_Sapphire",
+   "role": "Frame_Rarity4_Sapphire",
+   "file": "pieces/Frame_Rarity4_Sapphire.png",
+   "source_rect_px": [
+    815,
+    30,
+    1083,
+    497
+   ],
+   "size": [
+    268,
+    467
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 268:467) or stretch uniformly. The art_window is a transparent hole in the PNG."
+  },
+  {
+   "piece": "Frame_Rarity1_Iron",
+   "role": "Frame_Rarity1_Iron",
+   "file": "pieces/Frame_Rarity1_Iron.png",
+   "source_rect_px": [
+    16,
+    54,
+    282,
+    487
+   ],
+   "size": [
+    266,
+    433
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 266:433) or stretch uniformly. The art_window is a transparent hole in the PNG."
+  },
+  {
+   "piece": "Frame_Rarity2_Copper",
+   "role": "Frame_Rarity2_Copper",
+   "file": "pieces/Frame_Rarity2_Copper.png",
+   "source_rect_px": [
+    281,
+    55,
+    544,
+    488
+   ],
+   "size": [
+    263,
+    433
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "nine_slice_note": "Do NOT 9-slice: corners, top/bottom crests and side gems are asymmetric and sized to the card. Use at native aspect (about 263:433) or stretch uniformly. The art_window is a transparent hole in the PNG."
+  },
+  {
+   "piece": "Badge_Level_Ring",
+   "role": "Badge_Level_Ring",
+   "file": "pieces/Badge_Level_Ring.png",
+   "source_rect_px": [
+    857,
+    516,
+    1118,
+    777
+   ],
+   "size": [
+    261,
+    261
+   ],
+   "source": "UX195_CardFrames3D_RarityAndLevelBadge_Magenta.png",
+   "icon_window_note": "true square (side about 130 px of 261) centred on the black well (centre 130.3,126.9, radius 72.1 measured from the radial edge), inset 10 percent"
+  },
+  {
+   "piece": "Card_Back_Socket",
+   "role": "Card_Back_Socket",
+   "file": "pieces/Card_Back_Socket.png",
+   "source_rect_px": [
+    12,
+    11,
+    465,
+    610
+   ],
+   "size": [
+    453,
+    599
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "card back with an empty round socket (icon_window = the dark disc, square at 0.8 radius)"
+  },
+  {
+   "piece": "Frame_Reveal_Glow",
+   "role": "Frame_Reveal_Glow",
+   "file": "pieces/Frame_Reveal_Glow.png",
+   "source_rect_px": [
+    474,
+    9,
+    1011,
+    617
+   ],
+   "size": [
+    537,
+    608
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "the centre is a transparent hole (art_window = its bounding box); the blue/gold swirl glow is semi-transparent and extends outside the frame bounds"
+  },
+  {
+   "piece": "Tag_HighPull",
+   "role": "Tag_HighPull",
+   "file": "pieces/Tag_HighPull.png",
+   "source_rect_px": [
+    1015,
+    66,
+    1663,
+    267
+   ],
+   "size": [
+    648,
+    201
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "star crest baked at the left; label = the blue well"
+  },
+  {
+   "piece": "Counter_Revealed",
+   "role": "Counter_Revealed",
+   "file": "pieces/Counter_Revealed.png",
+   "source_rect_px": [
+    1003,
+    293,
+    1648,
+    450
+   ],
+   "size": [
+    645,
+    157
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "label_left/right and ring_well measured on the board by eye (+-6 px)"
+  },
+  {
+   "piece": "Plate_Evolution_Swap",
+   "role": "Plate_Evolution_Swap",
+   "file": "pieces/Plate_Evolution_Swap.png",
+   "source_rect_px": [
+    43,
+    614,
+    897,
+    901
+   ],
+   "size": [
+    854,
+    287
+   ],
+   "source": "UX199_Wave5_Reveal_M18_M23_M25_Magenta_3D.png",
+   "note": "two card wells and a baked swap-arrows icon; rects measured on the board by eye"
+  },
+  {
+   "piece": "Gem_Element1_Blue",
+   "role": "Gem_Element1_Blue",
+   "file": "pieces/Gem_Element1_Blue.png",
+   "source_rect_px": [
+    38,
+    690,
+    147,
+    816
+   ],
+   "size": [
+    109,
+    126
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Gem_Element2_Gold",
+   "role": "Gem_Element2_Gold",
+   "file": "pieces/Gem_Element2_Gold.png",
+   "source_rect_px": [
+    169,
+    689,
+    280,
+    819
+   ],
+   "size": [
+    111,
+    130
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Gem_Element3_Purple",
+   "role": "Gem_Element3_Purple",
+   "file": "pieces/Gem_Element3_Purple.png",
+   "source_rect_px": [
+    301,
+    689,
+    413,
+    818
+   ],
+   "size": [
+    112,
+    129
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Gem_Element4_Red",
+   "role": "Gem_Element4_Red",
+   "file": "pieces/Gem_Element4_Red.png",
+   "source_rect_px": [
+    434,
+    690,
+    545,
+    819
+   ],
+   "size": [
+    111,
+    129
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Gem_Element5_Green",
+   "role": "Gem_Element5_Green",
+   "file": "pieces/Gem_Element5_Green.png",
+   "source_rect_px": [
+    567,
+    690,
+    678,
+    819
+   ],
+   "size": [
+    111,
+    129
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Gem_Element6_White",
+   "role": "Gem_Element6_White",
+   "file": "pieces/Gem_Element6_White.png",
+   "source_rect_px": [
+    699,
+    689,
+    811,
+    819
+   ],
+   "size": [
+    112,
+    130
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Gem_Element7_Cyan",
+   "role": "Gem_Element7_Cyan",
+   "file": "pieces/Gem_Element7_Cyan.png",
+   "source_rect_px": [
+    833,
+    692,
+    940,
+    815
+   ],
+   "size": [
+    107,
+    123
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "gem; no windows"
+  },
+  {
+   "piece": "Cost_Diamond",
+   "role": "Cost_Diamond",
+   "file": "pieces/Cost_Diamond.png",
+   "source_rect_px": [
+    976,
+    669,
+    1133,
+    830
+   ],
+   "size": [
+    157,
+    161
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "larger blue diamond; number_window = centre (estimated)"
+  },
+  {
+   "piece": "Heart_Plate",
+   "role": "Heart_Plate",
+   "file": "pieces/Heart_Plate.png",
+   "source_rect_px": [
+    1160,
+    692,
+    1310,
+    821
+   ],
+   "size": [
+    150,
+    129
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "red heart; number_window = centre (estimated)"
+  },
+  {
+   "piece": "Name_Band",
+   "role": "Name_Band",
+   "file": "pieces/Name_Band.png",
+   "source_rect_px": [
+    1340,
+    700,
+    1860,
+    801
+   ],
+   "size": [
+    520,
+    101
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L/R=52 px (the pointed ends), T=B=0; text_window = dark interior between the ends (inset 60 px, 20% top/bottom, estimated)",
+   "slice_border": [
+    52,
+    0,
+    52,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "HandCard_Frame_Small",
+   "role": "HandCard_Frame_Small",
+   "file": "pieces/HandCard_Frame_Small.png",
+   "source_rect_px": [
+    42,
+    838,
+    216,
+    1054
+   ],
+   "size": [
+    174,
+    216
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "small tilted hand-card frame (the card is rotated ~ -5 deg on the board; kept as drawn); art_window estimated"
+  },
+  {
+   "piece": "HandCard_Frame_Small_Filled",
+   "role": "HandCard_Frame_Small_Filled",
+   "file": "pieces/HandCard_Frame_Small_Filled.png",
+   "source_rect_px": [
+    240,
+    835,
+    415,
+    1054
+   ],
+   "size": [
+    175,
+    219
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "small tilted hand-card frame (the card is rotated ~ -5 deg on the board; kept as drawn); art_window estimated"
+  },
+  {
+   "piece": "Selection_Glow_Square",
+   "role": "Selection_Glow_Square",
+   "file": "pieces/Selection_Glow_Square.png",
+   "source_rect_px": [
+    450,
+    839,
+    655,
+    1046
+   ],
+   "size": [
+    205,
+    207
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "soft glow, keyed with the standard key: check on dark and light"
+  },
+  {
+   "piece": "Selection_Glow_Circular",
+   "role": "Selection_Glow_Circular",
+   "file": "pieces/Selection_Glow_Circular.png",
+   "source_rect_px": [
+    674,
+    840,
+    882,
+    1046
+   ],
+   "size": [
+    208,
+    206
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "soft glow, keyed with the standard key: check on dark and light"
+  },
+  {
+   "piece": "Crown_Leader",
+   "role": "Crown_Leader",
+   "file": "pieces/Crown_Leader.png",
+   "source_rect_px": [
+    928,
+    832,
+    1170,
+    1066
+   ],
+   "size": [
+    242,
+    234
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "leader crown ornament"
+  },
+  {
+   "piece": "CardBack_Full",
+   "role": "CardBack_Full",
+   "file": "pieces/CardBack_Full.png",
+   "source_rect_px": [
+    1214,
+    826,
+    1382,
+    1056
+   ],
+   "size": [
+    168,
+    230
+   ],
+   "source": "UX221_Wave1_CardConversion_Board1_Magenta_1920x1080.png",
+   "note": "full card back"
+  },
+  {
+   "piece": "CardBack_Dragon_Blue",
+   "role": "CardBack_Dragon_Blue",
+   "file": "pieces/CardBack_Dragon_Blue.png",
+   "source_rect_px": [
+    40,
+    137,
+    425,
+    750
+   ],
+   "size": [
+    160,
+    256
+   ],
+   "source": "UX237_E_CardBackVariants_Magenta_1920x1080.png",
+   "note": "card back resized to 256 px tall max"
+  },
+  {
+   "piece": "CardBack_Flame_Red",
+   "role": "CardBack_Flame_Red",
+   "file": "pieces/CardBack_Flame_Red.png",
+   "source_rect_px": [
+    449,
+    130,
+    840,
+    752
+   ],
+   "size": [
+    160,
+    256
+   ],
+   "source": "UX237_E_CardBackVariants_Magenta_1920x1080.png",
+   "note": "card back resized to 256 px tall max"
+  },
+  {
+   "piece": "CardBack_Orb_Steel",
+   "role": "CardBack_Orb_Steel",
+   "file": "pieces/CardBack_Orb_Steel.png",
+   "source_rect_px": [
+    874,
+    139,
+    1246,
+    745
+   ],
+   "size": [
+    157,
+    256
+   ],
+   "source": "UX237_E_CardBackVariants_Magenta_1920x1080.png",
+   "note": "card back resized to 256 px tall max"
+  },
+  {
+   "piece": "Glow_Card_Draw",
+   "role": "Glow_Card_Draw",
+   "file": "pieces/Glow_Card_Draw.png",
+   "source_rect_px": [
+    1262,
+    248,
+    1650,
+    689
+   ],
+   "size": [
+    225,
+    256
+   ],
+   "source": "UX237_E_CardBackVariants_Magenta_1920x1080.png",
+   "note": "soft glow ring with sparks (all fragments in the region), resized to 256 px max; pink fringe despilled; check on dark ground"
+  },
+  {
+   "piece": "Backdrop_Deck_1920x1080",
+   "role": "Backdrop_Deck_1920x1080",
+   "file": "pieces/Backdrop_Deck_1920x1080.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX245_CleanSceneBackdrops/Deck_StudyMapTable.png",
+   "note": "opaque RGB 1920x1080 scene backdrop, scale x1.0; Android ASTC 8x8 via CardArtImportSettings.UsesAstc8x8"
+  }
+ ]
+}

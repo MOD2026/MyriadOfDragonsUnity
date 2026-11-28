@@ -1,0 +1,174 @@
+{
+ "kit": "BattlePass3DV1",
+ "source": "UX161_BattlePass_PieceBoard_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Badge_XP",
+   "file": "pieces/Badge_XP.png",
+   "source_rect_px": [
+    1271,
+    9,
+    1514,
+    254
+   ],
+   "size": [
+    243,
+    245
+   ]
+  },
+  {
+   "piece": "Bar_Progress",
+   "file": "pieces/Bar_Progress.png",
+   "source_rect_px": [
+    42,
+    21,
+    1229,
+    230
+   ],
+   "size": [
+    1187,
+    209
+   ]
+  },
+  {
+   "piece": "Tier_Free_Locked",
+   "file": "pieces/Tier_Free_Locked.png",
+   "source_rect_px": [
+    43,
+    230,
+    383,
+    524
+   ],
+   "size": [
+    340,
+    294
+   ]
+  },
+  {
+   "piece": "Tier_Free_Available",
+   "file": "pieces/Tier_Free_Available.png",
+   "source_rect_px": [
+    419,
+    230,
+    753,
+    523
+   ],
+   "size": [
+    334,
+    293
+   ]
+  },
+  {
+   "piece": "Tier_Free_Claimed",
+   "file": "pieces/Tier_Free_Claimed.png",
+   "source_rect_px": [
+    781,
+    230,
+    1122,
+    528
+   ],
+   "size": [
+    341,
+    298
+   ]
+  },
+  {
+   "piece": "Banner_Premium",
+   "file": "pieces/Banner_Premium.png",
+   "source_rect_px": [
+    1162,
+    257,
+    1521,
+    787
+   ],
+   "size": [
+    359,
+    530
+   ]
+  },
+  {
+   "piece": "Tier_Premium_Locked",
+   "file": "pieces/Tier_Premium_Locked.png",
+   "source_rect_px": [
+    43,
+    512,
+    383,
+    805
+   ],
+   "size": [
+    340,
+    293
+   ]
+  },
+  {
+   "piece": "Tier_Premium_Available",
+   "file": "pieces/Tier_Premium_Available.png",
+   "source_rect_px": [
+    419,
+    513,
+    753,
+    805
+   ],
+   "size": [
+    334,
+    292
+   ]
+  },
+  {
+   "piece": "Tier_Premium_Claimed",
+   "file": "pieces/Tier_Premium_Claimed.png",
+   "source_rect_px": [
+    782,
+    512,
+    1123,
+    809
+   ],
+   "size": [
+    341,
+    297
+   ]
+  },
+  {
+   "piece": "Button_Claim_Normal",
+   "file": "pieces/Button_Claim_Normal.png",
+   "source_rect_px": [
+    28,
+    807,
+    511,
+    987
+   ],
+   "size": [
+    483,
+    180
+   ]
+  },
+  {
+   "piece": "Button_Claim_Hover",
+   "file": "pieces/Button_Claim_Hover.png",
+   "source_rect_px": [
+    553,
+    807,
+    1032,
+    987
+   ],
+   "size": [
+    479,
+    180
+   ]
+  },
+  {
+   "piece": "Button_Claim_Disabled",
+   "file": "pieces/Button_Claim_Disabled.png",
+   "source_rect_px": [
+    1061,
+    807,
+    1521,
+    985
+   ],
+   "size": [
+    460,
+    178
+   ]
+  }
+ ]
+}

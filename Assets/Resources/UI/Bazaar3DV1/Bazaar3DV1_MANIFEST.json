@@ -1,0 +1,266 @@
+{
+ "kit": "Bazaar3DV1",
+ "pieces": [
+  {
+   "piece": "Catalog_Shell",
+   "role": "Catalog_Shell",
+   "file": "pieces/Catalog_Shell.png",
+   "source_rect_px": [
+    22,
+    19,
+    755,
+    672
+   ],
+   "size": [
+    733,
+    653
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Listing_Tile_Disabled",
+   "role": "Listing_Tile_Disabled",
+   "file": "pieces/Listing_Tile_Disabled.png",
+   "source_rect_px": [
+    1369,
+    62,
+    1653,
+    501
+   ],
+   "size": [
+    284,
+    439
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Listing_Tile_Normal",
+   "role": "Listing_Tile_Normal",
+   "file": "pieces/Listing_Tile_Normal.png",
+   "source_rect_px": [
+    788,
+    61,
+    1076,
+    501
+   ],
+   "size": [
+    288,
+    440
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Listing_Tile_Selected",
+   "role": "Listing_Tile_Selected",
+   "file": "pieces/Listing_Tile_Selected.png",
+   "source_rect_px": [
+    1078,
+    61,
+    1365,
+    501
+   ],
+   "size": [
+    287,
+    440
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Price_Tag",
+   "role": "Price_Tag",
+   "file": "pieces/Price_Tag.png",
+   "source_rect_px": [
+    945,
+    712,
+    1612,
+    879
+   ],
+   "size": [
+    667,
+    167
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Ribbon_Active",
+   "role": "Ribbon_Active",
+   "file": "pieces/Ribbon_Active.png",
+   "source_rect_px": [
+    783,
+    504,
+    1213,
+    600
+   ],
+   "size": [
+    430,
+    96
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Ribbon_Expired",
+   "role": "Ribbon_Expired",
+   "file": "pieces/Ribbon_Expired.png",
+   "source_rect_px": [
+    1227,
+    584,
+    1643,
+    693
+   ],
+   "size": [
+    416,
+    109
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Ribbon_Sold",
+   "role": "Ribbon_Sold",
+   "file": "pieces/Ribbon_Sold.png",
+   "source_rect_px": [
+    783,
+    589,
+    1213,
+    697
+   ],
+   "size": [
+    430,
+    108
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Wallet_Panel",
+   "role": "Wallet_Panel",
+   "file": "pieces/Wallet_Panel.png",
+   "source_rect_px": [
+    15,
+    670,
+    906,
+    912
+   ],
+   "size": [
+    891,
+    242
+   ],
+   "source": "UX176_Bazaar3DV1_PieceBoard_Magenta_3D.png"
+  },
+  {
+   "piece": "Dropdown_Sort",
+   "role": "Dropdown_Sort",
+   "file": "pieces/Dropdown_Sort.png",
+   "source_rect_px": [
+    849,
+    538,
+    1182,
+    620
+   ],
+   "size": [
+    333,
+    82
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Pagination_Bar",
+   "role": "Pagination_Bar",
+   "file": "pieces/Pagination_Bar.png",
+   "source_rect_px": [
+    1215,
+    538,
+    1640,
+    618
+   ],
+   "size": [
+    425,
+    80
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Form_Sell",
+   "role": "Form_Sell",
+   "file": "pieces/Form_Sell.png",
+   "source_rect_px": [
+    745,
+    645,
+    1241,
+    922
+   ],
+   "size": [
+    496,
+    277
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "item_well is a framed square; the blue confirm bar has no label text; all rects measured by eye on the board (+-6 px)"
+  },
+  {
+   "piece": "Tile_Credit",
+   "role": "Tile_Credit",
+   "file": "pieces/Tile_Credit.png",
+   "source_rect_px": [
+    1259,
+    637,
+    1458,
+    900
+   ],
+   "size": [
+    199,
+    263
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "blue crystal art baked in (credit tile); label well and gold button are blanks"
+  },
+  {
+   "piece": "Row_Listing_Normal",
+   "role": "Row_Listing_Normal",
+   "file": "pieces/Row_Listing_Normal.png",
+   "source_rect_px": [
+    26,
+    678,
+    726,
+    780
+   ],
+   "size": [
+    700,
+    102
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "coin, signal-bars icons and chevron are baked in; only the item icon well and the title area are blanks"
+  },
+  {
+   "piece": "Row_Listing_Selected",
+   "role": "Row_Listing_Selected",
+   "file": "pieces/Row_Listing_Selected.png",
+   "source_rect_px": [
+    24,
+    786,
+    728,
+    895
+   ],
+   "size": [
+    704,
+    109
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "same layout as Row_Listing_Normal with a gold glow"
+  },
+  {
+   "piece": "Coin_Large",
+   "role": "Coin_Large",
+   "file": "pieces/Coin_Large.png",
+   "source_rect_px": [
+    1467,
+    679,
+    1653,
+    871
+   ],
+   "size": [
+    186,
+    192
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "decorative coin object, no wells"
+  }
+ ]
+}

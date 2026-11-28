@@ -1,0 +1,141 @@
+{
+ "kit": "CleanPlates3DV1",
+ "pieces": [
+  {
+   "piece": "Plate_WorldMap_Clean",
+   "role": "Plate_WorldMap_Clean",
+   "file": "pieces/Plate_WorldMap_Clean.png",
+   "source_rect_px": [
+    22,
+    5,
+    704,
+    360
+   ],
+   "size": [
+    682,
+    355
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Plate_List_Clean",
+   "role": "Plate_List_Clean",
+   "file": "pieces/Plate_List_Clean.png",
+   "source_rect_px": [
+    723,
+    9,
+    1143,
+    368
+   ],
+   "size": [
+    420,
+    359
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay"
+  },
+  {
+   "piece": "Plate_Grid_Clean",
+   "role": "Plate_Grid_Clean",
+   "file": "pieces/Plate_Grid_Clean.png",
+   "source_rect_px": [
+    1165,
+    5,
+    1646,
+    371
+   ],
+   "size": [
+    481,
+    366
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay"
+  },
+  {
+   "piece": "Plate_Journey_Clean",
+   "role": "Plate_Journey_Clean",
+   "file": "pieces/Plate_Journey_Clean.png",
+   "source_rect_px": [
+    33,
+    365,
+    648,
+    669
+   ],
+   "size": [
+    615,
+    304
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Plate_Dialogue_Clean",
+   "role": "Plate_Dialogue_Clean",
+   "file": "pieces/Plate_Dialogue_Clean.png",
+   "source_rect_px": [
+    678,
+    395,
+    1339,
+    674
+   ],
+   "size": [
+    661,
+    279
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay"
+  },
+  {
+   "piece": "Plate_Settings_Clean",
+   "role": "Plate_Settings_Clean",
+   "file": "pieces/Plate_Settings_Clean.png",
+   "source_rect_px": [
+    42,
+    669,
+    604,
+    921
+   ],
+   "size": [
+    562,
+    252
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay"
+  },
+  {
+   "piece": "Plate_Hall_Clean",
+   "role": "Plate_Hall_Clean",
+   "file": "pieces/Plate_Hall_Clean.png",
+   "source_rect_px": [
+    645,
+    692,
+    1334,
+    922
+   ],
+   "size": [
+    689,
+    230
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Plate_Rows_Clean",
+   "role": "Plate_Rows_Clean",
+   "file": "pieces/Plate_Rows_Clean.png",
+   "source_rect_px": [
+    1368,
+    392,
+    1645,
+    737
+   ],
+   "size": [
+    277,
+    345
+   ],
+   "source": "UX237_F_BakedTextCleanPlates_Magenta_1920x1080.png",
+   "note": "baked text erased; windows hand-set from the board and checked on the overlay"
+  }
+ ]
+}
