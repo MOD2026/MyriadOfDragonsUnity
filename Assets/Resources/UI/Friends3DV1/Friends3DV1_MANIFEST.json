@@ -1,0 +1,241 @@
+{
+ "kit": "Friends3DV1",
+ "source": "UX161_Friends_PieceBoard_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Row_Friend_Offline",
+   "file": "pieces/Row_Friend_Offline.png",
+   "source_rect_px": [
+    23,
+    22,
+    824,
+    266
+   ],
+   "size": [
+    801,
+    244
+   ]
+  },
+  {
+   "piece": "Search_Field",
+   "file": "pieces/Search_Field.png",
+   "source_rect_px": [
+    866,
+    30,
+    1526,
+    196
+   ],
+   "size": [
+    660,
+    166
+   ]
+  },
+  {
+   "piece": "Tab_Normal",
+   "file": "pieces/Tab_Normal.png",
+   "source_rect_px": [
+    827,
+    221,
+    1167,
+    392
+   ],
+   "size": [
+    340,
+    171
+   ]
+  },
+  {
+   "piece": "Tab_Selected",
+   "file": "pieces/Tab_Selected.png",
+   "source_rect_px": [
+    1173,
+    221,
+    1511,
+    393
+   ],
+   "size": [
+    338,
+    172
+   ]
+  },
+  {
+   "piece": "Row_Friend_Online",
+   "file": "pieces/Row_Friend_Online.png",
+   "source_rect_px": [
+    23,
+    266,
+    816,
+    510
+   ],
+   "size": [
+    793,
+    244
+   ]
+  },
+  {
+   "piece": "Avatar_Large_Ring",
+   "file": "pieces/Avatar_Large_Ring.png",
+   "source_rect_px": [
+    843,
+    400,
+    1188,
+    746
+   ],
+   "size": [
+    345,
+    346
+   ]
+  },
+  {
+   "piece": "Avatar_Small_Socket",
+   "file": "pieces/Avatar_Small_Socket.png",
+   "source_rect_px": [
+    1228,
+    484,
+    1447,
+    728
+   ],
+   "size": [
+    219,
+    244
+   ]
+  },
+  {
+   "piece": "Row_Request",
+   "file": "pieces/Row_Request.png",
+   "source_rect_px": [
+    23,
+    510,
+    818,
+    754
+   ],
+   "size": [
+    795,
+    244
+   ]
+  },
+  {
+   "piece": "Button_Add_Hover_Glow",
+   "file": "pieces/Button_Add_Hover_Glow.png",
+   "source_rect_px": [
+    527,
+    761,
+    999,
+    989
+   ],
+   "size": [
+    472,
+    228
+   ]
+  },
+  {
+   "piece": "Button_Add_Normal",
+   "file": "pieces/Button_Add_Normal.png",
+   "source_rect_px": [
+    23,
+    762,
+    495,
+    989
+   ],
+   "size": [
+    472,
+    227
+   ]
+  },
+  {
+   "piece": "Button_Add_Disabled",
+   "file": "pieces/Button_Add_Disabled.png",
+   "source_rect_px": [
+    1031,
+    762,
+    1503,
+    989
+   ],
+   "size": [
+    472,
+    227
+   ]
+  },
+  {
+   "piece": "Button_Accept",
+   "role": "Button_Accept",
+   "file": "pieces/Button_Accept.png",
+   "source_rect_px": [
+    31,
+    309,
+    332,
+    459
+   ],
+   "size": [
+    301,
+    150
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Button_Decline",
+   "role": "Button_Decline",
+   "file": "pieces/Button_Decline.png",
+   "source_rect_px": [
+    324,
+    309,
+    625,
+    459
+   ],
+   "size": [
+    301,
+    150
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png"
+  },
+  {
+   "piece": "Strip_Gift",
+   "role": "Strip_Gift",
+   "file": "pieces/Strip_Gift.png",
+   "source_rect_px": [
+    657,
+    292,
+    1188,
+    492
+   ],
+   "size": [
+    531,
+    200
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "gift box is baked in the left end; only the plate text well is recorded"
+  },
+  {
+   "piece": "Button_Kebab",
+   "role": "Button_Kebab",
+   "file": "pieces/Button_Kebab.png",
+   "source_rect_px": [
+    1218,
+    315,
+    1321,
+    483
+   ],
+   "size": [
+    103,
+    168
+   ],
+   "source": "UX199_Wave4_SocialLiveOps_M14-M17_Magenta_3D.png",
+   "note": "three dots baked in"
+  },
+  {
+   "piece": "Backdrop_Friends_1920x1080",
+   "role": "Backdrop_Friends_1920x1080",
+   "file": "pieces/Backdrop_Friends_1920x1080.png",
+   "size": [
+    1920,
+    1080
+   ],
+   "real_size_px": [
+    1920,
+    1080
+   ],
+   "source": "UX245_CleanSceneBackdrops/Friends_CastleWindowWolfRug.png",
+   "note": "opaque RGB 1920x1080 scene backdrop, scale x1.0; Android ASTC 8x8 via CardArtImportSettings.UsesAstc8x8"
+  }
+ ]
+}

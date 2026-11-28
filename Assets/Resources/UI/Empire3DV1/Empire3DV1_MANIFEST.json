@@ -1,0 +1,701 @@
+{
+ "kit": "Empire3DV1",
+ "pieces": [
+  {
+   "piece": "Plate_Locked",
+   "role": "Plate_Locked",
+   "file": "pieces/Plate_Locked.png",
+   "source_rect_px": [
+    533,
+    308,
+    818,
+    480
+   ],
+   "size": [
+    285,
+    172
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Empty",
+   "role": "Plate_Empty",
+   "file": "pieces/Plate_Empty.png",
+   "source_rect_px": [
+    820,
+    308,
+    1105,
+    479
+   ],
+   "size": [
+    285,
+    171
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Building",
+   "role": "Plate_Building",
+   "file": "pieces/Plate_Building.png",
+   "source_rect_px": [
+    533,
+    473,
+    818,
+    644
+   ],
+   "size": [
+    285,
+    171
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Upgrade_Ready",
+   "role": "Plate_Upgrade_Ready",
+   "file": "pieces/Plate_Upgrade_Ready.png",
+   "source_rect_px": [
+    820,
+    473,
+    1105,
+    644
+   ],
+   "size": [
+    285,
+    171
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Max",
+   "role": "Plate_Max",
+   "file": "pieces/Plate_Max.png",
+   "source_rect_px": [
+    533,
+    641,
+    818,
+    808
+   ],
+   "size": [
+    285,
+    167
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Ruined",
+   "role": "Plate_Ruined",
+   "file": "pieces/Plate_Ruined.png",
+   "source_rect_px": [
+    821,
+    636,
+    1105,
+    808
+   ],
+   "size": [
+    284,
+    172
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png",
+   "note": "GUESS: state name (cracked stone with lava glow, reads as damaged/ruined)"
+  },
+  {
+   "piece": "Medallion_Empty",
+   "role": "Medallion_Empty",
+   "file": "pieces/Medallion_Empty.png",
+   "source_rect_px": [
+    552,
+    797,
+    687,
+    930
+   ],
+   "size": [
+    135,
+    133
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Chip_Timer",
+   "role": "Chip_Timer",
+   "file": "pieces/Chip_Timer.png",
+   "source_rect_px": [
+    704,
+    818,
+    926,
+    910
+   ],
+   "size": [
+    222,
+    92
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Badge_Collect",
+   "role": "Badge_Collect",
+   "file": "pieces/Badge_Collect.png",
+   "source_rect_px": [
+    946,
+    794,
+    1080,
+    929
+   ],
+   "size": [
+    134,
+    135
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png"
+  },
+  {
+   "piece": "Plate_Sword_Attack",
+   "role": "Plate_Sword_Attack",
+   "file": "pieces/Plate_Sword_Attack.png",
+   "source_rect_px": [
+    13,
+    84,
+    521,
+    296
+   ],
+   "size": [
+    508,
+    212
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "text_window = dark interior (measured)"
+  },
+  {
+   "piece": "Medallion_Ring_Construction",
+   "role": "Medallion_Ring_Construction",
+   "file": "pieces/Medallion_Ring_Construction.png",
+   "source_rect_px": [
+    524,
+    59,
+    735,
+    315
+   ],
+   "size": [
+    211,
+    256
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Medallion_Ring_Castle",
+   "role": "Medallion_Ring_Castle",
+   "file": "pieces/Medallion_Ring_Castle.png",
+   "source_rect_px": [
+    751,
+    65,
+    970,
+    301
+   ],
+   "size": [
+    219,
+    236
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Medallion_Ring_Blocked",
+   "role": "Medallion_Ring_Blocked",
+   "file": "pieces/Medallion_Ring_Blocked.png",
+   "source_rect_px": [
+    977,
+    60,
+    1208,
+    304
+   ],
+   "size": [
+    231,
+    244
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Medallion_Ring_Max",
+   "role": "Medallion_Ring_Max",
+   "file": "pieces/Medallion_Ring_Max.png",
+   "source_rect_px": [
+    1211,
+    39,
+    1444,
+    306
+   ],
+   "size": [
+    233,
+    267
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Medallion_Ring_Ready",
+   "role": "Medallion_Ring_Ready",
+   "file": "pieces/Medallion_Ring_Ready.png",
+   "source_rect_px": [
+    1453,
+    63,
+    1677,
+    304
+   ],
+   "size": [
+    224,
+    241
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Medallion_Ring_Upgrade",
+   "role": "Medallion_Ring_Upgrade",
+   "file": "pieces/Medallion_Ring_Upgrade.png",
+   "source_rect_px": [
+    1688,
+    58,
+    1907,
+    304
+   ],
+   "size": [
+    219,
+    246
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Icon_State_Hammers",
+   "role": "Icon_State_Hammers",
+   "file": "pieces/Icon_State_Hammers.png",
+   "source_rect_px": [
+    131,
+    335,
+    347,
+    535
+   ],
+   "size": [
+    216,
+    200
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Icon_State_Castle",
+   "role": "Icon_State_Castle",
+   "file": "pieces/Icon_State_Castle.png",
+   "source_rect_px": [
+    399,
+    332,
+    608,
+    535
+   ],
+   "size": [
+    209,
+    203
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Icon_State_NoSymbol",
+   "role": "Icon_State_NoSymbol",
+   "file": "pieces/Icon_State_NoSymbol.png",
+   "source_rect_px": [
+    695,
+    334,
+    901,
+    535
+   ],
+   "size": [
+    206,
+    201
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Icon_State_StarLaurel",
+   "role": "Icon_State_StarLaurel",
+   "file": "pieces/Icon_State_StarLaurel.png",
+   "source_rect_px": [
+    989,
+    332,
+    1197,
+    537
+   ],
+   "size": [
+    208,
+    205
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Icon_State_CollectBox",
+   "role": "Icon_State_CollectBox",
+   "file": "pieces/Icon_State_CollectBox.png",
+   "source_rect_px": [
+    1283,
+    332,
+    1489,
+    537
+   ],
+   "size": [
+    206,
+    205
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Icon_State_UpgradeArrow",
+   "role": "Icon_State_UpgradeArrow",
+   "file": "pieces/Icon_State_UpgradeArrow.png",
+   "source_rect_px": [
+    1595,
+    332,
+    1798,
+    536
+   ],
+   "size": [
+    203,
+    204
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Gold_Coin_Icon",
+   "role": "Gold_Coin_Icon",
+   "file": "pieces/Gold_Coin_Icon.png",
+   "source_rect_px": [
+    24,
+    584,
+    205,
+    762
+   ],
+   "size": [
+    181,
+    178
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Gold_Ring_Crown",
+   "role": "Gold_Ring_Crown",
+   "file": "pieces/Gold_Ring_Crown.png",
+   "source_rect_px": [
+    220,
+    540,
+    452,
+    788
+   ],
+   "size": [
+    232,
+    248
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Gold_Pill_Empty",
+   "role": "Gold_Pill_Empty",
+   "file": "pieces/Gold_Pill_Empty.png",
+   "source_rect_px": [
+    472,
+    597,
+    941,
+    747
+   ],
+   "size": [
+    469,
+    150
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "text_window = the dark pill interior right of the icon (measured)"
+  },
+  {
+   "piece": "Materials_Ingot_Icon",
+   "role": "Materials_Ingot_Icon",
+   "file": "pieces/Materials_Ingot_Icon.png",
+   "source_rect_px": [
+    964,
+    597,
+    1159,
+    747
+   ],
+   "size": [
+    195,
+    150
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Materials_Ring",
+   "role": "Materials_Ring",
+   "file": "pieces/Materials_Ring.png",
+   "source_rect_px": [
+    1178,
+    547,
+    1406,
+    791
+   ],
+   "size": [
+    228,
+    244
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole"
+  },
+  {
+   "piece": "Materials_Pill_Empty",
+   "role": "Materials_Pill_Empty",
+   "file": "pieces/Materials_Pill_Empty.png",
+   "source_rect_px": [
+    1425,
+    597,
+    1896,
+    747
+   ],
+   "size": [
+    471,
+    150
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "text_window = the dark pill interior right of the icon (measured)"
+  },
+  {
+   "piece": "Quarry_Inset_Frame",
+   "role": "Quarry_Inset_Frame",
+   "file": "pieces/Quarry_Inset_Frame.png",
+   "source_rect_px": [
+    881,
+    806,
+    1254,
+    1037
+   ],
+   "size": [
+    373,
+    231
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "fill_window = green interior (measured)"
+  },
+  {
+   "piece": "Quarry_Frame_Hole",
+   "role": "Quarry_Frame_Hole",
+   "file": "pieces/Quarry_Frame_Hole.png",
+   "source_rect_px": [
+    31,
+    790,
+    302,
+    1052
+   ],
+   "size": [
+    271,
+    262
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "icon_window = true square inset 10 percent from the transparent hole; EXTRA piece (not in the brief): the second stone frame on row 4 (scaffold + open hole), named by guess"
+  },
+  {
+   "piece": "Progress_Track_Segmented",
+   "role": "Progress_Track_Segmented",
+   "file": "pieces/Progress_Track_Segmented.png",
+   "source_rect_px": [
+    328,
+    864,
+    862,
+    970
+   ],
+   "size": [
+    534,
+    106
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=60 (the diamond ends), T=B=0; fill_window = the five segments",
+   "slice_border": [
+    60,
+    0,
+    60,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tag_Plate_Neutral",
+   "role": "Tag_Plate_Neutral",
+   "file": "pieces/Tag_Plate_Neutral.png",
+   "source_rect_px": [
+    1276,
+    855,
+    1654,
+    983
+   ],
+   "size": [
+    378,
+    128
+   ],
+   "source": "UX223_Batch2_Board1_Magenta_1920x1080.png",
+   "note": "text_window = dark interior (measured)"
+  },
+  {
+   "piece": "Button_Cancel_Red",
+   "role": "Button_Cancel_Red",
+   "file": "pieces/Button_Cancel_Red.png",
+   "source_rect_px": [
+    1445,
+    104,
+    1813,
+    236
+   ],
+   "size": [
+    368,
+    132
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "red cancel plate with X medallion; no windows"
+  },
+  {
+   "piece": "Tab_Header_1",
+   "role": "Tab_Header_1",
+   "file": "pieces/Tab_Header_1.png",
+   "source_rect_px": [
+    20,
+    9,
+    432,
+    151
+   ],
+   "size": [
+    412,
+    142
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=56 (diamond ends); text_window measured",
+   "slice_border": [
+    56,
+    0,
+    56,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tab_Header_2",
+   "role": "Tab_Header_2",
+   "file": "pieces/Tab_Header_2.png",
+   "source_rect_px": [
+    457,
+    9,
+    869,
+    152
+   ],
+   "size": [
+    412,
+    143
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=56 (diamond ends); text_window measured",
+   "slice_border": [
+    56,
+    0,
+    56,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tab_Header_3",
+   "role": "Tab_Header_3",
+   "file": "pieces/Tab_Header_3.png",
+   "source_rect_px": [
+    896,
+    9,
+    1308,
+    152
+   ],
+   "size": [
+    412,
+    143
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=56 (diamond ends); text_window measured",
+   "slice_border": [
+    56,
+    0,
+    56,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tab_Header_4",
+   "role": "Tab_Header_4",
+   "file": "pieces/Tab_Header_4.png",
+   "source_rect_px": [
+    21,
+    165,
+    432,
+    308
+   ],
+   "size": [
+    411,
+    143
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=56 (diamond ends); text_window measured",
+   "slice_border": [
+    56,
+    0,
+    56,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tab_Header_5",
+   "role": "Tab_Header_5",
+   "file": "pieces/Tab_Header_5.png",
+   "source_rect_px": [
+    457,
+    166,
+    869,
+    310
+   ],
+   "size": [
+    412,
+    144
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=56 (diamond ends); text_window measured",
+   "slice_border": [
+    56,
+    0,
+    56,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  },
+  {
+   "piece": "Tab_Header_6",
+   "role": "Tab_Header_6",
+   "file": "pieces/Tab_Header_6.png",
+   "source_rect_px": [
+    896,
+    166,
+    1308,
+    310
+   ],
+   "size": [
+    412,
+    144
+   ],
+   "source": "UX224_Batch3_Board1_Magenta_1920x1080.png",
+   "note": "3-slice L=R=56 (diamond ends); text_window measured",
+   "slice_border": [
+    56,
+    0,
+    56,
+    0
+   ],
+   "slice_border_order": "L,T,R,B"
+  }
+ ]
+}

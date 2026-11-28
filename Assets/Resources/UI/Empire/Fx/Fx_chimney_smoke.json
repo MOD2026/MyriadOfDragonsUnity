@@ -1,0 +1,19 @@
+{
+  "fps": 12,
+  "frames": 40,
+  "cols": 5,
+  "rows": 8,
+  "cellW": 226,
+  "cellH": 256,
+  "pivot": "bottom-centre",
+  "loop": true,
+  "blend": "normal",
+  "sheetW": 1130,
+  "sheetH": 2048,
+  "source": "fx_chimney_smoke_12fps",
+  "source_frames": 40,
+  "frame_step": 1,
+  "scale": 0.53333,
+  "trim_note": "cells are the FULL source frame (423x480) scaled to 256 px tall (premultiplied-alpha Lanczos), not cropped, so the placement of the emitter inside the frame is the source's; the sheet is not trimmed",
+  "placement": "Put on a roof chimney (Barracks, Storage, Guild Hall, Castle): anchor bottom-centre on the chimney top, above the roof and under tower occluders."
+}

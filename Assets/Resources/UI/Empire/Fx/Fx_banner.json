@@ -1,0 +1,19 @@
+{
+  "fps": 12,
+  "frames": 36,
+  "cols": 6,
+  "rows": 6,
+  "cellW": 209,
+  "cellH": 256,
+  "pivot": "top-centre",
+  "loop": true,
+  "blend": "normal",
+  "sheetW": 1254,
+  "sheetH": 1536,
+  "source": "fx_banner_12fps",
+  "source_frames": 36,
+  "frame_step": 1,
+  "scale": 0.55895,
+  "trim_note": "cells are the FULL source frame (374x458) scaled to 256 px tall (premultiplied-alpha Lanczos), not cropped, so the placement of the emitter inside the frame is the source's; the sheet is not trimmed",
+  "placement": "Hang from a pole or wall bracket on a building (Castle, Gate, Guild Hall, Barracks): anchor top-centre on the pole, drawn above the facade; the cloth waves to both sides."
+}

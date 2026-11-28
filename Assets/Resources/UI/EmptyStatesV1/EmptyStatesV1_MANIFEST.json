@@ -1,0 +1,85 @@
+{
+ "kit": "EmptyStatesV1",
+ "pieces": [
+  {
+   "piece": "Empty_Mail",
+   "role": "Empty_Mail",
+   "file": "pieces/Empty_Mail.png",
+   "source_rect_px": [
+    936,
+    434,
+    1073,
+    628
+   ],
+   "size": [
+    137,
+    194
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Empty_Friends",
+   "role": "Empty_Friends",
+   "file": "pieces/Empty_Friends.png",
+   "source_rect_px": [
+    1082,
+    434,
+    1218,
+    628
+   ],
+   "size": [
+    136,
+    194
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Empty_Guild",
+   "role": "Empty_Guild",
+   "file": "pieces/Empty_Guild.png",
+   "source_rect_px": [
+    1228,
+    434,
+    1363,
+    628
+   ],
+   "size": [
+    135,
+    194
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Empty_Search",
+   "role": "Empty_Search",
+   "file": "pieces/Empty_Search.png",
+   "source_rect_px": [
+    1371,
+    434,
+    1516,
+    628
+   ],
+   "size": [
+    145,
+    194
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Empty_Blocked",
+   "role": "Empty_Blocked",
+   "file": "pieces/Empty_Blocked.png",
+   "source_rect_px": [
+    1522,
+    434,
+    1660,
+    627
+   ],
+   "size": [
+    138,
+    193
+   ],
+   "source": "UX234_StoryEmptyStatesModalsTutorial_Magenta_1920x1080.png"
+  }
+ ]
+}

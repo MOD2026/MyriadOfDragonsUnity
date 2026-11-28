@@ -1,0 +1,20 @@
+{
+  "fps": 6,
+  "frames": 17,
+  "cols": 3,
+  "rows": 6,
+  "cellW": 364,
+  "cellH": 256,
+  "pivot": "bottom-centre",
+  "loop": true,
+  "blend": "normal",
+  "sheetW": 1092,
+  "sheetH": 1536,
+  "source": "fx_forge_fire_glow_12fps",
+  "source_frames": 33,
+  "frame_step": 2,
+  "scale": 0.53333,
+  "trim_note": "cells are the FULL source frame (682x480) scaled to 256 px tall (premultiplied-alpha Lanczos), not cropped, so the placement of the emitter inside the frame is the source's; the sheet is not trimmed",
+  "placement": "Put on the Quarry/Storage forge or workshop door: anchor bottom-centre on the fire mouth, drawn above the building front, normal blend (it is baked as a soft glow).",
+  "decimation_note": "REDUCED to every 2nd frame at 6 fps because the 12 fps sheet exceeded 2.5 MB"
+}

@@ -1,0 +1,279 @@
+{
+ "kit": "Buildings3D",
+ "pieces": [
+  {
+   "file": "Castle.png",
+   "building": "Castle",
+   "footprint_tiles": "4x3",
+   "source": "UX143b_EmpireBuildings_Castle_Barracks_Gate_Storage_Magenta.png",
+   "source_rect_px": [
+    16,
+    19,
+    633,
+    696
+   ],
+   "size": [
+    617,
+    677
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Castle.png"
+  },
+  {
+   "file": "Barracks.png",
+   "building": "Barracks",
+   "footprint_tiles": "2x2",
+   "source": "UX143b_EmpireBuildings_Castle_Barracks_Gate_Storage_Magenta.png",
+   "source_rect_px": [
+    588,
+    191,
+    1202,
+    687
+   ],
+   "size": [
+    614,
+    496
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Barracks.png"
+  },
+  {
+   "file": "Gate.png",
+   "building": "Gate",
+   "footprint_tiles": "3x2",
+   "source": "UX143b_EmpireBuildings_Castle_Barracks_Gate_Storage_Magenta.png",
+   "source_rect_px": [
+    1178,
+    180,
+    1681,
+    676
+   ],
+   "size": [
+    503,
+    496
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Gate.png"
+  },
+  {
+   "file": "Storage.png",
+   "building": "Storage",
+   "footprint_tiles": "2x2",
+   "source": "UX143b_EmpireBuildings_Castle_Barracks_Gate_Storage_Magenta.png",
+   "source_rect_px": [
+    1641,
+    253,
+    2157,
+    665
+   ],
+   "size": [
+    516,
+    412
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Storage.png"
+  },
+  {
+   "file": "TrainingGrounds.png",
+   "building": "TrainingGrounds",
+   "footprint_tiles": "3x3",
+   "source": "UX148B_EMPIRE_BUILDINGS_BATCH2_Magenta.png",
+   "source_rect_px": [
+    16,
+    51,
+    638,
+    622
+   ],
+   "size": [
+    622,
+    571
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/TrainingGrounds.png"
+  },
+  {
+   "file": "Quarry.png",
+   "building": "Quarry",
+   "footprint_tiles": "3x2",
+   "source": "UX148B_EMPIRE_BUILDINGS_BATCH2_Magenta.png",
+   "source_rect_px": [
+    639,
+    36,
+    1242,
+    650
+   ],
+   "size": [
+    603,
+    614
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Quarry.png"
+  },
+  {
+   "file": "Academy.png",
+   "building": "Academy",
+   "footprint_tiles": "2x2",
+   "source": "UX148B_EMPIRE_BUILDINGS_BATCH2_Magenta.png",
+   "source_rect_px": [
+    12,
+    610,
+    633,
+    1232
+   ],
+   "size": [
+    621,
+    622
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Academy.png"
+  },
+  {
+   "file": "Embassy.png",
+   "building": "Embassy",
+   "footprint_tiles": "2x2",
+   "source": "UX148B_EMPIRE_BUILDINGS_BATCH2_Magenta.png",
+   "source_rect_px": [
+    628,
+    638,
+    1242,
+    1232
+   ],
+   "size": [
+    614,
+    594
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Embassy.png"
+  },
+  {
+   "file": "TreeOfKnowledge.png",
+   "building": "TreeOfKnowledge",
+   "footprint_tiles": "2x2",
+   "source": "UX148C_EMPIRE_BUILDINGS_BATCH3_Magenta.png",
+   "source_rect_px": [
+    13,
+    18,
+    697,
+    718
+   ],
+   "size": [
+    684,
+    700
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/TreeOfKnowledge.png"
+  },
+  {
+   "file": "Prison.png",
+   "building": "Prison",
+   "footprint_tiles": "2x2",
+   "source": "UX148C_EMPIRE_BUILDINGS_BATCH3_Magenta.png",
+   "source_rect_px": [
+    704,
+    32,
+    1403,
+    716
+   ],
+   "size": [
+    699,
+    684
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/Prison.png"
+  },
+  {
+   "file": "GuildHall.png",
+   "building": "GuildHall",
+   "footprint_tiles": "2x2",
+   "source": "UX148C_EMPIRE_BUILDINGS_BATCH3_Magenta.png",
+   "source_rect_px": [
+    1410,
+    41,
+    2160,
+    707
+   ],
+   "size": [
+    750,
+    666
+   ],
+   "pivot": "bottom-centre",
+   "matches": "Assets/Resources/UI/Empire/BuildingsV2/GuildHall.png"
+  }
+ ],
+ "tiers": {
+  "T1": {
+   "levels": [
+    1,
+    9
+   ],
+   "suffix": "_T1.png"
+  },
+  "T2": {
+   "levels": [
+    10,
+    19
+   ],
+   "suffix": ".png (the existing file)"
+  },
+  "T3": {
+   "levels": [
+    20,
+    30
+   ],
+   "suffix": "_T3.png"
+  }
+ },
+ "tier_files": {
+  "Castle": {
+   "T1": "Castle_T1.png",
+   "T2": "Castle.png",
+   "T3": "Castle_T3.png"
+  },
+  "Barracks": {
+   "T1": "Barracks_T1.png",
+   "T2": "Barracks.png",
+   "T3": "Barracks_T3.png"
+  },
+  "Gate": {
+   "T1": "Gate_T1.png",
+   "T2": "Gate.png",
+   "T3": "Gate_T3.png"
+  },
+  "Storage": {
+   "T1": "Storage_T1.png",
+   "T2": "Storage.png",
+   "T3": "Storage_T3.png"
+  },
+  "TrainingGrounds": {
+   "T1": "TrainingGrounds_T1.png",
+   "T2": "TrainingGrounds.png",
+   "T3": "TrainingGrounds_T3.png"
+  },
+  "Quarry": {
+   "T1": "Quarry_T1.png",
+   "T2": "Quarry.png",
+   "T3": "Quarry_T3.png"
+  },
+  "Academy": {
+   "T1": "Academy_T1.png",
+   "T2": "Academy.png",
+   "T3": "Academy_T3.png"
+  },
+  "TreeOfKnowledge": {
+   "T1": "TreeOfKnowledge_T1.png",
+   "T2": "TreeOfKnowledge.png",
+   "T3": "TreeOfKnowledge_T3.png"
+  },
+  "Embassy": {
+   "T1": "Embassy_T1.png",
+   "T2": "Embassy.png",
+   "T3": "Embassy_T3.png"
+  },
+  "Prison": {
+   "T1": "Prison_T1.png",
+   "T2": "Prison.png",
+   "T3": "Prison_T3.png"
+  }
+ },
+ "tier_note": "GUI-10: T1/T3 cut from UX262_EmpireBuildings_Tier1_Levels1to9.png and Tier3_Levels20to30.png (see report: the named Refs boards were not used). Every T1/T3 file has the SAME canvas as the existing tier-2 file; the slab is scaled so its width matches tier 2 and its bottom corner is anchored at the same pixel (pivot bottom-centre unchanged). Not bound in code."
+}

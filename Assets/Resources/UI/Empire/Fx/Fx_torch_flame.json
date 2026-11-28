@@ -1,0 +1,19 @@
+{
+  "fps": 12,
+  "frames": 48,
+  "cols": 6,
+  "rows": 8,
+  "cellW": 162,
+  "cellH": 256,
+  "pivot": "bottom-centre",
+  "loop": true,
+  "blend": "normal",
+  "sheetW": 972,
+  "sheetH": 2048,
+  "source": "fx_torch_flame_12fps",
+  "source_frames": 48,
+  "frame_step": 1,
+  "scale": 0.53333,
+  "trim_note": "cells are the FULL source frame (304x480) scaled to 256 px tall (premultiplied-alpha Lanczos), not cropped, so the placement of the emitter inside the frame is the source's; the sheet is not trimmed",
+  "placement": "Put on each wall torch and brazier (Gate, Prison towers, arena towers): anchor bottom-centre at the flame base, one instance per torch, scale to the torch size."
+}

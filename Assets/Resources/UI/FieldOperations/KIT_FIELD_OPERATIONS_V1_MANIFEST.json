@@ -1,0 +1,445 @@
+{
+  "status": "TO_REVIEW - nothing bound or promoted; APPROVED_ART untouched",
+  "source": "APPROVED_ART/SCREENS_PAINTED/Approved_2026-10-12/UX55_FieldOperations_Hub_1920x1080.png",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "backdrop": {
+    "file": "FO_Backdrop_Clean_1920x1080.png",
+    "sha256": "54dc267e963ad76aeb0eb5912d3ccbd6592e0a66af23b0cf5c26905fade734b2",
+    "method": "all seven tiles, the crest tops and the back button removed; the area was filled by a heavy low-resolution inpaint + blur (DERIVED, smooth dark-warm haze, not a repainted hall)"
+  },
+  "tiles": {
+    "CommandCircuit": {
+      "outer_frame": [
+        116,
+        95,
+        403,
+        442
+      ],
+      "picture_crop": [
+        130,
+        122,
+        375,
+        310
+      ],
+      "picture_window_for_runtime": [
+        126,
+        105,
+        383,
+        333
+      ],
+      "title_strip_rect": [
+        126,
+        443,
+        383,
+        84
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    },
+    "MemoryExpedition": {
+      "outer_frame": [
+        544,
+        95,
+        404,
+        442
+      ],
+      "picture_crop": [
+        558,
+        122,
+        376,
+        310
+      ],
+      "picture_window_for_runtime": [
+        554,
+        105,
+        384,
+        333
+      ],
+      "title_strip_rect": [
+        554,
+        443,
+        384,
+        84
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    },
+    "EmpireExpedition": {
+      "outer_frame": [
+        972,
+        95,
+        404,
+        442
+      ],
+      "picture_crop": [
+        986,
+        122,
+        376,
+        310
+      ],
+      "picture_window_for_runtime": [
+        982,
+        105,
+        384,
+        333
+      ],
+      "title_strip_rect": [
+        982,
+        443,
+        384,
+        84
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    },
+    "GuildExpedition": {
+      "outer_frame": [
+        1401,
+        95,
+        404,
+        442
+      ],
+      "picture_crop": [
+        1415,
+        122,
+        376,
+        310
+      ],
+      "picture_window_for_runtime": [
+        1411,
+        105,
+        384,
+        333
+      ],
+      "title_strip_rect": [
+        1411,
+        443,
+        384,
+        84
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    },
+    "WarRoom": {
+      "outer_frame": [
+        188,
+        562,
+        509,
+        434
+      ],
+      "picture_crop": [
+        202,
+        589,
+        481,
+        301
+      ],
+      "picture_window_for_runtime": [
+        198,
+        572,
+        489,
+        324
+      ],
+      "title_strip_rect": [
+        198,
+        901,
+        489,
+        85
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    },
+    "Cargo": {
+      "outer_frame": [
+        722,
+        562,
+        476,
+        434
+      ],
+      "picture_crop": [
+        736,
+        589,
+        448,
+        301
+      ],
+      "picture_window_for_runtime": [
+        732,
+        572,
+        456,
+        324
+      ],
+      "title_strip_rect": [
+        732,
+        901,
+        456,
+        85
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    },
+    "VeinRelay": {
+      "outer_frame": [
+        1224,
+        562,
+        508,
+        434
+      ],
+      "picture_crop": [
+        1238,
+        589,
+        480,
+        301
+      ],
+      "picture_window_for_runtime": [
+        1234,
+        572,
+        488,
+        324
+      ],
+      "title_strip_rect": [
+        1234,
+        901,
+        488,
+        85
+      ],
+      "note": "stretch the crop to picture_window_for_runtime (about 3% larger)"
+    }
+  },
+  "pieces": [
+    {
+      "piece": "FO_Tile_CommandCircuit_Picture",
+      "file": "pieces/FO_Tile_CommandCircuit_Picture.png",
+      "size": [
+        375,
+        310
+      ],
+      "sha256": "6d6e6d073116765c1d2a6be592359559353ad90344a1367d28777e4c9a00c9a6",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        130,
+        122,
+        505,
+        432
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_Tile_MemoryExpedition_Picture",
+      "file": "pieces/FO_Tile_MemoryExpedition_Picture.png",
+      "size": [
+        376,
+        310
+      ],
+      "sha256": "8406dbab7882837202b58ebc5c922eed8b6f7101ac3300ae5fa1589622416626",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        558,
+        122,
+        934,
+        432
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_Tile_EmpireExpedition_Picture",
+      "file": "pieces/FO_Tile_EmpireExpedition_Picture.png",
+      "size": [
+        376,
+        310
+      ],
+      "sha256": "1d197796640779ccec06de3c73eab7fa07249738ac5b922a03fc2a24cc352609",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        986,
+        122,
+        1362,
+        432
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_Tile_GuildExpedition_Picture",
+      "file": "pieces/FO_Tile_GuildExpedition_Picture.png",
+      "size": [
+        376,
+        310
+      ],
+      "sha256": "6ee09e4989c8f88b4195da4d8e3d762bee513bf55e4e914ce1bd809cbae6205d",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        1415,
+        122,
+        1791,
+        432
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_Tile_WarRoom_Picture",
+      "file": "pieces/FO_Tile_WarRoom_Picture.png",
+      "size": [
+        481,
+        301
+      ],
+      "sha256": "1abeebfe32045fb6338c1b26b98e292410d9b0b01625cbedb1981620e0f2e427",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        202,
+        589,
+        683,
+        890
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_Tile_Cargo_Picture",
+      "file": "pieces/FO_Tile_Cargo_Picture.png",
+      "size": [
+        448,
+        301
+      ],
+      "sha256": "a170aed6e0f2d98e4481ca66b597d0ff3cc34443fee9c9f26f5d737498448e1a",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        736,
+        589,
+        1184,
+        890
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_Tile_VeinRelay_Picture",
+      "file": "pieces/FO_Tile_VeinRelay_Picture.png",
+      "size": [
+        480,
+        301
+      ],
+      "sha256": "d6692ded5d83ff7d6113574e8370e36bdb02aff96f8621f13c4b2a0b10bc2925",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        1238,
+        589,
+        1718,
+        890
+      ],
+      "method": "plain rect crop of the scene inside the frame; margin removed from the frame inner edge: left/right 14px from the outer edge, top 27px (clears the diamond crest that dips into the picture), bottom 6px above the divider; RGB, opaque, no frame, no title",
+      "note": ""
+    },
+    {
+      "piece": "FO_TileFrame_9Patch",
+      "file": "pieces/FO_TileFrame_9Patch.png",
+      "size": [
+        403,
+        442
+      ],
+      "sha256": "a0874464b2e0edb87d29cb83c68ac137319091b67d38fecf79df3c46a656563c",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        116,
+        95,
+        519,
+        537
+      ],
+      "method": "frame band of the CommandCircuit tile: window and title-strip interior transparent, divider bar kept; the top-centre crest area replaced with plain top border mirrored from the left (derived); slice 24px each side; stretch only the middle horizontally",
+      "note": "9-slice borders L/R/T/B = 24px; the corner ornaments need the 24px; vertical size is fixed at 442"
+    },
+    {
+      "piece": "FO_TileFrame_CrestDiamond",
+      "file": "pieces/FO_TileFrame_CrestDiamond.png",
+      "size": [
+        120,
+        44
+      ],
+      "sha256": "fb0d691cfaab89fa69e1694350d6e8352d36c74528f94a6bd7c59c1f356c9291",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        257,
+        71,
+        377,
+        115
+      ],
+      "method": "diamond crest above the tile top edge cut as a rect with a ground-difference alpha; place at the top centre of each frame",
+      "note": "alpha derived from the difference to the surrounding backdrop; the inner part over the frame is opaque-ish"
+    },
+    {
+      "piece": "FO_TitleStrip_Empty",
+      "file": "pieces/FO_TitleStrip_Empty.png",
+      "size": [
+        383,
+        84
+      ],
+      "sha256": "4ef66dea7b39d7c72fee834986b53d671fc18d383d49af687b084c5401a199c8",
+      "source": "C:\\Users\\zihan\\.codex\\UIUX_ART_LIBRARY_CLEAN_2026-10-04\\APPROVED_ART\\SCREENS_PAINTED\\Approved_2026-10-12\\UX55_FieldOperations_Hub_1920x1080.png",
+      "source_rect_px": [
+        126,
+        443,
+        509,
+        527
+      ],
+      "method": "title strip interior below the divider cut from CommandCircuit; title lettering removed by inpainting only the bright text pixels; the empty lower plate kept; stretch horizontally",
+      "note": "runtime text sits in the upper 38px; mild smoothing where the letters were"
+    }
+  ],
+  "counts": {
+    "total": 10
+  },
+  "ghost_check_warm_frame_pixels_in_12px_band_round_each_tile": {
+    "CommandCircuit": {
+      "source": 4455,
+      "backdrop": 0
+    },
+    "MemoryExpedition": {
+      "source": 5191,
+      "backdrop": 0
+    },
+    "EmpireExpedition": {
+      "source": 5017,
+      "backdrop": 0
+    },
+    "GuildExpedition": {
+      "source": 4687,
+      "backdrop": 0
+    },
+    "WarRoom": {
+      "source": 5116,
+      "backdrop": 0
+    },
+    "Cargo": {
+      "source": 4954,
+      "backdrop": 0
+    },
+    "VeinRelay": {
+      "source": 5382,
+      "backdrop": 0
+    }
+  },
+  "self_check": [
+    "No frame pixels inside tile pictures: crops start 14px in from the outer edge (frame ends about 9px), top 27px to clear the crest, bottom 6px above the divider; the tile top strips were viewed at 3x and show no frame or crest",
+    "Backdrop ghost check: 0 frame-coloured pixels in the band round every tile (source had 4455-5382 each)"
+  ],
+  "MISSING": [
+    "Backdrop is DERIVED: behind the tiles the hall is gone (smooth haze), so a real clean hall painting is MISSING; the unmasked sides, ceiling, torches and floor are original",
+    "Tile titles and the back button are not cut; lettering is runtime; the back button was removed from the backdrop and is not a piece",
+    "Frame is cut from the CommandCircuit tile; the top-centre crest was replaced by mirrored border (derived) and the crest is a separate piece; the crest piece has a rect-edge seam against the replaced border in the proof",
+    "Row-2 tiles have different widths (508/476/509) from row 1 (403); the frame stretches horizontally only; height is fixed at 442 so row-2 tiles are 435 tall and the frame needs about 1% vertical squeeze",
+    "Tile pictures are stretched about 3% to the runtime window in the proof (the safe margin removed)",
+    "Title strip: lettering erased by a row-median fill, a faint tonal band remains"
+  ],
+  "proofs": [
+    {
+      "file": "KIT_FIELD_OPERATIONS_V1_PROOF_1920x1080.png",
+      "sha256": "2532cc6241bcdb6dcab282fda6fdf92ff0e14e7a15e1d0407a24d511f292c58a"
+    },
+    {
+      "file": "KIT_FIELD_OPERATIONS_V1_SIDE_BY_SIDE.png",
+      "sha256": "67bf2994b999acbbd2b99b9ec5414535ad94d6662a95872388687cd663a0e833"
+    },
+    {
+      "file": "KIT_FIELD_OPERATIONS_V1_PIECES_ON_MAGENTA.png",
+      "sha256": "923fc1e36638265043952b0eed2696364f0c2b77d525fb9bff8f3281b312cbe6"
+    }
+  ]
+}

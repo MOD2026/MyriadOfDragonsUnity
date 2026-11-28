@@ -1,0 +1,583 @@
+{
+ "kit": "FrontierHub3DV1",
+ "source": "UX166_FrontierHub_PieceBoard_Magenta_3D.png",
+ "naming": "role class + row-major index; wells are the largest flat dark areas, ordered by size",
+ "pieces": [
+  {
+   "piece": "Frame_Modal",
+   "file": "pieces/Frame_Modal.png",
+   "source_rect_px": [
+    39,
+    4,
+    732,
+    516
+   ],
+   "size": [
+    693,
+    512
+   ],
+   "centre_alpha": 255,
+   "oldName": "Frame_Large_01"
+  },
+  {
+   "piece": "Header_Primary",
+   "file": "pieces/Header_Primary.png",
+   "source_rect_px": [
+    746,
+    26,
+    1493,
+    122
+   ],
+   "size": [
+    747,
+    96
+   ],
+   "oldName": "Header_Wide_01"
+  },
+  {
+   "piece": "Strip_Tabs3",
+   "file": "pieces/Strip_Tabs3.png",
+   "source_rect_px": [
+    746,
+    124,
+    1492,
+    202
+   ],
+   "size": [
+    746,
+    78
+   ],
+   "oldName": "Header_Wide_02",
+   "slots": [
+    [
+     0.0375,
+     0.1538,
+     0.3244,
+     0.8205
+    ],
+    [
+     0.3525,
+     0.1538,
+     0.6408,
+     0.8205
+    ],
+    [
+     0.6689,
+     0.1538,
+     0.9651,
+     0.8205
+    ]
+   ]
+  },
+  {
+   "piece": "Row_Normal",
+   "file": "pieces/Row_Normal.png",
+   "source_rect_px": [
+    749,
+    207,
+    1488,
+    286
+   ],
+   "size": [
+    739,
+    79
+   ],
+   "oldName": "Header_Wide_03"
+  },
+  {
+   "piece": "Row_Selected",
+   "file": "pieces/Row_Selected.png",
+   "source_rect_px": [
+    749,
+    282,
+    1488,
+    360
+   ],
+   "size": [
+    739,
+    78
+   ],
+   "oldName": "Header_Wide_04"
+  },
+  {
+   "piece": "Row_Locked",
+   "file": "pieces/Row_Locked.png",
+   "source_rect_px": [
+    750,
+    357,
+    1488,
+    435
+   ],
+   "size": [
+    738,
+    78
+   ],
+   "oldName": "Header_Wide_05"
+  },
+  {
+   "piece": "Row_Disabled",
+   "file": "pieces/Row_Disabled.png",
+   "source_rect_px": [
+    750,
+    432,
+    1488,
+    510
+   ],
+   "size": [
+    738,
+    78
+   ],
+   "oldName": "Header_Wide_06"
+  },
+  {
+   "piece": "Card_Available",
+   "file": "pieces/Card_Available.png",
+   "source_rect_px": [
+    52,
+    530,
+    393,
+    741
+   ],
+   "size": [
+    341,
+    211
+   ],
+   "oldName": "Panel_01"
+  },
+  {
+   "piece": "Card_Locked",
+   "file": "pieces/Card_Locked.png",
+   "source_rect_px": [
+    418,
+    531,
+    757,
+    741
+   ],
+   "size": [
+    339,
+    210
+   ],
+   "oldName": "Panel_02"
+  },
+  {
+   "piece": "Card_Claimed",
+   "file": "pieces/Card_Claimed.png",
+   "source_rect_px": [
+    781,
+    530,
+    1120,
+    741
+   ],
+   "size": [
+    339,
+    211
+   ],
+   "oldName": "Panel_03"
+  },
+  {
+   "piece": "Icon_Beer",
+   "file": "pieces/Icon_Beer.png",
+   "source_rect_px": [
+    1142,
+    522,
+    1257,
+    636
+   ],
+   "size": [
+    115,
+    114
+   ],
+   "oldName": "Icon_01"
+  },
+  {
+   "piece": "Icon_Sword",
+   "file": "pieces/Icon_Sword.png",
+   "source_rect_px": [
+    1262,
+    521,
+    1376,
+    636
+   ],
+   "size": [
+    114,
+    115
+   ],
+   "oldName": "Icon_02"
+  },
+  {
+   "piece": "Icon_Compass",
+   "file": "pieces/Icon_Compass.png",
+   "source_rect_px": [
+    1381,
+    522,
+    1494,
+    636
+   ],
+   "size": [
+    113,
+    114
+   ],
+   "oldName": "Icon_03"
+  },
+  {
+   "piece": "Icon_People",
+   "file": "pieces/Icon_People.png",
+   "source_rect_px": [
+    1142,
+    631,
+    1257,
+    745
+   ],
+   "size": [
+    115,
+    114
+   ],
+   "oldName": "Icon_04"
+  },
+  {
+   "piece": "Icon_Crown",
+   "file": "pieces/Icon_Crown.png",
+   "source_rect_px": [
+    1262,
+    631,
+    1376,
+    745
+   ],
+   "size": [
+    114,
+    114
+   ],
+   "oldName": "Icon_05"
+  },
+  {
+   "piece": "Icon_Book",
+   "file": "pieces/Icon_Book.png",
+   "source_rect_px": [
+    1381,
+    631,
+    1494,
+    745
+   ],
+   "size": [
+    113,
+    114
+   ],
+   "oldName": "Icon_06"
+  },
+  {
+   "piece": "Button_Primary_Normal",
+   "file": "pieces/Button_Primary_Normal.png",
+   "source_rect_px": [
+    44,
+    758,
+    323,
+    841
+   ],
+   "size": [
+    279,
+    83
+   ],
+   "oldName": "Row_01"
+  },
+  {
+   "piece": "Button_Primary_Pressed",
+   "file": "pieces/Button_Primary_Pressed.png",
+   "source_rect_px": [
+    331,
+    758,
+    609,
+    841
+   ],
+   "size": [
+    278,
+    83
+   ],
+   "oldName": "Row_02"
+  },
+  {
+   "piece": "Button_Primary_Disabled",
+   "file": "pieces/Button_Primary_Disabled.png",
+   "source_rect_px": [
+    622,
+    758,
+    900,
+    841
+   ],
+   "size": [
+    278,
+    83
+   ],
+   "oldName": "Row_03"
+  },
+  {
+   "piece": "Bar_Progress_Blue",
+   "file": "pieces/Bar_Progress_Blue.png",
+   "source_rect_px": [
+    958,
+    753,
+    1490,
+    812
+   ],
+   "size": [
+    532,
+    59
+   ],
+   "oldName": "Bar_01"
+  },
+  {
+   "piece": "Button_Secondary_Normal",
+   "file": "pieces/Button_Secondary_Normal.png",
+   "source_rect_px": [
+    45,
+    842,
+    322,
+    918
+   ],
+   "size": [
+    277,
+    76
+   ],
+   "oldName": "Row_04"
+  },
+  {
+   "piece": "Button_Secondary_Pressed",
+   "file": "pieces/Button_Secondary_Pressed.png",
+   "source_rect_px": [
+    335,
+    842,
+    610,
+    918
+   ],
+   "size": [
+    275,
+    76
+   ],
+   "oldName": "Row_05"
+  },
+  {
+   "piece": "Button_Secondary_Disabled",
+   "file": "pieces/Button_Secondary_Disabled.png",
+   "source_rect_px": [
+    625,
+    842,
+    900,
+    918
+   ],
+   "size": [
+    275,
+    76
+   ],
+   "oldName": "Row_06"
+  },
+  {
+   "piece": "Bar_Progress_Gold",
+   "file": "pieces/Bar_Progress_Gold.png",
+   "source_rect_px": [
+    958,
+    807,
+    1490,
+    864
+   ],
+   "size": [
+    532,
+    57
+   ],
+   "oldName": "Bar_02"
+  },
+  {
+   "piece": "Bar_Progress_Empty",
+   "file": "pieces/Bar_Progress_Empty.png",
+   "source_rect_px": [
+    958,
+    860,
+    1490,
+    919
+   ],
+   "size": [
+    532,
+    59
+   ],
+   "oldName": "Bar_03"
+  },
+  {
+   "piece": "Icon_Gem_Blue",
+   "file": "pieces/Icon_Gem_Blue.png",
+   "source_rect_px": [
+    158,
+    932,
+    232,
+    1008
+   ],
+   "size": [
+    74,
+    76
+   ],
+   "oldName": "Icon_07"
+  },
+  {
+   "piece": "Icon_Gem_Amber",
+   "file": "pieces/Icon_Gem_Amber.png",
+   "source_rect_px": [
+    271,
+    932,
+    344,
+    1008
+   ],
+   "size": [
+    73,
+    76
+   ],
+   "oldName": "Icon_08"
+  },
+  {
+   "piece": "Icon_Gem_Green",
+   "file": "pieces/Icon_Gem_Green.png",
+   "source_rect_px": [
+    390,
+    928,
+    478,
+    1015
+   ],
+   "size": [
+    88,
+    87
+   ],
+   "oldName": "Icon_09"
+  },
+  {
+   "piece": "Icon_Dot_Red",
+   "file": "pieces/Icon_Dot_Red.png",
+   "source_rect_px": [
+    543,
+    935,
+    614,
+    1007
+   ],
+   "size": [
+    71,
+    72
+   ],
+   "oldName": "Icon_10"
+  },
+  {
+   "piece": "Icon_Star",
+   "file": "pieces/Icon_Star.png",
+   "source_rect_px": [
+    666,
+    935,
+    737,
+    1008
+   ],
+   "size": [
+    71,
+    73
+   ],
+   "oldName": "Icon_11"
+  },
+  {
+   "piece": "Icon_Alert",
+   "file": "pieces/Icon_Alert.png",
+   "source_rect_px": [
+    790,
+    935,
+    863,
+    1009
+   ],
+   "size": [
+    73,
+    74
+   ],
+   "oldName": "Icon_12"
+  },
+  {
+   "piece": "Icon_Arrow_Left",
+   "file": "pieces/Icon_Arrow_Left.png",
+   "source_rect_px": [
+    970,
+    933,
+    1017,
+    1006
+   ],
+   "size": [
+    47,
+    73
+   ],
+   "oldName": "Icon_13"
+  },
+  {
+   "piece": "Icon_Arrow_Right",
+   "file": "pieces/Icon_Arrow_Right.png",
+   "source_rect_px": [
+    1086,
+    933,
+    1133,
+    1006
+   ],
+   "size": [
+    47,
+    73
+   ],
+   "oldName": "Icon_14"
+  },
+  {
+   "piece": "Icon_Arrow_DoubleLeft_PartA",
+   "file": "pieces/Icon_Arrow_DoubleLeft_PartA.png",
+   "source_rect_px": [
+    1194,
+    936,
+    1239,
+    1003
+   ],
+   "size": [
+    45,
+    67
+   ],
+   "oldName": "Icon_15"
+  },
+  {
+   "piece": "Icon_Arrow_DoubleLeft_PartB",
+   "file": "pieces/Icon_Arrow_DoubleLeft_PartB.png",
+   "source_rect_px": [
+    1217,
+    936,
+    1260,
+    1003
+   ],
+   "size": [
+    43,
+    67
+   ],
+   "oldName": "Icon_16"
+  },
+  {
+   "piece": "Icon_Arrow_DoubleRight_PartA",
+   "file": "pieces/Icon_Arrow_DoubleRight_PartA.png",
+   "source_rect_px": [
+    1322,
+    936,
+    1364,
+    1003
+   ],
+   "size": [
+    42,
+    67
+   ],
+   "oldName": "Icon_17"
+  },
+  {
+   "piece": "Icon_Arrow_DoubleRight_PartB",
+   "file": "pieces/Icon_Arrow_DoubleRight_PartB.png",
+   "source_rect_px": [
+    1342,
+    936,
+    1386,
+    1004
+   ],
+   "size": [
+    44,
+    68
+   ],
+   "oldName": "Icon_18"
+  }
+ ]
+}

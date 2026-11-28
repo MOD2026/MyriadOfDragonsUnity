@@ -1,0 +1,201 @@
+{
+ "kit": "Props3D",
+ "source_ground": "UX143a2_EmpireBareLand_3D_Assembled_1920x1080.png",
+ "pieces": [
+  {
+   "file": "pine_1.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    21,
+    37,
+    269,
+    476
+   ],
+   "size": [
+    248,
+    439
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "pine_2.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    274,
+    56,
+    516,
+    479
+   ],
+   "size": [
+    242,
+    423
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "pine_3.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    528,
+    42,
+    742,
+    483
+   ],
+   "size": [
+    214,
+    441
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "rock_1.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    749,
+    238,
+    978,
+    473
+   ],
+   "size": [
+    229,
+    235
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "rock_2.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    992,
+    253,
+    1255,
+    471
+   ],
+   "size": [
+    263,
+    218
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "rock_3.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    1269,
+    289,
+    1513,
+    471
+   ],
+   "size": [
+    244,
+    182
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "torch.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    40,
+    498,
+    142,
+    932
+   ],
+   "size": [
+    102,
+    434
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "banner.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    155,
+    501,
+    398,
+    932
+   ],
+   "size": [
+    243,
+    431
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "wall.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    392,
+    603,
+    692,
+    837
+   ],
+   "size": [
+    300,
+    234
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "fence.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    716,
+    594,
+    943,
+    822
+   ],
+   "size": [
+    227,
+    228
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "paving_straight.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    964,
+    594,
+    1133,
+    837
+   ],
+   "size": [
+    169,
+    243
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "paving_corner.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    1138,
+    608,
+    1338,
+    812
+   ],
+   "size": [
+    200,
+    204
+   ],
+   "pivot": "bottom-centre"
+  },
+  {
+   "file": "paving_arch.png",
+   "source": "UX143a_EmpireBareLand_LooseProps_PieceBoard_Magenta.png",
+   "source_rect_px": [
+    1353,
+    620,
+    1511,
+    832
+   ],
+   "size": [
+    158,
+    212
+   ],
+   "pivot": "bottom-centre"
+  }
+ ]
+}

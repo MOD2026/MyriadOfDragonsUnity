@@ -1,0 +1,27 @@
+{
+ "name": "waterfall_flow",
+ "source": "waterfall_flow_720p.mp4",
+ "frames": 38,
+ "fps": 12,
+ "cell": [
+  341,
+  192
+ ],
+ "cols": 6,
+ "rows": 7,
+ "sheet_size": [
+  2046,
+  1344
+ ],
+ "loop": true,
+ "blend": "additive",
+ "key": "alpha=max(RGB), straight alpha (black = transparent)",
+ "loop_closure": {
+  "method": "10-frame crossfade of the tail into the head",
+  "median_step_diff": 0.03395,
+  "seam_diff": 0.03349,
+  "seam_ratio": 0.99,
+  "pass_le_2x": true
+ },
+ "format_note": "same layout as UI/Effects/An7b/*_sheet.png (6 cols x 341x192 cells)"
+}

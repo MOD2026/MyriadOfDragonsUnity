@@ -1,0 +1,721 @@
+{
+ "kit": "EventsV3_3DV1",
+ "source_kit": "KIT_EVENTS_V3",
+ "note": "copied UNMODIFIED from KIT_EVENTS_V3 (already keyed/cut by UX; no re-cut). Real pixel sizes below. No piece duplicated an existing 3DV1 kit piece (picture compared) so aliases: none.",
+ "aliases": [],
+ "pieces": [
+  {
+   "piece": "EV_Title_CrescentCrest",
+   "role": "EV_Title_CrescentCrest",
+   "file": "pieces/EV_Title_CrescentCrest.png",
+   "size": [
+    220,
+    112
+   ],
+   "real_size_px": [
+    220,
+    112
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "crescent and laurel ornament above the event title",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "d11bef2d446701582b208e9a849fa1d192dc8e2942c6fd11fd3b1462b7df3fc7"
+  },
+  {
+   "piece": "EV_EndsIn_Plate_Empty",
+   "role": "EV_EndsIn_Plate_Empty",
+   "file": "pieces/EV_EndsIn_Plate_Empty.png",
+   "size": [
+    340,
+    52
+   ],
+   "real_size_px": [
+    340,
+    52
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "Ends-in plate (hourglass + time erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "407e0b1c08ae5d46bc4f04f684f88b2193177b76cf800e17b20f4bbf10ee125c"
+  },
+  {
+   "piece": "EV_RewardTile_FrameRing",
+   "role": "EV_RewardTile_FrameRing",
+   "file": "pieces/EV_RewardTile_FrameRing.png",
+   "size": [
+    66,
+    66
+   ],
+   "real_size_px": [
+    66,
+    66
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "milestone reward tile frame (art transparent)",
+   "slice_border": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 30 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "3e388e94acdc74ebd4243591eb8762a3b75696782d08f4a9d6e44821dc64a564",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (30 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "EV_RewardTile_Label_Claimed_Empty",
+   "role": "EV_RewardTile_Label_Claimed_Empty",
+   "file": "pieces/EV_RewardTile_Label_Claimed_Empty.png",
+   "size": [
+    198,
+    51
+   ],
+   "real_size_px": [
+    198,
+    51
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "tile bottom label plate, claimed (dark teal)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "f4bd07ad65e35504ed7099fd185e43201013f2b10c26b174012adacf09acf481"
+  },
+  {
+   "piece": "EV_RewardTile_Label_Available_Empty",
+   "role": "EV_RewardTile_Label_Available_Empty",
+   "file": "pieces/EV_RewardTile_Label_Available_Empty.png",
+   "size": [
+    196,
+    48
+   ],
+   "real_size_px": [
+    196,
+    48
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "tile bottom label plate, available",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "86a5cfa01cae32c846a3d99d4ddf892ee99a2476bdec53faa286a7cab676d1dd"
+  },
+  {
+   "piece": "EV_RewardTile_Label_Locked_Empty",
+   "role": "EV_RewardTile_Label_Locked_Empty",
+   "file": "pieces/EV_RewardTile_Label_Locked_Empty.png",
+   "size": [
+    194,
+    48
+   ],
+   "real_size_px": [
+    194,
+    48
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "tile bottom label plate, locked (padlock erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "179a7579a7d4d299d68de52f359c2ed1f81a97ed7d700f5896ad68b7be5532fa"
+  },
+  {
+   "piece": "EV_RewardTile_ClaimButton_Empty",
+   "role": "EV_RewardTile_ClaimButton_Empty",
+   "file": "pieces/EV_RewardTile_ClaimButton_Empty.png",
+   "size": [
+    203,
+    48
+   ],
+   "real_size_px": [
+    203,
+    48
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "gold CLAIM button (text erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "4c53e17e4f7205e6863e4e75c8f6b979bfb8e2f24150207c8ea06236c2fe448b"
+  },
+  {
+   "piece": "EV_BattlePass_FrameRing",
+   "role": "EV_BattlePass_FrameRing",
+   "file": "pieces/EV_BattlePass_FrameRing.png",
+   "size": [
+    98,
+    98
+   ],
+   "real_size_px": [
+    98,
+    98
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "battle pass panel frame",
+   "slice_border": [
+    46,
+    46,
+    46,
+    46
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 46 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "dcee437c1ea84f1f1b1583f6c5bdb7118cd63a248f03571db4a3fa2f09e7138c",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (46 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "EV_XpBar_Track_Empty",
+   "role": "EV_XpBar_Track_Empty",
+   "file": "pieces/EV_XpBar_Track_Empty.png",
+   "size": [
+    330,
+    30
+   ],
+   "real_size_px": [
+    330,
+    30
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "XP bar track with fill removed",
+   "slice_border": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "567c57afefd4460f00c1a7e0521f31d4a76edc124afbd029cd44e6def005dfc6"
+  },
+  {
+   "piece": "EV_XpBar_Fill_Cyan",
+   "role": "EV_XpBar_Fill_Cyan",
+   "file": "pieces/EV_XpBar_Fill_Cyan.png",
+   "size": [
+    127,
+    21
+   ],
+   "real_size_px": [
+    127,
+    21
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "cyan XP fill (crop to length)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "78753ccab73761a5234b0cc360fce13ae468a3211fadfb78664d6873e942662d"
+  },
+  {
+   "piece": "EV_Open_Button_Empty",
+   "role": "EV_Open_Button_Empty",
+   "file": "pieces/EV_Open_Button_Empty.png",
+   "size": [
+    373,
+    78
+   ],
+   "real_size_px": [
+    373,
+    78
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "gold OPEN button (icon + text erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "cf2f5e66fe8ef70ab4154a67b574d9820690024595c903e728447c6753870b3c"
+  },
+  {
+   "piece": "EV_NextReward_Chip_FrameRing",
+   "role": "EV_NextReward_Chip_FrameRing",
+   "file": "pieces/EV_NextReward_Chip_FrameRing.png",
+   "size": [
+    66,
+    66
+   ],
+   "real_size_px": [
+    66,
+    66
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "next-reward chip frame",
+   "slice_border": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 30 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "e1535ec6e786b71e3593174f3e6a652922790220a902b96e19bb1d57ba35272b",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (30 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "EV_Leaderboard_FrameRing",
+   "role": "EV_Leaderboard_FrameRing",
+   "file": "pieces/EV_Leaderboard_FrameRing.png",
+   "size": [
+    98,
+    98
+   ],
+   "real_size_px": [
+    98,
+    98
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "event leaderboard frame",
+   "slice_border": [
+    46,
+    46,
+    46,
+    46
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 46 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "526d95ea093a6f9fb56ed89876bcf0dfec6d460bf5728417133b41beffa4e791",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (46 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "EV_Leaderboard_Heading_Empty",
+   "role": "EV_Leaderboard_Heading_Empty",
+   "file": "pieces/EV_Leaderboard_Heading_Empty.png",
+   "size": [
+    462,
+    62
+   ],
+   "real_size_px": [
+    462,
+    62
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "leaderboard heading plate (title + subtitle erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "1714e2d38d1b7b8444d0492efe7965f7c35a3e76c3467281d86edd87ff665cd5"
+  },
+  {
+   "piece": "EV_Leaderboard_Row_Empty",
+   "role": "EV_Leaderboard_Row_Empty",
+   "file": "pieces/EV_Leaderboard_Row_Empty.png",
+   "size": [
+    601,
+    52
+   ],
+   "real_size_px": [
+    601,
+    52
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "leaderboard row plate (avatar, name, points erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "60a6024c7a4aa7b8d8241ec7294114acd90f6c5e71fbb55a1cd67b3988005dd8"
+  },
+  {
+   "piece": "EV_LeaderboardMedal_1_Gold_Empty",
+   "role": "EV_LeaderboardMedal_1_Gold_Empty",
+   "file": "pieces/EV_LeaderboardMedal_1_Gold_Empty.png",
+   "size": [
+    73,
+    78
+   ],
+   "real_size_px": [
+    73,
+    78
+   ],
+   "source_screen": "",
+   "use": "event leaderboard rank medal 1, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "c9afeb986e44de5c52503a8f86aff3ddbab142bd10bb360af5268b3bd39627f4"
+  },
+  {
+   "piece": "EV_LeaderboardMedal_2_Silver_Empty",
+   "role": "EV_LeaderboardMedal_2_Silver_Empty",
+   "file": "pieces/EV_LeaderboardMedal_2_Silver_Empty.png",
+   "size": [
+    65,
+    68
+   ],
+   "real_size_px": [
+    65,
+    68
+   ],
+   "source_screen": "",
+   "use": "event leaderboard rank medal 2, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "a84888943be402f51b2bd6fe02032ef4ab2976236f9a089a907a0777cc434787"
+  },
+  {
+   "piece": "EV_LeaderboardMedal_3_Bronze_Empty",
+   "role": "EV_LeaderboardMedal_3_Bronze_Empty",
+   "file": "pieces/EV_LeaderboardMedal_3_Bronze_Empty.png",
+   "size": [
+    65,
+    69
+   ],
+   "real_size_px": [
+    65,
+    69
+   ],
+   "source_screen": "",
+   "use": "event leaderboard rank medal 3, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "5962791a638d53e5ddf5a1594eb23ff61d7a489187873a690c22045a14df346f"
+  },
+  {
+   "piece": "EV_LevelMedallion_Empty",
+   "role": "EV_LevelMedallion_Empty",
+   "file": "pieces/EV_LevelMedallion_Empty.png",
+   "size": [
+    144,
+    156
+   ],
+   "real_size_px": [
+    144,
+    156
+   ],
+   "source_screen": "",
+   "use": "battle-pass level medallion, no numeral",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "76b87b682937b347e6466c0d8e23ff3f01c996211a5b92085ab867f5c2540952"
+  },
+  {
+   "piece": "EV_StepDiamond_Empty",
+   "role": "EV_StepDiamond_Empty",
+   "file": "pieces/EV_StepDiamond_Empty.png",
+   "size": [
+    50,
+    50
+   ],
+   "real_size_px": [
+    50,
+    50
+   ],
+   "source_screen": "",
+   "use": "numbered step diamond, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "73868ad6d6f3917fc3e7b6d92b0fe6724a7db2f0c2beb0058c1892010e9f36eb"
+  },
+  {
+   "piece": "EV_RewardTile_FrameRing_EmptySlot",
+   "role": "EV_RewardTile_FrameRing_EmptySlot",
+   "file": "pieces/EV_RewardTile_FrameRing_EmptySlot.png",
+   "size": [
+    66,
+    66
+   ],
+   "real_size_px": [
+    66,
+    66
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "empty-slot state of EV_RewardTile_FrameRing",
+   "slice_border": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_RewardTile_FrameRing",
+   "derived_state": "derived from EV_RewardTile_FrameRing",
+   "sha256_source": "b12072e3805c924a06501fd7d263b05bdb569b8f4b3606974c7e71613df93688",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (30 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "EV_RewardTile_ClaimButton_Empty_Disabled",
+   "role": "EV_RewardTile_ClaimButton_Empty_Disabled",
+   "file": "pieces/EV_RewardTile_ClaimButton_Empty_Disabled.png",
+   "size": [
+    203,
+    48
+   ],
+   "real_size_px": [
+    203,
+    48
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "disabled state of EV_RewardTile_ClaimButton_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_RewardTile_ClaimButton_Empty",
+   "derived_state": "derived from EV_RewardTile_ClaimButton_Empty",
+   "sha256_source": "cca57f039b612c3ca72801d4a0ddfebfed440f25984ada7dfcff3b5f309e84b0"
+  },
+  {
+   "piece": "EV_RewardTile_ClaimButton_Empty_Pressed",
+   "role": "EV_RewardTile_ClaimButton_Empty_Pressed",
+   "file": "pieces/EV_RewardTile_ClaimButton_Empty_Pressed.png",
+   "size": [
+    203,
+    48
+   ],
+   "real_size_px": [
+    203,
+    48
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "pressed state of EV_RewardTile_ClaimButton_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_RewardTile_ClaimButton_Empty",
+   "derived_state": "derived from EV_RewardTile_ClaimButton_Empty",
+   "sha256_source": "63a016c55b7e735455fafae2034dea1875754c929b9c7b675ecf29b0aefe38da"
+  },
+  {
+   "piece": "EV_RewardTile_ClaimButton_Empty_Locked",
+   "role": "EV_RewardTile_ClaimButton_Empty_Locked",
+   "file": "pieces/EV_RewardTile_ClaimButton_Empty_Locked.png",
+   "size": [
+    203,
+    48
+   ],
+   "real_size_px": [
+    203,
+    48
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "locked state of EV_RewardTile_ClaimButton_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_RewardTile_ClaimButton_Empty",
+   "derived_state": "derived from EV_RewardTile_ClaimButton_Empty",
+   "sha256_source": "6d8465dcb5937908e63574ebc7194d2d5d89fa8124bf126b3bb9bac6900efb26"
+  },
+  {
+   "piece": "EV_Open_Button_Empty_Disabled",
+   "role": "EV_Open_Button_Empty_Disabled",
+   "file": "pieces/EV_Open_Button_Empty_Disabled.png",
+   "size": [
+    373,
+    78
+   ],
+   "real_size_px": [
+    373,
+    78
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "disabled state of EV_Open_Button_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_Open_Button_Empty",
+   "derived_state": "derived from EV_Open_Button_Empty",
+   "sha256_source": "e4a16374ff9b35845193b8d93c0416d15ae54fe9168b63d8a43dae1d17d7f77c"
+  },
+  {
+   "piece": "EV_Open_Button_Empty_Pressed",
+   "role": "EV_Open_Button_Empty_Pressed",
+   "file": "pieces/EV_Open_Button_Empty_Pressed.png",
+   "size": [
+    373,
+    78
+   ],
+   "real_size_px": [
+    373,
+    78
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "pressed state of EV_Open_Button_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_Open_Button_Empty",
+   "derived_state": "derived from EV_Open_Button_Empty",
+   "sha256_source": "809e0407b2779c18f98a344eb06b6111dba22e336f60b5fe9cce086f8987b331"
+  },
+  {
+   "piece": "EV_Open_Button_Empty_Locked",
+   "role": "EV_Open_Button_Empty_Locked",
+   "file": "pieces/EV_Open_Button_Empty_Locked.png",
+   "size": [
+    373,
+    78
+   ],
+   "real_size_px": [
+    373,
+    78
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "locked state of EV_Open_Button_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_Open_Button_Empty",
+   "derived_state": "derived from EV_Open_Button_Empty",
+   "sha256_source": "90ad45a972cba7cf654fdb54d3411c3280079a88be9dca21e1c6243c929ab090"
+  },
+  {
+   "piece": "EV_Leaderboard_Row_Empty_Selected",
+   "role": "EV_Leaderboard_Row_Empty_Selected",
+   "file": "pieces/EV_Leaderboard_Row_Empty_Selected.png",
+   "size": [
+    611,
+    62
+   ],
+   "real_size_px": [
+    611,
+    62
+   ],
+   "source_screen": "UX63_Events_1920x1080.png",
+   "use": "selected state of EV_Leaderboard_Row_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from EV_Leaderboard_Row_Empty",
+   "derived_state": "derived from EV_Leaderboard_Row_Empty",
+   "sha256_source": "ec38758168eeda24307e41a5f527c4cebbdec074f404edbe628ae38499f3c119"
+  },
+  {
+   "piece": "Banner_Event_Hero",
+   "role": "Banner_Event_Hero",
+   "file": "pieces/Banner_Event_Hero.png",
+   "source_rect_px": [
+    87,
+    49,
+    1580,
+    470
+   ],
+   "size": [
+    1280,
+    360
+   ],
+   "source": "UX237_D_EventBanners_Magenta_1920x1080.png",
+   "note": "resized to exactly 1280x360 (source 1493x421, aspect 3.546 vs 3.556: ~1 percent squeeze); text_window = open dark centre (estimated); kept transparent corners; saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Banner_Season_Pass",
+   "role": "Banner_Season_Pass",
+   "file": "pieces/Banner_Season_Pass.png",
+   "source_rect_px": [
+    36,
+    515,
+    873,
+    843
+   ],
+   "size": [
+    837,
+    328
+   ],
+   "source": "UX237_D_EventBanners_Magenta_1920x1080.png",
+   "note": "text_window = dark area right of the winged shield (estimated); saved as PNG8 (256 colours, dithered)"
+  },
+  {
+   "piece": "Banner_Notice_Maintenance",
+   "role": "Banner_Notice_Maintenance",
+   "file": "pieces/Banner_Notice_Maintenance.png",
+   "source_rect_px": [
+    891,
+    573,
+    1636,
+    838
+   ],
+   "size": [
+    745,
+    265
+   ],
+   "source": "UX237_D_EventBanners_Magenta_1920x1080.png",
+   "note": "text_window = blue panel right of the gear (estimated); saved as PNG8 (256 colours, dithered)"
+  }
+ ]
+}

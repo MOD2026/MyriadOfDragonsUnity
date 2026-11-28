@@ -1,0 +1,1705 @@
+{
+ "kit": "FrontierV3_3DV1",
+ "source_kit": "KIT_FRONTIER_V3",
+ "note": "copied UNMODIFIED from KIT_FRONTIER_V3 (already keyed/cut by UX; no re-cut). Real pixel sizes below. No piece duplicated an existing 3DV1 kit piece (picture compared) so aliases: none.",
+ "aliases": [],
+ "pieces": [
+  {
+   "piece": "FR_M_Header_FrameRing",
+   "role": "FR_M_Header_FrameRing",
+   "file": "pieces/FR_M_Header_FrameRing.png",
+   "size": [
+    50,
+    50
+   ],
+   "real_size_px": [
+    50,
+    50
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "Tavern header band: wood frame, slots for house art, slot chip, upgrade and cost",
+   "slice_border": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 22 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "6a87b7cc1c2355596743fd80e67a07acfba1f0c281827ec5a46f3cb4a8dc30ad",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (22 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_M_Card_FrameRing",
+   "role": "FR_M_Card_FrameRing",
+   "file": "pieces/FR_M_Card_FrameRing.png",
+   "size": [
+    66,
+    66
+   ],
+   "real_size_px": [
+    66,
+    66
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "mission card parchment border with corner studs (9-slice)",
+   "slice_border": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 30 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "da10ed8ee1e40a19fa1fa957e931919cabedaec0b9c8bfa75f3287b2f140daba",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (30 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_M_Card_ParchmentFill",
+   "role": "FR_M_Card_ParchmentFill",
+   "file": "pieces/FR_M_Card_ParchmentFill.png",
+   "size": [
+    393,
+    543
+   ],
+   "real_size_px": [
+    393,
+    543
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "parchment fill behind a mission card (no text, no art)",
+   "slice_border": "none (tile or stretch)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "3a407e6db7a520467a1b69f7875d0aaca7844ec8bd69f15731188391858a63bb"
+  },
+  {
+   "piece": "FR_M_Banner_Green_Shield",
+   "role": "FR_M_Banner_Green_Shield",
+   "file": "pieces/FR_M_Banner_Green_Shield.png",
+   "size": [
+    66,
+    90
+   ],
+   "real_size_px": [
+    66,
+    90
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "green banner ribbon at card top-left (shield icon baked)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "4ad09138b1d229283d94e469b6062cea187db5c4e13e9e81b10c9e9066146348"
+  },
+  {
+   "piece": "FR_M_Banner_Purple_Gem",
+   "role": "FR_M_Banner_Purple_Gem",
+   "file": "pieces/FR_M_Banner_Purple_Gem.png",
+   "size": [
+    66,
+    90
+   ],
+   "real_size_px": [
+    66,
+    90
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "purple banner ribbon (gem icon baked)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "3c3dbd25c57896724db9bb92be969195eae05f2564429ee73ea0189b52064967"
+  },
+  {
+   "piece": "FR_M_Banner_Blue_Wagon",
+   "role": "FR_M_Banner_Blue_Wagon",
+   "file": "pieces/FR_M_Banner_Blue_Wagon.png",
+   "size": [
+    66,
+    90
+   ],
+   "real_size_px": [
+    66,
+    90
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "blue banner ribbon (wagon icon baked)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "e61ecdf86e3d62e856a81770f965d085fa2d502ddf4135716cbe7afcea5512ae"
+  },
+  {
+   "piece": "FR_M_Button_Green_Empty",
+   "role": "FR_M_Button_Green_Empty",
+   "file": "pieces/FR_M_Button_Green_Empty.png",
+   "size": [
+    293,
+    58
+   ],
+   "real_size_px": [
+    293,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "ASSIGN button, green",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "40a49503f360fd038c2398b1da5e7dd68b816582890749b35cefad3146580977"
+  },
+  {
+   "piece": "FR_M_Button_Purple_Empty",
+   "role": "FR_M_Button_Purple_Empty",
+   "file": "pieces/FR_M_Button_Purple_Empty.png",
+   "size": [
+    301,
+    58
+   ],
+   "real_size_px": [
+    301,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "ASSIGN button, purple",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "6dfc1ee1ed4588b938e416e6bda87cd35f249e2572bb6e4380d21f95373c6c72"
+  },
+  {
+   "piece": "FR_M_Button_Blue_Empty",
+   "role": "FR_M_Button_Blue_Empty",
+   "file": "pieces/FR_M_Button_Blue_Empty.png",
+   "size": [
+    312,
+    58
+   ],
+   "real_size_px": [
+    312,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "ASSIGN button, blue",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "1ce1d8eb2e8ae85c3b4cf8b7ced778c5da0f404cf41769e80d2343d78d945cfb"
+  },
+  {
+   "piece": "FR_M_Button_Upgrade_Empty",
+   "role": "FR_M_Button_Upgrade_Empty",
+   "file": "pieces/FR_M_Button_Upgrade_Empty.png",
+   "size": [
+    218,
+    72
+   ],
+   "real_size_px": [
+    218,
+    72
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "UPGRADE button plate, blue",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "50c602856ea16b9cc28c64a88e06aa3edb8392e0c7d902d8810e59f93dd61eb4"
+  },
+  {
+   "piece": "FR_M_SlotsChip_Empty",
+   "role": "FR_M_SlotsChip_Empty",
+   "file": "pieces/FR_M_SlotsChip_Empty.png",
+   "size": [
+    149,
+    53
+   ],
+   "real_size_px": [
+    149,
+    53
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "mission-slots parchment chip",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "0cffa0cf72337f6f9febf7eb7acd18f0220fd995968b6e368ebc5e3ff72c00f8"
+  },
+  {
+   "piece": "FR_M_ResultsTable_FrameRing",
+   "role": "FR_M_ResultsTable_FrameRing",
+   "file": "pieces/FR_M_ResultsTable_FrameRing.png",
+   "size": [
+    62,
+    62
+   ],
+   "real_size_px": [
+    62,
+    62
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "Recent Results table frame (9-slice)",
+   "slice_border": [
+    28,
+    28,
+    28,
+    28
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 28 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "f1c257cb0fad4e0cc9ca420a99260483aa497871a938492673310128fdabbf73",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (28 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_M_ResultsTable_ParchmentFill",
+   "role": "FR_M_ResultsTable_ParchmentFill",
+   "file": "pieces/FR_M_ResultsTable_ParchmentFill.png",
+   "size": [
+    1265,
+    176
+   ],
+   "real_size_px": [
+    1265,
+    176
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "table body parchment, rows drawn by data",
+   "slice_border": "none (tile or stretch)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "90eac2ac03e6339a9779a2be6e8a3117862dc13c0fc770646acd745d07214f7d"
+  },
+  {
+   "piece": "FR_M_ResultsTable_Header_Empty",
+   "role": "FR_M_ResultsTable_Header_Empty",
+   "file": "pieces/FR_M_ResultsTable_Header_Empty.png",
+   "size": [
+    1270,
+    34
+   ],
+   "real_size_px": [
+    1270,
+    34
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "table header strip, column labels erased",
+   "slice_border": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "c90a948dd05390d295afe54bf4caf1d60c267a87cd1d602163d93030892091b7"
+  },
+  {
+   "piece": "FR_R_Tab_Active_Empty",
+   "role": "FR_R_Tab_Active_Empty",
+   "file": "pieces/FR_R_Tab_Active_Empty.png",
+   "size": [
+    346,
+    80
+   ],
+   "real_size_px": [
+    346,
+    80
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "category tab, selected (teal)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "6edb9ea5b22575e2424371d2b58929370cea26d217901038308d0e017f00bca7"
+  },
+  {
+   "piece": "FR_R_Tab_Idle_Empty",
+   "role": "FR_R_Tab_Idle_Empty",
+   "file": "pieces/FR_R_Tab_Idle_Empty.png",
+   "size": [
+    340,
+    80
+   ],
+   "real_size_px": [
+    340,
+    80
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "category tab, idle (dark)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "9ed86d7cb3be6ce55cf68f32817158fb81b990ad3c23ab329ed74edeb139dbc9"
+  },
+  {
+   "piece": "FR_R_MeasuresStrip_Empty",
+   "role": "FR_R_MeasuresStrip_Empty",
+   "file": "pieces/FR_R_MeasuresStrip_Empty.png",
+   "size": [
+    1720,
+    56
+   ],
+   "real_size_px": [
+    1720,
+    56
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "measures strip behind the metric chips",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "8ba0acfe76a5c3ab76284d0960cd85ae47b3299a33ac56319541fa7dfc3603ee"
+  },
+  {
+   "piece": "FR_R_Period_ParchmentFrame",
+   "role": "FR_R_Period_ParchmentFrame",
+   "file": "pieces/FR_R_Period_ParchmentFrame.png",
+   "size": [
+    54,
+    54
+   ],
+   "real_size_px": [
+    54,
+    54
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "scoring-period parchment plate frame",
+   "slice_border": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 24 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "a5813cd2bbb0fe51432d535e3382f713b1b358595cf89f8ef287a0ffbc0ee5f1",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (24 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_R_Period_ParchmentFill",
+   "role": "FR_R_Period_ParchmentFill",
+   "file": "pieces/FR_R_Period_ParchmentFill.png",
+   "size": [
+    408,
+    96
+   ],
+   "real_size_px": [
+    408,
+    96
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "scoring-period parchment fill",
+   "slice_border": "none (tile or stretch)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "cd2bca07587661cdf34c600e7b09f0adba98a003b14c9f42c43944eb826d062e"
+  },
+  {
+   "piece": "FR_R_Rewards_FrameRing",
+   "role": "FR_R_Rewards_FrameRing",
+   "file": "pieces/FR_R_Rewards_FrameRing.png",
+   "size": [
+    50,
+    50
+   ],
+   "real_size_px": [
+    50,
+    50
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "rewards teaser frame",
+   "slice_border": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 22 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "a47248dde3f06c6b850815f7087b0451fd90c222ceed9e36290846c02eb921b6",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (22 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_R_ViewRewards_Button_Empty",
+   "role": "FR_R_ViewRewards_Button_Empty",
+   "file": "pieces/FR_R_ViewRewards_Button_Empty.png",
+   "size": [
+    155,
+    32
+   ],
+   "real_size_px": [
+    155,
+    32
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "small gold button plate",
+   "slice_border": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "ac4805b4ac8b996ebaeaaae2c33f6517665a16bf9efabd978361b69167cab62e"
+  },
+  {
+   "piece": "FR_R_Podium_1_Stone",
+   "role": "FR_R_Podium_1_Stone",
+   "file": "pieces/FR_R_Podium_1_Stone.png",
+   "size": [
+    275,
+    170
+   ],
+   "real_size_px": [
+    275,
+    170
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "first-place podium base (eagle emblem baked)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "1f996ff89b76925f349ed45fb2160820b5211b2a8b2a4e55ef05ce0a54ad02fa"
+  },
+  {
+   "piece": "FR_R_Podium_2_Stone",
+   "role": "FR_R_Podium_2_Stone",
+   "file": "pieces/FR_R_Podium_2_Stone.png",
+   "size": [
+    220,
+    100
+   ],
+   "real_size_px": [
+    220,
+    100
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "second-place podium base",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "9ea82cfd7d5a39c46f0605be773d5e9159c16e361e0d1ae00038faca8f04aece"
+  },
+  {
+   "piece": "FR_R_Podium_3_Stone",
+   "role": "FR_R_Podium_3_Stone",
+   "file": "pieces/FR_R_Podium_3_Stone.png",
+   "size": [
+    265,
+    100
+   ],
+   "real_size_px": [
+    265,
+    100
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "third-place podium base",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "b1b565615e0309ddbc0008effbbf867b2ca28f57e944322ee5b41fd1b0d85928"
+  },
+  {
+   "piece": "FR_R_PodiumName_Plate_Empty",
+   "role": "FR_R_PodiumName_Plate_Empty",
+   "file": "pieces/FR_R_PodiumName_Plate_Empty.png",
+   "size": [
+    190,
+    41
+   ],
+   "real_size_px": [
+    190,
+    41
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "podium name plate",
+   "slice_border": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "1375d7387411cffc26a072c1fa2019fc7f3e530de69599d7a92a3ac20fdf0a79"
+  },
+  {
+   "piece": "FR_R_PodiumName_Plate_Small_Empty",
+   "role": "FR_R_PodiumName_Plate_Small_Empty",
+   "file": "pieces/FR_R_PodiumName_Plate_Small_Empty.png",
+   "size": [
+    125,
+    37
+   ],
+   "real_size_px": [
+    125,
+    37
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "podium name plate, small",
+   "slice_border": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "76bd1c44b1a11c43c33b1f47777603f1798ac6f120498bae8278208180f942d9"
+  },
+  {
+   "piece": "FR_R_CompassEmblem",
+   "role": "FR_R_CompassEmblem",
+   "file": "pieces/FR_R_CompassEmblem.png",
+   "size": [
+    170,
+    170
+   ],
+   "real_size_px": [
+    170,
+    170
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "gold compass emblem, header left",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "e385932ad49b2b6bda51b4bdacbbba448e4bec1a1523af728da711860fb0bf8b"
+  },
+  {
+   "piece": "FR_R_Table_FrameRing",
+   "role": "FR_R_Table_FrameRing",
+   "file": "pieces/FR_R_Table_FrameRing.png",
+   "size": [
+    62,
+    62
+   ],
+   "real_size_px": [
+    62,
+    62
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "rankings table parchment frame",
+   "slice_border": [
+    28,
+    28,
+    28,
+    28
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 28 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "ebb1803e9b38bf08be4b8933d5a414cb3dca11fe11ada9d55cd5bc6ce40e0d89",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (28 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_R_Table_ParchmentFill",
+   "role": "FR_R_Table_ParchmentFill",
+   "file": "pieces/FR_R_Table_ParchmentFill.png",
+   "size": [
+    925,
+    460
+   ],
+   "real_size_px": [
+    925,
+    460
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "table parchment fill",
+   "slice_border": "none (tile or stretch)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "360020e5a3a881593554d9b784d0d2188ad65d36f29afb5bfde67ca9faa93e04"
+  },
+  {
+   "piece": "FR_R_Row_Plate_Empty",
+   "role": "FR_R_Row_Plate_Empty",
+   "file": "pieces/FR_R_Row_Plate_Empty.png",
+   "size": [
+    952,
+    48
+   ],
+   "real_size_px": [
+    952,
+    48
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "table row plate with divider",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "a02ff9844490f80950eaa5ec95634bb90a7d3a18dea2dafa758bee324bd40a6a"
+  },
+  {
+   "piece": "FR_R_YouRow_Teal_Empty",
+   "role": "FR_R_YouRow_Teal_Empty",
+   "file": "pieces/FR_R_YouRow_Teal_Empty.png",
+   "size": [
+    965,
+    74
+   ],
+   "real_size_px": [
+    965,
+    74
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "own-row highlight plate (teal)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "33e074929497e8384bd7910ec14d1d89be1fb420646acb4e2cff5bb4e2303f68"
+  },
+  {
+   "piece": "FR_R_YouArrow",
+   "role": "FR_R_YouArrow",
+   "file": "pieces/FR_R_YouArrow.png",
+   "size": [
+    56,
+    56
+   ],
+   "real_size_px": [
+    56,
+    56
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "gold arrow marker beside the own row",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "0ab24f9a7514604e8b57af3fc9ec70e02e0da1c4365a1c01a7947a41f3c15de6"
+  },
+  {
+   "piece": "FR_W_TopNav_Bar_Empty",
+   "role": "FR_W_TopNav_Bar_Empty",
+   "file": "pieces/FR_W_TopNav_Bar_Empty.png",
+   "size": [
+    1920,
+    68
+   ],
+   "real_size_px": [
+    1920,
+    68
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "top navigation bar, tab labels/icons erased",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "f92ea0283510075a5aa22c7144e10924b2e125e0484d75964f47ec4a3efc8af2"
+  },
+  {
+   "piece": "FR_W_SidePanel_FrameRing",
+   "role": "FR_W_SidePanel_FrameRing",
+   "file": "pieces/FR_W_SidePanel_FrameRing.png",
+   "size": [
+    54,
+    54
+   ],
+   "real_size_px": [
+    54,
+    54
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "region side panel frame",
+   "slice_border": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 24 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "5a6f3eb0b698aa0bc907296d76b43a73d06a3424a79b3669e5a489ee8ff2ac31",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (24 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_W_SidePanel_Fill",
+   "role": "FR_W_SidePanel_Fill",
+   "file": "pieces/FR_W_SidePanel_Fill.png",
+   "size": [
+    385,
+    465
+   ],
+   "real_size_px": [
+    385,
+    465
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "side panel dark fill",
+   "slice_border": "none (tile or stretch)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "41bc8a535679992e67f5b4eb7b4f530ac86b9109886bbd3063e4c168fbe5b4c5"
+  },
+  {
+   "piece": "FR_W_Expand_Button_Empty",
+   "role": "FR_W_Expand_Button_Empty",
+   "file": "pieces/FR_W_Expand_Button_Empty.png",
+   "size": [
+    378,
+    72
+   ],
+   "real_size_px": [
+    378,
+    72
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "blue EXPAND button plate (icon + text erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "2742b92a480da4a834f258cc69fcb55f8b4c8c8e182b85b47609380ef4077a11"
+  },
+  {
+   "piece": "FR_W_RewardSlot_Empty",
+   "role": "FR_W_RewardSlot_Empty",
+   "file": "pieces/FR_W_RewardSlot_Empty.png",
+   "size": [
+    84,
+    96
+   ],
+   "real_size_px": [
+    84,
+    96
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "reward slot tile (icon and amount erased)",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "5e1dce5f30f20eb809d60223e1bb39b4f0273cf41d7baf107649e3a64df6801b"
+  },
+  {
+   "piece": "FR_W_Legend_FrameRing",
+   "role": "FR_W_Legend_FrameRing",
+   "file": "pieces/FR_W_Legend_FrameRing.png",
+   "size": [
+    42,
+    42
+   ],
+   "real_size_px": [
+    42,
+    42
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "territory legend panel frame",
+   "slice_border": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "9-slice: set Sprite border to 18 on all sides; stretch to frame_rect_px size",
+   "sha256_source": "da5284f7378090f7b353ca55984ebfa6e13a61177a6edaf096f236182a949401",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (18 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_W_ZoomControl_Empty",
+   "role": "FR_W_ZoomControl_Empty",
+   "file": "pieces/FR_W_ZoomControl_Empty.png",
+   "size": [
+    64,
+    152
+   ],
+   "real_size_px": [
+    64,
+    152
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "zoom control, percentage erased, +/- kept",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "820135265bc9f66bc32a2b5869f8d98a1a71b642275a2b51c2db5c699c890a12"
+  },
+  {
+   "piece": "FR_W_OwnedBadge_Empty",
+   "role": "FR_W_OwnedBadge_Empty",
+   "file": "pieces/FR_W_OwnedBadge_Empty.png",
+   "size": [
+    110,
+    40
+   ],
+   "real_size_px": [
+    110,
+    40
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "green Owned status badge",
+   "slice_border": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "6513682bc8d38912b57f30fccfbb39c01051107fa03d53e4873cd0c68861ac7f"
+  },
+  {
+   "piece": "RK_Banner_1_Red_Empty",
+   "role": "RK_Banner_1_Red_Empty",
+   "file": "pieces/RK_Banner_1_Red_Empty.png",
+   "size": [
+    236,
+    318
+   ],
+   "real_size_px": [
+    236,
+    318
+   ],
+   "source_screen": "",
+   "use": "podium banner, first place (red), empty",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "bc774dcffafd408d758f983cb08cbee59735919ad41f1aa1d4cb8f42d161e8ea"
+  },
+  {
+   "piece": "RK_Banner_2_Blue_Empty",
+   "role": "RK_Banner_2_Blue_Empty",
+   "file": "pieces/RK_Banner_2_Blue_Empty.png",
+   "size": [
+    194,
+    260
+   ],
+   "real_size_px": [
+    194,
+    260
+   ],
+   "source_screen": "",
+   "use": "podium banner, second place (blue), empty",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "0f5bd3bcb48b2603befb9da3f88cd3246c2b3100be0fd387b6adc2cb11e7a0c8"
+  },
+  {
+   "piece": "RK_Banner_3_Green_Empty",
+   "role": "RK_Banner_3_Green_Empty",
+   "file": "pieces/RK_Banner_3_Green_Empty.png",
+   "size": [
+    196,
+    240
+   ],
+   "real_size_px": [
+    196,
+    240
+   ],
+   "source_screen": "",
+   "use": "podium banner, third place (green), empty",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "0a9298ddde28928c6b3bfba183a8e97b2e1493d96576cc59f341a5bc23b4c895"
+  },
+  {
+   "piece": "RK_Medal_1_Gold_Empty",
+   "role": "RK_Medal_1_Gold_Empty",
+   "file": "pieces/RK_Medal_1_Gold_Empty.png",
+   "size": [
+    124,
+    108
+   ],
+   "real_size_px": [
+    124,
+    108
+   ],
+   "source_screen": "",
+   "use": "podium rank medal 1, gold, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "8a707b24aeb26477ea5fea498665779d736f9b8fd173d99c1b62827a90e1239a"
+  },
+  {
+   "piece": "RK_Medal_2_Silver_Empty",
+   "role": "RK_Medal_2_Silver_Empty",
+   "file": "pieces/RK_Medal_2_Silver_Empty.png",
+   "size": [
+    146,
+    98
+   ],
+   "real_size_px": [
+    146,
+    98
+   ],
+   "source_screen": "",
+   "use": "podium rank medal 2, silver, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "fbebde7614f66f5db4331cbef94ac7ae47809e1e5d0559aa8baf0152b98209ee"
+  },
+  {
+   "piece": "RK_Medal_3_Bronze_Empty",
+   "role": "RK_Medal_3_Bronze_Empty",
+   "file": "pieces/RK_Medal_3_Bronze_Empty.png",
+   "size": [
+    150,
+    88
+   ],
+   "real_size_px": [
+    150,
+    88
+   ],
+   "source_screen": "",
+   "use": "podium rank medal 3, bronze, numeral removed",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "45f08142bce1470fc2b26cac822cc507baa245a309ed7842f0e93dcdb382d7cf"
+  },
+  {
+   "piece": "RK_PortraitWreath_Gold",
+   "role": "RK_PortraitWreath_Gold",
+   "file": "pieces/RK_PortraitWreath_Gold.png",
+   "size": [
+    185,
+    185
+   ],
+   "real_size_px": [
+    185,
+    185
+   ],
+   "source_screen": "",
+   "use": "laurel wreath ring, first place (gold)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "989ba72e0d7a577392c020048e6c3946f3ab85dd323e2ff8403d5920330b1f67"
+  },
+  {
+   "piece": "RK_PortraitWreath_Silver",
+   "role": "RK_PortraitWreath_Silver",
+   "file": "pieces/RK_PortraitWreath_Silver.png",
+   "size": [
+    181,
+    181
+   ],
+   "real_size_px": [
+    181,
+    181
+   ],
+   "source_screen": "",
+   "use": "laurel wreath ring, second place (silver)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "2ca971252723948508a04fcd1aafa479f68efbbacd6ad4e114c2293fa3fb3a34"
+  },
+  {
+   "piece": "RK_PortraitWreath_Bronze",
+   "role": "RK_PortraitWreath_Bronze",
+   "file": "pieces/RK_PortraitWreath_Bronze.png",
+   "size": [
+    181,
+    181
+   ],
+   "real_size_px": [
+    181,
+    181
+   ],
+   "source_screen": "",
+   "use": "laurel wreath ring, third place (bronze)",
+   "slice_border": "none (not sliced)",
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "sha256_source": "832448f0ee4eb6f86f1438c06f6303b86455fdd68c95bf0ba81b689762481622"
+  },
+  {
+   "piece": "FR_M_Card_FrameRing_Selected",
+   "role": "FR_M_Card_FrameRing_Selected",
+   "file": "pieces/FR_M_Card_FrameRing_Selected.png",
+   "size": [
+    76,
+    76
+   ],
+   "real_size_px": [
+    76,
+    76
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "selected state of FR_M_Card_FrameRing",
+   "slice_border": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Card_FrameRing",
+   "derived_state": "derived from FR_M_Card_FrameRing",
+   "sha256_source": "2db9fa5d18c43bb1d67dc7d94857cfc6b10d227ea6737102a1bbc55e2c54039b",
+   "stretch_note": "9-slice frame: the interior content window is the border inset (30 px each side) of the STRETCHED sprite; the fractional content_window only describes the unstretched file"
+  },
+  {
+   "piece": "FR_M_Button_Green_Empty_Disabled",
+   "role": "FR_M_Button_Green_Empty_Disabled",
+   "file": "pieces/FR_M_Button_Green_Empty_Disabled.png",
+   "size": [
+    293,
+    58
+   ],
+   "real_size_px": [
+    293,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "disabled state of FR_M_Button_Green_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Green_Empty",
+   "derived_state": "derived from FR_M_Button_Green_Empty",
+   "sha256_source": "3bdc52beaeaa2a5442a6aef4be8b72a665970254000c95382a39b65fce3b17fa"
+  },
+  {
+   "piece": "FR_M_Button_Green_Empty_Pressed",
+   "role": "FR_M_Button_Green_Empty_Pressed",
+   "file": "pieces/FR_M_Button_Green_Empty_Pressed.png",
+   "size": [
+    293,
+    58
+   ],
+   "real_size_px": [
+    293,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "pressed state of FR_M_Button_Green_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Green_Empty",
+   "derived_state": "derived from FR_M_Button_Green_Empty",
+   "sha256_source": "27f40fd52ac575f80f422f3fa80f63420325834313e7c4209914b61a971727c4"
+  },
+  {
+   "piece": "FR_M_Button_Green_Empty_Locked",
+   "role": "FR_M_Button_Green_Empty_Locked",
+   "file": "pieces/FR_M_Button_Green_Empty_Locked.png",
+   "size": [
+    293,
+    58
+   ],
+   "real_size_px": [
+    293,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "locked state of FR_M_Button_Green_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Green_Empty",
+   "derived_state": "derived from FR_M_Button_Green_Empty",
+   "sha256_source": "1c201f3593c1f538defde00fbfaec53d5facc3d5294310e121fe950498c77f31"
+  },
+  {
+   "piece": "FR_M_Button_Purple_Empty_Disabled",
+   "role": "FR_M_Button_Purple_Empty_Disabled",
+   "file": "pieces/FR_M_Button_Purple_Empty_Disabled.png",
+   "size": [
+    301,
+    58
+   ],
+   "real_size_px": [
+    301,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "disabled state of FR_M_Button_Purple_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Purple_Empty",
+   "derived_state": "derived from FR_M_Button_Purple_Empty",
+   "sha256_source": "23501dca78edca837f1522611d199ba1f57653791ef6b9fde808d426b4c7c7de"
+  },
+  {
+   "piece": "FR_M_Button_Purple_Empty_Pressed",
+   "role": "FR_M_Button_Purple_Empty_Pressed",
+   "file": "pieces/FR_M_Button_Purple_Empty_Pressed.png",
+   "size": [
+    301,
+    58
+   ],
+   "real_size_px": [
+    301,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "pressed state of FR_M_Button_Purple_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Purple_Empty",
+   "derived_state": "derived from FR_M_Button_Purple_Empty",
+   "sha256_source": "6b2a0231ed8b4c2052f8b6ac2dc43e9ede31be2bf4c2a1557200a1427daa4591"
+  },
+  {
+   "piece": "FR_M_Button_Purple_Empty_Locked",
+   "role": "FR_M_Button_Purple_Empty_Locked",
+   "file": "pieces/FR_M_Button_Purple_Empty_Locked.png",
+   "size": [
+    301,
+    58
+   ],
+   "real_size_px": [
+    301,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "locked state of FR_M_Button_Purple_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Purple_Empty",
+   "derived_state": "derived from FR_M_Button_Purple_Empty",
+   "sha256_source": "00a900603033e68a32bd88a5af8247d16cea52109497d2370569161f42d678d3"
+  },
+  {
+   "piece": "FR_M_Button_Blue_Empty_Disabled",
+   "role": "FR_M_Button_Blue_Empty_Disabled",
+   "file": "pieces/FR_M_Button_Blue_Empty_Disabled.png",
+   "size": [
+    312,
+    58
+   ],
+   "real_size_px": [
+    312,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "disabled state of FR_M_Button_Blue_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Blue_Empty",
+   "derived_state": "derived from FR_M_Button_Blue_Empty",
+   "sha256_source": "3e15b3d5d234152ce45cbc402b7fb64806a225dc8e459c252ac3fd7cbf30bfc2"
+  },
+  {
+   "piece": "FR_M_Button_Blue_Empty_Pressed",
+   "role": "FR_M_Button_Blue_Empty_Pressed",
+   "file": "pieces/FR_M_Button_Blue_Empty_Pressed.png",
+   "size": [
+    312,
+    58
+   ],
+   "real_size_px": [
+    312,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "pressed state of FR_M_Button_Blue_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Blue_Empty",
+   "derived_state": "derived from FR_M_Button_Blue_Empty",
+   "sha256_source": "cb2a2485d6b0d00de08aa032d8e5bb3ab90b17b4fa860d796881763a5fd8f7b9"
+  },
+  {
+   "piece": "FR_M_Button_Blue_Empty_Locked",
+   "role": "FR_M_Button_Blue_Empty_Locked",
+   "file": "pieces/FR_M_Button_Blue_Empty_Locked.png",
+   "size": [
+    312,
+    58
+   ],
+   "real_size_px": [
+    312,
+    58
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "locked state of FR_M_Button_Blue_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Blue_Empty",
+   "derived_state": "derived from FR_M_Button_Blue_Empty",
+   "sha256_source": "bc12c2adf27c9bb5b735e38e46d5f08c969986dbf9180b5b881191711fe88c10"
+  },
+  {
+   "piece": "FR_M_Button_Upgrade_Empty_Disabled",
+   "role": "FR_M_Button_Upgrade_Empty_Disabled",
+   "file": "pieces/FR_M_Button_Upgrade_Empty_Disabled.png",
+   "size": [
+    218,
+    72
+   ],
+   "real_size_px": [
+    218,
+    72
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "disabled state of FR_M_Button_Upgrade_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Upgrade_Empty",
+   "derived_state": "derived from FR_M_Button_Upgrade_Empty",
+   "sha256_source": "d2f6c9b1e1e5fed54de74b6baf4912b5649caee2fd68e51eab776a7e63a2e202"
+  },
+  {
+   "piece": "FR_M_Button_Upgrade_Empty_Pressed",
+   "role": "FR_M_Button_Upgrade_Empty_Pressed",
+   "file": "pieces/FR_M_Button_Upgrade_Empty_Pressed.png",
+   "size": [
+    218,
+    72
+   ],
+   "real_size_px": [
+    218,
+    72
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "pressed state of FR_M_Button_Upgrade_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Upgrade_Empty",
+   "derived_state": "derived from FR_M_Button_Upgrade_Empty",
+   "sha256_source": "85f623731d73d93e015c357ac306da7bd34dd331f3621d34fa2bc94e81db8a12"
+  },
+  {
+   "piece": "FR_M_Button_Upgrade_Empty_Locked",
+   "role": "FR_M_Button_Upgrade_Empty_Locked",
+   "file": "pieces/FR_M_Button_Upgrade_Empty_Locked.png",
+   "size": [
+    218,
+    72
+   ],
+   "real_size_px": [
+    218,
+    72
+   ],
+   "source_screen": "UX74_Missions_1920x1080.png",
+   "use": "locked state of FR_M_Button_Upgrade_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_M_Button_Upgrade_Empty",
+   "derived_state": "derived from FR_M_Button_Upgrade_Empty",
+   "sha256_source": "1d5e530d2a045b10f0e39fd0fc833352ee3004678c236676ac551fcac93fa0a1"
+  },
+  {
+   "piece": "FR_R_ViewRewards_Button_Empty_Disabled",
+   "role": "FR_R_ViewRewards_Button_Empty_Disabled",
+   "file": "pieces/FR_R_ViewRewards_Button_Empty_Disabled.png",
+   "size": [
+    155,
+    32
+   ],
+   "real_size_px": [
+    155,
+    32
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "disabled state of FR_R_ViewRewards_Button_Empty",
+   "slice_border": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_R_ViewRewards_Button_Empty",
+   "derived_state": "derived from FR_R_ViewRewards_Button_Empty",
+   "sha256_source": "2b0e3bf42bd13e4a260bb2a29dec37abfa58ab93866f0d59d541425988df027f"
+  },
+  {
+   "piece": "FR_R_ViewRewards_Button_Empty_Pressed",
+   "role": "FR_R_ViewRewards_Button_Empty_Pressed",
+   "file": "pieces/FR_R_ViewRewards_Button_Empty_Pressed.png",
+   "size": [
+    155,
+    32
+   ],
+   "real_size_px": [
+    155,
+    32
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "pressed state of FR_R_ViewRewards_Button_Empty",
+   "slice_border": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_R_ViewRewards_Button_Empty",
+   "derived_state": "derived from FR_R_ViewRewards_Button_Empty",
+   "sha256_source": "6cdd04b40af763ce3741bf72a3cc59b438eb1da6d92d4fd7574b9f4f46a26190"
+  },
+  {
+   "piece": "FR_R_ViewRewards_Button_Empty_Locked",
+   "role": "FR_R_ViewRewards_Button_Empty_Locked",
+   "file": "pieces/FR_R_ViewRewards_Button_Empty_Locked.png",
+   "size": [
+    155,
+    32
+   ],
+   "real_size_px": [
+    155,
+    32
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "locked state of FR_R_ViewRewards_Button_Empty",
+   "slice_border": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_R_ViewRewards_Button_Empty",
+   "derived_state": "derived from FR_R_ViewRewards_Button_Empty",
+   "sha256_source": "6ac876380d0a954a78da2f8d7cf1c1b54cbcfa0caf8680051781ce713e4c2a54"
+  },
+  {
+   "piece": "FR_R_Row_Plate_Empty_Selected",
+   "role": "FR_R_Row_Plate_Empty_Selected",
+   "file": "pieces/FR_R_Row_Plate_Empty_Selected.png",
+   "size": [
+    962,
+    58
+   ],
+   "real_size_px": [
+    962,
+    58
+   ],
+   "source_screen": "UX74_Rankings_1920x1080.png",
+   "use": "selected state of FR_R_Row_Plate_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_R_Row_Plate_Empty",
+   "derived_state": "derived from FR_R_Row_Plate_Empty",
+   "sha256_source": "41649c1750127812977a36ab5d63215bdae028f9ac455cc79de63498d3a32ed4"
+  },
+  {
+   "piece": "FR_W_Expand_Button_Empty_Disabled",
+   "role": "FR_W_Expand_Button_Empty_Disabled",
+   "file": "pieces/FR_W_Expand_Button_Empty_Disabled.png",
+   "size": [
+    378,
+    72
+   ],
+   "real_size_px": [
+    378,
+    72
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "disabled state of FR_W_Expand_Button_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_W_Expand_Button_Empty",
+   "derived_state": "derived from FR_W_Expand_Button_Empty",
+   "sha256_source": "d689da02debd9c92144d92497c387508bf73ef9253bc211c16bc84754930f48a"
+  },
+  {
+   "piece": "FR_W_Expand_Button_Empty_Pressed",
+   "role": "FR_W_Expand_Button_Empty_Pressed",
+   "file": "pieces/FR_W_Expand_Button_Empty_Pressed.png",
+   "size": [
+    378,
+    72
+   ],
+   "real_size_px": [
+    378,
+    72
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "pressed state of FR_W_Expand_Button_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_W_Expand_Button_Empty",
+   "derived_state": "derived from FR_W_Expand_Button_Empty",
+   "sha256_source": "4715b9753df02158c7b77f68a9766600513810feabdd67144d0f4ef3475e9dcc"
+  },
+  {
+   "piece": "FR_W_Expand_Button_Empty_Locked",
+   "role": "FR_W_Expand_Button_Empty_Locked",
+   "file": "pieces/FR_W_Expand_Button_Empty_Locked.png",
+   "size": [
+    378,
+    72
+   ],
+   "real_size_px": [
+    378,
+    72
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "locked state of FR_W_Expand_Button_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_W_Expand_Button_Empty",
+   "derived_state": "derived from FR_W_Expand_Button_Empty",
+   "sha256_source": "79b270afbeead4cf8a4fa1dbd0c263efc1b838590b955636e75800861de82b97"
+  },
+  {
+   "piece": "FR_W_RewardSlot_Empty_EmptySlot",
+   "role": "FR_W_RewardSlot_Empty_EmptySlot",
+   "file": "pieces/FR_W_RewardSlot_Empty_EmptySlot.png",
+   "size": [
+    84,
+    96
+   ],
+   "real_size_px": [
+    84,
+    96
+   ],
+   "source_screen": "UX74_WorldMap_1920x1080.png",
+   "use": "empty-slot state of FR_W_RewardSlot_Empty",
+   "slice_border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "slice_border_order": "L,T,R,B (Unity spriteBorder written as x=L,y=B,z=R,w=T)",
+   "unmodified_copy": true,
+   "note": "derived from FR_W_RewardSlot_Empty",
+   "derived_state": "derived from FR_W_RewardSlot_Empty",
+   "sha256_source": "5e1dce5f30f20eb809d60223e1bb39b4f0273cf41d7baf107649e3a64df6801b"
+  },
+  {
+   "piece": "Rankings_Backdrop_Valley_1920x1080",
+   "role": "Rankings_Backdrop_Valley_1920x1080",
+   "file": "pieces/Rankings_Backdrop_Valley_1920x1080.png",
+   "source_rect_px": [
+    599,
+    722,
+    1150,
+    1047
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "upscaled x3.51 from a 547x307 crop (cropped to 16:9 by trimming 14 px off the top sky; the source is only ~550 px wide so it is soft)"
+  },
+  {
+   "piece": "Podium_Portrait_1",
+   "role": "Podium_Portrait_1",
+   "file": "pieces/Podium_Portrait_1.png",
+   "source_rect_px": [
+    1160,
+    720,
+    1407,
+    1056
+   ],
+   "size": [
+    264,
+    360
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "silhouette cut (magenta keyed, despilled, resampled to 360 px tall)"
+  },
+  {
+   "piece": "Podium_Portrait_2",
+   "role": "Podium_Portrait_2",
+   "file": "pieces/Podium_Portrait_2.png",
+   "source_rect_px": [
+    1413,
+    725,
+    1659,
+    1056
+   ],
+   "size": [
+    267,
+    360
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "silhouette cut (magenta keyed, despilled, resampled to 360 px tall)"
+  },
+  {
+   "piece": "Podium_Portrait_3",
+   "role": "Podium_Portrait_3",
+   "file": "pieces/Podium_Portrait_3.png",
+   "source_rect_px": [
+    1666,
+    719,
+    1912,
+    1056
+   ],
+   "size": [
+    262,
+    360
+   ],
+   "source": "UX220_ProvenGaps_ActivitiesTiles_RankingsArt_Magenta_1920x1080.png",
+   "note": "silhouette cut (magenta keyed, despilled, resampled to 360 px tall)"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "fps": 6,
+  "frames": 24,
+  "cols": 3,
+  "rows": 8,
+  "cellW": 386,
+  "cellH": 256,
+  "pivot": "bottom-centre",
+  "loop": true,
+  "blend": "normal",
+  "sheetW": 1158,
+  "sheetH": 2048,
+  "source": "fx_sparks_embers_12fps",
+  "source_frames": 48,
+  "frame_step": 2,
+  "scale": 0.53333,
+  "trim_note": "cells are the FULL source frame (724x480) scaled to 256 px tall (premultiplied-alpha Lanczos), not cropped, so the placement of the emitter inside the frame is the source's; the sheet is not trimmed",
+  "placement": "Put over the forge/quarry work yard as a wide ember layer: anchor bottom-centre at the fire, drawn above the yard floor and below occluders.",
+  "decimation_note": "REDUCED to every 2nd frame at 6 fps because 48 frames of 386 px cells cannot fit 2048x2048 (the 2.5 MB rule was not the trigger)"
+}

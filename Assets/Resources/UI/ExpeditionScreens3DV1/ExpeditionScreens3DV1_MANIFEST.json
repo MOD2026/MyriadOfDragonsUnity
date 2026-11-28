@@ -1,0 +1,933 @@
+{
+ "kit": "ExpeditionScreens3DV1",
+ "pieces": [
+  {
+   "piece": "Arch_Frame_Active",
+   "role": "Arch_Frame_Active",
+   "file": "pieces/Arch_Frame_Active.png",
+   "source_rect_px": [
+    31,
+    19,
+    291,
+    525
+   ],
+   "size": [
+    260,
+    506
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Arch_Frame_Normal",
+   "role": "Arch_Frame_Normal",
+   "file": "pieces/Arch_Frame_Normal.png",
+   "source_rect_px": [
+    286,
+    19,
+    543,
+    524
+   ],
+   "size": [
+    257,
+    505
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Arch_Frame_Locked",
+   "role": "Arch_Frame_Locked",
+   "file": "pieces/Arch_Frame_Locked.png",
+   "source_rect_px": [
+    539,
+    19,
+    799,
+    524
+   ],
+   "size": [
+    260,
+    505
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Round_Frame_Available",
+   "role": "Round_Frame_Available",
+   "file": "pieces/Round_Frame_Available.png",
+   "source_rect_px": [
+    843,
+    49,
+    1124,
+    406
+   ],
+   "size": [
+    281,
+    357
+   ],
+   "source": "UX171_C_ExpeditionScreens",
+   "note": "Voronoi split between spike tips"
+  },
+  {
+   "piece": "Round_Frame_Normal",
+   "role": "Round_Frame_Normal",
+   "file": "pieces/Round_Frame_Normal.png",
+   "source_rect_px": [
+    1112,
+    49,
+    1389,
+    405
+   ],
+   "size": [
+    277,
+    356
+   ],
+   "source": "UX171_C_ExpeditionScreens",
+   "note": "Voronoi split between spike tips"
+  },
+  {
+   "piece": "Round_Frame_Locked",
+   "role": "Round_Frame_Locked",
+   "file": "pieces/Round_Frame_Locked.png",
+   "source_rect_px": [
+    1377,
+    49,
+    1657,
+    405
+   ],
+   "size": [
+    280,
+    356
+   ],
+   "source": "UX171_C_ExpeditionScreens",
+   "note": "Voronoi split between spike tips"
+  },
+  {
+   "piece": "Row_Progress_Wide",
+   "role": "Row_Progress_Wide",
+   "file": "pieces/Row_Progress_Wide.png",
+   "source_rect_px": [
+    870,
+    403,
+    1590,
+    529
+   ],
+   "size": [
+    720,
+    126
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Strip_Rows3_Progress_Short",
+   "role": "Strip_Rows3_Progress_Short",
+   "file": "pieces/Strip_Rows3_Progress_Short.png",
+   "source_rect_px": [
+    812,
+    515,
+    1652,
+    619
+   ],
+   "size": [
+    840,
+    104
+   ],
+   "source": "UX171_C_ExpeditionScreens",
+   "slots": [
+    [
+     0.0964,
+     0.2404,
+     0.3143,
+     0.75
+    ],
+    [
+     0.4262,
+     0.2404,
+     0.644,
+     0.75
+    ],
+    [
+     0.7595,
+     0.2404,
+     0.9738,
+     0.75
+    ]
+   ],
+   "note": "FUSED: rows/slots baked in, not split; slot rects as fractions"
+  },
+  {
+   "piece": "Plate_Name_Arch_Active",
+   "role": "Plate_Name_Arch_Active",
+   "file": "pieces/Plate_Name_Arch_Active.png",
+   "source_rect_px": [
+    32,
+    520,
+    285,
+    593
+   ],
+   "size": [
+    253,
+    73
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Plate_Name_Arch_Normal",
+   "role": "Plate_Name_Arch_Normal",
+   "file": "pieces/Plate_Name_Arch_Normal.png",
+   "source_rect_px": [
+    289,
+    522,
+    538,
+    590
+   ],
+   "size": [
+    249,
+    68
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Plate_Name_Arch_Locked",
+   "role": "Plate_Name_Arch_Locked",
+   "file": "pieces/Plate_Name_Arch_Locked.png",
+   "source_rect_px": [
+    543,
+    522,
+    793,
+    590
+   ],
+   "size": [
+    250,
+    68
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Frame_Slots5",
+   "role": "Frame_Slots5",
+   "file": "pieces/Frame_Slots5.png",
+   "source_rect_px": [
+    25,
+    600,
+    798,
+    906
+   ],
+   "size": [
+    773,
+    306
+   ],
+   "source": "UX171_C_ExpeditionScreens",
+   "slots": [
+    [
+     0.0893,
+     0.3007,
+     0.2238,
+     0.7549
+    ],
+    [
+     0.26,
+     0.3039,
+     0.401,
+     0.7549
+    ],
+    [
+     0.4321,
+     0.3399,
+     0.5679,
+     0.7549
+    ],
+    [
+     0.6041,
+     0.3399,
+     0.74,
+     0.7549
+    ],
+    [
+     0.7762,
+     0.3039,
+     0.912,
+     0.7549
+    ]
+   ],
+   "note": "FUSED: rows/slots baked in, not split; slot rects as fractions"
+  },
+  {
+   "piece": "Panel_Objective",
+   "role": "Panel_Objective",
+   "file": "pieces/Panel_Objective.png",
+   "source_rect_px": [
+    1218,
+    614,
+    1661,
+    906
+   ],
+   "size": [
+    443,
+    292
+   ],
+   "source": "UX171_C_ExpeditionScreens"
+  },
+  {
+   "piece": "Stack_Rows3_Progress_Arrow",
+   "role": "Stack_Rows3_Progress_Arrow",
+   "file": "pieces/Stack_Rows3_Progress_Arrow.png",
+   "source_rect_px": [
+    808,
+    631,
+    1210,
+    902
+   ],
+   "size": [
+    402,
+    271
+   ],
+   "source": "UX171_C_ExpeditionScreens",
+   "slots": [
+    [
+     0.209,
+     0.107,
+     0.908,
+     0.262
+    ],
+    [
+     0.2114,
+     0.417,
+     0.908,
+     0.572
+    ],
+    [
+     0.2114,
+     0.7306,
+     0.908,
+     0.8856
+    ]
+   ],
+   "note": "FUSED: rows/slots baked in, not split; slot rects as fractions"
+  },
+  {
+   "piece": "Tile_Memory_Face",
+   "role": "Tile_Memory_Face",
+   "file": "pieces/Tile_Memory_Face.png",
+   "source_rect_px": [
+    9,
+    8,
+    299,
+    325
+   ],
+   "size": [
+    290,
+    317
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Tile_Memory_Back",
+   "role": "Tile_Memory_Back",
+   "file": "pieces/Tile_Memory_Back.png",
+   "source_rect_px": [
+    292,
+    8,
+    542,
+    324
+   ],
+   "size": [
+    250,
+    316
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Tile_Memory_Glow",
+   "role": "Tile_Memory_Glow",
+   "file": "pieces/Tile_Memory_Glow.png",
+   "source_rect_px": [
+    546,
+    8,
+    843,
+    325
+   ],
+   "size": [
+    297,
+    317
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "glow ring is part of the art"
+  },
+  {
+   "piece": "Scene_Trial_Battle",
+   "role": "Scene_Trial_Battle",
+   "file": "pieces/Scene_Trial_Battle.png",
+   "source_rect_px": [
+    966,
+    674,
+    1201,
+    930
+   ],
+   "size": [
+    235,
+    256
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png"
+  },
+  {
+   "piece": "Scene_Trial_Forest",
+   "role": "Scene_Trial_Forest",
+   "file": "pieces/Scene_Trial_Forest.png",
+   "source_rect_px": [
+    1197,
+    683,
+    1427,
+    930
+   ],
+   "size": [
+    230,
+    247
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "split from Scene_Trial_Castle at x=1424 and from the green bar at y=689"
+  },
+  {
+   "piece": "Scene_Trial_Castle",
+   "role": "Scene_Trial_Castle",
+   "file": "pieces/Scene_Trial_Castle.png",
+   "source_rect_px": [
+    1424,
+    683,
+    1661,
+    930
+   ],
+   "size": [
+    237,
+    247
+   ],
+   "source": "UX199_Wave3_Frontier_M11-M13_M21_Magenta_3D.png",
+   "note": "split from Scene_Trial_Forest at x=1424"
+  },
+  {
+   "piece": "Card_Expedition_Frame",
+   "role": "Card_Expedition_Frame",
+   "file": "pieces/Card_Expedition_Frame.png",
+   "source_rect_px": [
+    116,
+    11,
+    829,
+    1037
+   ],
+   "size": [
+    713,
+    1026
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png",
+   "note": "art_window is the magenta hole (transparent, left empty); the crest banner overlaps the top rim; frame is NOT 9-slice (asymmetric corners)"
+  },
+  {
+   "piece": "Plaque_Title_Wide",
+   "role": "Plaque_Title_Wide",
+   "file": "pieces/Plaque_Title_Wide.png",
+   "source_rect_px": [
+    849,
+    11,
+    1890,
+    269
+   ],
+   "size": [
+    1041,
+    258
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Crest_Banner_Blue",
+   "role": "Crest_Banner_Blue",
+   "file": "pieces/Crest_Banner_Blue.png",
+   "source_rect_px": [
+    1022,
+    274,
+    1346,
+    562
+   ],
+   "size": [
+    324,
+    288
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Crest_Banner_Red",
+   "role": "Crest_Banner_Red",
+   "file": "pieces/Crest_Banner_Red.png",
+   "source_rect_px": [
+    1390,
+    274,
+    1713,
+    563
+   ],
+   "size": [
+    323,
+    289
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Send_Blue",
+   "role": "Button_Send_Blue",
+   "file": "pieces/Button_Send_Blue.png",
+   "source_rect_px": [
+    980,
+    586,
+    1763,
+    724
+   ],
+   "size": [
+    783,
+    138
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Timer_Dark",
+   "role": "Button_Timer_Dark",
+   "file": "pieces/Button_Timer_Dark.png",
+   "source_rect_px": [
+    978,
+    733,
+    1762,
+    871
+   ],
+   "size": [
+    784,
+    138
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Claim_Gold",
+   "role": "Button_Claim_Gold",
+   "file": "pieces/Button_Claim_Gold.png",
+   "source_rect_px": [
+    976,
+    878,
+    1762,
+    1018
+   ],
+   "size": [
+    786,
+    140
+   ],
+   "source": "UX210_EmpireExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Plaque_Title_Cargo",
+   "role": "Plaque_Title_Cargo",
+   "file": "pieces/Plaque_Title_Cargo.png",
+   "source_rect_px": [
+    286,
+    20,
+    1104,
+    178
+   ],
+   "size": [
+    818,
+    158
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Row_Convoy_Normal",
+   "role": "Row_Convoy_Normal",
+   "file": "pieces/Row_Convoy_Normal.png",
+   "source_rect_px": [
+    31,
+    225,
+    1287,
+    480
+   ],
+   "size": [
+    1256,
+    255
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png",
+   "note": "amount_window is ESTIMATED (strip along the bottom of the reward well): the board draws no separate amount pill on the row"
+  },
+  {
+   "piece": "Row_Convoy_Selected",
+   "role": "Row_Convoy_Selected",
+   "file": "pieces/Row_Convoy_Selected.png",
+   "source_rect_px": [
+    31,
+    480,
+    1286,
+    739
+   ],
+   "size": [
+    1255,
+    259
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png",
+   "note": "same layout as Normal plus a blue glow rim; amount_window ESTIMATED"
+  },
+  {
+   "piece": "Panel_Convoy_Detail",
+   "role": "Panel_Convoy_Detail",
+   "file": "pieces/Panel_Convoy_Detail.png",
+   "source_rect_px": [
+    1306,
+    108,
+    1888,
+    1025
+   ],
+   "size": [
+    582,
+    917
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png",
+   "note": "text_window = the large dark box under the narrow title strip (title_strip is an extra field)"
+  },
+  {
+   "piece": "Button_Cargo_Blue_Small",
+   "role": "Button_Cargo_Blue_Small",
+   "file": "pieces/Button_Cargo_Blue_Small.png",
+   "source_rect_px": [
+    48,
+    776,
+    284,
+    877
+   ],
+   "size": [
+    236,
+    101
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Cargo_Grey_Small",
+   "role": "Button_Cargo_Grey_Small",
+   "file": "pieces/Button_Cargo_Grey_Small.png",
+   "source_rect_px": [
+    309,
+    776,
+    545,
+    878
+   ],
+   "size": [
+    236,
+    102
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Cargo_Blue_Normal",
+   "role": "Button_Cargo_Blue_Normal",
+   "file": "pieces/Button_Cargo_Blue_Normal.png",
+   "source_rect_px": [
+    649,
+    775,
+    917,
+    878
+   ],
+   "size": [
+    268,
+    103
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Cargo_Grey_Normal",
+   "role": "Button_Cargo_Grey_Normal",
+   "file": "pieces/Button_Cargo_Grey_Normal.png",
+   "source_rect_px": [
+    976,
+    775,
+    1242,
+    878
+   ],
+   "size": [
+    266,
+    103
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Cargo_Blue_Wide",
+   "role": "Button_Cargo_Blue_Wide",
+   "file": "pieces/Button_Cargo_Blue_Wide.png",
+   "source_rect_px": [
+    35,
+    902,
+    624,
+    1022
+   ],
+   "size": [
+    589,
+    120
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Button_Cargo_Grey_Wide",
+   "role": "Button_Cargo_Grey_Wide",
+   "file": "pieces/Button_Cargo_Grey_Wide.png",
+   "source_rect_px": [
+    666,
+    902,
+    1257,
+    1022
+   ],
+   "size": [
+    591,
+    120
+   ],
+   "source": "UX210_CargoMission_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Panel_Route_Details",
+   "role": "Panel_Route_Details",
+   "file": "pieces/Panel_Route_Details.png",
+   "source_rect_px": [
+    41,
+    66,
+    732,
+    926
+   ],
+   "size": [
+    691,
+    860
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Panel_Route_Result",
+   "role": "Panel_Route_Result",
+   "file": "pieces/Panel_Route_Result.png",
+   "source_rect_px": [
+    742,
+    143,
+    1308,
+    867
+   ],
+   "size": [
+    566,
+    724
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png"
+  },
+  {
+   "piece": "Row_Route_Available",
+   "role": "Row_Route_Available",
+   "file": "pieces/Row_Route_Available.png",
+   "source_rect_px": [
+    1335,
+    90,
+    1887,
+    264
+   ],
+   "size": [
+    552,
+    174
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png",
+   "note": "status_window = the round medallion (true square inscribed); nodes_window = the diamond chain"
+  },
+  {
+   "piece": "Row_Route_Locked",
+   "role": "Row_Route_Locked",
+   "file": "pieces/Row_Route_Locked.png",
+   "source_rect_px": [
+    1335,
+    272,
+    1887,
+    446
+   ],
+   "size": [
+    552,
+    174
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png",
+   "note": "status medallion carries a padlock"
+  },
+  {
+   "piece": "Row_Route_Empty",
+   "role": "Row_Route_Empty",
+   "file": "pieces/Row_Route_Empty.png",
+   "source_rect_px": [
+    1335,
+    454,
+    1886,
+    630
+   ],
+   "size": [
+    551,
+    176
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png",
+   "note": "status medallion empty"
+  },
+  {
+   "piece": "Row_Route_Loading",
+   "role": "Row_Route_Loading",
+   "file": "pieces/Row_Route_Loading.png",
+   "source_rect_px": [
+    1335,
+    638,
+    1887,
+    813
+   ],
+   "size": [
+    552,
+    175
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png",
+   "note": "status medallion has a cyan loading ring"
+  },
+  {
+   "piece": "Row_Route_Error",
+   "role": "Row_Route_Error",
+   "file": "pieces/Row_Route_Error.png",
+   "source_rect_px": [
+    1335,
+    821,
+    1886,
+    996
+   ],
+   "size": [
+    551,
+    175
+   ],
+   "source": "UX210_MemoryExpedition_PieceBoard_Magenta_1920x1080.png",
+   "note": "status medallion has a red warning triangle"
+  },
+  {
+   "piece": "Icon_Cargo_Crate",
+   "role": "Icon_Cargo_Crate",
+   "file": "pieces/Icon_Cargo_Crate.png",
+   "source_rect_px": [
+    188,
+    428,
+    417,
+    638
+   ],
+   "size": [
+    128,
+    117
+   ],
+   "source": "UX229_CargoMissingArt_Magenta_1920x1080.png",
+   "note": "icon, clean alpha, resized to 128 px max"
+  },
+  {
+   "piece": "Icon_Reward_Chest",
+   "role": "Icon_Reward_Chest",
+   "file": "pieces/Icon_Reward_Chest.png",
+   "source_rect_px": [
+    566,
+    429,
+    839,
+    636
+   ],
+   "size": [
+    128,
+    97
+   ],
+   "source": "UX229_CargoMissingArt_Magenta_1920x1080.png",
+   "note": "icon, clean alpha, resized to 128 px max"
+  },
+  {
+   "piece": "Icon_Reward_Coins",
+   "role": "Icon_Reward_Coins",
+   "file": "pieces/Icon_Reward_Coins.png",
+   "source_rect_px": [
+    984,
+    429,
+    1329,
+    638
+   ],
+   "size": [
+    128,
+    77
+   ],
+   "source": "UX229_CargoMissingArt_Magenta_1920x1080.png",
+   "note": "icon, clean alpha, resized to 128 px max"
+  },
+  {
+   "piece": "Icon_Reward_GemPouch",
+   "role": "Icon_Reward_GemPouch",
+   "file": "pieces/Icon_Reward_GemPouch.png",
+   "source_rect_px": [
+    1441,
+    415,
+    1724,
+    642
+   ],
+   "size": [
+    128,
+    102
+   ],
+   "source": "UX229_CargoMissingArt_Magenta_1920x1080.png",
+   "note": "icon, clean alpha, resized to 128 px max; includes the two loose gems (small component 26)"
+  },
+  {
+   "piece": "Picture_Cargo_Crates",
+   "role": "Picture_Cargo_Crates",
+   "file": "pieces/Picture_Cargo_Crates.png",
+   "size": [
+    720,
+    385
+   ],
+   "real_size_px": [
+    720,
+    385
+   ],
+   "source": "UX230_CargoSceneRectangles_OpaqueBoard_1920x1080.png",
+   "source_rect_px": [
+    39,
+    31,
+    945,
+    516
+   ],
+   "aspect": 1.8701,
+   "note": "REPLACES the GUI-168 thin strip. UX230 opaque board, cropped to the painted rectangle inset 1 px (no board margin), resized to 720 wide; saved as PNG8 256 colours dithered, 186 KB"
+  },
+  {
+   "piece": "Picture_Cargo_Barrels",
+   "role": "Picture_Cargo_Barrels",
+   "file": "pieces/Picture_Cargo_Barrels.png",
+   "size": [
+    720,
+    389
+   ],
+   "real_size_px": [
+    720,
+    389
+   ],
+   "source": "UX230_CargoSceneRectangles_OpaqueBoard_1920x1080.png",
+   "source_rect_px": [
+    983,
+    31,
+    1880,
+    516
+   ],
+   "aspect": 1.8509,
+   "note": "REPLACES the GUI-168 thin strip. UX230 opaque board, cropped to the painted rectangle inset 1 px (no board margin), resized to 720 wide; saved as PNG8 256 colours dithered, 186 KB"
+  },
+  {
+   "piece": "Picture_Cargo_Harbour_Wide",
+   "role": "Picture_Cargo_Harbour_Wide",
+   "file": "pieces/Picture_Cargo_Harbour_Wide.png",
+   "size": [
+    960,
+    253
+   ],
+   "real_size_px": [
+    960,
+    253
+   ],
+   "source": "UX230_CargoSceneRectangles_OpaqueBoard_1920x1080.png",
+   "source_rect_px": [
+    38,
+    551,
+    1881,
+    1036
+   ],
+   "aspect": 3.7945,
+   "note": "REPLACES the GUI-168 thin strip. UX230 opaque board, cropped to the painted rectangle inset 1 px (no board margin), resized to 960 wide; saved as PNG8 256 colours dithered, 170 KB"
+  }
+ ]
+}

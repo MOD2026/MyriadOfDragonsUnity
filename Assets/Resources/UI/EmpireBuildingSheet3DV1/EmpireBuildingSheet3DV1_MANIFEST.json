@@ -1,0 +1,294 @@
+{
+ "kit": "EmpireBuildingSheet3DV1",
+ "source": "UX167_EmpireBuildingSideSheet_PieceBoard_Magenta_3D.png",
+ "pieces": [
+  {
+   "piece": "Header_BuildingName",
+   "role": "Header_BuildingName",
+   "file": "pieces/Header_BuildingName.png",
+   "source_rect_px": [
+    644,
+    8,
+    1278,
+    226
+   ],
+   "size": [
+    634,
+    218
+   ]
+  },
+  {
+   "piece": "Frame_SideSheet",
+   "role": "Frame_SideSheet",
+   "file": "pieces/Frame_SideSheet.png",
+   "source_rect_px": [
+    19,
+    11,
+    675,
+    978
+   ],
+   "size": [
+    656,
+    967
+   ]
+  },
+  {
+   "piece": "Close_Button",
+   "role": "Close_Button",
+   "file": "pieces/Close_Button.png",
+   "source_rect_px": [
+    1326,
+    30,
+    1504,
+    204
+   ],
+   "size": [
+    178,
+    174
+   ]
+  },
+  {
+   "piece": "Badge_Level",
+   "role": "Badge_Level",
+   "file": "pieces/Badge_Level.png",
+   "source_rect_px": [
+    1281,
+    188,
+    1482,
+    387
+   ],
+   "size": [
+    201,
+    199
+   ]
+  },
+  {
+   "piece": "Stack_Rows5",
+   "role": "Stack_Rows5",
+   "file": "pieces/Stack_Rows5.png",
+   "source_rect_px": [
+    654,
+    216,
+    1224,
+    922
+   ],
+   "size": [
+    570,
+    706
+   ],
+   "slots": [
+    [
+     0.3105,
+     0.0623,
+     0.9368,
+     0.1601
+    ],
+    [
+     0.3105,
+     0.2578,
+     0.9298,
+     0.3555
+    ],
+    [
+     0.3105,
+     0.4504,
+     0.914,
+     0.5453
+    ],
+    [
+     0.3105,
+     0.6444,
+     0.87,
+     0.737
+    ],
+    [
+     0.3105,
+     0.836,
+     0.87,
+     0.928
+    ]
+   ],
+   "slot_roles": [
+    "level",
+    "upgrade_cost",
+    "effect",
+    "upgrade_time",
+    "requirement"
+   ],
+   "note": "FUSED: five rows (level, upgrade cost, effect, upgrade time, requirement) touch through their icon circles; not split. Row role order inferred from the icons (castle, coins, book, hourglass, eagle). CR-167: slots corrected by overlay (rows 2-5 were one row off)."
+  },
+  {
+   "piece": "Chip_Gold",
+   "role": "Chip_Gold",
+   "file": "pieces/Chip_Gold.png",
+   "source_rect_px": [
+    1254,
+    365,
+    1372,
+    481
+   ],
+   "size": [
+    118,
+    116
+   ]
+  },
+  {
+   "piece": "Chip_Materials",
+   "role": "Chip_Materials",
+   "file": "pieces/Chip_Materials.png",
+   "source_rect_px": [
+    1382,
+    365,
+    1500,
+    481
+   ],
+   "size": [
+    118,
+    116
+   ]
+  },
+  {
+   "piece": "Chip_Book",
+   "role": "Chip_Book",
+   "file": "pieces/Chip_Book.png",
+   "source_rect_px": [
+    1254,
+    480,
+    1372,
+    597
+   ],
+   "size": [
+    118,
+    117
+   ]
+  },
+  {
+   "piece": "Chip_Gems",
+   "role": "Chip_Gems",
+   "file": "pieces/Chip_Gems.png",
+   "source_rect_px": [
+    1382,
+    480,
+    1500,
+    597
+   ],
+   "size": [
+    118,
+    117
+   ]
+  },
+  {
+   "piece": "Button_Upgrade_Normal",
+   "role": "Button_Upgrade_Normal",
+   "file": "pieces/Button_Upgrade_Normal.png",
+   "source_rect_px": [
+    1158,
+    609,
+    1521,
+    732
+   ],
+   "size": [
+    363,
+    123
+   ],
+   "note": "eagle-wing emblem baked in the centre: no blank label area measured; text must overlay the plate"
+  },
+  {
+   "piece": "Button_Upgrade_Pressed",
+   "role": "Button_Upgrade_Pressed",
+   "file": "pieces/Button_Upgrade_Pressed.png",
+   "source_rect_px": [
+    1155,
+    725,
+    1521,
+    848
+   ],
+   "size": [
+    366,
+    123
+   ],
+   "note": "eagle-wing emblem baked in the centre: no blank label area measured; text must overlay the plate"
+  },
+  {
+   "piece": "Button_Upgrade_Disabled",
+   "role": "Button_Upgrade_Disabled",
+   "file": "pieces/Button_Upgrade_Disabled.png",
+   "source_rect_px": [
+    1158,
+    847,
+    1519,
+    971
+   ],
+   "size": [
+    361,
+    124
+   ],
+   "note": "eagle-wing emblem baked in the centre: no blank label area measured; text must overlay the plate"
+  },
+  {
+   "piece": "Button_Upgrade_Clear_Normal",
+   "role": "Button_Upgrade_Clear_Normal",
+   "file": "pieces/Button_Upgrade_Clear_Normal.png",
+   "source_rect_px": [
+    141,
+    26,
+    1577,
+    309
+   ],
+   "size": [
+    1436,
+    283
+   ],
+   "source": "UX171_A_EmpireUpgradeButtons"
+  },
+  {
+   "piece": "Button_Upgrade_Clear_Pressed",
+   "role": "Button_Upgrade_Clear_Pressed",
+   "file": "pieces/Button_Upgrade_Clear_Pressed.png",
+   "source_rect_px": [
+    141,
+    311,
+    1577,
+    594
+   ],
+   "size": [
+    1436,
+    283
+   ],
+   "source": "UX171_A_EmpireUpgradeButtons"
+  },
+  {
+   "piece": "Button_Upgrade_Clear_Disabled",
+   "role": "Button_Upgrade_Clear_Disabled",
+   "file": "pieces/Button_Upgrade_Clear_Disabled.png",
+   "source_rect_px": [
+    141,
+    592,
+    1577,
+    875
+   ],
+   "size": [
+    1436,
+    283
+   ],
+   "source": "UX171_A_EmpireUpgradeButtons"
+  },
+  {
+   "piece": "Backdrop_Palace_Clean",
+   "role": "Backdrop_Palace_Clean",
+   "file": "pieces/Backdrop_Palace_Clean.png",
+   "source_rect_px": [
+    1116,
+    497,
+    1658,
+    917
+   ],
+   "size": [
+    542,
+    420
+   ],
+   "source": "UX199_Wave2_HomeEmpire_M7-M10_Magenta_3D.png",
+   "note": "opaque painted scene; the gold frame line around it is part of the image (a thin border, not keyed)"
+  }
+ ]
+}
