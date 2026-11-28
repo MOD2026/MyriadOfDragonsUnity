@@ -1,0 +1,258 @@
+{
+ "board": "CommandCircuit_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "CC_Header_Strip",
+   "file": "CC_Header_Strip.png",
+   "width": 1830,
+   "height": 132,
+   "board_origin": [
+    46,
+    4
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 160,
+    "top": 50,
+    "right": 160,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "long header strip with a raised centre"
+  },
+  {
+   "name": "CC_Arch_Card_Blue",
+   "file": "CC_Arch_Card_Blue.png",
+   "width": 418,
+   "height": 754,
+   "board_origin": [
+    53,
+    137
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 100,
+    "top": 200,
+    "right": 100,
+    "bottom": 100,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "arched tall card, blue: arch window, name plate, text well, five dots, two small plates, button; ladder dots on the right"
+  },
+  {
+   "name": "CC_Arch_Card_Green",
+   "file": "CC_Arch_Card_Green.png",
+   "width": 417,
+   "height": 754,
+   "board_origin": [
+    529,
+    137
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 100,
+    "top": 200,
+    "right": 100,
+    "bottom": 100,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green (done) variant, five lit dots"
+  },
+  {
+   "name": "CC_Arch_Card_Grey",
+   "file": "CC_Arch_Card_Grey.png",
+   "width": 417,
+   "height": 754,
+   "board_origin": [
+    1002,
+    137
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 100,
+    "top": 200,
+    "right": 100,
+    "bottom": 100,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey (locked) variant"
+  },
+  {
+   "name": "CC_Node_Empty",
+   "file": "CC_Node_Empty.png",
+   "width": 119,
+   "height": 119,
+   "board_origin": [
+    1472,
+    209
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "round node, empty"
+  },
+  {
+   "name": "CC_Node_Active",
+   "file": "CC_Node_Active.png",
+   "width": 119,
+   "height": 127,
+   "board_origin": [
+    1611,
+    205
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "round node with a blue glow ring"
+  },
+  {
+   "name": "CC_Node_Done",
+   "file": "CC_Node_Done.png",
+   "width": 118,
+   "height": 119,
+   "board_origin": [
+    1752,
+    210
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "round node, green"
+  },
+  {
+   "name": "CC_Ladder_Rail",
+   "file": "CC_Ladder_Rail.png",
+   "width": 395,
+   "height": 86,
+   "board_origin": [
+    1473,
+    376
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 20,
+    "right": 60,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rail with a node socket at each end and a blue glow line"
+  },
+  {
+   "name": "CC_Button_Blue",
+   "file": "CC_Button_Blue.png",
+   "width": 385,
+   "height": 107,
+   "board_origin": [
+    1479,
+    521
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "CC_Button_Green",
+   "file": "CC_Button_Green.png",
+   "width": 385,
+   "height": 108,
+   "board_origin": [
+    1479,
+    646
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "CC_Button_Grey",
+   "file": "CC_Button_Grey.png",
+   "width": 385,
+   "height": 108,
+   "board_origin": [
+    1479,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "disabled"
+  },
+  {
+   "name": "CC_Plate_Wide_Medallion",
+   "file": "CC_Plate_Wide_Medallion.png",
+   "width": 1008,
+   "height": 177,
+   "board_origin": [
+    82,
+    902
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 160,
+    "top": 60,
+    "right": 160,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide plate with a round medallion in the centre"
+  },
+  {
+   "name": "CC_Plate_Wide_Plain",
+   "file": "CC_Plate_Wide_Plain.png",
+   "width": 587,
+   "height": 122,
+   "board_origin": [
+    1218,
+    931
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 100,
+    "top": 36,
+    "right": 100,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide plate with a slanted left end"
+  }
+ ]
+}

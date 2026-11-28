@@ -1,0 +1,314 @@
+{
+ "board": "Events_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "EV_Header_Banner",
+   "file": "EV_Header_Banner.png",
+   "width": 896,
+   "height": 203,
+   "board_origin": [
+    34,
+    11
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 140,
+    "top": 60,
+    "right": 140,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "banner with ribbons at both ends"
+  },
+  {
+   "name": "EV_Time_Chip",
+   "file": "EV_Time_Chip.png",
+   "width": 386,
+   "height": 110,
+   "board_origin": [
+    967,
+    45
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 110,
+    "top": 30,
+    "right": 40,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "ring medallion on the left"
+  },
+  {
+   "name": "EV_Plate_Wide",
+   "file": "EV_Plate_Wide.png",
+   "width": 527,
+   "height": 113,
+   "board_origin": [
+    1375,
+    45
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "EV_Pedestal_Gray",
+   "file": "EV_Pedestal_Gray.png",
+   "width": 281,
+   "height": 147,
+   "board_origin": [
+    47,
+    237
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey stone pedestal with an empty name plate"
+  },
+  {
+   "name": "EV_Pedestal_Bronze",
+   "file": "EV_Pedestal_Bronze.png",
+   "width": 280,
+   "height": 148,
+   "board_origin": [
+    358,
+    237
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "EV_Pedestal_Gold",
+   "file": "EV_Pedestal_Gold.png",
+   "width": 280,
+   "height": 219,
+   "board_origin": [
+    668,
+    168
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "gold glow and light beam above"
+  },
+  {
+   "name": "EV_Pedestal_Blue",
+   "file": "EV_Pedestal_Blue.png",
+   "width": 291,
+   "height": 228,
+   "board_origin": [
+    971,
+    166
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow and light beam above"
+  },
+  {
+   "name": "EV_Pedestal_Green",
+   "file": "EV_Pedestal_Green.png",
+   "width": 280,
+   "height": 147,
+   "board_origin": [
+    1285,
+    237
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "green ribbons"
+  },
+  {
+   "name": "EV_Pedestal_Chained",
+   "file": "EV_Pedestal_Chained.png",
+   "width": 285,
+   "height": 147,
+   "board_origin": [
+    1597,
+    237
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "chains and a padlock (locked)"
+  },
+  {
+   "name": "EV_Pass_Card_Frame",
+   "file": "EV_Pass_Card_Frame.png",
+   "width": 432,
+   "height": 635,
+   "board_origin": [
+    34,
+    411
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 150,
+    "right": 90,
+    "bottom": 130,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "tall card frame with a medallion on top and a plate at the bottom"
+  },
+  {
+   "name": "EV_Pass_Rail_Milestones",
+   "file": "EV_Pass_Rail_Milestones.png",
+   "width": 1350,
+   "height": 157,
+   "board_origin": [
+    505,
+    411
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "shield at the left end, seven gold diamond milestones along a dark rail; not stretchable between the diamonds"
+  },
+  {
+   "name": "EV_Pass_Bar_Track",
+   "file": "EV_Pass_Bar_Track.png",
+   "width": 1182,
+   "height": 72,
+   "board_origin": [
+    610,
+    565
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "eight-segment bar, four segments lit (sample of a half-filled bar)"
+  },
+  {
+   "name": "EV_Pass_Bar_Fill",
+   "file": "EV_Pass_Bar_Fill.png",
+   "width": 1182,
+   "height": 72,
+   "board_origin": [
+    610,
+    656
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "eight-segment bar, seven segments lit (sample of a nearly full bar)"
+  },
+  {
+   "name": "EV_Button_Grey",
+   "file": "EV_Button_Grey.png",
+   "width": 426,
+   "height": 123,
+   "board_origin": [
+    506,
+    758
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "disabled"
+  },
+  {
+   "name": "EV_Button_Gold",
+   "file": "EV_Button_Gold.png",
+   "width": 428,
+   "height": 123,
+   "board_origin": [
+    961,
+    758
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "EV_Button_GoldGlow",
+   "file": "EV_Button_GoldGlow.png",
+   "width": 439,
+   "height": 123,
+   "board_origin": [
+    1423,
+    758
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "gold with a bright glow at the bottom"
+  },
+  {
+   "name": "EV_Plate_Long",
+   "file": "EV_Plate_Long.png",
+   "width": 1392,
+   "height": 134,
+   "board_origin": [
+    490,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 30,
+    "right": 90,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "long plate"
+  }
+ ]
+}

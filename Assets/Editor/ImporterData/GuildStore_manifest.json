@@ -1,0 +1,440 @@
+{
+ "board": "GuildStore_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "GS_Header_Banner",
+   "file": "GS_Header_Banner.png",
+   "width": 891,
+   "height": 181,
+   "board_origin": [
+    31,
+    12
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 140,
+    "top": 60,
+    "right": 140,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "banner with shield well on the left and hanging ribbon on the right"
+  },
+  {
+   "name": "GS_Counter_Pill",
+   "file": "GS_Counter_Pill.png",
+   "width": 392,
+   "height": 110,
+   "board_origin": [
+    984,
+    31
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 110,
+    "top": 30,
+    "right": 40,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "shield medallion on the left"
+  },
+  {
+   "name": "GS_Search_Field",
+   "file": "GS_Search_Field.png",
+   "width": 445,
+   "height": 86,
+   "board_origin": [
+    1442,
+    42
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 30,
+    "right": 40,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "magnifier on the left"
+  },
+  {
+   "name": "GS_Sort_Toggle_AZ",
+   "file": "GS_Sort_Toggle_AZ.png",
+   "width": 290,
+   "height": 90,
+   "board_origin": [
+    23,
+    223
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue half on the left (A-Z active), arrows on the right"
+  },
+  {
+   "name": "GS_Sort_Toggle_Stock",
+   "file": "GS_Sort_Toggle_Stock.png",
+   "width": 295,
+   "height": 90,
+   "board_origin": [
+    347,
+    223
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue half on the right (stock active)"
+  },
+  {
+   "name": "GS_Filter_Pill_Normal_1",
+   "file": "GS_Filter_Pill_Normal_1.png",
+   "width": 201,
+   "height": 68,
+   "board_origin": [
+    715,
+    196
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 18,
+    "right": 40,
+    "bottom": 18,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GS_Filter_Pill_Normal_2",
+   "file": "GS_Filter_Pill_Normal_2.png",
+   "width": 201,
+   "height": 68,
+   "board_origin": [
+    941,
+    196
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 18,
+    "right": 40,
+    "bottom": 18,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GS_Filter_Pill_Normal_3",
+   "file": "GS_Filter_Pill_Normal_3.png",
+   "width": 201,
+   "height": 68,
+   "board_origin": [
+    1166,
+    196
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 18,
+    "right": 40,
+    "bottom": 18,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GS_Filter_Pill_Selected_1",
+   "file": "GS_Filter_Pill_Selected_1.png",
+   "width": 201,
+   "height": 68,
+   "board_origin": [
+    715,
+    268
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 18,
+    "right": 40,
+    "bottom": 18,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue"
+  },
+  {
+   "name": "GS_Filter_Pill_Selected_2",
+   "file": "GS_Filter_Pill_Selected_2.png",
+   "width": 201,
+   "height": 68,
+   "board_origin": [
+    941,
+    268
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 18,
+    "right": 40,
+    "bottom": 18,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue"
+  },
+  {
+   "name": "GS_Filter_Pill_Selected_3",
+   "file": "GS_Filter_Pill_Selected_3.png",
+   "width": 202,
+   "height": 68,
+   "board_origin": [
+    1166,
+    268
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 18,
+    "right": 40,
+    "bottom": 18,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue"
+  },
+  {
+   "name": "GS_Shelf_4x2",
+   "file": "GS_Shelf_4x2.png",
+   "width": 826,
+   "height": 527,
+   "board_origin": [
+    17,
+    362
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "wooden shelf, four columns by two rows of niches with lamps; not a 9-slice"
+  },
+  {
+   "name": "GS_Tile_Normal",
+   "file": "GS_Tile_Normal.png",
+   "width": 237,
+   "height": 246,
+   "board_origin": [
+    877,
+    376
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 50,
+    "right": 50,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "item tile: picture well, name, two small plates, price plate"
+  },
+  {
+   "name": "GS_Tile_Selected",
+   "file": "GS_Tile_Selected.png",
+   "width": 257,
+   "height": 267,
+   "board_origin": [
+    1134,
+    366
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 50,
+    "right": 50,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow"
+  },
+  {
+   "name": "GS_Tile_OutOfStock",
+   "file": "GS_Tile_OutOfStock.png",
+   "width": 237,
+   "height": 248,
+   "board_origin": [
+    877,
+    645
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 50,
+    "right": 50,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "chained and padlocked"
+  },
+  {
+   "name": "GS_Tile_Purchased",
+   "file": "GS_Tile_Purchased.png",
+   "width": 238,
+   "height": 250,
+   "board_origin": [
+    1143,
+    643
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 50,
+    "right": 50,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green ribbon at the top right"
+  },
+  {
+   "name": "GS_Detail_Panel",
+   "file": "GS_Detail_Panel.png",
+   "width": 493,
+   "height": 736,
+   "board_origin": [
+    1417,
+    171
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 130,
+    "right": 70,
+    "bottom": 100,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "tall panel: picture well, plates and wells"
+  },
+  {
+   "name": "GS_Button_Gold_Normal",
+   "file": "GS_Button_Gold_Normal.png",
+   "width": 288,
+   "height": 99,
+   "board_origin": [
+    24,
+    953
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GS_Button_Gold_Pressed",
+   "file": "GS_Button_Gold_Pressed.png",
+   "width": 288,
+   "height": 99,
+   "board_origin": [
+    338,
+    953
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GS_Button_Grey_Disabled",
+   "file": "GS_Button_Grey_Disabled.png",
+   "width": 288,
+   "height": 99,
+   "board_origin": [
+    652,
+    953
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GS_Footer_Plate",
+   "file": "GS_Footer_Plate.png",
+   "width": 912,
+   "height": 119,
+   "board_origin": [
+    982,
+    941
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 30,
+    "right": 90,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide footer plate"
+  }
+ ]
+}

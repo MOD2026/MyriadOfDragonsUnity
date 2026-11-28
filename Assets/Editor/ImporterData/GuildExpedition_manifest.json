@@ -1,0 +1,576 @@
+{
+ "board": "GuildExpedition_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta contribution unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "GE_Header_Banner",
+   "file": "GE_Header_Banner.png",
+   "width": 1100,
+   "height": 177,
+   "board_origin": [
+    408,
+    0
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Column_Header",
+   "file": "GE_Column_Header.png",
+   "width": 573,
+   "height": 75,
+   "board_origin": [
+    48,
+    174
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 20,
+    "right": 60,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cut from the panel group at y 245"
+  },
+  {
+   "name": "GE_Objective_Panel",
+   "file": "GE_Objective_Panel.png",
+   "width": 618,
+   "height": 473,
+   "board_origin": [
+    23,
+    245
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 70,
+    "right": 60,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the three example rows are baked on this panel (see GE_Row_*)"
+  },
+  {
+   "name": "GE_Row_Normal",
+   "file": "GE_Row_Normal.png",
+   "width": 558,
+   "height": 97,
+   "board_origin": [
+    52,
+    345
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cut from inside GE_Objective_Panel; panel navy removed outside the gold edge"
+  },
+  {
+   "name": "GE_Row_Selected",
+   "file": "GE_Row_Selected.png",
+   "width": 564,
+   "height": 101,
+   "board_origin": [
+    49,
+    450
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; cut from inside GE_Objective_Panel"
+  },
+  {
+   "name": "GE_Row_Done",
+   "file": "GE_Row_Done.png",
+   "width": 557,
+   "height": 95,
+   "board_origin": [
+    52,
+    556
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cut from inside GE_Objective_Panel"
+  },
+  {
+   "name": "GE_Detail_Panel",
+   "file": "GE_Detail_Panel.png",
+   "width": 606,
+   "height": 498,
+   "board_origin": [
+    681,
+    181
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 80,
+    "right": 70,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "map window and the stats strip are baked on this panel"
+  },
+  {
+   "name": "GE_Stats_Strip",
+   "file": "GE_Stats_Strip.png",
+   "width": 522,
+   "height": 109,
+   "board_origin": [
+    722,
+    522
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 50,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cut from inside GE_Detail_Panel (three cells)"
+  },
+  {
+   "name": "GE_Ladder_Panel",
+   "file": "GE_Ladder_Panel.png",
+   "width": 581,
+   "height": 496,
+   "board_origin": [
+    1325,
+    175
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 80,
+    "right": 70,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rows and the dot line are baked on this panel"
+  },
+  {
+   "name": "GE_Ladder_Row_Claimed",
+   "file": "GE_Ladder_Row_Claimed.png",
+   "width": 456,
+   "height": 91,
+   "board_origin": [
+    1422,
+    276
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green; cut from inside GE_Ladder_Panel"
+  },
+  {
+   "name": "GE_Ladder_Row_Ready",
+   "file": "GE_Ladder_Row_Ready.png",
+   "width": 468,
+   "height": 102,
+   "board_origin": [
+    1420,
+    390
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "gold glow; cut from inside GE_Ladder_Panel"
+  },
+  {
+   "name": "GE_Ladder_Row_Locked",
+   "file": "GE_Ladder_Row_Locked.png",
+   "width": 447,
+   "height": 91,
+   "board_origin": [
+    1428,
+    508
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey; cut from inside GE_Ladder_Panel"
+  },
+  {
+   "name": "GE_Ladder_Line_Dots",
+   "file": "GE_Ladder_Line_Dots.png",
+   "width": 55,
+   "height": 370,
+   "board_origin": [
+    1360,
+    252
+   ],
+   "mode": "cut_from_inside_panel",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "vertical line with the green, blue and lock dots; cut from inside GE_Ladder_Panel"
+  },
+  {
+   "name": "GE_Pill_Open",
+   "file": "GE_Pill_Open.png",
+   "width": 177,
+   "height": 69,
+   "board_origin": [
+    147,
+    751
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cream pill"
+  },
+  {
+   "name": "GE_Pill_Done",
+   "file": "GE_Pill_Done.png",
+   "width": 177,
+   "height": 69,
+   "board_origin": [
+    346,
+    751
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green pill"
+  },
+  {
+   "name": "GE_Button_Blue_Normal",
+   "file": "GE_Button_Blue_Normal.png",
+   "width": 335,
+   "height": 73,
+   "board_origin": [
+    631,
+    686
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Blue_Pressed",
+   "file": "GE_Button_Blue_Pressed.png",
+   "width": 335,
+   "height": 72,
+   "board_origin": [
+    631,
+    757
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Blue_Disabled",
+   "file": "GE_Button_Blue_Disabled.png",
+   "width": 335,
+   "height": 72,
+   "board_origin": [
+    631,
+    830
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Gold_Normal",
+   "file": "GE_Button_Gold_Normal.png",
+   "width": 337,
+   "height": 76,
+   "board_origin": [
+    1027,
+    686
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Gold_Pressed",
+   "file": "GE_Button_Gold_Pressed.png",
+   "width": 337,
+   "height": 76,
+   "board_origin": [
+    1027,
+    757
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Gold_Disabled",
+   "file": "GE_Button_Gold_Disabled.png",
+   "width": 337,
+   "height": 76,
+   "board_origin": [
+    1027,
+    830
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Green_Normal",
+   "file": "GE_Button_Green_Normal.png",
+   "width": 338,
+   "height": 73,
+   "board_origin": [
+    1431,
+    686
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Green_Pressed",
+   "file": "GE_Button_Green_Pressed.png",
+   "width": 338,
+   "height": 72,
+   "board_origin": [
+    1431,
+    757
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Button_Green_Disabled",
+   "file": "GE_Button_Green_Disabled.png",
+   "width": 338,
+   "height": 72,
+   "board_origin": [
+    1431,
+    830
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE_Map_Table",
+   "file": "GE_Map_Table.png",
+   "width": 1314,
+   "height": 179,
+   "board_origin": [
+    276,
+    903
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "table with map, books, candles; may touch the lower board edge"
+  },
+  {
+   "name": "GE_Objective_Panel_Empty",
+   "file": "GE_Objective_Panel_Empty.png",
+   "width": 429,
+   "height": 853,
+   "board_origin": [
+    32,
+    113
+   ],
+   "mode": "keyed",
+   "source_board": "GuildExpedition_EmptyPanels_PieceBoard.png",
+   "nine_slice": {
+    "left": 62,
+    "top": 120,
+    "right": 62,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament and crest size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "tall panel, empty parchment area; replaces the earlier panel with baked rows"
+  },
+  {
+   "name": "GE_Detail_Panel_Empty",
+   "file": "GE_Detail_Panel_Empty.png",
+   "width": 919,
+   "height": 887,
+   "board_origin": [
+    507,
+    84
+   ],
+   "mode": "keyed",
+   "source_board": "GuildExpedition_EmptyPanels_PieceBoard.png",
+   "nine_slice": {
+    "left": 70,
+    "top": 130,
+    "right": 70,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament and crest size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide panel with the empty art-window frame; replaces the earlier panel with baked rows"
+  },
+  {
+   "name": "GE_Ladder_Panel_Empty",
+   "file": "GE_Ladder_Panel_Empty.png",
+   "width": 420,
+   "height": 853,
+   "board_origin": [
+    1477,
+    113
+   ],
+   "mode": "keyed",
+   "source_board": "GuildExpedition_EmptyPanels_PieceBoard.png",
+   "nine_slice": {
+    "left": 62,
+    "top": 120,
+    "right": 62,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament and crest size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "tall panel, empty parchment area; replaces the earlier panel with baked rows"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "source": "Settings_Frame_Clean_1920x1080.png",
+ "method": "the dark vignette outside the gold rim is removed by flooding from the image border (the rim stops it); inside the frame everything is kept (the board is an opaque dark panel); tight crop with 4 px padding, native size",
+ "pieces": [
+  {
+   "name": "SET_Frame",
+   "file": "SET_Frame.png",
+   "width": 1825,
+   "height": 997,
+   "source_origin": [
+    47,
+    36
+   ],
+   "nine_slice": {
+    "left": 120,
+    "top": 100,
+    "right": 120,
+    "bottom": 100,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornaments, to be checked in the Unity sprite editor; the left rail column (x about 100-540) is part of the frame, so a 9-slice stretches only the right panel"
+   },
+   "note": "frame with the six rail plates and the marble rail baked in; the six plates are also cut separately"
+  },
+  {
+   "name": "SET_Rail_Plate_1",
+   "file": "SET_Rail_Plate_1.png",
+   "width": 408,
+   "height": 104,
+   "source_origin": [
+    112,
+    170
+   ],
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the arrow end and the corner ornament"
+   },
+   "note": "arrow-ended rail plate (pointed on the right); cut from inside the frame, the marble around it is removed"
+  },
+  {
+   "name": "SET_Rail_Plate_2",
+   "file": "SET_Rail_Plate_2.png",
+   "width": 408,
+   "height": 104,
+   "source_origin": [
+    112,
+    296
+   ],
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the arrow end and the corner ornament"
+   },
+   "note": "arrow-ended rail plate (pointed on the right); cut from inside the frame, the marble around it is removed"
+  },
+  {
+   "name": "SET_Rail_Plate_3",
+   "file": "SET_Rail_Plate_3.png",
+   "width": 408,
+   "height": 104,
+   "source_origin": [
+    112,
+    422
+   ],
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the arrow end and the corner ornament"
+   },
+   "note": "arrow-ended rail plate (pointed on the right); cut from inside the frame, the marble around it is removed"
+  },
+  {
+   "name": "SET_Rail_Plate_4",
+   "file": "SET_Rail_Plate_4.png",
+   "width": 408,
+   "height": 104,
+   "source_origin": [
+    112,
+    548
+   ],
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the arrow end and the corner ornament"
+   },
+   "note": "arrow-ended rail plate (pointed on the right); cut from inside the frame, the marble around it is removed"
+  },
+  {
+   "name": "SET_Rail_Plate_5",
+   "file": "SET_Rail_Plate_5.png",
+   "width": 408,
+   "height": 104,
+   "source_origin": [
+    112,
+    674
+   ],
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the arrow end and the corner ornament"
+   },
+   "note": "arrow-ended rail plate (pointed on the right); cut from inside the frame, the marble around it is removed"
+  },
+  {
+   "name": "SET_Rail_Plate_6",
+   "file": "SET_Rail_Plate_6.png",
+   "width": 408,
+   "height": 106,
+   "source_origin": [
+    112,
+    800
+   ],
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the arrow end and the corner ornament"
+   },
+   "note": "arrow-ended rail plate (pointed on the right); cut from inside the frame, the marble around it is removed"
+  }
+ ]
+}

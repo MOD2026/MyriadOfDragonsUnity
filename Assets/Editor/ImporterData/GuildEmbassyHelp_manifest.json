@@ -1,0 +1,384 @@
+{
+ "board": "GuildEmbassyHelp_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta contribution unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "GE2_Title_Plate",
+   "file": "GE2_Title_Plate.png",
+   "width": 1193,
+   "height": 212,
+   "board_origin": [
+    363,
+    5
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 200,
+    "top": 60,
+    "right": 200,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "laurels outside the 9-slice borders"
+  },
+  {
+   "name": "GE2_Panel_Main",
+   "file": "GE2_Panel_Main.png",
+   "width": 744,
+   "height": 509,
+   "board_origin": [
+    13,
+    198
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 70,
+    "right": 70,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "parchment panel with curtains and banners"
+  },
+  {
+   "name": "GE2_Help_All_Normal",
+   "file": "GE2_Help_All_Normal.png",
+   "width": 352,
+   "height": 112,
+   "board_origin": [
+    792,
+    215
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "laurel button"
+  },
+  {
+   "name": "GE2_Help_All_Pressed",
+   "file": "GE2_Help_All_Pressed.png",
+   "width": 352,
+   "height": 112,
+   "board_origin": [
+    1171,
+    215
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Help_All_Disabled",
+   "file": "GE2_Help_All_Disabled.png",
+   "width": 352,
+   "height": 112,
+   "board_origin": [
+    1550,
+    215
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "silver laurels"
+  },
+  {
+   "name": "GE2_Row_Active",
+   "file": "GE2_Row_Active.png",
+   "width": 1140,
+   "height": 136,
+   "board_origin": [
+    769,
+    345
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cream row: icon well, blue name bar, crest, text field, pouch, blue help button"
+  },
+  {
+   "name": "GE2_Row_Done",
+   "file": "GE2_Row_Done.png",
+   "width": 1139,
+   "height": 135,
+   "board_origin": [
+    769,
+    482
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey row"
+  },
+  {
+   "name": "GE2_Button_Help_Normal",
+   "file": "GE2_Button_Help_Normal.png",
+   "width": 244,
+   "height": 95,
+   "board_origin": [
+    872,
+    623
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Button_Help_Pressed",
+   "file": "GE2_Button_Help_Pressed.png",
+   "width": 249,
+   "height": 95,
+   "board_origin": [
+    1169,
+    623
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Button_Help_Disabled",
+   "file": "GE2_Button_Help_Disabled.png",
+   "width": 249,
+   "height": 95,
+   "board_origin": [
+    1470,
+    623
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Button_Donate_Normal",
+   "file": "GE2_Button_Donate_Normal.png",
+   "width": 261,
+   "height": 114,
+   "board_origin": [
+    1127,
+    764
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Button_Donate_Pressed",
+   "file": "GE2_Button_Donate_Pressed.png",
+   "width": 258,
+   "height": 112,
+   "board_origin": [
+    1391,
+    763
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Button_Donate_Disabled",
+   "file": "GE2_Button_Donate_Disabled.png",
+   "width": 257,
+   "height": 111,
+   "board_origin": [
+    1654,
+    763
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GE2_Donations_Strip_Empty",
+   "file": "GE2_Donations_Strip_Empty.png",
+   "width": 704,
+   "height": 59,
+   "board_origin": [
+    310,
+    767
+   ],
+   "mode": "cut_from_inside_strip",
+   "nine_slice": {
+    "left": 36,
+    "top": 20,
+    "right": 36,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cut from inside the donations strip; twelve dark cells"
+  },
+  {
+   "name": "GE2_Donations_Strip_Filled",
+   "file": "GE2_Donations_Strip_Filled.png",
+   "width": 703,
+   "height": 61,
+   "board_origin": [
+    310,
+    828
+   ],
+   "mode": "cut_from_inside_strip",
+   "nine_slice": {
+    "left": 36,
+    "top": 20,
+    "right": 36,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cut from inside the donations strip; twelve blue cells"
+  },
+  {
+   "name": "GE2_Plate_Coin",
+   "file": "GE2_Plate_Coin.png",
+   "width": 450,
+   "height": 139,
+   "board_origin": [
+    162,
+    933
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 140,
+    "top": 40,
+    "right": 140,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "coin well on the left"
+  },
+  {
+   "name": "GE2_Plate_Shield",
+   "file": "GE2_Plate_Shield.png",
+   "width": 458,
+   "height": 139,
+   "board_origin": [
+    711,
+    933
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 140,
+    "top": 40,
+    "right": 140,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "shield on the left"
+  },
+  {
+   "name": "GE2_Plate_Handshake",
+   "file": "GE2_Plate_Handshake.png",
+   "width": 478,
+   "height": 139,
+   "board_origin": [
+    1277,
+    933
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 140,
+    "top": 40,
+    "right": 140,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "handshake emblem on the left"
+  }
+ ]
+}

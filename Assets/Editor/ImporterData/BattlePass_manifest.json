@@ -1,0 +1,1287 @@
+{
+ "board": "BattlePass_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "BP_Frame_Main",
+   "file": "BP_Frame_Main.png",
+   "width": 687,
+   "height": 355,
+   "board_origin": [
+    36,
+    32
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 70,
+    "right": 70,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "main panel frame with a header tab on top"
+  },
+  {
+   "name": "BP_Header_Plate_Wide",
+   "file": "BP_Header_Plate_Wide.png",
+   "width": 728,
+   "height": 116,
+   "board_origin": [
+    768,
+    35
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide hexagonal header plate"
+  },
+  {
+   "name": "BP_Plate_Octagon",
+   "file": "BP_Plate_Octagon.png",
+   "width": 347,
+   "height": 107,
+   "board_origin": [
+    1540,
+    41
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "octagonal plate"
+  },
+  {
+   "name": "BP_Tab_Plate_Wide",
+   "file": "BP_Tab_Plate_Wide.png",
+   "width": 432,
+   "height": 81,
+   "board_origin": [
+    888,
+    175
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "slanted tab plate"
+  },
+  {
+   "name": "BP_Tab_Plate_Narrow",
+   "file": "BP_Tab_Plate_Narrow.png",
+   "width": 323,
+   "height": 66,
+   "board_origin": [
+    1430,
+    179
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "slanted tab plate"
+  },
+  {
+   "name": "BP_Track_Empty",
+   "file": "BP_Track_Empty.png",
+   "width": 1088,
+   "height": 60,
+   "board_origin": [
+    778,
+    265
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 14,
+    "right": 40,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "empty rail"
+  },
+  {
+   "name": "BP_Track_Fill",
+   "file": "BP_Track_Fill.png",
+   "width": 783,
+   "height": 42,
+   "board_origin": [
+    783,
+    335
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 14,
+    "top": 10,
+    "right": 14,
+    "bottom": 10,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cyan fill bar"
+  },
+  {
+   "name": "BP_Row_Plate_Blue",
+   "file": "BP_Row_Plate_Blue.png",
+   "width": 564,
+   "height": 121,
+   "board_origin": [
+    30,
+    436
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide row plate, blue, with a slanted badge well on the left"
+  },
+  {
+   "name": "BP_Row_Plate_Gold",
+   "file": "BP_Row_Plate_Gold.png",
+   "width": 564,
+   "height": 121,
+   "board_origin": [
+    30,
+    565
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 30,
+    "right": 60,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide row plate, gold"
+  },
+  {
+   "name": "BP_Button_Blue_Normal",
+   "file": "BP_Button_Blue_Normal.png",
+   "width": 192,
+   "height": 62,
+   "board_origin": [
+    84,
+    696
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 20,
+    "right": 40,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Blue_Pressed",
+   "file": "BP_Button_Blue_Pressed.png",
+   "width": 192,
+   "height": 62,
+   "board_origin": [
+    84,
+    753
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 20,
+    "right": 40,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "darker blue"
+  },
+  {
+   "name": "BP_Button_Grey_Disabled",
+   "file": "BP_Button_Grey_Disabled.png",
+   "width": 192,
+   "height": 62,
+   "board_origin": [
+    84,
+    811
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 20,
+    "right": 40,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Small_Blue_Normal",
+   "file": "BP_Button_Small_Blue_Normal.png",
+   "width": 156,
+   "height": 51,
+   "board_origin": [
+    382,
+    705
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 16,
+    "right": 36,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Small_Blue_Pressed",
+   "file": "BP_Button_Small_Blue_Pressed.png",
+   "width": 156,
+   "height": 50,
+   "board_origin": [
+    382,
+    762
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 16,
+    "right": 36,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Small_Grey_Disabled",
+   "file": "BP_Button_Small_Grey_Disabled.png",
+   "width": 156,
+   "height": 49,
+   "board_origin": [
+    382,
+    818
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 16,
+    "right": 36,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Wide_Blue_Normal",
+   "file": "BP_Button_Wide_Blue_Normal.png",
+   "width": 307,
+   "height": 64,
+   "board_origin": [
+    32,
+    883
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Wide_Blue_Pressed",
+   "file": "BP_Button_Wide_Blue_Pressed.png",
+   "width": 307,
+   "height": 63,
+   "board_origin": [
+    32,
+    942
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Wide_Grey_Disabled",
+   "file": "BP_Button_Wide_Grey_Disabled.png",
+   "width": 307,
+   "height": 62,
+   "board_origin": [
+    32,
+    999
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 20,
+    "right": 50,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Medium_Blue_Normal",
+   "file": "BP_Button_Medium_Blue_Normal.png",
+   "width": 196,
+   "height": 54,
+   "board_origin": [
+    397,
+    894
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 16,
+    "right": 40,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Medium_Blue_Pressed",
+   "file": "BP_Button_Medium_Blue_Pressed.png",
+   "width": 196,
+   "height": 52,
+   "board_origin": [
+    397,
+    949
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 16,
+    "right": 40,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Button_Medium_Grey_Disabled",
+   "file": "BP_Button_Medium_Grey_Disabled.png",
+   "width": 197,
+   "height": 51,
+   "board_origin": [
+    397,
+    1001
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 16,
+    "right": 40,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "BP_Tier_Label_1",
+   "file": "BP_Tier_Label_1.png",
+   "width": 157,
+   "height": 63,
+   "board_origin": [
+    652,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 1"
+  },
+  {
+   "name": "BP_Tier_Label_2",
+   "file": "BP_Tier_Label_2.png",
+   "width": 156,
+   "height": 63,
+   "board_origin": [
+    811,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 2"
+  },
+  {
+   "name": "BP_Tier_Label_3",
+   "file": "BP_Tier_Label_3.png",
+   "width": 155,
+   "height": 63,
+   "board_origin": [
+    969,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 3"
+  },
+  {
+   "name": "BP_Tier_Label_4",
+   "file": "BP_Tier_Label_4.png",
+   "width": 156,
+   "height": 63,
+   "board_origin": [
+    1126,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 4"
+  },
+  {
+   "name": "BP_Tier_Label_5",
+   "file": "BP_Tier_Label_5.png",
+   "width": 156,
+   "height": 63,
+   "board_origin": [
+    1283,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 5"
+  },
+  {
+   "name": "BP_Tier_Label_6",
+   "file": "BP_Tier_Label_6.png",
+   "width": 153,
+   "height": 63,
+   "board_origin": [
+    1441,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 6"
+  },
+  {
+   "name": "BP_Tier_Label_7",
+   "file": "BP_Tier_Label_7.png",
+   "width": 151,
+   "height": 63,
+   "board_origin": [
+    1594,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 7"
+  },
+  {
+   "name": "BP_Tier_Label_8",
+   "file": "BP_Tier_Label_8.png",
+   "width": 152,
+   "height": 62,
+   "board_origin": [
+    1744,
+    426
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small tier label plate, column 8"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_1",
+   "file": "BP_Reward_Tile_Normal_1.png",
+   "width": 157,
+   "height": 133,
+   "board_origin": [
+    652,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 1"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_2",
+   "file": "BP_Reward_Tile_Normal_2.png",
+   "width": 156,
+   "height": 133,
+   "board_origin": [
+    811,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 2"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_3",
+   "file": "BP_Reward_Tile_Normal_3.png",
+   "width": 155,
+   "height": 133,
+   "board_origin": [
+    969,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 3"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_4",
+   "file": "BP_Reward_Tile_Normal_4.png",
+   "width": 155,
+   "height": 133,
+   "board_origin": [
+    1126,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 4"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_5",
+   "file": "BP_Reward_Tile_Normal_5.png",
+   "width": 155,
+   "height": 133,
+   "board_origin": [
+    1283,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 5"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_6",
+   "file": "BP_Reward_Tile_Normal_6.png",
+   "width": 151,
+   "height": 133,
+   "board_origin": [
+    1441,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 6"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_7",
+   "file": "BP_Reward_Tile_Normal_7.png",
+   "width": 149,
+   "height": 133,
+   "board_origin": [
+    1594,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 7"
+  },
+  {
+   "name": "BP_Reward_Tile_Normal_8",
+   "file": "BP_Reward_Tile_Normal_8.png",
+   "width": 150,
+   "height": 133,
+   "board_origin": [
+    1744,
+    492
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile, column 8"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_1",
+   "file": "BP_Reward_Tile_Claimed_1.png",
+   "width": 157,
+   "height": 135,
+   "board_origin": [
+    652,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 1"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_2",
+   "file": "BP_Reward_Tile_Claimed_2.png",
+   "width": 156,
+   "height": 134,
+   "board_origin": [
+    811,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 2"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_3",
+   "file": "BP_Reward_Tile_Claimed_3.png",
+   "width": 156,
+   "height": 134,
+   "board_origin": [
+    969,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 3"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_4",
+   "file": "BP_Reward_Tile_Claimed_4.png",
+   "width": 156,
+   "height": 134,
+   "board_origin": [
+    1126,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 4"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_5",
+   "file": "BP_Reward_Tile_Claimed_5.png",
+   "width": 155,
+   "height": 134,
+   "board_origin": [
+    1283,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 5"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_6",
+   "file": "BP_Reward_Tile_Claimed_6.png",
+   "width": 151,
+   "height": 134,
+   "board_origin": [
+    1441,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 6"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_7",
+   "file": "BP_Reward_Tile_Claimed_7.png",
+   "width": 149,
+   "height": 134,
+   "board_origin": [
+    1594,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 7"
+  },
+  {
+   "name": "BP_Reward_Tile_Claimed_8",
+   "file": "BP_Reward_Tile_Claimed_8.png",
+   "width": 150,
+   "height": 134,
+   "board_origin": [
+    1744,
+    630
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "teal glass tile with a diagonal highlight, column 8"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_1",
+   "file": "BP_Reward_Tile_Ready_1.png",
+   "width": 161,
+   "height": 134,
+   "board_origin": [
+    652,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 1"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_2",
+   "file": "BP_Reward_Tile_Ready_2.png",
+   "width": 160,
+   "height": 134,
+   "board_origin": [
+    811,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 2"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_3",
+   "file": "BP_Reward_Tile_Ready_3.png",
+   "width": 158,
+   "height": 133,
+   "board_origin": [
+    969,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 3"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_4",
+   "file": "BP_Reward_Tile_Ready_4.png",
+   "width": 156,
+   "height": 133,
+   "board_origin": [
+    1126,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 4"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_5",
+   "file": "BP_Reward_Tile_Ready_5.png",
+   "width": 156,
+   "height": 134,
+   "board_origin": [
+    1283,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 5"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_6",
+   "file": "BP_Reward_Tile_Ready_6.png",
+   "width": 152,
+   "height": 134,
+   "board_origin": [
+    1441,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 6"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_7",
+   "file": "BP_Reward_Tile_Ready_7.png",
+   "width": 150,
+   "height": 134,
+   "board_origin": [
+    1594,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 7"
+  },
+  {
+   "name": "BP_Reward_Tile_Ready_8",
+   "file": "BP_Reward_Tile_Ready_8.png",
+   "width": 155,
+   "height": 134,
+   "board_origin": [
+    1744,
+    767
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue tile with a bright cyan glow edge, column 8"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_1",
+   "file": "BP_Reward_Tile_Locked_1.png",
+   "width": 158,
+   "height": 135,
+   "board_origin": [
+    652,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 1"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_2",
+   "file": "BP_Reward_Tile_Locked_2.png",
+   "width": 156,
+   "height": 134,
+   "board_origin": [
+    811,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 2"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_3",
+   "file": "BP_Reward_Tile_Locked_3.png",
+   "width": 155,
+   "height": 134,
+   "board_origin": [
+    969,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 3"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_4",
+   "file": "BP_Reward_Tile_Locked_4.png",
+   "width": 156,
+   "height": 134,
+   "board_origin": [
+    1126,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 4"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_5",
+   "file": "BP_Reward_Tile_Locked_5.png",
+   "width": 155,
+   "height": 134,
+   "board_origin": [
+    1284,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 5"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_6",
+   "file": "BP_Reward_Tile_Locked_6.png",
+   "width": 151,
+   "height": 134,
+   "board_origin": [
+    1441,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 6"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_7",
+   "file": "BP_Reward_Tile_Locked_7.png",
+   "width": 150,
+   "height": 134,
+   "board_origin": [
+    1594,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 7"
+  },
+  {
+   "name": "BP_Reward_Tile_Locked_8",
+   "file": "BP_Reward_Tile_Locked_8.png",
+   "width": 151,
+   "height": 134,
+   "board_origin": [
+    1744,
+    906
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 36,
+    "right": 36,
+    "bottom": 36,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey tile, column 8"
+  }
+ ]
+}

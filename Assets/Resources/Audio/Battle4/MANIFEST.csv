@@ -1,0 +1,31 @@
+name,duration_s,bytes,use,status
+Battle4_Amb_Ch03_GateWind.ogg,52.0,177690,"Ch3 Gates of Olympus: wind through the stone gate, low hollow resonance, sparse far metal tone",CANDIDATE
+Battle4_Amb_Ch04_EmberForge.ogg,52.0,194802,"Ch4 Ember Spine: furnace rumble, ember crackle, slow bellows, distant anvil clinks",CANDIDATE
+Battle4_Amb_Ch05_SeaWallSurf.ogg,52.0,212965,"Ch5 Ash Coast: surf against the sea wall, long swell cycle, foam hiss, low undertow",CANDIDATE
+Battle4_Amb_Ch06_MountainWind.ogg,52.0,197350,"Ch6 The Climb: thin cold mountain wind with whistling gusts, wide open space",CANDIDATE
+Battle4_Amb_Ch07_InnerGateHum.ogg,52.0,98002,"Ch7 Beyond the Outer Gate: deep stone-gate hum, faint seal-light shimmer, distant knocks",CANDIDATE
+Battle4_Amb_Ch08_Storm.ogg,52.0,227391,"Ch8 Crown of Storms: heavy rain, wind, distant thunder rolls",CANDIDATE
+Battle4_Amb_Ch09_CitadelHall.ogg,52.0,168999,"Ch9 The Aegis Citadel: vast marble hall tone, soft bronze rings, far echoing metal clinks",CANDIDATE
+Battle4_Amb_Ch10_ThroneHall.ogg,52.0,147569,"Ch10 The Empty Throne: near-silent hall, deep sub drone, one slowly extinguishing seal tone",CANDIDATE
+Battle4_Cast_Andras_1.wav,1.25,110294,"Andras (ember) spell cast, variant 1",CANDIDATE
+Battle4_Cast_Andras_2.wav,1.25,110294,"Andras (ember) spell cast, variant 2",CANDIDATE
+Battle4_Cast_Andras_3.wav,1.25,110294,"Andras (ember) spell cast, variant 3",CANDIDATE
+Battle4_Cast_Ktini_1.wav,1.1,97064,"Ktini (jade) spell cast, variant 1",CANDIDATE
+Battle4_Cast_Ktini_2.wav,1.1,97064,"Ktini (jade) spell cast, variant 2",CANDIDATE
+Battle4_Cast_Ktini_3.wav,1.1,97064,"Ktini (jade) spell cast, variant 3",CANDIDATE
+Battle4_Cast_Pnevmas_1.wav,1.3,114704,"Pnevmas (ivory) spell cast, variant 1",CANDIDATE
+Battle4_Cast_Pnevmas_2.wav,1.3,114704,"Pnevmas (ivory) spell cast, variant 2",CANDIDATE
+Battle4_Cast_Pnevmas_3.wav,1.3,114704,"Pnevmas (ivory) spell cast, variant 3",CANDIDATE
+Battle4_Clash_Lose.wav,1.6,141164,"clash lost sting (falling minor, low thud)",CANDIDATE
+Battle4_Clash_Win.wav,1.6,141164,clash won sting (bright rising D major),CANDIDATE
+Battle4_Hit_Heavy.wav,0.9,79424,"unit hit, heavy damage / lane break",CANDIDATE
+Battle4_Hit_Light.wav,0.35,30912,"unit hit, low damage",CANDIDATE
+Battle4_Horn_Clash4.wav,1.9,167624,reinforcement horn at clash 4,CANDIDATE
+Battle4_Horn_Clash8.wav,2.3,202902,"reinforcement horn at clash 8 (more urgent, two-note call)",CANDIDATE
+Battle4_Place_1.wav,0.55,48554,"card placed on a lane slot (3 variants, rotate)",CANDIDATE
+Battle4_Place_2.wav,0.55,48554,"card placed on a lane slot (3 variants, rotate)",CANDIDATE
+Battle4_Place_3.wav,0.55,48554,"card placed on a lane slot (3 variants, rotate)",CANDIDATE
+Battle4_UI_Confirm.wav,0.55,48554,confirm / lock formation,CANDIDATE
+Battle4_UI_ReinforceSlot.wav,0.5,44144,reinforcement slot press,CANDIDATE
+Battle4_UI_SkillSlot.wav,0.4,35324,skill / spell slot press,CANDIDATE
+Battle4_UI_Undo.wav,0.45,39734,undo placement,CANDIDATE

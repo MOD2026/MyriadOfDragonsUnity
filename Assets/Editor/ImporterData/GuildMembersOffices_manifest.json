@@ -1,0 +1,769 @@
+{
+ "board": "GuildMembersOffices_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta contribution unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "GM_Panel_Members",
+   "file": "GM_Panel_Members.png",
+   "width": 600,
+   "height": 378,
+   "board_origin": [
+    27,
+    0
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 70,
+    "right": 70,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "red gem ornament at the top right is part of the frame"
+  },
+  {
+   "name": "GM_Panel_Offices",
+   "file": "GM_Panel_Offices.png",
+   "width": 600,
+   "height": 359,
+   "board_origin": [
+    1299,
+    0
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 70,
+    "right": 70,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Rank_Tab_Normal_1",
+   "file": "GM_Rank_Tab_Normal_1.png",
+   "width": 149,
+   "height": 90,
+   "board_origin": [
+    640,
+    72
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the five tabs touch on the board; cut at x 640 / 783"
+  },
+  {
+   "name": "GM_Rank_Tab_Normal_2",
+   "file": "GM_Rank_Tab_Normal_2.png",
+   "width": 130,
+   "height": 90,
+   "board_origin": [
+    783,
+    72
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the five tabs touch on the board; cut at x 783 / 905"
+  },
+  {
+   "name": "GM_Rank_Tab_Normal_3",
+   "file": "GM_Rank_Tab_Normal_3.png",
+   "width": 127,
+   "height": 90,
+   "board_origin": [
+    905,
+    72
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the five tabs touch on the board; cut at x 905 / 1024"
+  },
+  {
+   "name": "GM_Rank_Tab_Normal_4",
+   "file": "GM_Rank_Tab_Normal_4.png",
+   "width": 130,
+   "height": 90,
+   "board_origin": [
+    1024,
+    72
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the five tabs touch on the board; cut at x 1024 / 1146"
+  },
+  {
+   "name": "GM_Rank_Tab_Normal_5",
+   "file": "GM_Rank_Tab_Normal_5.png",
+   "width": 143,
+   "height": 90,
+   "board_origin": [
+    1146,
+    72
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the five tabs touch on the board; cut at x 1146 / 1283"
+  },
+  {
+   "name": "GM_Rank_Tab_Selected_1",
+   "file": "GM_Rank_Tab_Selected_1.png",
+   "width": 149,
+   "height": 101,
+   "board_origin": [
+    640,
+    168
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; cut at the tab boundaries"
+  },
+  {
+   "name": "GM_Rank_Tab_Selected_2",
+   "file": "GM_Rank_Tab_Selected_2.png",
+   "width": 130,
+   "height": 99,
+   "board_origin": [
+    783,
+    168
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; cut at the tab boundaries"
+  },
+  {
+   "name": "GM_Rank_Tab_Selected_3",
+   "file": "GM_Rank_Tab_Selected_3.png",
+   "width": 127,
+   "height": 97,
+   "board_origin": [
+    905,
+    169
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; cut at the tab boundaries"
+  },
+  {
+   "name": "GM_Rank_Tab_Selected_4",
+   "file": "GM_Rank_Tab_Selected_4.png",
+   "width": 130,
+   "height": 97,
+   "board_origin": [
+    1024,
+    169
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; cut at the tab boundaries"
+  },
+  {
+   "name": "GM_Rank_Tab_Selected_5",
+   "file": "GM_Rank_Tab_Selected_5.png",
+   "width": 143,
+   "height": 100,
+   "board_origin": [
+    1146,
+    168
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 16,
+    "right": 30,
+    "bottom": 16,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; cut at the tab boundaries"
+  },
+  {
+   "name": "GM_Roster_Tile_Normal",
+   "file": "GM_Roster_Tile_Normal.png",
+   "width": 253,
+   "height": 272,
+   "board_origin": [
+    224,
+    376
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 60,
+    "right": 60,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "portrait ring, name plate and shield well are baked in"
+  },
+  {
+   "name": "GM_Roster_Tile_Selected",
+   "file": "GM_Roster_Tile_Selected.png",
+   "width": 272,
+   "height": 282,
+   "board_origin": [
+    534,
+    368
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 60,
+    "right": 60,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow"
+  },
+  {
+   "name": "GM_Selected_Strip",
+   "file": "GM_Selected_Strip.png",
+   "width": 813,
+   "height": 174,
+   "board_origin": [
+    82,
+    650
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 30,
+    "right": 70,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue glow; portrait ring, two name plates, shield and dot well baked in"
+  },
+  {
+   "name": "GM_Throne_Card",
+   "file": "GM_Throne_Card.png",
+   "width": 358,
+   "height": 752,
+   "board_origin": [
+    951,
+    317
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "throne scene with name plate and caption plate"
+  },
+  {
+   "name": "GM_Button_Green_Normal",
+   "file": "GM_Button_Green_Normal.png",
+   "width": 240,
+   "height": 70,
+   "board_origin": [
+    119,
+    826
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Green_Pressed",
+   "file": "GM_Button_Green_Pressed.png",
+   "width": 239,
+   "height": 69,
+   "board_origin": [
+    119,
+    891
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Green_Disabled",
+   "file": "GM_Button_Green_Disabled.png",
+   "width": 240,
+   "height": 67,
+   "board_origin": [
+    119,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Amber_Normal",
+   "file": "GM_Button_Amber_Normal.png",
+   "width": 239,
+   "height": 70,
+   "board_origin": [
+    370,
+    826
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Amber_Pressed",
+   "file": "GM_Button_Amber_Pressed.png",
+   "width": 239,
+   "height": 68,
+   "board_origin": [
+    370,
+    891
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Amber_Disabled",
+   "file": "GM_Button_Amber_Disabled.png",
+   "width": 239,
+   "height": 66,
+   "board_origin": [
+    370,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Red_Normal",
+   "file": "GM_Button_Red_Normal.png",
+   "width": 240,
+   "height": 69,
+   "board_origin": [
+    620,
+    826
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Red_Pressed",
+   "file": "GM_Button_Red_Pressed.png",
+   "width": 240,
+   "height": 68,
+   "board_origin": [
+    620,
+    891
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Red_Disabled",
+   "file": "GM_Button_Red_Disabled.png",
+   "width": 240,
+   "height": 67,
+   "board_origin": [
+    620,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Plate_Cream_1",
+   "file": "GM_Plate_Cream_1.png",
+   "width": 240,
+   "height": 67,
+   "board_origin": [
+    119,
+    1014
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cream plate, left column"
+  },
+  {
+   "name": "GM_Plate_Cream_2",
+   "file": "GM_Plate_Cream_2.png",
+   "width": 239,
+   "height": 67,
+   "board_origin": [
+    370,
+    1014
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cream plate, middle column"
+  },
+  {
+   "name": "GM_Plate_Cream_3",
+   "file": "GM_Plate_Cream_3.png",
+   "width": 239,
+   "height": 67,
+   "board_origin": [
+    620,
+    1014
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cream plate, right column"
+  },
+  {
+   "name": "GM_Button_Large_Green",
+   "file": "GM_Button_Large_Green.png",
+   "width": 425,
+   "height": 85,
+   "board_origin": [
+    1389,
+    580
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 26,
+    "right": 70,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Large_Blue",
+   "file": "GM_Button_Large_Blue.png",
+   "width": 425,
+   "height": 85,
+   "board_origin": [
+    1389,
+    663
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 26,
+    "right": 70,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Button_Large_Red",
+   "file": "GM_Button_Large_Red.png",
+   "width": 425,
+   "height": 85,
+   "board_origin": [
+    1389,
+    747
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 26,
+    "right": 70,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GM_Confirm_Plate",
+   "file": "GM_Confirm_Plate.png",
+   "width": 542,
+   "height": 235,
+   "board_origin": [
+    1331,
+    834
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 70,
+    "right": 90,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "parchment plate with the gem ornaments"
+  },
+  {
+   "name": "GM_Divider",
+   "file": "GM_Divider.png",
+   "width": 415,
+   "height": 43,
+   "board_origin": [
+    1391,
+    537
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "thin line with the centre gem"
+  },
+  {
+   "name": "GM_Button_Appoint_Normal",
+   "file": "GM_Button_Appoint_Normal.png",
+   "width": 227,
+   "height": 80,
+   "board_origin": [
+    1369,
+    377
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 22,
+    "right": 50,
+    "bottom": 22,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small green button, top right of the Members board"
+  },
+  {
+   "name": "GM_Button_Revoke_Normal",
+   "file": "GM_Button_Revoke_Normal.png",
+   "width": 228,
+   "height": 80,
+   "board_origin": [
+    1596,
+    377
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 22,
+    "right": 50,
+    "bottom": 22,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small red button, top right of the Members board"
+  },
+  {
+   "name": "GM_Button_Appoint_Disabled",
+   "file": "GM_Button_Appoint_Disabled.png",
+   "width": 228,
+   "height": 80,
+   "board_origin": [
+    1369,
+    455
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 22,
+    "right": 50,
+    "bottom": 22,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small grey button, top right of the Members board"
+  },
+  {
+   "name": "GM_Button_Revoke_Disabled",
+   "file": "GM_Button_Revoke_Disabled.png",
+   "width": 228,
+   "height": 80,
+   "board_origin": [
+    1597,
+    455
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 22,
+    "right": 50,
+    "bottom": 22,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small grey button, top right of the Members board"
+  }
+ ]
+}

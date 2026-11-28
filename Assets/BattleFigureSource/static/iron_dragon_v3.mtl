@@ -1,0 +1,4 @@
+newmtl mat0
+Kd 1 1 1
+map_Kd iron_dragon_full_tex.png
+

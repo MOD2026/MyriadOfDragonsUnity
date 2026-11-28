@@ -1,0 +1,727 @@
+{
+ "board": "WarRoom_PieceBoards.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "WR_Frame_Brief",
+   "file": "WR_Frame_Brief.png",
+   "width": 654,
+   "height": 437,
+   "board_origin": [
+    86,
+    4
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 90,
+    "right": 90,
+    "bottom": 80,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "frame with a blue gem at the top and bottom"
+  },
+  {
+   "name": "WR_Plate_Row_1",
+   "file": "WR_Plate_Row_1.png",
+   "width": 402,
+   "height": 128,
+   "board_origin": [
+    774,
+    79
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "hexagonal row plate with a top gem; the three rows touch on the board and were cut at y 203 / 314"
+  },
+  {
+   "name": "WR_Plate_Row_2",
+   "file": "WR_Plate_Row_2.png",
+   "width": 402,
+   "height": 117,
+   "board_origin": [
+    774,
+    204
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Plate_Row_3",
+   "file": "WR_Plate_Row_3.png",
+   "width": 402,
+   "height": 113,
+   "board_origin": [
+    774,
+    314
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Step_Arrows",
+   "file": "WR_Step_Arrows.png",
+   "width": 629,
+   "height": 80,
+   "board_origin": [
+    999,
+    16
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "six diamond nodes on a line"
+  },
+  {
+   "name": "WR_Button_Gold_Long",
+   "file": "WR_Button_Gold_Long.png",
+   "width": 363,
+   "height": 109,
+   "board_origin": [
+    1247,
+    114
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 30,
+    "right": 70,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Chip_Small",
+   "file": "WR_Chip_Small.png",
+   "width": 191,
+   "height": 110,
+   "board_origin": [
+    1640,
+    113
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "dark hexagonal chip"
+  },
+  {
+   "name": "WR_Button_Gold_Small_1",
+   "file": "WR_Button_Gold_Small_1.png",
+   "width": 213,
+   "height": 81,
+   "board_origin": [
+    1205,
+    247
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "normal"
+  },
+  {
+   "name": "WR_Button_Gold_Small_2",
+   "file": "WR_Button_Gold_Small_2.png",
+   "width": 212,
+   "height": 86,
+   "board_origin": [
+    1418,
+    245
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "pressed"
+  },
+  {
+   "name": "WR_Button_Gold_Small_3",
+   "file": "WR_Button_Gold_Small_3.png",
+   "width": 217,
+   "height": 95,
+   "board_origin": [
+    1625,
+    241
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "glow (cyan edge)"
+  },
+  {
+   "name": "WR_Chip_Slot_1",
+   "file": "WR_Chip_Slot_1.png",
+   "width": 144,
+   "height": 82,
+   "board_origin": [
+    1268,
+    340
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "normal"
+  },
+  {
+   "name": "WR_Chip_Slot_2",
+   "file": "WR_Chip_Slot_2.png",
+   "width": 144,
+   "height": 83,
+   "board_origin": [
+    1441,
+    340
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "pressed"
+  },
+  {
+   "name": "WR_Chip_Slot_3",
+   "file": "WR_Chip_Slot_3.png",
+   "width": 150,
+   "height": 95,
+   "board_origin": [
+    1611,
+    334
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "glow (cyan edge)"
+  },
+  {
+   "name": "WR_Bar_Orange",
+   "file": "WR_Bar_Orange.png",
+   "width": 319,
+   "height": 85,
+   "board_origin": [
+    91,
+    495
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 20,
+    "right": 40,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "bar with an orange gem end on the left"
+  },
+  {
+   "name": "WR_Bar_Grey",
+   "file": "WR_Bar_Grey.png",
+   "width": 319,
+   "height": 83,
+   "board_origin": [
+    90,
+    576
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 20,
+    "right": 40,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "bar with a white gem end; cut from the grey and green bars that touch, at y 653"
+  },
+  {
+   "name": "WR_Bar_Green",
+   "file": "WR_Bar_Green.png",
+   "width": 319,
+   "height": 84,
+   "board_origin": [
+    90,
+    654
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 20,
+    "right": 40,
+    "bottom": 20,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "bar with a green gem end"
+  },
+  {
+   "name": "WR_Cost_Badge_Blue",
+   "file": "WR_Cost_Badge_Blue.png",
+   "width": 119,
+   "height": 114,
+   "board_origin": [
+    436,
+    499
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Cost_Badge_Purple",
+   "file": "WR_Cost_Badge_Purple.png",
+   "width": 119,
+   "height": 113,
+   "board_origin": [
+    560,
+    499
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Cost_Badge_Red",
+   "file": "WR_Cost_Badge_Red.png",
+   "width": 119,
+   "height": 114,
+   "board_origin": [
+    436,
+    618
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Cost_Badge_Orange",
+   "file": "WR_Cost_Badge_Orange.png",
+   "width": 119,
+   "height": 114,
+   "board_origin": [
+    560,
+    618
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Order_Button_Normal",
+   "file": "WR_Order_Button_Normal.png",
+   "width": 172,
+   "height": 82,
+   "board_origin": [
+    706,
+    524
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "dark teal"
+  },
+  {
+   "name": "WR_Order_Button_Armed",
+   "file": "WR_Order_Button_Armed.png",
+   "width": 181,
+   "height": 94,
+   "board_origin": [
+    882,
+    519
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cyan glow"
+  },
+  {
+   "name": "WR_Order_Button_Grey",
+   "file": "WR_Order_Button_Grey.png",
+   "width": 172,
+   "height": 82,
+   "board_origin": [
+    706,
+    628
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Order_Button_Red",
+   "file": "WR_Order_Button_Red.png",
+   "width": 173,
+   "height": 83,
+   "board_origin": [
+    885,
+    628
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Board_Tilted",
+   "file": "WR_Board_Tilted.png",
+   "width": 807,
+   "height": 369,
+   "board_origin": [
+    1055,
+    438
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "tilted 3x3 board with nine empty hexagonal slots"
+  },
+  {
+   "name": "WR_Hand_Tray",
+   "file": "WR_Hand_Tray.png",
+   "width": 974,
+   "height": 252,
+   "board_origin": [
+    17,
+    803
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 100,
+    "top": 90,
+    "right": 100,
+    "bottom": 80,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "tray with six empty square slots"
+  },
+  {
+   "name": "WR_Button_Blue_Normal",
+   "file": "WR_Button_Blue_Normal.png",
+   "width": 283,
+   "height": 81,
+   "board_origin": [
+    1010,
+    818
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "the two blue buttons touch on the board; cut at y 894"
+  },
+  {
+   "name": "WR_Button_Blue_Pressed",
+   "file": "WR_Button_Blue_Pressed.png",
+   "width": 288,
+   "height": 82,
+   "board_origin": [
+    1008,
+    895
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue with a cyan glow"
+  },
+  {
+   "name": "WR_Button_Blue_Disabled",
+   "file": "WR_Button_Blue_Disabled.png",
+   "width": 283,
+   "height": 78,
+   "board_origin": [
+    1011,
+    969
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey"
+  },
+  {
+   "name": "WR_Button_Gold_Normal",
+   "file": "WR_Button_Gold_Normal.png",
+   "width": 280,
+   "height": 77,
+   "board_origin": [
+    1300,
+    818
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Button_Gold_Pressed",
+   "file": "WR_Button_Gold_Pressed.png",
+   "width": 281,
+   "height": 80,
+   "board_origin": [
+    1299,
+    893
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Button_Gold_Disabled",
+   "file": "WR_Button_Gold_Disabled.png",
+   "width": 279,
+   "height": 77,
+   "board_origin": [
+    1300,
+    969
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey"
+  },
+  {
+   "name": "WR_Button_Green_Normal",
+   "file": "WR_Button_Green_Normal.png",
+   "width": 286,
+   "height": 77,
+   "board_origin": [
+    1586,
+    818
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "WR_Button_Green_Pressed",
+   "file": "WR_Button_Green_Pressed.png",
+   "width": 293,
+   "height": 84,
+   "board_origin": [
+    1582,
+    890
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green with a glow"
+  },
+  {
+   "name": "WR_Button_Green_Disabled",
+   "file": "WR_Button_Green_Disabled.png",
+   "width": 285,
+   "height": 78,
+   "board_origin": [
+    1586,
+    969
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey"
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "board": "DailyLoginQuests_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "DL_Header_Ribbon",
+   "file": "DL_Header_Ribbon.png",
+   "width": 888,
+   "height": 160,
+   "board_origin": [
+    20,
+    16
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 150,
+    "top": 50,
+    "right": 150,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "header plate with ribbon ends"
+  },
+  {
+   "name": "DL_Plate_Hex_Wide",
+   "file": "DL_Plate_Hex_Wide.png",
+   "width": 561,
+   "height": 126,
+   "board_origin": [
+    929,
+    28
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Plate_Pill_Long",
+   "file": "DL_Plate_Pill_Long.png",
+   "width": 391,
+   "height": 97,
+   "board_origin": [
+    1514,
+    47
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 40,
+    "right": 50,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rounded long plate"
+  },
+  {
+   "name": "DL_Day_Card_Claimed_1",
+   "file": "DL_Day_Card_Claimed_1.png",
+   "width": 217,
+   "height": 274,
+   "board_origin": [
+    27,
+    193
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green outline and green bottom well"
+  },
+  {
+   "name": "DL_Day_Card_Claimed_2",
+   "file": "DL_Day_Card_Claimed_2.png",
+   "width": 213,
+   "height": 274,
+   "board_origin": [
+    250,
+    193
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green outline and green bottom well"
+  },
+  {
+   "name": "DL_Day_Card_Today",
+   "file": "DL_Day_Card_Today.png",
+   "width": 225,
+   "height": 287,
+   "board_origin": [
+    469,
+    187
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "gold outline, bright bottom well"
+  },
+  {
+   "name": "DL_Day_Card_Normal_1",
+   "file": "DL_Day_Card_Normal_1.png",
+   "width": 211,
+   "height": 274,
+   "board_origin": [
+    695,
+    193
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Day_Card_Normal_2",
+   "file": "DL_Day_Card_Normal_2.png",
+   "width": 211,
+   "height": 274,
+   "board_origin": [
+    913,
+    193
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Day_Card_Locked_1",
+   "file": "DL_Day_Card_Locked_1.png",
+   "width": 206,
+   "height": 275,
+   "board_origin": [
+    1130,
+    192
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey outline, dim"
+  },
+  {
+   "name": "DL_Day_Card_Locked_2",
+   "file": "DL_Day_Card_Locked_2.png",
+   "width": 207,
+   "height": 275,
+   "board_origin": [
+    1343,
+    193
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 40,
+    "right": 40,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey outline, dim"
+  },
+  {
+   "name": "DL_Day_Card_Final",
+   "file": "DL_Day_Card_Final.png",
+   "width": 327,
+   "height": 302,
+   "board_origin": [
+    1572,
+    170
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 50,
+    "right": 60,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "large gold-framed card for the last day"
+  },
+  {
+   "name": "DL_Bar_Wide",
+   "file": "DL_Bar_Wide.png",
+   "width": 1882,
+   "height": 107,
+   "board_origin": [
+    20,
+    490
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 30,
+    "right": 80,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "wide plate with slanted corner highlights"
+  },
+  {
+   "name": "DL_Row_Normal",
+   "file": "DL_Row_Normal.png",
+   "width": 467,
+   "height": 113,
+   "board_origin": [
+    22,
+    614
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "row plate with a square well on the left"
+  },
+  {
+   "name": "DL_Row_Selected",
+   "file": "DL_Row_Selected.png",
+   "width": 470,
+   "height": 120,
+   "board_origin": [
+    495,
+    609
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "gold outline"
+  },
+  {
+   "name": "DL_Row_Done",
+   "file": "DL_Row_Done.png",
+   "width": 466,
+   "height": 114,
+   "board_origin": [
+    971,
+    614
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green-teal"
+  },
+  {
+   "name": "DL_Row_Locked",
+   "file": "DL_Row_Locked.png",
+   "width": 462,
+   "height": 114,
+   "board_origin": [
+    1445,
+    614
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 30,
+    "right": 50,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey-dark"
+  },
+  {
+   "name": "DL_Bar_Track",
+   "file": "DL_Bar_Track.png",
+   "width": 906,
+   "height": 60,
+   "board_origin": [
+    31,
+    743
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "empty progress track"
+  },
+  {
+   "name": "DL_Bar_Progress",
+   "file": "DL_Bar_Progress.png",
+   "width": 912,
+   "height": 60,
+   "board_origin": [
+    985,
+    743
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 14,
+    "right": 30,
+    "bottom": 14,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "progress track with a cyan fill (sample at about 70%)"
+  },
+  {
+   "name": "DL_Button_Blue_Normal",
+   "file": "DL_Button_Blue_Normal.png",
+   "width": 304,
+   "height": 99,
+   "board_origin": [
+    36,
+    819
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Button_Blue_Pressed",
+   "file": "DL_Button_Blue_Pressed.png",
+   "width": 300,
+   "height": 101,
+   "board_origin": [
+    342,
+    816
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Button_Grey_Disabled",
+   "file": "DL_Button_Grey_Disabled.png",
+   "width": 292,
+   "height": 98,
+   "board_origin": [
+    642,
+    819
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Button_Gold_Normal",
+   "file": "DL_Button_Gold_Normal.png",
+   "width": 300,
+   "height": 102,
+   "board_origin": [
+    985,
+    818
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Button_Gold_Pressed",
+   "file": "DL_Button_Gold_Pressed.png",
+   "width": 301,
+   "height": 104,
+   "board_origin": [
+    1286,
+    817
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "DL_Button_Gold_Disabled",
+   "file": "DL_Button_Gold_Disabled.png",
+   "width": 299,
+   "height": 98,
+   "board_origin": [
+    1587,
+    819
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 50,
+    "top": 24,
+    "right": 50,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey"
+  },
+  {
+   "name": "DL_Plate_Square_1",
+   "file": "DL_Plate_Square_1.png",
+   "width": 145,
+   "height": 135,
+   "board_origin": [
+    29,
+    932
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small square plate"
+  },
+  {
+   "name": "DL_Plate_Square_2",
+   "file": "DL_Plate_Square_2.png",
+   "width": 146,
+   "height": 135,
+   "board_origin": [
+    181,
+    932
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small square plate"
+  },
+  {
+   "name": "DL_Plate_Square_3",
+   "file": "DL_Plate_Square_3.png",
+   "width": 146,
+   "height": 135,
+   "board_origin": [
+    334,
+    932
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small square plate"
+  },
+  {
+   "name": "DL_Plate_Square_4",
+   "file": "DL_Plate_Square_4.png",
+   "width": 145,
+   "height": 135,
+   "board_origin": [
+    487,
+    932
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small square plate"
+  },
+  {
+   "name": "DL_Plate_Square_5",
+   "file": "DL_Plate_Square_5.png",
+   "width": 147,
+   "height": 135,
+   "board_origin": [
+    640,
+    932
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 30,
+    "top": 30,
+    "right": 30,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "small square plate"
+  },
+  {
+   "name": "DL_Pill_Blue",
+   "file": "DL_Pill_Blue.png",
+   "width": 210,
+   "height": 83,
+   "board_origin": [
+    822,
+    956
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 30,
+    "right": 36,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rounded pill"
+  },
+  {
+   "name": "DL_Pill_BlueDark",
+   "file": "DL_Pill_BlueDark.png",
+   "width": 209,
+   "height": 83,
+   "board_origin": [
+    1040,
+    956
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 30,
+    "right": 36,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rounded pill"
+  },
+  {
+   "name": "DL_Pill_Green",
+   "file": "DL_Pill_Green.png",
+   "width": 209,
+   "height": 83,
+   "board_origin": [
+    1257,
+    956
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 30,
+    "right": 36,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rounded pill"
+  },
+  {
+   "name": "DL_Pill_Grey",
+   "file": "DL_Pill_Grey.png",
+   "width": 208,
+   "height": 83,
+   "board_origin": [
+    1474,
+    956
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 30,
+    "right": 36,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rounded pill"
+  },
+  {
+   "name": "DL_Pill_Gold",
+   "file": "DL_Pill_Gold.png",
+   "width": 208,
+   "height": 83,
+   "board_origin": [
+    1690,
+    956
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 36,
+    "top": 30,
+    "right": 36,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "rounded pill"
+  }
+ ]
+}

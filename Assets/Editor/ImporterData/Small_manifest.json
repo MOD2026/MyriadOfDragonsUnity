@@ -1,0 +1,146 @@
+{
+ "board": "SmallPieces_Board.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "SP_Guild_Shield_Small",
+   "file": "SP_Guild_Shield_Small.png",
+   "width": 176,
+   "height": 191,
+   "board_origin": [
+    212,
+    142
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "Guild Contribution shield, small (drawn at 64 px in the game)"
+  },
+  {
+   "name": "SP_Guild_Shield_Large",
+   "file": "SP_Guild_Shield_Large.png",
+   "width": 355,
+   "height": 395,
+   "board_origin": [
+    501,
+    10
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "Guild Contribution shield, large (drawn at 128 px in the game)"
+  },
+  {
+   "name": "SP_Close_X_Normal",
+   "file": "SP_Close_X_Normal.png",
+   "width": 213,
+   "height": 215,
+   "board_origin": [
+    1122,
+    113
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "round close button, bright blue"
+  },
+  {
+   "name": "SP_Close_X_Pressed",
+   "file": "SP_Close_X_Pressed.png",
+   "width": 212,
+   "height": 215,
+   "board_origin": [
+    1482,
+    113
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "round close button, dark blue (pressed)"
+  },
+  {
+   "name": "SP_Back_Plate_Normal",
+   "file": "SP_Back_Plate_Normal.png",
+   "width": 580,
+   "height": 169,
+   "board_origin": [
+    303,
+    425
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 40,
+    "right": 90,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "plate with a back arrow on the left"
+  },
+  {
+   "name": "SP_Back_Plate_Pressed",
+   "file": "SP_Back_Plate_Pressed.png",
+   "width": 580,
+   "height": 169,
+   "board_origin": [
+    1040,
+    425
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 40,
+    "right": 90,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "darker"
+  },
+  {
+   "name": "SP_Pass_Bar_Empty",
+   "file": "SP_Pass_Bar_Empty.png",
+   "width": 1373,
+   "height": 214,
+   "board_origin": [
+    274,
+    619
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 330,
+    "top": 70,
+    "right": 330,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "eight-cell pass bar, empty (matches the full bar)"
+  },
+  {
+   "name": "SP_Pass_Bar_Full",
+   "file": "SP_Pass_Bar_Full.png",
+   "width": 1373,
+   "height": 215,
+   "board_origin": [
+    274,
+    836
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 330,
+    "top": 70,
+    "right": 330,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner and cap size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "eight-cell pass bar, all cells lit (matches the empty bar)"
+  }
+ ]
+}

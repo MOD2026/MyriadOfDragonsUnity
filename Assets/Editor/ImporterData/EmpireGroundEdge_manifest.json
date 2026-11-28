@@ -1,0 +1,579 @@
+{
+ "board": "EmpireGroundEdge_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha (v2: the local foreground colour is taken from the nearest opaque pixel, so pink flowers keep their colour; semi-transparent decals use one neutral colour with the measured alpha); tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "ET_Skirt_S",
+   "file": "ET_Skirt_S.png",
+   "width": 264,
+   "height": 143,
+   "board_origin": [
+    59,
+    48
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "dirt pad"
+  },
+  {
+   "name": "ET_Skirt_M",
+   "file": "ET_Skirt_M.png",
+   "width": 480,
+   "height": 192,
+   "board_origin": [
+    374,
+    20
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "dirt pad"
+  },
+  {
+   "name": "ET_Skirt_L",
+   "file": "ET_Skirt_L.png",
+   "width": 953,
+   "height": 237,
+   "board_origin": [
+    905,
+    5
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "dirt pad"
+  },
+  {
+   "name": "ET_Plot_S",
+   "file": "ET_Plot_S.png",
+   "width": 172,
+   "height": 77,
+   "board_origin": [
+    84,
+    249
+   ],
+   "keying": "brown",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "footprint smudge, neutral brown alpha decal"
+  },
+  {
+   "name": "ET_Plot_M",
+   "file": "ET_Plot_M.png",
+   "width": 294,
+   "height": 105,
+   "board_origin": [
+    345,
+    238
+   ],
+   "keying": "brown",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "footprint smudge, neutral brown alpha decal"
+  },
+  {
+   "name": "ET_Plot_L",
+   "file": "ET_Plot_L.png",
+   "width": 527,
+   "height": 130,
+   "board_origin": [
+    702,
+    228
+   ],
+   "keying": "brown",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "footprint smudge, neutral brown alpha decal"
+  },
+  {
+   "name": "ET_Path_Straight",
+   "file": "ET_Path_Straight.png",
+   "width": 313,
+   "height": 73,
+   "board_origin": [
+    86,
+    391
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Path_Corner",
+   "file": "ET_Path_Corner.png",
+   "width": 177,
+   "height": 139,
+   "board_origin": [
+    471,
+    368
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Path_T",
+   "file": "ET_Path_T.png",
+   "width": 272,
+   "height": 139,
+   "board_origin": [
+    725,
+    370
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Path_4Way",
+   "file": "ET_Path_4Way.png",
+   "width": 226,
+   "height": 178,
+   "board_origin": [
+    1061,
+    341
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Path_Branch",
+   "file": "ET_Path_Branch.png",
+   "width": 196,
+   "height": 88,
+   "board_origin": [
+    1353,
+    382
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "dirt branch, soft end"
+  },
+  {
+   "name": "ET_Path_End",
+   "file": "ET_Path_End.png",
+   "width": 193,
+   "height": 86,
+   "board_origin": [
+    1620,
+    383
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 9,
+   "note": "dirt end with scattered pebbles"
+  },
+  {
+   "name": "ET_Edge_TreeRing",
+   "file": "ET_Edge_TreeRing.png",
+   "width": 1888,
+   "height": 77,
+   "board_origin": [
+    20,
+    509
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": true,
+   "pink_tinted_visible_pixels": 0,
+   "note": "horizontal strip",
+   "seam_difference_left_vs_right": 0.0
+  },
+  {
+   "name": "ET_Edge_Cliff",
+   "file": "ET_Edge_Cliff.png",
+   "width": 1874,
+   "height": 73,
+   "board_origin": [
+    25,
+    591
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": true,
+   "pink_tinted_visible_pixels": 0,
+   "note": "horizontal strip",
+   "seam_difference_left_vs_right": 0.0
+  },
+  {
+   "name": "ET_Edge_Beach",
+   "file": "ET_Edge_Beach.png",
+   "width": 1874,
+   "height": 73,
+   "board_origin": [
+    25,
+    670
+   ],
+   "keying": "beach",
+   "nine_slice": null,
+   "tileable_horizontally": true,
+   "pink_tinted_visible_pixels": 0,
+   "note": "horizontal strip, top edge fades out",
+   "seam_difference_left_vs_right": 0.0
+  },
+  {
+   "name": "ET_Edge_Mist",
+   "file": "ET_Edge_Mist.png",
+   "width": 1874,
+   "height": 69,
+   "board_origin": [
+    25,
+    745
+   ],
+   "keying": "mist",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "semi-transparent white mist, neutral alpha decal"
+  },
+  {
+   "name": "ET_Prop_Tuft_1",
+   "file": "ET_Prop_Tuft_1.png",
+   "width": 73,
+   "height": 50,
+   "board_origin": [
+    48,
+    835
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Tuft_2",
+   "file": "ET_Prop_Tuft_2.png",
+   "width": 55,
+   "height": 45,
+   "board_origin": [
+    136,
+    836
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Tuft_3",
+   "file": "ET_Prop_Tuft_3.png",
+   "width": 55,
+   "height": 33,
+   "board_origin": [
+    201,
+    849
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Pebbles",
+   "file": "ET_Prop_Pebbles.png",
+   "width": 79,
+   "height": 32,
+   "board_origin": [
+    276,
+    847
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Flower_1",
+   "file": "ET_Prop_Flower_1.png",
+   "width": 59,
+   "height": 42,
+   "board_origin": [
+    369,
+    843
+   ],
+   "keying": "flower",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 472,
+   "note": "pink flowers"
+  },
+  {
+   "name": "ET_Prop_Flower_2",
+   "file": "ET_Prop_Flower_2.png",
+   "width": 63,
+   "height": 58,
+   "board_origin": [
+    433,
+    827
+   ],
+   "keying": "flower",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 698,
+   "note": "purple flowers"
+  },
+  {
+   "name": "ET_Prop_Bush_1",
+   "file": "ET_Prop_Bush_1.png",
+   "width": 127,
+   "height": 79,
+   "board_origin": [
+    538,
+    818
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Bush_2",
+   "file": "ET_Prop_Bush_2.png",
+   "width": 105,
+   "height": 78,
+   "board_origin": [
+    667,
+    820
+   ],
+   "keying": "flower",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 1282,
+   "note": "pink flowers"
+  },
+  {
+   "name": "ET_Prop_Bush_3",
+   "file": "ET_Prop_Bush_3.png",
+   "width": 107,
+   "height": 78,
+   "board_origin": [
+    772,
+    819
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "red berries"
+  },
+  {
+   "name": "ET_Prop_Rocks",
+   "file": "ET_Prop_Rocks.png",
+   "width": 135,
+   "height": 69,
+   "board_origin": [
+    906,
+    825
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Crates",
+   "file": "ET_Prop_Crates.png",
+   "width": 136,
+   "height": 72,
+   "board_origin": [
+    1064,
+    824
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Fence_1",
+   "file": "ET_Prop_Fence_1.png",
+   "width": 145,
+   "height": 59,
+   "board_origin": [
+    1228,
+    834
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Fence_2",
+   "file": "ET_Prop_Fence_2.png",
+   "width": 130,
+   "height": 61,
+   "board_origin": [
+    1411,
+    835
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "broken fence"
+  },
+  {
+   "name": "ET_Prop_Tree_1",
+   "file": "ET_Prop_Tree_1.png",
+   "width": 226,
+   "height": 189,
+   "board_origin": [
+    37,
+    883
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 10,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Tree_2",
+   "file": "ET_Prop_Tree_2.png",
+   "width": 171,
+   "height": 182,
+   "board_origin": [
+    272,
+    889
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 29,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Tree_3",
+   "file": "ET_Prop_Tree_3.png",
+   "width": 137,
+   "height": 197,
+   "board_origin": [
+    451,
+    878
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Tree_4",
+   "file": "ET_Prop_Tree_4.png",
+   "width": 138,
+   "height": 195,
+   "board_origin": [
+    594,
+    880
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 27,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Boulder_1",
+   "file": "ET_Prop_Boulder_1.png",
+   "width": 307,
+   "height": 136,
+   "board_origin": [
+    742,
+    925
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Prop_Boulder_2",
+   "file": "ET_Prop_Boulder_2.png",
+   "width": 246,
+   "height": 113,
+   "board_origin": [
+    1062,
+    946
+   ],
+   "keying": "std",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "ET_Shadow_L",
+   "file": "ET_Shadow_L.png",
+   "width": 238,
+   "height": 91,
+   "board_origin": [
+    1370,
+    957
+   ],
+   "keying": "black",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "soft black blob, alpha only"
+  },
+  {
+   "name": "ET_Shadow_M",
+   "file": "ET_Shadow_M.png",
+   "width": 147,
+   "height": 61,
+   "board_origin": [
+    1625,
+    973
+   ],
+   "keying": "black",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "soft black blob, alpha only"
+  },
+  {
+   "name": "ET_Shadow_S",
+   "file": "ET_Shadow_S.png",
+   "width": 90,
+   "height": 43,
+   "board_origin": [
+    1792,
+    985
+   ],
+   "keying": "black",
+   "nine_slice": null,
+   "tileable_horizontally": false,
+   "pink_tinted_visible_pixels": 0,
+   "note": "soft black blob, alpha only"
+  }
+ ]
+}

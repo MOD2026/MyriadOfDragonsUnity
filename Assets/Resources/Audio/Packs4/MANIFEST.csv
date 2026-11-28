@@ -1,0 +1,18 @@
+name,duration_s,bytes,use,status
+Packs4_Amb_HomeIdle.ogg,45.0,77881,"Home screen idle: soft D-major hall tone, slow breathing partials, sparse faint bells (45 s seamless loop, 22.05 kHz mono)",CANDIDATE
+Packs4_CardFlip.wav,0.4,35324,pack reveal: a card turning over,CANDIDATE
+Packs4_ChestOpen.wav,2.0,176444,"chest open: wood creak, latch click, glowing swell with bell chime and sparkle",CANDIDATE
+Packs4_Guild_CoinPour.wav,1.9,167624,"guild donation: a handful of coins pouring into the chest, ending on a small bell",CANDIDATE
+Packs4_Login_Day1.wav,0.9,79424,"daily login claim, day 1 (small chime, rising by day)",CANDIDATE
+Packs4_Login_Day2.wav,0.9,79424,"daily login claim, day 2 (small chime, rising by day)",CANDIDATE
+Packs4_Login_Day3.wav,0.9,79424,"daily login claim, day 3 (small chime, rising by day)",CANDIDATE
+Packs4_Login_Day4.wav,0.9,79424,"daily login claim, day 4 (small chime, rising by day)",CANDIDATE
+Packs4_Login_Day5.wav,0.9,79424,"daily login claim, day 5 (small chime, rising by day)",CANDIDATE
+Packs4_Login_Day6.wav,0.9,79424,"daily login claim, day 6 (small chime, rising by day)",CANDIDATE
+Packs4_Login_Day7.wav,2.0,176444,"daily login claim, day 7 (fuller chime: D major arpeggio, choir pad, soft timpani, sparkle)",CANDIDATE
+Packs4_Reveal_1_Common.wav,1.1,97064,"pack reveal: common card (1.1 s, single soft pluck)",CANDIDATE
+Packs4_Reveal_2_Uncommon.wav,1.5,132344,"pack reveal: uncommon (1.5 s, rising harp pair with a bell)",CANDIDATE
+Packs4_Reveal_3_Rare.wav,2.0,176444,"pack reveal: rare (2.0 s, glassy bell arpeggio with sparkle and a soft swell)",CANDIDATE
+Packs4_Reveal_4_5Star.wav,2.4,211724,"pack reveal: 5 star (2.4 s, brass and choir swell, bell cascade, sub hit)",CANDIDATE
+Packs4_Reveal_5_7Star.wav,2.5,220544,"pack reveal: 7 star (2.5 s, timpani roll, brass fanfare, full choir, seven-note bell cascade, long shimmer)",CANDIDATE
+Packs4_TierUp.wav,1.8,158804,level-up tier sting (rank/tier change): brass fifths rising with bells and a soft timpani; the crystal UI_LevelUp stays for normal level-ups,CANDIDATE

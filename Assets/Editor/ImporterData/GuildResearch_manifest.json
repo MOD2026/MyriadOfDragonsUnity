@@ -1,0 +1,419 @@
+{
+ "board": "GuildResearch_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "GR_Header",
+   "file": "GR_Header.png",
+   "width": 1306,
+   "height": 154,
+   "board_origin": [
+    26,
+    8
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 150,
+    "top": 50,
+    "right": 150,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "header bar with the centre crest and a small plate on the left"
+  },
+  {
+   "name": "GR_Board_Frame",
+   "file": "GR_Board_Frame.png",
+   "width": 768,
+   "height": 593,
+   "board_origin": [
+    16,
+    169
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 80,
+    "top": 90,
+    "right": 80,
+    "bottom": 80,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "empty board frame with banners at the top corners"
+  },
+  {
+   "name": "GR_Node_Completed",
+   "file": "GR_Node_Completed.png",
+   "width": 203,
+   "height": 268,
+   "board_origin": [
+    809,
+    231
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 60,
+    "right": 40,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "green top"
+  },
+  {
+   "name": "GR_Node_Available",
+   "file": "GR_Node_Available.png",
+   "width": 203,
+   "height": 267,
+   "board_origin": [
+    1021,
+    232
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 60,
+    "right": 40,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue top"
+  },
+  {
+   "name": "GR_Node_InProgress",
+   "file": "GR_Node_InProgress.png",
+   "width": 203,
+   "height": 268,
+   "board_origin": [
+    1234,
+    231
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 60,
+    "right": 40,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "orange top"
+  },
+  {
+   "name": "GR_Node_Locked",
+   "file": "GR_Node_Locked.png",
+   "width": 207,
+   "height": 270,
+   "board_origin": [
+    878,
+    510
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 60,
+    "right": 40,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "grey top"
+  },
+  {
+   "name": "GR_Node_Selected",
+   "file": "GR_Node_Selected.png",
+   "width": 232,
+   "height": 293,
+   "board_origin": [
+    1143,
+    499
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 40,
+    "top": 60,
+    "right": 40,
+    "bottom": 50,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "blue top with a cyan glow"
+  },
+  {
+   "name": "GR_Detail_Panel",
+   "file": "GR_Detail_Panel.png",
+   "width": 453,
+   "height": 770,
+   "board_origin": [
+    1449,
+    31
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 130,
+    "right": 70,
+    "bottom": 90,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "tall panel: picture window, title plate, six rows, progress plate"
+  },
+  {
+   "name": "GR_Branch_Label_1",
+   "file": "GR_Branch_Label_1.png",
+   "width": 273,
+   "height": 80,
+   "board_origin": [
+    22,
+    801
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Branch_Label_2",
+   "file": "GR_Branch_Label_2.png",
+   "width": 272,
+   "height": 80,
+   "board_origin": [
+    316,
+    801
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Branch_Label_3",
+   "file": "GR_Branch_Label_3.png",
+   "width": 269,
+   "height": 80,
+   "board_origin": [
+    604,
+    801
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 24,
+    "right": 60,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Progress_Track",
+   "file": "GR_Progress_Track.png",
+   "width": 401,
+   "height": 71,
+   "board_origin": [
+    973,
+    823
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 24,
+    "right": 70,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "dark track plate with a centre gem"
+  },
+  {
+   "name": "GR_Progress_Fill",
+   "file": "GR_Progress_Fill.png",
+   "width": 389,
+   "height": 41,
+   "board_origin": [
+    1443,
+    842
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 14,
+    "top": 10,
+    "right": 14,
+    "bottom": 10,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "cyan bar"
+  },
+  {
+   "name": "GR_Connector_Straight",
+   "file": "GR_Connector_Straight.png",
+   "width": 171,
+   "height": 38,
+   "board_origin": [
+    37,
+    973
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "cyan line with diamond ends"
+  },
+  {
+   "name": "GR_Connector_Elbow",
+   "file": "GR_Connector_Elbow.png",
+   "width": 94,
+   "height": 107,
+   "board_origin": [
+    254,
+    941
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Connector_T",
+   "file": "GR_Connector_T.png",
+   "width": 175,
+   "height": 107,
+   "board_origin": [
+    400,
+    941
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Connector_Glow",
+   "file": "GR_Connector_Glow.png",
+   "width": 191,
+   "height": 57,
+   "board_origin": [
+    616,
+    964
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "glowing straight connector"
+  },
+  {
+   "name": "GR_Button_Gold_Normal",
+   "file": "GR_Button_Gold_Normal.png",
+   "width": 243,
+   "height": 91,
+   "board_origin": [
+    882,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Button_Gold_Pressed",
+   "file": "GR_Button_Gold_Pressed.png",
+   "width": 239,
+   "height": 91,
+   "board_origin": [
+    1147,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Button_Grey_Disabled",
+   "file": "GR_Button_Grey_Disabled.png",
+   "width": 237,
+   "height": 91,
+   "board_origin": [
+    1409,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GR_Plate_Dark",
+   "file": "GR_Plate_Dark.png",
+   "width": 233,
+   "height": 91,
+   "board_origin": [
+    1664,
+    954
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 60,
+    "top": 26,
+    "right": 60,
+    "bottom": 26,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "dark plate with gold rim"
+  }
+ ]
+}

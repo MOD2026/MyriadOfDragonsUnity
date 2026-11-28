@@ -1,0 +1,230 @@
+{
+ "board": "GuildRankings_PieceBoard.png",
+ "method": "magenta #FF00FF keyed to alpha with the magenta contribution unmixed from edge pixels; tight crop with 4 px transparent padding; native size, no rescale",
+ "pieces": [
+  {
+   "name": "GK_Title_Plate",
+   "file": "GK_Title_Plate.png",
+   "width": 879,
+   "height": 238,
+   "board_origin": [
+    67,
+    5
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 110,
+    "top": 40,
+    "right": 110,
+    "bottom": 40,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "laurels outside the 9-slice borders"
+  },
+  {
+   "name": "GK_Season_Plate",
+   "file": "GK_Season_Plate.png",
+   "width": 627,
+   "height": 110,
+   "board_origin": [
+    41,
+    252
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 30,
+    "right": 90,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GK_TimeChip",
+   "file": "GK_TimeChip.png",
+   "width": 306,
+   "height": 108,
+   "board_origin": [
+    702,
+    246
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 24,
+    "right": 40,
+    "bottom": 24,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "hourglass medallion on the left"
+  },
+  {
+   "name": "GK_Podium_1",
+   "file": "GK_Podium_1.png",
+   "width": 418,
+   "height": 506,
+   "board_origin": [
+    373,
+    356
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "gold, centre; cut from the touching podium group at x 373 / 783"
+  },
+  {
+   "name": "GK_Podium_2",
+   "file": "GK_Podium_2.png",
+   "width": 351,
+   "height": 397,
+   "board_origin": [
+    26,
+    458
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "silver, left; right edge cut at x 373 where the bases touch"
+  },
+  {
+   "name": "GK_Podium_3",
+   "file": "GK_Podium_3.png",
+   "width": 356,
+   "height": 389,
+   "board_origin": [
+    783,
+    465
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "bronze, right; left edge cut at x 783 where the bases touch"
+  },
+  {
+   "name": "GK_Banner_Pole_1",
+   "file": "GK_Banner_Pole_1.png",
+   "width": 252,
+   "height": 380,
+   "board_origin": [
+    1076,
+    2
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GK_Banner_Pole_2",
+   "file": "GK_Banner_Pole_2.png",
+   "width": 252,
+   "height": 379,
+   "board_origin": [
+    1353,
+    2
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GK_Banner_Pole_3",
+   "file": "GK_Banner_Pole_3.png",
+   "width": 252,
+   "height": 379,
+   "board_origin": [
+    1631,
+    2
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GK_List_Panel",
+   "file": "GK_List_Panel.png",
+   "width": 701,
+   "height": 460,
+   "board_origin": [
+    1183,
+    382
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 70,
+    "top": 70,
+    "right": 70,
+    "bottom": 70,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "scrollbar column on the right is part of the frame"
+  },
+  {
+   "name": "GK_YourGuild_Strip",
+   "file": "GK_YourGuild_Strip.png",
+   "width": 728,
+   "height": 122,
+   "board_origin": [
+    24,
+    918
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 90,
+    "top": 30,
+    "right": 90,
+    "bottom": 30,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": ""
+  },
+  {
+   "name": "GK_YourGuild_Strip_Laurel",
+   "file": "GK_YourGuild_Strip_Laurel.png",
+   "width": 743,
+   "height": 198,
+   "board_origin": [
+    784,
+    869
+   ],
+   "mode": "keyed",
+   "nine_slice": {
+    "left": 150,
+    "top": 60,
+    "right": 150,
+    "bottom": 60,
+    "unit": "px of the native piece",
+    "basis": "estimated from the corner ornament size, to be checked in the Unity sprite editor"
+   },
+   "magenta_tint_edge_pixels": 0,
+   "note": "with laurels and crest ornaments"
+  },
+  {
+   "name": "GK_Back_Button",
+   "file": "GK_Back_Button.png",
+   "width": 328,
+   "height": 113,
+   "board_origin": [
+    1570,
+    915
+   ],
+   "mode": "keyed",
+   "nine_slice": null,
+   "magenta_tint_edge_pixels": 0,
+   "note": "arrow chevron button"
+  }
+ ]
+}
